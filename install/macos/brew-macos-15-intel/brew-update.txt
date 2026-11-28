@@ -1,7 +1,7 @@
 [34m==>[0m [1mUpdating Homebrew...[0m
-[34m==>[0m [1mDownloading https://ghcr.io/v2/homebrew/core/portable-ruby/blobs/sha256:c5c4dd400e5d61073016c05c62c4c7574f1eaf717152967ebf9b950730000c75[0m
-#=#=#                                                                          ##############                                                            19.6%##############################################                            65.0%#####################################################################     97.0%######################################################################## 100.0%
-[34m==>[0m [1mPouring portable-ruby-4.0.9_1.big_sur.bottle.tar.gz[0m
+[34m==>[0m [1mDownloading https://ghcr.io/v2/homebrew/core/portable-ruby/blobs/sha256:c4f59d993944de5b080720477b9608eab8cf0ecace745d2058de5c1924c3037e[0m
+#=#=#                                                                          ############################################                              61.2%######################################################################## 100.0%
+[34m==>[0m [1mPouring portable-ruby-4.0.10.big_sur.bottle.tar.gz[0m
 [34m==>[0m [1mHomebrew's analytics have entirely moved to our InfluxDB instance in the EU.[0m
 We gather less data than before and have destroyed all Google Analytics data:
   [4mhttps://docs.brew.sh/Analytics[24m[0m
@@ -10,16 +10,19 @@ Please reconsider re-enabling analytics to help our volunteer maintainers with:
 [34m==>[0m [1mHomebrew is run entirely by unpaid volunteers. Please consider donating:[0m
   [4mhttps://github.com/Homebrew/brew#-donations[24m
 
-[34m==>[0m [1mUpdated Homebrew from 0942cac2ed to 7.0.14 (12e9ef4f47).[0m
+[34m==>[0m [1mUpdated Homebrew from 0942cac2ed to 7.0.17 (96c963e7eb).[0m
 Updated 4 taps (aws/tap, azure/bicep, homebrew/core and homebrew/cask).
 [34m==>[0m [1mNew Formulae[0m
 abtop: Terminal monitor for AI coding agent sessions
+ade: Graph construction, manipulation, and processing framework
+agent-deck: Terminal command center for AI coding agents
 agent-desktop: Native desktop automation CLI for AI agents
 agent-manager: Run Claude Code, Codex, OpenCode and other AI coding agents in tmux
 all-smi: GPU monitoring tool for NVIDIA/Jetson/Apple Silicon/Tenstorrent
 amy: Nostr client from the Amethyst project
 android-file-transfer-linux: Command-line MTP client for Android and other MTP devices
 annotsv: Annotation and ranking of structural variations
+apicula: Open source tools for Gowin FPGAs
 apkid: Android application identifier for compilers, packers, and obfuscators
 arcane-cli: Command-line client for the Arcane Docker management platform
 arm-optimized-routines: Optimized implementations of various library functions for Arm processors
@@ -50,7 +53,9 @@ ddns-updater: Lightweight universal DDNS Updater program
 deja: Predictive ghost-text autosuggestions for zsh
 dep-scan: Security and risk audit tool for project dependencies and container images
 designcraft-cli: Headless DesignCraft CLI and MCP server to script, export and validate layouts
+dezoomify-cli: Download zoomable images from museum websites, image galleries, and map viewers
 diffle: Keyboard-first diff viewer with LSP support and GitHub integration
+discordchatexporter: Saves Discord chat logs to a file
 dnswire: Library for encoding/decoding different DNS encapsulations
 doltlite: SQLite fork with Git-style version control via prolly trees
 dotnet@10: .NET Core
@@ -65,6 +70,7 @@ ffmpeg@8: Play, record, convert, and stream select audio and video codecs
 filmcraft-cli: Headless FilmCraft CLI and MCP server to edit, render and export video projects
 forgejo-runner: Official Actions runner for Forgejo instances
 gam: Command-line management for Google Workspace
+gemini-api-cli: CLI for Gemini models, media generation, and managed agents
 gffcompare: Compare, merge and annotate GFF/GTF transcript files
 gitea-cli: Official command-line tool for Gitea
 gitea-importer: CLI to migrate repositories from GitHub, GitLab and Gitea into Gitea
@@ -76,17 +82,20 @@ godu: Simple golang utility helping to discover large files/folders
 goleft: Tools for coverage and QC of BAM/CRAM files, including indexcov
 goose-lang: Systems programming language with flat, pointer-free data structures
 gridcraft-cli: Headless GridCraft CLI and MCP server to inspect, convert and script workbooks
+gtk4-layer-shell: GTK4 library to create desktop components using the Layer Shell Wayland protocol
 hidapitester: Command-line tool to exercise USB HID devices via HIDAPI
-hister: Self-hosted search engine for your browsing history
 hoppr: Collects, processes and bundles components listed in CycloneDX SBOMs
 icu4c@79: C/C++ and Java libraries for Unicode and globalization
+ikea-availability-checker: Check availability of IKEA products in stores and countries
 jcode: AI coding agent harness for the terminal
+jotter: Jupyter notebook TUI with Vim keys, inline plots and rendered LaTeX
 ketch: Web search and scraping for agents
 knife: Reverse engineering toolkit for PE, ELF, and Mach-O binaries
 kontext: Identity, credentials, and governance for AI agents
 kpt: Toolchain for composing, customizing, and deploying Kubernetes packages
 krunkit: CLI tool to start VMs with libkrun
 kubectl-radar: Missing open-source Kubernetes UI with a built-in MCP server for AI agents
+lan-orangutan: Self-hosted network scanner and device inventory with a web dashboard
 leaves: Text-mode disk usage visualization utility
 libgovirt: GObject-based library to access oVirt REST API
 libklvanc: VANC Processing Framework
@@ -94,6 +103,7 @@ libkrun: Dynamic library providing KVM-based process isolation capabilities
 libkrunfw: Dynamic library bundling the guest payload consumed by libkrun
 libmysofa: Reader for AES SOFA files to get better HRTFs
 libpkl: C library calling into Pkl's message passing API
+libxml++@2: C++ wrapper for libxml
 licensee: Detect under what license a project is distributed
 lightcraft-cli: Headless LightCraft CLI and MCP server to develop and export photos
 linecast: Weather, tides, the sun, the moon, and maps, drawn for the terminal
@@ -107,11 +117,13 @@ mariadb@12.3: Drop-in replacement for MySQL
 mcpc: Universal command-line client for the Model Context Protocol (MCP)
 mdspan: Reference implementation of mdspan targeting C++23
 memex: Index and search local agent conversation history
+meow: High-performance, rule-based tunneling proxy kernel
 modflow6: USGS modular hydrologic model
 morphe: Desktop app and CLI for patching Android apps with Morphe
 muvm: Run programs from your system in a microVM
 nelm@1: Kubernetes deployment tool that manages and deploys Helm Charts
 netbird: Securely connects across any network with one identity-based platform
+nextpnr-himbaechel: Portable FPGA place and route tool for Gowin FPGAs
 ng-log: C++ library for application-level logging
 noodle: Terminal REST client with file-based collections
 ntfs2btrfs: In-place conversion of NTFS filesystem to Btrfs
@@ -119,6 +131,7 @@ openfasttrace: Requirement tracing suite
 openshell: Safe, private runtime for autonomous AI agents
 openssh-sk-provider: Standalone FIDO2 SecurityKeyProvider (sk-libfido2) for the system OpenSSH
 openssl@3.6: Cryptography and SSL/TLS Toolkit
+oscar64: C/C++ cross-compiler, assembler, and runtime for Commodore 64 and 6502
 osctrl-mcp: Fast and efficient osquery management
 otel-tui: Terminal OpenTelemetry viewer
 packslip: Signed release manifest for vendor binaries
@@ -128,12 +141,14 @@ percona-server@8.4: Drop-in MySQL replacement
 percona-xtrabackup@8.4: Open source hot backup tool for InnoDB and XtraDB databases
 pg_activity: Top-like interactive monitoring tool for PostgreSQL server activity
 photocraft-cli: Headless PhotoCraft engine to convert, inspect and batch-edit images
+php@8.5: General-purpose scripting language
 pixivbiu: Pixiv client. Easy to search, browse, and download artworks
 planetiler: Flexible tool to build planet-scale vector tilesets from OpenStreetMap data fast
 plink-ng: Whole-genome association analysis toolset (PLINK 2.0)
 plink1: Whole-genome association analysis toolset
 pnpm@11: Fast, disk space efficient package manager
 portop: Terminal UI showing which processes are using TCP and UDP ports
+postgresql@19: Object-relational database system
 pypy3.12: Implementation of Python 3 in Python
 pythia: Monte Carlo event generator
 python-gdbm@3.15: Python interface to gdbm
@@ -218,7 +233,9 @@ agent-orchestrator: Supervisor for coding agents running in parallel Git worktre
 agentiloop-agent: Autonomous agent
 airbuild: AI agents that build iOS apps and handle App Store review
 airstats: Menu bar system monitor
+alfred@5: Application launcher and productivity software
 amp-app: Coding agent and development environment
+anomaly-spaceman: Tiling window manager
 anydrag: Move any window by holding a modifier key and dragging anywhere on it
 ardia: Chromium-based web browser with a vertical tab sidebar
 argo-books: Accounting software for small businesses
@@ -237,6 +254,7 @@ bettermacwidgets: Live-animated widgets that sit on the desktop
 bifrost: Samsung firmware downloader
 biscotti: Private meeting transcription
 bitmuse: Bit-perfect music player for local hi-res libraries
+blave: Algorithmic trading and backtesting app using AI agents
 blick: Video editor
 buholaunchpad: Launchpad alternative
 buildin: Collaborative workspace for notes, documents and wikis
@@ -248,6 +266,7 @@ calyx: Terminal for running and supervising coding agents
 capso: Screenshot and screen recording tool
 capsomnia: Utility that keeps your computer awake with the lid closed
 channel-works: AI Business OS for customer support, analytics, collaboration, and marketing
+chapar: Native API client
 clamshell: Keep the computer awake with the lid closed and the built-in display dark
 claudoscope: Menu bar dashboard for Claude Code sessions
 clawd-on-desk: Desktop pet that reacts to AI coding agents
@@ -255,6 +274,7 @@ cleeen: Disk cleaner
 cline-app: AI coding agent
 clipboard-remote: Share clipboard contents between devices over a local network
 codeburn-app: Track AI coding token usage and cost
+codeql-bundle: Semantic code analysis engine with precompiled standard query packs
 colamd: Markdown editor
 crest: Notch utility with widgets
 crest-browser: Open-source web browser
@@ -269,6 +289,7 @@ designcraft: Page layout and publishing tool
 deutschlandgpt: Desktop client for the DeutschlandGPT AI assistant
 deviceshelf: Scanner for devices, open ports and security risks on the local network
 devtools: Collection of developer utilities
+dimble: Menu bar manager
 diri: Terminal workspace for running coding agents in parallel
 diskboard: Disk benchmark and S.M.A.R.T. health monitor
 distill-web-monitor: Monitor webpages for changes
@@ -290,7 +311,9 @@ fluxer: Chat for friends, groups, and communities with text, voice, and video
 font-agrave-pro
 font-aptos
 font-asap-sharp
+font-chunkfive
 font-clarity-city
+font-dinish
 font-firjar
 font-geist-serif
 font-google-sans
@@ -301,6 +324,7 @@ font-kripa
 font-lexica-ultralegible
 font-libre-caslon-condensed
 font-libron
+font-lucide: Lucide icons as a TrueType font
 font-madhuban
 font-mengshen-handwritten
 font-nebula-sans
@@ -339,10 +363,13 @@ hoptodesk: Remote desktop and remote support tool with end-to-end encryption
 hora-calendar: Google Calendar client
 hotkeyclash: Keyboard shortcut conflict detector
 hyperframes: Video editor for HTML-based compositions
+hyprmac: Tiling window manager
 ideashell: AI partner for notes, voice, and to-dos
 ideashell-cn: AI partner for notes, voice, and to-dos (China edition)
 image-optimizer: Tool to optimise images and vector graphics
 incy: Proxy client
+insta360-wave-controller: Controller for Insta360 Wave devices
+jellybox: Music player for Jellyfin, Navidrome and Emby servers
 jlcone: Desktop client for JLCPCB quoting, ordering and order tracking
 jpki: Digital signature and authentication client for the My Number Card (JPKI)
 junie: AI coding agent by JetBrains
@@ -354,14 +381,18 @@ keyecho: Mechanical keyboard sounds for every keystroke
 kiwidesk: Tiling window manager
 kkterm: Local-first administration workspace for terminals, SSH, and SFTP
 kugelblitz: 3D globe and atlas for exploring geodata
+ladybird: Web browser
 langdock: Platform for AI Adoption
+lap: Local-first photo manager
 lattice: LaTeX editor
+layout-department: Imposition software for laying out books, zines and booklets from PDFs
 leigod: Game network accelerator
 lightcraft: Photo library manager and raw image developer
 littlebird: AI assistant that captures meetings and work context
 local-studio: Local workstation for running and managing language models
 lody: Share coding agent sessions across desktop and mobile
 look: Keyboard-first local launcher
+lumo: AI assistant
 mac-performance-monitor: Menu bar performance monitor with recorded history and analytics
 macdirstat: Disk space analyser
 macshot-offline: Screenshot and screen recording tool without upload integrations
@@ -376,6 +407,7 @@ mcplinker: Manage and sync MCP server configurations across AI clients
 mdhero: Markdown viewer and editor
 mindroom: Self-hostable AI stack for multi-user, multi-agent workflows on Matrix
 minmaxcal: Minimal menu bar calendar, maximal full-screen notifications
+mistral-vibe-app: AI chat and coding agent
 motrix@beta: Open-source download manager
 multidock: Extra panels for apps, files and folders
 muse: AI assistant for managing tasks, projects, and long-term goals
@@ -393,6 +425,7 @@ nuphyio: Keyboard configurator for NuPhy devices
 nvalt: Note taking app, fork of Notational Velocity
 nvidia-pair: Local inference router for a group of compatible computers
 obelisk: Game launcher for Steam, Epic Games and GOG libraries
+octo-browser: Anti-detect browser for managing multiple profiles
 oleafly: LaTeX, Typst and Markdown editor for research writing
 ollama-binary: Get up and running with large language models locally
 omniwm: Tiling window manager
@@ -408,6 +441,7 @@ openplc-editor: IDE for creating programs for the OpenPLC Runtime
 openscreen: Screen recorder and demo video editor
 pake-app: Turn websites into desktop apps without a toolchain
 parallels@26: Desktop virtualization software
+passenger-ide: IDE for C# and .NET
 pdfcraft: PDF editor
 peel: App uninstaller and disk space cleaner
 pen: Agentic design canvas
@@ -446,9 +480,13 @@ sandisk: Managing SanDisk external drives
 screendrop: Screenshot and screen recording tool
 screenshot-remote: Capture screenshots on remote computers over a local network
 sdrmm-app: Modular, client-server software-defined radio
+search-browser: WebKit-based web browser
+setshot: Snapshot and diff system settings changes
+shellrs: SSH and SFTP client
 sidebarfavorites-manager: Finder sidebar icon customiser
 sidex: Code editor based on VS Code and Tauri
 sjmcl: Minecraft launcher built with the community
+smartgit@preview: Git client
 snapline: Screenshot, screen recording and GIF tool
 solidcraft: Parametric 3D CAD modeller
 solidtime: Open-source time tracker
@@ -460,16 +498,20 @@ spotify-soloist: Headless Spotify client
 sprites: Command-line interface for Fly.io Sprites
 ssl-360: Plugin mixer and control software for SSL 360-enabled hardware
 ssl-download-manager: Software manager for SSL plug-ins
+stablebar: Configurable menu bar
 stashcat: Secure messenger for organisations
 status-trio: Menu bar and Dock monitor for Wi-Fi, battery, and volume
 stockbit: Indonesian stock trading and analysis platform
 superhuman-docs: Desktop client for team documents
+supertab: Switcher panel for apps, windows, clipboard history and files
+swi-prolog-app: ISO/Edinburgh-style Prolog interpreter
 swiftcord: Native Discord client
 switchbar: Browser and email client picker
 sxitch: Tree-based app switcher
 tab-finder: Searchable list of open browser tabs
 tabularis: Lightweight database management tool
 tabularis@nightly: Lightweight database management tool
+tactile: System-wide haptic feedback for Force Touch trackpads
 taperlabs-shadow: AI meeting notetaker
 tapmap: Visualise network connections on an interactive world map
 task-manager-tmog: System monitor that identifies resource-heavy processes
@@ -501,6 +543,7 @@ tutti: Workspace for connecting and coordinating AI agents
 unsloth: Desktop application for Unsloth Studio
 upload-remote: Transfer files between devices over a local network
 vectorcraft: Vector editor
+velaterm: Terminal multiplexer and agentic development environment for AI coding agents
 vercel: Command-line interface for Vercel
 vernier-graphical-analysis: Instrument data analysis tool
 vernier-instrumental-analysis: Instrument data acquisition tool
@@ -541,6 +584,7 @@ composer
 cryptography
 curl
 dav1d
+fontconfig
 freetds
 freetype
 gh
@@ -549,6 +593,7 @@ git-lfs
 glib
 gnu-tar
 gnupg
+gnutls
 gradle
 gradle-completion
 harfbuzz
@@ -569,6 +614,7 @@ libuv
 libvmaf
 libx11
 libxrender
+libyaml
 libzip
 little-cms2
 lz4
@@ -599,13 +645,14 @@ wget
 xorgproto
 xz
 yq
+zstd
 [34m==>[0m [1mOutdated Casks[0m
 firefox
 google-chrome
 microsoft-edge
 session-manager-plugin
 
-You have [1m76[0m outdated formulae and [1m4[0m outdated casks installed.
+You have [1m80[0m outdated formulae and [1m4[0m outdated casks installed.
 You can upgrade them with [1mbrew upgrade[0m
 or list them with [1mbrew outdated[0m.
 [34m==>[0m [1mazure-cli has been moved to homebrew/cask.[0m
@@ -635,14 +682,14 @@ Removing: /usr/local/Homebrew/Library/Homebrew/vendor/portable-ruby/4.0.6... (1,
 [34m==>[0m [1mbrew install --cask homebrew/cask/azure-cli[0m
 [34m==>[0m [1mWould install 1 cask:[0m
 azure-cli
-[34m==>[0m [1mWould install 7 dependencies for azure-cli:[0m
-python@3.14 ca-certificates openssl@4 readline sqlite xz lz4
+[34m==>[0m [1mWould install 8 dependencies for azure-cli:[0m
+python@3.14 ca-certificates openssl@4 readline sqlite xz lz4 zstd
 ::warning::You are using macOS on Intel x86_64.%0AWe do not provide support for this platform (as-of September 2026, announced August 2025).%0A%0AApple have dropped Intel x86_64 support in macOS Golden Gate (27).%0AGitHub Actions are dropping macOS Intel x86_64 runners in 2027.%0AHomebrew is a non-profit project run entirely by volunteers, not employees.%0AIf the biggest companies in the world cannot support macOS Intel x86_64%0Aany longer, sadly neither can we.%0A%0AHomebrew no longer builds bottles for this configuration.%0AConsider MacPorts, which provides binary packages for this macOS version:%0A  https://www.macports.org
 
 [32m==>[0m [1mFetching downloads for: [32mazure-cli[39m[0m
 ✔︎ Cask azure-cli (2.93.0)
-[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/a7cf3525d7e200e264d58611d597effd11abf0aa/Formula/o/openssl@4.rb[0m
-Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/ffbde334feb5600ab465129136c5a9698ffb45aa6ac670e418daedd201a98fd4--openssl@4.rb
+[34m==>[0m [1mDownloading https://raw.githubusercontent.com/Homebrew/homebrew-core/1799d6782a574b646bfcf91e3a6b86b9895fa898/Formula/o/openssl@4.rb[0m
+Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/37585ef7d0898307b098e7a3e3b3807972d54b03bb8ca058c60f85ae6e7e47c6--openssl@4.rb
 [32m==>[0m [1mFetching dependency downloads[0m
 ✔︎ API Source openssl@4.rb
 ✔︎ Bottle Manifest ca-certificates (2026-11-05)
@@ -651,10 +698,6 @@ Already downloaded: /Users/runner/Library/Caches/Homebrew/downloads/ffbde334feb5
 [34m==>[0m [1mInstalling dependencies: openssl@4[0m
 [32m==>[0m [1mUpgrading openssl@4 dependency: [32mca-certificates[39m (2026-08-13 -> 2026-11-05)[0m
 [34m==>[0m [1mPouring ca-certificates--2026-11-05.all.bottle.tar.gz[0m
-::warning::The post-install step did not complete successfully
-You can try again using:
-  brew postinstall ca-certificates
-[34m==>[0m [1mSummary[0m
 🍺  /usr/local/Cellar/ca-certificates/2026-11-05: 5 files, 194.7KB
 [32m==>[0m [1mInstalling [32mopenssl@4[39m[0m
 [34m==>[0m [1mperl ./Configure --prefix=/usr/local/Cellar/openssl@4/4.1.0 --openssldir=/us[0m
@@ -665,11 +708,8 @@ Unlinking /usr/local/Cellar/openssl@3/3.6.3... 6565 symlinks removed.
 /usr/local/bin/openssl
 
 They have been backed up to: /Users/runner/Library/Caches/Homebrew/Backup
-::warning::The post-install step did not complete successfully
-You can try again using:
-  brew postinstall openssl@4
 [34m==>[0m [1mSummary[0m
-🍺  /usr/local/Cellar/openssl@4/4.1.0: 6,860 files, 25.1MB, built in 4 minutes 22 seconds
+🍺  /usr/local/Cellar/openssl@4/4.1.0: 6,860 files, 25.1MB, built in 6 minutes
 [32m==>[0m [1mInstalling Cask [32mazure-cli[39m[0m
 [34m==>[0m [1mLinking Binary 'az' to '/usr/local/bin/az'[0m
 [34m==>[0m [1mLinking Bash Completion 'az' to '/usr/local/etc/bash_completion.d/az'[0m
@@ -679,9 +719,9 @@ You can try again using:
 
 This is a Tier 3 configuration:
   [4mhttps://docs.brew.sh/Support-Tiers#tier-3[24m
-[1mYou can report issues with Tier 3 configurations to Homebrew/* repositories![0m
-  
-Read the above document before opening any issues or PRs.
+Please do not file Homebrew issues for problems specific to Tier 3.
+Ask the community on Homebrew Discussions:
+  [4mhttps://github.com/orgs/Homebrew/discussions[24m
 [34m==>[0m [1mazure-cli has been moved to homebrew/cask.[0m
 The existing keg has been unlinked.
 Please uninstall the formula when convenient by running:
@@ -689,5 +729,5 @@ Please uninstall the formula when convenient by running:
 
 The 7.0.0 release notes are available on the Homebrew Blog:
   [4mhttps://brew.sh/blog/7.0.0[24m
-The 7.0.14 changelog can be found at:
-  [4mhttps://github.com/Homebrew/brew/releases/tag/7.0.14[24m
+The 7.0.17 changelog can be found at:
+  [4mhttps://github.com/Homebrew/brew/releases/tag/7.0.17[24m

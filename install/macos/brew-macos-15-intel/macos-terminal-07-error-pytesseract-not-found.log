@@ -1,4 +1,4 @@
-[32mrunner@sjc20-cw752-a4bc38da-fb80-4a6f-afc9-a62c8d2d4cdf-92CA8A8C90CD[39m [34m~[39m % env PATH=/usr/bin:/bin /tmp/venv/bin/python /tmp/ocr_test.py
+[32mrunner@iad01-ar509-f374fb8a-f75c-4e8a-8aba-97026977b74f-3A4732517AC3[39m [34m~[39m % env PATH=/usr/bin:/bin /tmp/venv/bin/python /tmp/ocr_test.py
 Traceback (most recent call last):
   File "/private/tmp/venv/lib/python3.15/site-packages/pytesseract/pytesseract.py", line 275, in run_tesseract
     proc = subprocess.Popen(cmd_args, **subprocess_args())
@@ -39,7 +39,7 @@ Traceback (most recent call last):
   File "/private/tmp/venv/lib/python3.15/site-packages/pytesseract/pytesseract.py", line 280, in run_tesseract
     raise TesseractNotFoundError()
 pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.
-[32mrunner@sjc20-cw752-a4bc38da-fb80-4a6f-afc9-a62c8d2d4cdf-92CA8A8C90CD[39m [34m~[39m % /tmp/venv/bin/python /tmp/ocr_test.py
+[32mrunner@iad01-ar509-f374fb8a-f75c-4e8a-8aba-97026977b74f-3A4732517AC3[39m [34m~[39m % /tmp/venv/bin/python /tmp/ocr_test.py
 Traceback (most recent call last):
   File "/private/tmp/venv/lib/python3.15/site-packages/pytesseract/pytesseract.py", line 275, in run_tesseract
     proc = subprocess.Popen(cmd_args, **subprocess_args())

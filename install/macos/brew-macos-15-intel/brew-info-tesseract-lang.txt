@@ -8,6 +8,6 @@ License: Apache-2.0
 [34m==>[0m [1mDependencies[0m
 Required (1): tesseract
 [34m==>[0m [1mAnalytics[0m
-install: 3,303 (30 days), 10,574 (90 days), 66,124 (365 days)
-install-on-request: 3,303 (30 days), 10,573 (90 days), 66,039 (365 days)
+install: 3,499 (30 days), 9,650 (90 days), 66,445 (365 days)
+install-on-request: 3,499 (30 days), 9,649 (90 days), 66,366 (365 days)
 build-error: 0 (30 days)
