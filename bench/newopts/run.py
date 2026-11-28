@@ -47,7 +47,7 @@ def part_a():
     cfgs = {"default": [], "auto_columns=1": [f"{COL}=1"]}
     rows = []
     for g, id_, p, gt in imgs:
-        for psm in (3, 4):
+        for psm in (3, 4, 6):
             for name, c in cfgs.items():
                 out, err, rc = B.run(cmd(p, *c, psm=psm))
                 raw = RES / "raw" / "auto_columns" / f"psm{psm}" / name.replace("=", "") / (id_.replace("/", "_") + ".txt")
@@ -142,6 +142,18 @@ def part_b():
             detail.append(dict(id=id_, source="hocr", word=w, styles="+".join(sorted(s))))
         for w, s in a1:
             detail.append(dict(id=id_, source="alto", word=w, styles="+".join(sorted(s))))
+    # confusion: known style of each word (by position, only on images where the OCR words equal the truth words) vs detected
+    conf = {}
+    for src in ("hocr", "alto"):
+        for p in sorted(IMG.glob("fmt_*.png")):
+            words = json.loads((IMG / f"{p.stem}.words.json").read_text(encoding="utf-8"))
+            det = [(d["word"], d["styles"]) for d in detail if d["id"] == p.stem and d["source"] == src]
+            if len(det) != len(words) or any(w["word"] != dw for w, (dw, _) in zip(words, det)):
+                continue
+            for w, (_, st) in zip(words, det):
+                k = (src, w["style"], st or "none")
+                conf[k] = conf.get(k, 0) + 1
+    B.write_csv(RES / "font_attributes_confusion.csv", [dict(source=a, known_style=b, detected=c, words=n) for (a, b, c), n in sorted(conf.items())])
     B.write_csv(RES / "font_attributes_per_image.csv", rows, fields=sorted({k for r in rows for k in r}, key=lambda k: (k != "id", k)))
     B.write_csv(RES / "font_attributes_words.csv", detail)
     return rows

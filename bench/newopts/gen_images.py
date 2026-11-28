@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Synthetic test images for bench/newopts (all labelled synthetic). Written to bench/newopts/images/ (committed, small).
 
-1. Three-column pages (the corpus only has two two-column pages): text from corpus/texts/*.half.txt, 10 pt,
+1. Three-column pages (the corpus only has two two-column pages): text from corpus/texts/*.page.txt, 10 pt,
    three columns, 300 DPI. Ground truth = column 1, then column 2, then column 3 (each column read top to bottom).
 2. Formatting pages with KNOWN bold / italic / underline: Liberation Serif and Liberation Sans (regular, bold, italic,
    bold-italic TTFs). `mixed`: runs of regular, bold, italic, bold-italic and underlined words in a fixed pattern;
@@ -29,7 +29,7 @@ DPI = 300
 
 
 def words_of(name, n, skip=0):
-    t = (TEXTS / f"{name}.half.txt").read_text(encoding="utf-8")
+    t = (TEXTS / f"{name}.page.txt").read_text(encoding="utf-8")
     w = " ".join(t.split()).split(" ")
     return w[skip:skip + n]
 
@@ -49,10 +49,10 @@ def wrap(words, width_px, measure):
     return lines
 
 
-def three_column(name, text_a, text_b, text_c, font_name, font_file):
+def three_column(name, text_a, text_b, text_c, font_name, font_file, gutter_in=0.4):
     pt = 10
     f = ImageFont.truetype(font_file, round(pt * DPI / 72))
-    W, margin, gutter = round(8.5 * DPI), DPI, round(0.4 * DPI)
+    W, margin, gutter = round(8.5 * DPI), DPI, round(gutter_in * DPI)
     colw = (W - 2 * margin - 2 * gutter) // 3
     cols = []
     for t in (text_a, text_b, text_c):
@@ -69,7 +69,7 @@ def three_column(name, text_a, text_b, text_c, font_name, font_file):
     p = OUT / f"threecolumn_{name}"
     im.save(str(p) + ".png", dpi=(DPI, DPI))
     Path(str(p) + ".gt.txt").write_text(gt, encoding="utf-8")
-    return dict(id=p.name, kind="three-column", font=font_name, pt=pt, dpi=DPI, synthetic=True)
+    return dict(id=p.name, kind="three-column", font=font_name, pt=pt, dpi=DPI, gutter_in=gutter_in, synthetic=True)
 
 
 def formatted(name, fam, style_for, words):
@@ -128,13 +128,16 @@ def main():
     for nm, (a, b, c), ff, fnm in (
             ("serif", ("austen", "doyle", "carroll"), FONTS["serif"]["regular"], "Liberation Serif"),
             ("sans", ("shelley", "carroll", "austen"), FONTS["sans"]["regular"], "Liberation Sans")):
-        manifest.append(three_column(nm, words_of(a, 190), words_of(b, 190, 20), words_of(c, 190, 40), fnm, ff))
+        manifest.append(three_column(nm, words_of(a, 150), words_of(b, 150, 20), words_of(c, 150, 40), fnm, ff))
+    # narrow gutter (0.12 in = 8.6 pt) variants: the hard case for column detection
+    manifest.append(three_column("narrow_serif", words_of("doyle", 150), words_of("shelley", 150, 10), words_of("carroll", 150, 30),
+                                 "Liberation Serif", FONTS["serif"]["regular"], gutter_in=0.12))
     for fam in ("serif", "sans"):
         manifest.append(formatted(f"fmt_mixed_{fam}", fam, mixed_pattern, words_of("austen", 136, 10)))
         manifest.append(formatted(f"fmt_allbold_{fam}", fam, lambda i: "bold", words_of("doyle", 90, 5)))
         manifest.append(formatted(f"fmt_allitalic_{fam}", fam, lambda i: "italic", words_of("shelley", 90, 5)))
         manifest.append(formatted(f"fmt_allunderline_{fam}", fam, lambda i: "underline", words_of("carroll", 70, 5)))
-        manifest.append(formatted(f"fmt_plain_{fam}", fam, lambda i: "regular", words_of("austen", 90, 200)))
+        manifest.append(formatted(f"fmt_plain_{fam}", fam, lambda i: "regular", words_of("austen", 90, 120)))
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(len(manifest), "images")
 

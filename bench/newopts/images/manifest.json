@@ -5,6 +5,7 @@
   "font": "Liberation Serif",
   "pt": 10,
   "dpi": 300,
+  "gutter_in": 0.4,
   "synthetic": true
  },
  {
@@ -13,6 +14,16 @@
   "font": "Liberation Sans",
   "pt": 10,
   "dpi": 300,
+  "gutter_in": 0.4,
+  "synthetic": true
+ },
+ {
+  "id": "threecolumn_narrow_serif",
+  "kind": "three-column",
+  "font": "Liberation Serif",
+  "pt": 10,
+  "dpi": 300,
+  "gutter_in": 0.12,
   "synthetic": true
  },
  {
@@ -22,13 +33,13 @@
   "pt": 12,
   "dpi": 300,
   "synthetic": true,
-  "words": 89,
+  "words": 136,
   "styles": {
-   "regular": 58,
-   "bold": 9,
-   "italic": 9,
-   "bolditalic": 7,
-   "underline": 6
+   "regular": 88,
+   "bold": 12,
+   "italic": 12,
+   "bolditalic": 12,
+   "underline": 12
   }
  },
  {
@@ -86,9 +97,9 @@
   "pt": 12,
   "dpi": 300,
   "synthetic": true,
-  "words": 0,
+  "words": 90,
   "styles": {
-   "regular": 0,
+   "regular": 90,
    "bold": 0,
    "italic": 0,
    "bolditalic": 0,
@@ -102,13 +113,13 @@
   "pt": 12,
   "dpi": 300,
   "synthetic": true,
-  "words": 89,
+  "words": 136,
   "styles": {
-   "regular": 58,
-   "bold": 9,
-   "italic": 9,
-   "bolditalic": 7,
-   "underline": 6
+   "regular": 88,
+   "bold": 12,
+   "italic": 12,
+   "bolditalic": 12,
+   "underline": 12
   }
  },
  {
@@ -166,9 +177,9 @@
   "pt": 12,
   "dpi": 300,
   "synthetic": true,
-  "words": 0,
+  "words": 90,
   "styles": {
-   "regular": 0,
+   "regular": 90,
    "bold": 0,
    "italic": 0,
    "bolditalic": 0,
