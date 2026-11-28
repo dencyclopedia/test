@@ -404,9 +404,61 @@ Unchanged cells are omitted except the accuracy DPI table. `results-5.5.4/` has 
 | fine-tuned 100 / 300 / 1000 lines CER | 0.071% / 0.040% / 0.064% | 0.071% / 0.040% / 0.064% (identical, every checkpoint identical) | trainx1 |
 | training_time.jsonl wall s (100/300/1000 lines) | 119 / 188 / 355 (runner CPU differs: not comparable) | 115 / 182 / 362 | not found |
 
-#### pdf (Actions)
+#### pdf (Actions; 5.5.4 ran on Intel Xeon 6975P-C, 5.5.5 on AMD EPYC 9V45: times NOT comparable; CER/size comparable)
 
-**Pending**: the 5.5.5 run of `bench-pdf` (run 46111409994) had not finished when this file was written; its numbers are not here yet. The `bench-pdf-extra` part (errors, time breakdown) is done, see below.
+| item | 5.5.4 | 5.5.5 |
+|---|---|---|
+| methods.json ocrmypdf_default: time s | 22.2 | 17.6 |
+| methods.json ocrmypdf_default: output MB / x input | 20.5 / 0.995 | 20.5 / 0.995 |
+| methods.json ocrmypdf_default: text-layer CER / WER % | 0.135 / 0.81 | 0.148 / 0.84 |
+| methods.json ocrmypdf_j1: time s | 60.0 | 48.3 |
+| methods.json ocrmypdf_j1: output MB / x input | 20.5 / 0.995 | 20.5 / 0.995 |
+| methods.json ocrmypdf_j1: text-layer CER / WER % | 0.135 / 0.81 | 0.148 / 0.84 |
+| methods.json tesseract_cli_png: time s | 286.5 | 225.1 |
+| methods.json tesseract_cli_png: output MB / x input | 109.3 / 5.315 | 109.3 / 5.315 |
+| methods.json tesseract_cli_png: text-layer CER / WER % | 0.140 / 0.69 | 0.130 / 0.71 |
+| methods.json tesseract_cli_jpeg: time s | 42.8 | 29.7 |
+| methods.json tesseract_cli_jpeg: output MB / x input | 19.7 / 0.956 | 19.7 / 0.956 |
+| methods.json tesseract_cli_jpeg: text-layer CER / WER % | 0.143 / 0.72 | 0.142 / 0.75 |
+| methods.json tesseract_textonly_overlay: time s | 285.4 | 222.7 |
+| methods.json tesseract_textonly_overlay: output MB / x input | 20.7 / 1.006 | 20.7 / 1.006 |
+| methods.json tesseract_textonly_overlay: text-layer CER / WER % | 0.140 / 0.69 | 0.130 / 0.71 |
+| methods.json pdf2image_pytesseract: time s | 47.6 | 34.2 |
+| methods.json pdf2image_pytesseract: output MB / x input | 25.5 / 1.242 | 25.6 / 1.244 |
+| methods.json pdf2image_pytesseract: text-layer CER / WER % | 0.605 / 5.04 | 0.588 / 5.05 |
+| methods.json pdf2image_pytesseract_dpi300: time s | 48.7 | 35.7 |
+| methods.json pdf2image_pytesseract_dpi300: output MB / x input | 25.5 / 1.241 | 25.6 / 1.243 |
+| methods.json pdf2image_pytesseract_dpi300: text-layer CER / WER % | 0.140 / 0.69 | 0.130 / 0.71 |
+| methods.json pdfsandwich: time s | 44.5 | 34.9 |
+| methods.json pdfsandwich: output MB / x input | 1.2 / 0.060 | 1.3 / 0.062 |
+| methods.json pdfsandwich: text-layer CER / WER % | 0.079 / 0.54 | 0.079 / 0.53 |
+| dpi_rasterize.json re-rasterised -r 150: CER % / s per page / PDF MB | 0.092 / 1.16 / 8.8 | 0.085 / 0.79 / 8.8 |
+| dpi_rasterize.json re-rasterised -r 200: CER % / s per page / PDF MB | 0.156 / 1.41 / 15.0 | 0.163 / 0.97 / 15.0 |
+| dpi_rasterize.json re-rasterised -r 300: CER % / s per page / PDF MB | 0.156 / 1.99 / 26.9 | 0.141 / 1.45 / 26.9 |
+| dpi_rasterize.json re-rasterised -r 400: CER % / s per page / PDF MB | 0.191 / 2.72 / 40.5 | 0.191 / 1.98 / 40.5 |
+| dpi_rasterize.json re-rasterised -r 600: CER % / s per page / PDF MB | 0.219 / 4.63 / 66.4 | 0.226 / 3.43 / 66.4 |
+| dpi_native.json scan 150 DPI, 11 pt: CER % / s per page | 0.236 / 0.84 | 0.227 / 0.55 |
+| dpi_native.json scan 150 DPI, 7 pt: CER % / s per page | 1.179 / 1.57 | 1.187 / 0.98 |
+| dpi_native.json scan 200 DPI, 11 pt: CER % / s per page | 0.148 / 0.95 | 0.148 / 0.65 |
+| dpi_native.json scan 200 DPI, 7 pt: CER % / s per page | 0.148 / 1.91 | 0.132 / 1.20 |
+| dpi_native.json scan 300 DPI, 11 pt: CER % / s per page | 0.128 / 1.28 | 0.168 / 0.87 |
+| dpi_native.json scan 300 DPI, 7 pt: CER % / s per page | 0.136 / 2.46 | 0.105 / 1.51 |
+| dpi_native.json scan 400 DPI, 11 pt: CER % / s per page | 0.256 / 1.73 | 0.217 / 1.23 |
+| dpi_native.json scan 400 DPI, 7 pt: CER % / s per page | 0.163 / 3.00 | 0.109 / 1.97 |
+| dpi_native.json scan 600 DPI, 11 pt: CER % / s per page | 0.591 / 2.90 | 0.473 / 2.17 |
+| dpi_native.json scan 600 DPI, 7 pt: CER % / s per page | 0.241 / 4.32 | 0.202 / 3.08 |
+| optimize.json -O 0: MB / x input / s / CER % | 20.7 / 1.006 / 21.8 / 0.135 | 20.7 / 1.006 / 16.9 / 0.148 |
+| optimize.json -O 1: MB / x input / s / CER % | 20.5 / 0.995 / 22.2 / 0.135 | 20.5 / 0.995 / 16.5 / 0.148 |
+| optimize.json -O 2: MB / x input / s / CER % | 19.6 / 0.951 / 22.5 / 0.135 | 19.6 / 0.951 / 17.8 / 0.148 |
+| optimize.json -O 3: MB / x input / s / CER % | 7.8 / 0.381 / 22.1 / 0.135 | 7.8 / 0.381 / 17.3 / 0.148 |
+| breakdown.json png -> tesseract txt: pdftoppm s / tesseract s | 288.0 / 53.0 | 190.1 / 28.3 |
+| breakdown.json png -> tesseract pdf: pdftoppm s / tesseract s | 288.0 / 53.8 | 190.1 / 28.8 |
+| breakdown.json png -> tesseract -c textonly_pdf=1 pdf: pdftoppm s / tesseract s | 288.0 / 53.7 | 190.1 / 28.4 |
+| breakdown.json jpeg -> tesseract txt: pdftoppm s / tesseract s | 4.9 / 51.0 | 2.6 / 26.5 |
+| breakdown.json jpeg -> tesseract pdf: pdftoppm s / tesseract s | 4.9 / 51.6 | 2.6 / 26.7 |
+| breakdown.json jpeg -> tesseract -c textonly_pdf=1 pdf: pdftoppm s / tesseract s | 4.9 / 51.6 | 2.6 / 26.7 |
+
+The `errors/` captures are identical except version strings (5.5.4 -> 5.5.5) and the text-only PDF size (7258 -> 8621 bytes). File names (e.g. `errors/tesseract-reads-pdf-554.txt`) are unchanged.
 
 ## Install routes (Actions runs 46111318072 Linux, 46111322857 Windows, 46111320475 macOS + macos-15-intel, 46111325148 MacPorts; not re-run by this work)
 `install/SUMMARY.md` was regenerated by `install/make_summary.py`. Versions installed now vs the 2026-11-18 table:
