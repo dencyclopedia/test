@@ -2,12 +2,12 @@ INFO:     Started server process [1]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
-INFO:     172.17.0.1:43528 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:43540 - "POST /ocr?lang=eng HTTP/1.1" 200 OK
-INFO:     172.17.0.1:43548 - "POST /ocr?lang=fra HTTP/1.1" 400 Bad Request
-INFO:     172.17.0.1:43550 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:43552 - "POST /ocr?lang=eng HTTP/1.1" 413 Request Entity Too Large
-INFO:     172.17.0.1:43560 - "POST /ocr?lang=eng HTTP/1.1" 500 Internal Server Error
+INFO:     172.17.0.1:44536 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44538 - "POST /ocr?lang=eng HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44542 - "POST /ocr?lang=fra HTTP/1.1" 400 Bad Request
+INFO:     172.17.0.1:44550 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:44556 - "POST /ocr?lang=eng HTTP/1.1" 413 Request Entity Too Large
+INFO:     172.17.0.1:44572 - "POST /ocr?lang=eng HTTP/1.1" 500 Internal Server Error
 ERROR:    Exception in ASGI application
 concurrent.futures.process._RemoteTraceback: 
 """
@@ -20,7 +20,7 @@ Traceback (most recent call last):
             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.12/site-packages/PIL/Image.py", line 3730, in open
     raise UnidentifiedImageError(msg)
-PIL.UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fb536242fc0>
+PIL.UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f842bd5efc0>
 """
 
 The above exception was the direct cause of the following exception:
@@ -81,5 +81,5 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
     return await fut
            ^^^^^^^^^
-PIL.UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7fb536242fc0>
-INFO:     172.17.0.1:43566 - "POST /ocr?lang=eng HTTP/1.1" 200 OK
+PIL.UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f842bd5efc0>
+INFO:     172.17.0.1:44584 - "POST /ocr?lang=eng HTTP/1.1" 200 OK
