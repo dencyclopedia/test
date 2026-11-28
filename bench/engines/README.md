@@ -1,4 +1,4 @@
-# Tesseract 5.5.4 vs EasyOCR vs PaddleOCR (CPU)
+# Tesseract 5.5.5 vs EasyOCR vs PaddleOCR (CPU)
 
 Accuracy on a shared subset of the corpus, plus speed and install footprint measured on a GitHub Actions runner.
 
@@ -7,7 +7,7 @@ Accuracy on a shared subset of the corpus, plus speed and install footprint meas
   16 degraded pages (2 bases x blur sigma 2, noise sigma 30, JPEG q30, skew 3 deg, 75% lighting gradient, low contrast,
   phone photo 1 and 2), all 16 receipts (10 clean, 4 faded, 2 phone photos), 10 UI screenshots (5 UIs x light/dark, 1x),
   and 2 UDHR pages each for deu, rus, chi_sim, ara.
-- Tesseract 5.5.4, tessdata (standard) `ced78752`, `--oem 1 --psm 3 -l <lang>` (`run.py tesseract`).
+- Tesseract 5.5.5 (accuracy re-run 2026-11-28; the 5.5.4 accuracy and timing are in `results-5.5.4/`), tessdata (standard) `ced78752`, `--oem 1 --psm 3 -l <lang>` (`run.py tesseract`). EasyOCR and PaddleOCR columns are the unchanged 2026-11-18 outputs, re-scored.
 - EasyOCR 1.7.2 with CPU-only torch 2.15.0+cpu, `Reader([lang] (+ 'en' for non-English), gpu=False)`,
   `readtext(detail=1, paragraph=False)` (`run_easyocr.py`).
 - PaddleOCR 3.7.0 / paddlepaddle 3.3.1 (CPU), default models for each language, downloaded from Hugging Face
@@ -34,16 +34,16 @@ Outputs: `results/summary.csv`, `results/per_image.csv`, `results/raw/<engine>/.
 
 ## Accuracy (mean CER; word recall in brackets)
 
-| set | n | Tesseract 5.5.4 | EasyOCR 1.7.2 | PaddleOCR 3.7.0 |
+| set | n | Tesseract 5.5.5 | EasyOCR 1.7.2 | PaddleOCR 3.7.0 |
 |---|---|---|---|---|
 | clean pages | 6 | **0.04%** (99.8%) | 2.49% (89.1%) | 0.63% (96.7%) |
-| degraded pages | 16 | 3.26% (95.5%) | 7.31% (90.9%) | **0.39%** (98.0%) |
-| receipts | 16 | 20.41% (83.3%) | 6.17% (78.3%) | **1.18%** (98.9%) |
-| UI screenshots | 10 | 23.43% (90.7%) | 12.24% (80.6%) | **5.98%** (99.7%) |
+| degraded pages | 16 | 3.28% (95.5%) | 7.31% (90.9%) | **0.39%** (98.0%) |
+| receipts | 16 | 22.49% (86.2%) | 6.17% (78.3%) | **1.18%** (98.9%) |
+| UI screenshots | 10 | 23.36% (91.1%) | 12.24% (80.6%) | **5.98%** (99.7%) |
 | German | 2 | **0.00%** | 0.57% | **0.00%** |
 | Russian | 2 | **0.18%** | 0.78% | 0.57% |
 | Chinese (Simplified) | 2 | 91.82% | 5.12% | **1.91%** |
-| Arabic | 2 | 2.69% | **2.20%** | 2.55% |
+| Arabic | 2 | **1.21%** | 2.20% | 2.55% |
 
 ## Speed (GitHub Actions, seconds per image, median)
 
@@ -70,10 +70,11 @@ Outputs: `results/summary.csv`, `results/per_image.csv`, `results/raw/<engine>/.
 - On clean pages Tesseract was the most accurate: 0.04% CER vs 0.63% PaddleOCR and 2.49% EasyOCR (6 pages, 300 DPI).
 - PaddleOCR was the most robust: 0.39% CER on every degradation level, including the 75% lighting gradient where
   Tesseract fell to 24.61% (Tesseract was 0.18-0.37% on the other levels).
-- On receipts and UI screenshots PaddleOCR led (1.18% and 5.98% CER) and Tesseract trailed (20.41% and 23.43%), but much
+- On receipts and UI screenshots PaddleOCR led (1.18% and 5.98% CER) and Tesseract trailed (22.49% and 23.36%), but much
   of Tesseract's gap is reading order: with PSM 3 it outputs price columns and table columns as separate blocks. Its word
-  recall (83.3% receipts, 90.7% screenshots) was higher than EasyOCR's (78.3%, 80.6%); with `--psm 6` Tesseract got
+  recall (86.2% receipts, 91.1% screenshots) was higher than EasyOCR's (78.3%, 80.6%); with `--psm 6` Tesseract got
   0.19% CER on clean receipts (bench/psm).
+- Arabic: with 5.5.5 Tesseract (1.21% CER) is ahead of EasyOCR (2.20%) and PaddleOCR (2.55%); with 5.5.4 it was behind EasyOCR (2.69% vs 2.20%).
 - Chinese: PaddleOCR 1.91%, EasyOCR 5.12%, Tesseract 91.82%, the last mostly from spaces between characters (1.93%
   with whitespace ignored; see bench/languages).
 - Speed: Tesseract read a 300 DPI page in 0.83-1.10 s on one core; EasyOCR needed 13.6-23.1 s and PaddleOCR 25.3-38.8 s
@@ -86,6 +87,13 @@ Outputs: `results/summary.csv`, `results/per_image.csv`, `results/raw/<engine>/.
   those 4 pages were run with `text_det_limit_type="max", text_det_limit_side_len=960` (all other images use defaults).
 - EasyOCR's skewed-page result (45.6% CER at 3 degrees) is mostly our box-to-line reconstruction putting words from
   neighbouring lines together, plus misreadings; treat EasyOCR's degraded number with that in mind.
+
+## What changed 5.5.4 -> 5.5.5 (accuracy of the Tesseract column, same 56 images; `results/summary.csv` vs `results-5.5.4/summary.csv`)
+- Identical CER: clean pages 0.04%, German 0.00%, Russian 0.18%, Chinese 91.82%.
+- Better: Arabic 2.69% -> **1.21%** (word recall 95.2% -> 96.8%); UI screenshots 23.43% -> 23.36% (recall 90.7% -> 91.1%).
+- Worse: receipts 20.41% -> **22.49%** CER (word recall rose 83.3% -> 86.2%: the words are found more often, but 5.5.5 emits the price column as a separate block, so order-based CER gets worse);
+  degraded pages 3.26% -> 3.28% (one page, phone photo level 2 DejaVu Serif, 0.39% -> 0.77%; the 75% gradient pages are unchanged at 17.31% and 31.91%).
+- Timing/footprint: see the sections above (updated from the 5.5.5 Actions run).
 
 ## Limits
 56 synthetic images; no GPU; engine defaults, no tuning. Box-to-text reconstruction for EasyOCR/PaddleOCR is our own
