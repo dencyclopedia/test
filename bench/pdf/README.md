@@ -1,9 +1,10 @@
 # OCR for scanned PDFs: OCRmyPDF vs the Tesseract CLI vs pdf2image + pytesseract vs pdfsandwich
 
-- **Run:** GitHub Actions `ubuntu-24.04`, Intel Xeon 6975P-C, 4 vCPU — run
-  [44258321538](https://github.com/dencyclopedia/test/actions/runs/44258321538) (`results/meta.json`).
-  Errors and the time breakdown: `bench-pdf-extra` run [44303395469](https://github.com/dencyclopedia/test/actions/runs/44303395469) (`results/meta-extra.json`).
-- **Engine:** Tesseract 5.5.4 built from the upstream tag, `eng` from tessdata_fast (pinned commit),
+- **Run:** GitHub Actions `ubuntu-24.04`, **AMD EPYC 9V45**, 4 vCPU — run
+  [46111409994](https://github.com/dencyclopedia/test/actions/runs/46111409994), 2026-11-28 (`results/meta.json`).
+  Errors and the time breakdown: `bench-pdf-extra` run [46116257321](https://github.com/dencyclopedia/test/actions/runs/46116257321) (same CPU model, `results/meta-extra.json`).
+  The 5.5.4 results (run 44258321538 on an Intel Xeon 6975P-C, breakdown run 44303395469 on an EPYC 7763) are kept in `results-5.5.4/`.
+- **Engine:** Tesseract 5.5.5 built from the upstream tag, `eng` from tessdata_fast (pinned commit),
   `OMP_THREAD_LIMIT=1` for every command. OCRmyPDF still OCRs pages in parallel with its default `-j` (all 4 cores).
 - **Tools** (`results/tool-versions.txt`): OCRmyPDF 17.14.2 (pikepdf 10.18.2, fpdf2 2.9.0, pypdfium2 5.15.2),
   poppler-utils 24.02.0, Ghostscript 10.02.1, qpdf 11.9.0, pngquant 2.18.0, jbig2enc 0.28 (apt `jbig2`),
@@ -22,14 +23,14 @@
 
 | Method | Time (median) | Output | × input | Text-layer CER | WER | Centre error | Page size |
 |---|---|---|---|---|---|---|---|
-| `ocrmypdf in.pdf out.pdf` (default `-j` = 4) | **22.2 s** | 20.5 MB | 0.995 | 0.135 % | 0.81 % | 2.08 pt | A4 |
-| `ocrmypdf -j 1` | 60.0 s | 20.5 MB | 0.995 | 0.135 % | 0.81 % | 2.08 pt | A4 |
-| `pdftoppm -png` → `tesseract list.txt out pdf` | 286.5 s | **109.3 MB** | 5.315 | 0.140 % | 0.69 % | 0.71 pt | A4 |
-| `pdftoppm -jpeg` → `tesseract list.txt out pdf` | 42.8 s | 19.7 MB | 0.956 | 0.143 % | 0.72 % | 0.70 pt | A4 |
-| `-c textonly_pdf=1` text layer + `qpdf --overlay` onto the original | 285.4 s | 20.7 MB | 1.006 | 0.140 % | 0.69 % | 0.70 pt | A4 |
-| pdf2image + pytesseract + pypdf (the /pdf/ page's code) | 47.6 s | 25.5 MB | 1.242 | **0.605 %** | 5.04 % | — | **2551.89 × 3608.23 pt** |
-| same + `config="--dpi 300"` | 48.7 s | 25.5 MB | 1.241 | 0.140 % | 0.69 % | 0.71 pt | A4 |
-| `pdfsandwich -lang eng` | 44.5 s | **1.2 MB** | 0.060 | **0.079 %** | 0.54 % | 0.85 pt | A4 |
+| `ocrmypdf in.pdf out.pdf` (default `-j` = 4) | **17.6 s** | 20.5 MB | 0.995 | 0.148 % | 0.84 % | 2.08 pt | A4 |
+| `ocrmypdf -j 1` | 48.3 s | 20.5 MB | 0.995 | 0.148 % | 0.84 % | 2.08 pt | A4 |
+| `pdftoppm -png` → `tesseract list.txt out pdf` | 225.1 s | **109.3 MB** | 5.315 | 0.130 % | 0.71 % | 0.70 pt | A4 |
+| `pdftoppm -jpeg` → `tesseract list.txt out pdf` | 29.7 s | 19.7 MB | 0.956 | 0.142 % | 0.75 % | 0.70 pt | A4 |
+| `-c textonly_pdf=1` text layer + `qpdf --overlay` onto the original | 222.7 s | 20.7 MB | 1.006 | 0.130 % | 0.71 % | 0.70 pt | A4 |
+| pdf2image + pytesseract + pypdf (the /pdf/ page's code) | 34.2 s | 25.6 MB | 1.244 | **0.588 %** | 5.05 % | — | **2551.89 × 3608.23 pt** |
+| same + `config="--dpi 300"` | 35.7 s | 25.6 MB | 1.243 | 0.130 % | 0.71 % | 0.70 pt | A4 |
+| `pdfsandwich -lang eng` | 34.9 s | **1.3 MB** | 0.062 | **0.079 %** | 0.53 % | 0.85 pt | A4 |
 
 (`results/methods.json`; text extracted per method in `results/raw/`; page 1 with the hidden text layer drawn in
 red over the page and ground-truth boxes in green: `results/overlay/<method>-page01-text-layer.png`.)
@@ -38,21 +39,21 @@ Findings:
 
 - **The /pdf/ page's Python code (Method D) produces 35 × 50-inch pages.** `pdf2image` returns PIL images with no
   DPI, pytesseract hands them to Tesseract, which assumes 70 DPI for the PDF page size (2481 px × 72/70 =
-  2551.89 pt). The same missing DPI also made recognition worse (CER 0.605 % vs 0.140 %). One argument fixes both:
+  2551.89 pt). The same missing DPI also made recognition worse (CER 0.588 % vs 0.130 %). One argument fixes both:
   `image_to_pdf_or_hocr(page, extension="pdf", config="--dpi 300")`.
-- **OCRmyPDF was the fastest** (22.2 s for 20 pages, using all 4 cores); with `-j 1` it took 60.0 s. It kept the
+- **OCRmyPDF was the fastest** (17.6 s for 20 pages, using all 4 cores); with `-j 1` it took 48.3 s. It kept the
   original JPEGs (output 0.995 × input).
 - **Feeding Tesseract PNGs made the PDF 5.3× bigger** (109 MB): Tesseract embeds the PNG pages losslessly.
   Rasterising to JPEG instead gave 0.956 × input.
-- **The ~286 s of the PNG paths is pdftoppm, not Tesseract** (`results/breakdown.json`, run
+- **The ~225 s of the PNG paths is pdftoppm, not Tesseract** (`results/breakdown.json`, run
   [44303395469](https://github.com/dencyclopedia/test/actions/runs/44303395469), median of 5): `pdftoppm -r 300 -png`
-  took **288.0 s** for the 20 noisy grey pages (109 MB of PNG) vs **4.9 s** for `-jpeg` (19.5 MB); Tesseract itself
-  took 51–54 s either way, and `txt`, `pdf` and `-c textonly_pdf=1 pdf` output cost the same (51.0 / 51.6 / 51.6 s from
+  took **190.1 s** for the 20 noisy grey pages (109 MB of PNG) vs **2.6 s** for `-jpeg` (19.5 MB); Tesseract itself
+  took 26.5–28.8 s either way, and `txt`, `pdf` and `-c textonly_pdf=1 pdf` output cost the same (26.5 / 26.7 / 26.7 s from
   JPEG). (That run landed on an AMD EPYC 7763 runner, the method table on an Intel Xeon 6975P-C, so compare
   within a table, not across them.)
-- **pdfsandwich made the smallest file (1.2 MB, 6 % of the input) because it replaces the page images**: its
+- **pdfsandwich made the smallest file (1.3 MB, 6 % of the input) because it replaces the page images**: its
   verbose log shows `convert … -type Bilevel` and the output images are CCITT bi-level — the grey scan is gone.
-  Its CER was the lowest (0.079 %), helped by unpaper's cleaning. It ran the 5.5.4 `tesseract` found on PATH.
+  Its CER was the lowest (0.079 %), helped by unpaper's cleaning. It ran the 5.5.5 `tesseract` found on PATH.
 - **Text-layer alignment:** every method except Method D placed words within ~0.7–2.1 pt (0.25–0.74 mm) of the
   ground-truth centres. OCRmyPDF's renderer uses line-height boxes, so its IoU is lower (0.57 median vs 0.74) while
   positions are still right; see the overlay PNGs.
@@ -60,13 +61,13 @@ Findings:
 
   | `ocrmypdf --optimize` | Output | × input | Time |
   |---|---|---|---|
-  | 0 | 20.7 MB | 1.006 | 21.8 s |
-  | 1 (default) | 20.5 MB | 0.995 | 22.2 s |
-  | 2 | 19.6 MB | 0.951 | 22.5 s |
-  | 3 | **7.8 MB** | **0.381** | 22.1 s |
+  | 0 | 20.7 MB | 1.006 | 16.9 s |
+  | 1 (default) | 20.5 MB | 0.995 | 16.5 s |
+  | 2 | 19.6 MB | 0.951 | 17.8 s |
+  | 3 | **7.8 MB** | **0.381** | 17.3 s |
 
   With pngquant and jbig2 installed, `-O 2` saved 4.9 % and `-O 3` 61.9 % on this grey JPEG scan; CER unchanged
-  (0.135 %) at every level. What happens without pngquant/jbig2: `results/errors/ocrmypdf-no-gs-optimize*.txt`.
+  (0.148 %) at every level. What happens without pngquant/jbig2: `results/errors/ocrmypdf-no-gs-optimize*.txt`.
 
 ## DPI
 
@@ -74,11 +75,11 @@ Re-rasterising the 300-DPI scan with `pdftoppm -r N` (first 5 pages, `results/dp
 
 | `-r` | OCR+PDF time per page | CER | Output PDF (5 pages) |
 |---|---|---|---|
-| 150 | 1.16 s | 0.092 % | 8.8 MB |
-| 200 | 1.41 s | 0.156 % | 15.0 MB |
-| 300 | 1.99 s | 0.156 % | 26.9 MB |
-| 400 | 2.72 s | 0.191 % | 40.5 MB |
-| 600 | 4.63 s | 0.219 % | 66.4 MB |
+| 150 | 0.79 s | 0.085 % | 8.8 MB |
+| 200 | 0.97 s | 0.163 % | 15.0 MB |
+| 300 | 1.45 s | 0.141 % | 26.9 MB |
+| 400 | 1.98 s | 0.191 % | 40.5 MB |
+| 600 | 3.43 s | 0.226 % | 66.4 MB |
 
 Up-sampling a 300-DPI scan to 400/600 bought nothing but time and size.
 
@@ -86,21 +87,28 @@ Pages *scanned* natively at each resolution (4 pages, 11 pt body text and 7 pt s
 
 | Scan DPI | CER 11 pt | CER 7 pt | s/page 11 pt | s/page 7 pt |
 |---|---|---|---|---|
-| 150 | 0.236 % | **1.179 %** | 0.84 | 1.57 |
-| 200 | 0.148 % | 0.148 % | 0.95 | 1.91 |
-| 300 | **0.128 %** | 0.136 % | 1.28 | 2.46 |
-| 400 | 0.256 % | 0.163 % | 1.73 | 3.00 |
-| 600 | 0.591 % | 0.241 % | 2.90 | 4.32 |
+| 150 | 0.227 % | 1.187 % | 0.55 | 0.98 |
+| 200 | 0.148 % | 0.132 % | 0.65 | 1.20 |
+| 300 | 0.168 % | 0.105 % | 0.87 | 1.51 |
+| 400 | 0.217 % | 0.109 % | 1.23 | 1.97 |
+| 600 | 0.473 % | 0.202 % | 2.17 | 3.08 |
 
-- 150 DPI hurt small print (7 pt: 1.18 % CER) but barely hurt 11 pt text. 300 DPI was best for both.
-- **600 DPI was worse than 300 DPI** for both sizes here (11 pt: 0.591 % vs 0.128 %) and 2.3× slower — the page's
+- 150 DPI hurt small print (7 pt: 1.18 % CER) but barely hurt 11 pt text. 7 pt was best at 300 DPI (0.105 %), 11 pt at 200 DPI (0.148 %; 300 DPI 0.168 %).
+- **600 DPI was worse than 300 DPI** for both sizes here (11 pt: 0.473 % vs 0.168 %) and 2.5× slower — the page's
   “600 DPI for small fonts” is not supported by this test (Tesseract's LSTM works best around 20–30 px x-height;
   11 pt at 600 DPI is ~42 px).
+
+## What changed 5.5.4 -> 5.5.5
+- **Text-layer quality is essentially the same:** CER of the OCRmyPDF output 0.135 % -> 0.148 % (slightly worse), Tesseract CLI PDFs 0.140 % -> 0.130 % (PNG/overlay) and 0.143 % -> 0.142 % (JPEG),
+  pdfsandwich 0.079 % -> 0.079 %, the page's pdf2image code 0.605 % -> 0.588 % (and still 35 x 50 inch pages), the same code with `--dpi 300` 0.140 % -> 0.130 %. Output sizes and alignment (centre error, IoU) are unchanged;
+  the PDF written by Tesseract is slightly larger (`-c textonly_pdf=1` PDFs +1.4 kB per file in bench/formats).
+- DPI tables: re-rasterised `-r 150` CER 0.092 % -> 0.085 %, `-r 300` 0.156 % -> 0.141 %; natively scanned 7 pt at 150 DPI 1.179 % -> 1.187 %, 11 pt at 300 DPI 0.128 % -> 0.168 % (worse), 7 pt at 300 DPI 0.136 % -> 0.105 % (better); 600 DPI still worse than 300 DPI.
+- **All times are 20-35 % lower, but the runner CPU changed** (Intel Xeon 6975P-C / EPYC 7763 -> AMD EPYC 9V45), so this is not an engine speed-up. The method ranking is unchanged (OCRmyPDF fastest; PNG path dominated by pdftoppm).
 
 ## Errors (verbatim)
 
 See `results/errors/` (captured on Actions by `capture_errors.sh`) and `../errors/README.md`.
-- `tesseract file.pdf out` (5.5.4 and apt 5.3.4): `Error in pixReadStream: Pdf reading is not supported` /
+- `tesseract file.pdf out` (5.5.5 and apt 5.3.4): `Error in pixReadStream: Pdf reading is not supported` /
   `Error in pixRead: pix not read` / `Error during processing.`
 - `tesseract scan.png out textonly_pdf` (as on the page): `read_params_file: Can't open textonly_pdf`, exit code 0,
   only `out.txt` is written. The working form is `tesseract scan.png out -c textonly_pdf=1 pdf`.
