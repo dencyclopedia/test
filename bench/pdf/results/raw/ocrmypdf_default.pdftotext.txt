@@ -49,7 +49,7 @@ week.”
 
 
 “Oh! Single, my dear, to be sure! A single man of large fortune; four or five thousand a year. What a
-fine thing for our girls!”
+fine thing for our girls!”                          :
 
 
 “How so? How can it affect them?”
@@ -116,7 +116,7 @@ perhaps will be still better, for as you are as handsome as any of them, Mr. Bin
 
 
  “But I hope you will get over it, and live to see many young men of four thousand a year come into
- the neighbourhood.”
+ the neighbourhood.”                             ;
 
 
  “Tt will be no use to us, if twenty such should come, since you will not visit them.”
@@ -214,7 +214,7 @@ make extracts.”
 
 
 “T am sorry to hear _that_; but why did not you tell me that before? If I had known as much this
-morning | certainly would not have called on him. It is very unlucky; but as I have actually paid the
+morning I certainly would not have called on him. It is very unlucky; but as I have actually paid the
 visit, we cannot escape the acquaintance now.”
 
 
@@ -375,7 +375,7 @@ _   Mr. Bingley followed his advice. Mr. Darcy walked off; and Elizabeth remaine
 
     “If he had had any compassion for _me_,” cried her husband impatiently, “he would not have danced
     half so much! For God's sake, say no more of his partners. Oh that he had sprained his ankle in the
-    first dance!”
+    first dance!”                                                                                      :
 
 
     “Oh! my dear, I am quite delighted with him. He is so excessively handsome! And his sisters are
@@ -411,7 +411,7 @@ can. His character is thereby complete.”
 
 
 “I was very much flattered by his asking me to dance a second time. I did not expect such a
-compliment.”
+compliment.”                                                            :
 
 
 “Did not you? I did for you. But that is one great difference between us. Compliments always take
@@ -522,13 +522,13 @@ That the Miss Lucases and the Miss Bennets should meet to talk over a ball was a
 and the morning after the assembly brought the former to Longbourn to hear and to communicate.
 
 
-“ You_ began the evening well, Charlotte,” said Mrs. Bennet with civil self-command to Miss Lucas.
+“~You_ began the evening well, Charlotte,” said Mrs. Bennet with civil self-command to Miss Lucas.
 “You_ were Mr. Bingley's first choice.”
 
 
 “Yes; but he seemed to like his second better.”
 
-“Oh! you mean Jane, I suppose, because he danced with her twice. To be sure that_did_ seem as if he
+“Oh! you mean Jane, I suppose, because he danced with her twice. To be sure that _did_ seem as if he
 admired her--indeed I rather believe he _did_--I heard something about it--but I hardly know
 what--something about Mr. Robinson.”
 
@@ -550,7 +550,7 @@ come to nothing, you know.”
 so well worth listening to as his friend, is he?--poor Eliza!--to be only just _tolerable_.”
 
 
-oI beg you would not put it into Lizzy's head to be vexed by his ill-treatment, for he is such a
+“] beg you would not put it into Lizzy's head to be vexed by his ill-treatment, for he is such a
 disagreeable man, that it would be quite a misfortune to be liked by him. Mrs. Long told me last night
 that he sat close to her for half-an-hour without once opening his lips.”
 
@@ -788,7 +788,7 @@ James's?”
 “Do you not think it would be a proper compliment to the place?”
 
 
-“It is a compliment which I never pay to any place if I can avoid it.”
+“Tt is a compliment which I never pay to any place if I can avoid it.”
 
 
 “You have a house in town, I conclude?”
@@ -863,7 +863,7 @@ a favourite?--and pray, when amI to wish you joy?”
 
 “That is exactly the question which I expected you to ask. A lady's imagination is very rapid; it jumps
 from admiration to love, from love to matrimony, in a moment. I knew you would be wishing me
-j oy. ”
+j oy. »”
 
 
 
@@ -916,7 +916,7 @@ ladies, who were usually tempted thither three or four times a week, to pay thei
 
 
  Catherine was disconcerted, and made no answer; but Lydia, with perfect indifference, continued to
- express her admiration of Captain Carter, and her hope of seeing himin the course of the seca as he
+ express her admiration of Captain Carter, and her hope of seeing himin the course of the dey, as he
  was going the next morning to London.
 
 
@@ -955,7 +955,7 @@ ladies, who were usually tempted thither three or four times a week, to pay thei
  came from Netherfield, and the servant waited for an answer. Mrs. Bennet's eyes sparkled with
  pleasure, and she was eagerly calling out, while her daughter read,
   “Well, Jane, who is it from? What is it about? What does he say? Well, Jane, make haste and tell us;
-  make haste, my love.”
+  make haste, my love.”                              :
 
 
   “It is from Miss Bingley,” said Jane, and then read it aloud.
@@ -1188,7 +1188,7 @@ my heart she were well settled. But with such a father and mother, and such low 
 afraid there is no chance of it.”
 
 
-“I think I have heard you say that their uncle is an attorney in Meryton.”
+“T think I have heard you say that their uncle is an attorney in Meryton.”
 
 
 “Yes; and they have another, who lives somewhere near Cheapside.”
@@ -1197,8 +1197,7 @@ afraid there is no chance of it.”
 “That is capital,” added her sister, and they both laughed heartily.
 
 
-“If they had uncles enough to fill _all_ Cheapside,” cried Bingley, “it would not make them
-                                                                                                 one jot
+“If they had uncles enough to fill _all_ Cheapside,” cried Bingley, “it would not make them one jot
 less agreeable.”
 
 

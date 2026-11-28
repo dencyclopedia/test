@@ -90,7 +90,7 @@ perhaps will be still better, for as you are as handsome as any of them, Mr. Bin
 
 
  “But I hope you will get over it, and live to see many young men of four thousand a year come into
- the neighbourhood.”                             ;
+ the neighbourhood.”
 
  “Tt will be no use to us, if twenty such should come, since you will not visit them.”
 
@@ -121,7 +121,7 @@ Observing his second daughter employed in trimming a hat, he suddenly addressed 
 hypocritical woman, and I have no opinion of her.”
 
   “No more have I,” said Mr. Bennet; “and I am glad to find that you do not depend on her serving
-‘ you.”                                     ;
+‘ you.”
 
  Mrs. Bennet deigned not to make any reply, but, unable to contain herself, began scolding one of her
 daughters.
@@ -137,7 +137,7 @@ them to pieces.”
 
  “To-morrow fortnight.”
 
- “Aye, so it is,” cried her mother, “and Mrs. Long does not come back till the day before; so it will be
+ “Aye, so it is,” cried her mother, “and Mrs. Long does not come back till the day before; $0 it will be
  impossible for her to introduce him, for she will not know him herself.”
 
 
@@ -167,7 +167,7 @@ make extracts.”
 “I am sick of Mr. Bingley,” cried his wife.
 
 “T am sorry to hear _that_; but why did not you tell me that before? If I had known as much this
-morning I certainly would not have called on him. It is very unlucky; but as I have actually paid the
+morningI certainly would not have called on him. It is very unlucky; but as I have actually paid the
 visit, we cannot escape the acquaintance now.”
 
 The astonishment of the ladies was just what he wished; that of Mrs. Bennet perhaps surpassing the
@@ -332,7 +332,7 @@ saw such happy manners!--so much ease, with such perfect good breeding!”
 can. His character is thereby complete.”
 
 “I was very much flattered by his asking me to dance a second time. I did not expect such a
-compliment.”
+compliment.”                                                             :
 
 “Did not you? I did for you. But that is one great difference between us. Compliments always take
 _you_ by surprise, and _me_ never. What could be more natural than his asking you again? He could
@@ -342,7 +342,7 @@ have liked many a stupider person.”
 
 “Dear Lizzy!”
 
-“Qh! you are a great deal too apt, you know, to like people in general. You never see a fault in
+“Oh! you are a great deal too apt, you know, to like people in general. You never see a fault in
 anybody. All the world are good and agreeable in your eyes. I never heard you speak ill of a human
 being in your life.”
 
@@ -428,7 +428,7 @@ That the Miss Lucases and the Miss Bennets should meet to talk over a ball was a
 and the morning after the assembly brought the former to Longbourn to hear and to communicate.
 
 “~You_ began the evening well, Charlotte,” said Mrs. Bennet with civil self-command to Miss Lucas.
-“-You_ were Mr. Bingley's first choice.”
+“You_ were Mr. Bingley's first choice.”
 
 
 “Yes; but he seemed to like his second better.”
@@ -441,7 +441,7 @@ what--something about Mr. Robinson.”
 Robinson's asking him how he liked our Meryton assemblies, and whether he did not think there were
 a great many pretty women in the room, and _which_ he thought the prettiest? and his answering
 immediately to the last question: 'Oh! the eldest Miss Bennet, beyond a doubt; there cannot be two
-opinions on that point.’”” —
+opinions on that point.” _
 
 “Upon my word! Well, that is very decided indeed--that does seem as if--but, however, it may all
 come to nothing, you know.”
@@ -449,7 +449,7 @@ come to nothing, you know.”
 “_My_ overhearings    were more to the purpose than _yours_, Eliza,” said Charlotte. “Mr. Darcy is not
 so well worth listening to as his friend, is he?--poor Eliza!--to be only just _tolerable_.”
 
-el beg you would not put it into Lizzy's head to be vexed by his ill-treatment, for he is such a
+“I beg you would not put it into Lizzy's head to be vexed by his ill-treatment, for he is such a
 disagreeable man, that it would be quite a misfortune to be liked by him. Mrs. Long told me last night
 that he sat close to her for half-an-hour without once opening his lips.”
 
@@ -469,7 +469,7 @@ heard somehow that Mrs. Long does not keep a carriage, and had come to the ball 
 “I do not mind his not talking to Mrs. Long,” said Miss Lucas, “but I wish he had danced with Eliza.”
 “Another time, Lizzy,” said her mother, “I would not dance with _him_, if I were you.”
 
-“TI believe, ma'am, I may safely promise you _never_ to dance with him.”
+“T believe, ma'am, I may safely promise you _never_ to dance with him.”
 
 “His pride,” said Miss Lucas, “does not offend _me_ so much as pride often does, because there is an
 excuse for it. One cannot wonder that so very fine a young man, with family, fortune, everything in
@@ -580,7 +580,7 @@ her conversation with others. His doing so drew her notice. It was at Sir Willia
 large party were assembled.
 
 “What does Mr. Darcy mean,” said she to Charlotte, “by listening to my conversation with Colonel
-Forster?”                                                                                   ;
+Forster?”                                                                                   :
 
 “That is a question which Mr. Darcy only can answer.”
 
@@ -652,7 +652,7 @@ James's?”
 
 Mr. Darcy bowed.
 
-“I had once had some thought of fixing in town myself--for I am fond of superior society; but I did
+“T had once had some thought of fixing in town myself--for I am fond of superior society; but I did
 not feel quite certain that the air of London would agree with Lady Lucas.”
 
 He paused in hopes of an answer; but his companion was not disposed to make any; and Elizabeth at
@@ -747,7 +747,7 @@ ladies, who were usually tempted thither three or four times a week, to pay thei
   country. I have suspected it some time, but I am now convinced.”
 
  Catherine was disconcerted, and made no answer; but Lydia, with perfect indifference, continued to
- express her admiration of Captain Carter, and her hope of seeing himin the course of the cori as he
+ express her admiration of Captain Carter, and her hope of seeing himin the course of the day, as he
  was going the next morning to London.
 
  “I am astonished, my dear,” said Mrs. Bennet, “that you should be so ready to think your own
@@ -777,7 +777,7 @@ _ Miss Watson's as they did when they first came; she sees them now very often s
  came from Netherfield, and the servant waited for an answer. Mrs. Bennet's eyes sparkled with
  pleasure, and she was eagerly calling out, while her daughter read,
   “Well, Jane, who is it from? What is it about? What does he say? Well, Jane, make haste and tell us;
-  make haste, my love.”
+  make haste, my love.”                              :
 
   “Tt is from Miss Bingley,” said Jane, and then read it aloud.
 
@@ -825,7 +825,7 @@ _ evening without intermission; Jane certainly could not come back.
 
   “This was a lucky idea of mine, indeed!” said Mrs. Bennet more than once, as if the credit of making
   it rain were all her own. Till the next morning, however, she was not aware of all the felicity of her
-  contrivance. Breakfast was scarcely over when a servant from Netherfield brought the following note
+  contrivance. Breakfast was scarcely over whena servant from Netherfield brought the following note
   for Elizabeth:
 
   “MY DEAREST LIZZY,--
@@ -989,7 +989,7 @@ could stay below, with a book. Mr. Hurst looked at her with astonishment.
  “I deserve neither such praise nor such censure,” cried Elizabeth; “I am _hot_a    great reader, and I
  have pleasure in many things.”
 
- 10 nursing your sister I am sure you have pleasure,” said Bingley; “and I hope it will be soon
+ “In nursing your sister I am sure you have pleasure,” said Bingley; “and I hope it will be soon
  increased by seeing her quite well.”
 
 Elizabeth thanked him from her heart, and then walked towards the table where a few books were

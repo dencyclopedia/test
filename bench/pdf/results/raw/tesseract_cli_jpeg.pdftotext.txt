@@ -46,7 +46,7 @@ thinking of his marrying one of them.”
 
 “Is that his design in settling here?”
 
-“Design! Nonsense, how can you talk so! But it is very likely that he _may_ fall in love with one of
+“Design! Nonsense, how can you talk so! But it is very likely that he __may_ fall in love with one of
 them, and therefore you must visit him as soon as he comes.”
 
 
@@ -91,7 +91,7 @@ perhaps will be still better, for as you are as handsomeas any of them, Mr. Bing
 
 
  “But I hope you will get over it, and live to see many young men of four thousand a year come into
- the neighbourhood.”                             :
+ the neighbourhood.”
 
  “Tt will be no use to us, if twenty such should come, since you will not visit them.”
 
@@ -121,8 +121,8 @@ Observing his second daughter employed in trimming a hat, he suddenly addressed 
 “I do not believe Mrs. Long will do any such thing. She has two nieces of her own. She is a selfish,
 hypocritical woman, and I have no opinion of her.”
 
-  “No more have I,” said Mr. Bennet; “and I am glad to find that you do not depend on her serving
-" you.”                                     ;
+ “No more have I,” said Mr. Bennet; “and I am glad to find that you do not depend on her serving
+“you.”
 
  Mrs. Bennet deigned not to make any reply, but, unable to contain herself, began scolding one of her
 daughters.
@@ -138,7 +138,7 @@ them to pieces.”
 
  “To-morrow fortnight.”
 
- “Aye, so it is,” cried her mother, “and Mrs. Long does not come back till the day before; so it will be
+ “Aye, so it is,” cried her mother, “and Mrs. Long does not come back till the day before; 30 it will be
  impossible for her to introduce him, for she will not know him herself.”
 
 
@@ -168,7 +168,7 @@ make extracts.”
 “I am sick of Mr. Bingley,” cried his wife.
 
 “T am sorry to hear _that_; but why did not you tell me that before? If I had known as much this
-morningI certainly would not have called on him. It is very unlucky; but as I have actually paid the
+morning I certainly would not have called on him. It is very unlucky; but as I have actually paid the
 visit, we cannot escape the acquaintance now.”
 
 The astonishment of the ladies was just what he wished; that of Mrs. Bennet perhaps surpassing the
@@ -264,7 +264,7 @@ another woman in the room whom it would not be a punishment to me to stand up wi
 never met with so many pleasant girls in my life as I have this evening; and there are several of them
  you see uncommonly pretty.”
 
- “ You_ are dancing with the only handsome girl in the room,” said Mr. Darcy, looking at the eldest
+ “You_ are dancing with the only handsome girl in the room,” said Mr. Darcy, looking at the eldest
  Miss Bennet.
 
  “Oh! She is the most beautiful creature I ever beheld! But there is one of her sisters sitting down just
@@ -303,7 +303,7 @@ _ Mr. Bingley followed his advice. Mr. Darcy walked off; and Elizabeth remained 
  fourth with Maria Lucas, and the two fifth with Jane again, and the two sixth with Lizzy, and the
  _Boulanger_--”
 
- “If he had had any compassion for _me_,” cried her husband impatiently, “he would not have danced
+ “If he had had any compassion for __me_,” cried her husband impatiently, “he would not have danced
  half so much! For God's sake, say no more of his partners. Oh that he had sprained his ankle in the
  first dance!”
 
@@ -343,7 +343,7 @@ have liked many a stupider person.”
 
 “Dear Lizzy!”
 
-“Oh! you are a great deal too apt, you know, to like people in general. You never see a fault in
+“Qh! you are a great deal too apt, you know, to like people in general. You never see a fault in
 anybody. All the world are good and agreeable in your eyes. I never heard you speak ill of a human
 being in your life.”
 
@@ -384,7 +384,7 @@ had married a man of more fashion than fortune, less disposed to consider his ho
 when it suited her. Mr. Bingley had not been of age two years, when he was tempted by an accidental
 recommendation to look at Netherfield House. He did look at it, and into it for half-an-hour--was
 pleased with the situation and the principal rooms, satisfied with what the owner said in its praise, and
-took it immediately.
+took it immediately.                               :
 
 Between him and Darcy there was a very steady friendship, in spite of great opposition of character.
 Bingley was endeared to Darcy by the easiness, openness, and ductility of his temper, though no
@@ -450,7 +450,7 @@ come to nothing, you know.”
 “_My_ overhearings were more to the purpose than _yours_, Eliza,” said Charlotte. “Mr. Darcy is not
 so well worth listening to as his friend, is he?--poor Eliza!--to be only just _tolerable_.”
 
-ol beg you would not put it into Lizzy's head to be vexed by his ill-treatment, for he is such a     :
+ad beg you would not put it into Lizzy's head to be vexed by his ill-treatment, for he is such a     :
 disagreeable man, that it would be quite a misfortune to be liked by him. Mrs. Long told me last night
 that he sat close to her for half-an-hour without once opening his lips.”
 
@@ -470,7 +470,7 @@ heard somehow that Mrs. Long does not keep a carriage, and had come to the ball 
 “I do not mind his not talking to Mrs. Long,” said Miss Lucas, “but I wish he had danced with Eliza.”
 “Another time, Lizzy,” said her mother, “I would not dance with _him_, if I were you.”
 
-“T believe, ma'am, I may safely promise you _never_ to dance with him.”
+“I believe, ma'am, I may safely promise you _never_to dance with him.”
 
 “His pride,” said Miss Lucas, “does not offend _me_ so much as pride often does, because there is an
 excuse for it. One cannot wonder that so very fine a young man, with family, fortune, everything in
@@ -590,7 +590,7 @@ satirical eye, and if I do not begin by being impertinent myself, I shall soon g
 
 On his approaching them soon afterwards, though without seeming to have any intention of speaking,
 Miss Lucas defied her friend to mention such a subject to him; which immediately provoking
-Elizabeth to do it, she turned to him and said:
+Elizabeth to do it, she turned to him and said:                          5
 
 
 “Did you not think, Mr. Darcy, that I expressed myself uncommonly well just now, when I was
@@ -707,8 +707,8 @@ a favourite?--and pray, when am I to wish you joy?”
 
 “That is exactly the question which I expected you to ask. A lady's imagination is very rapid; it jumps
 from admiration to love, from love to matrimony, in a moment. I knew you would be wishing me
-+      ”
-Joy:
+;      ”
+Joy.
 
 “Nay, if you are serious about it, I shall consider the matter is absolutely settled. You will be having a
 charming mother-in-law, indeed; and, of course, she will always be at Pemberley with you.”
@@ -751,7 +751,7 @@ ladies, who were usually tempted thither three or four times a week, to pay thei
   country. I have suspected it some time, but I am now convinced.”
 
  Catherine was disconcerted, and made no answer; but Lydia, with perfect indifference, continued to
- express her admiration of Captain Carter, and her hope of seeing himin the course of the bases as he
+ express her admiration of Captain Carter, and her hope of seeing himin the course of the dey, as he
  was going the next morning to London.
 
  “I am astonished, my dear,” said Mrs. Bennet, “that you should be so ready to think your own
@@ -831,7 +831,7 @@ _ evening without intermission; Jane certainly could not come back.
 
   “This was a lucky idea of mine, indeed!” said Mrs. Bennet more than once, as if the credit of making
   it rain were all her own. Till the next morning, however, she was not aware of all the felicity of her
-  contrivance. Breakfast was scarcely over when a servant from Netherfield brought the following note
+  contrivance. Breakfast was scarcely over whena servant from Netherfield brought the following note
   for Elizabeth:
 
   “MY DEAREST LIZZY,--
@@ -950,7 +950,7 @@ and the gown which had been let down to hide it not doing its office.”
  “Certainly not.”
 
  “To walk three miles, or four miles, or five miles, or whatever it is, above her ankles in dirt, and
- alone, quite alone! What could she mean by it? It seems to me to show an abominable sort of,
+ alone, quite alone! What could she mean by it? It seems to me to show an abominable sort of.
  conceited independence, a most country-town indifference to decorum.”
 
  “It shows an affection for her sister that is very pleasing,” said Bingley.
@@ -992,7 +992,7 @@ could stay below, with a book. Mr. Hurst looked at her with astonishment.
  “Miss Eliza Bennet,” said Miss Bingley, “despises cards. She is a great reader, and has no pleasure in
  anything else.”
 
- “I deserve neither such praise nor such censure,” cried Elizabeth; “I am _hot_a    great reader, and |
+ “I deserve neither such praise nor such censure,” cried Elizabeth; “I am _hot_a    great reader, and I
  have pleasure in many things.”
 
  “In nursing your sister I am sure you have pleasure,” said Bingley; “and I hope it will be soon
