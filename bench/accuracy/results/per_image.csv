@@ -806,3 +806,272 @@ run,id,set,dpi,size_pt,font,font_class,level,base,cer,wer,word_recall_unordered,
 554-standard,degraded/shelley_courier10_skew1,degraded,300,12,Courier 10 Pitch,mono,skew1,shelley_courier10,0.0017,0.01031,0.98969,588,588,0,
 554-standard,degraded/shelley_courier10_skew3,degraded,300,12,Courier 10 Pitch,mono,skew3,shelley_courier10,0.0102,0.06186,0.93814,588,588,0,
 554-standard,degraded/shelley_courier10_skew5,degraded,300,12,Courier 10 Pitch,mono,skew5,shelley_courier10,0.01701,0.09278,0.90722,588,588,0,
+555-standard,clean/austen_caladea_100,clean,100,12,Caladea,serif,none,,0.01082,0.0515,0.9485,1201,1188,0,
+555-standard,clean/austen_caladea_150,clean,150,12,Caladea,serif,none,,0.0025,0.01717,0.98283,1201,1198,0,
+555-standard,clean/austen_caladea_200,clean,200,12,Caladea,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_caladea_300,clean,300,12,Caladea,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_caladea_400,clean,400,12,Caladea,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_caladea_600,clean,600,12,Caladea,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_caladea_70,clean,70,12,Caladea,serif,none,,0.04913,0.23176,0.76824,1201,1160,0,Estimating resolution as 122
+555-standard,clean/austen_carlito_100,clean,100,12,Carlito,sans,none,,0.00416,0.02575,0.97425,1201,1198,0,
+555-standard,clean/austen_carlito_150,clean,150,12,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_200,clean,200,12,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_300,clean,300,12,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_400,clean,400,12,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_600,clean,600,12,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_70,clean,70,12,Carlito,sans,none,,0.04829,0.22318,0.78112,1201,1165,0,Estimating resolution as 119
+555-standard,clean/austen_carlito_8pt_100,clean,100,8,Carlito,sans,none,,0.11074,0.3691,0.64807,1201,1118,0,
+555-standard,clean/austen_carlito_8pt_150,clean,150,8,Carlito,sans,none,,0.005,0.03433,0.96567,1201,1197,0,
+555-standard,clean/austen_carlito_8pt_200,clean,200,8,Carlito,sans,none,,0.0025,0.02146,0.97854,1201,1199,0,
+555-standard,clean/austen_carlito_8pt_300,clean,300,8,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_8pt_400,clean,400,8,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_8pt_600,clean,600,8,Carlito,sans,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_carlito_8pt_70,clean,70,8,Carlito,sans,none,,0.89092,0.99142,0.00858,1201,192,0,Estimating resolution as 97
+555-standard,clean/austen_courier10_100,clean,100,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_courier10_150,clean,150,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_courier10_200,clean,200,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_courier10_300,clean,300,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_courier10_400,clean,400,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_courier10_600,clean,600,12,Courier 10 Pitch,mono,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_courier10_70,clean,70,12,Courier 10 Pitch,mono,none,,0.00666,0.03433,0.96567,1201,1201,0,Estimating resolution as 110
+555-standard,clean/austen_dejavu-mono_100,clean,100,12,DejaVu Sans Mono,mono,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_150,clean,150,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_200,clean,200,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_300,clean,300,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_400,clean,400,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_600,clean,600,12,DejaVu Sans Mono,mono,none,,0.00583,0.03004,0.96996,1201,1202,0,
+555-standard,clean/austen_dejavu-mono_70,clean,70,12,DejaVu Sans Mono,mono,none,,0.00666,0.03433,0.96567,1201,1197,0,Estimating resolution as 123
+555-standard,clean/austen_dejavu-mono_8pt_100,clean,100,8,DejaVu Sans Mono,mono,none,,0.01249,0.06009,0.93991,1201,1196,0,
+555-standard,clean/austen_dejavu-mono_8pt_150,clean,150,8,DejaVu Sans Mono,mono,none,,0.00083,0.00429,0.99571,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_8pt_200,clean,200,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_8pt_300,clean,300,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_8pt_400,clean,400,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_8pt_600,clean,600,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-mono_8pt_70,clean,70,8,DejaVu Sans Mono,mono,none,,0.35137,0.70815,0.29614,1201,1017,0,Estimating resolution as 97
+555-standard,clean/austen_dejavu-serif_100,clean,100,12,DejaVu Serif,serif,none,,0.00083,0.00858,0.99142,1201,1200,0,
+555-standard,clean/austen_dejavu-serif_150,clean,150,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_200,clean,200,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_300,clean,300,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_400,clean,400,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_600,clean,600,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_70,clean,70,12,DejaVu Serif,serif,none,,0.005,0.03863,0.96137,1201,1199,0,Estimating resolution as 127
+555-standard,clean/austen_dejavu-serif_8pt_100,clean,100,8,DejaVu Serif,serif,none,,0.00999,0.0515,0.9485,1201,1197,0,
+555-standard,clean/austen_dejavu-serif_8pt_150,clean,150,8,DejaVu Serif,serif,none,,0.00083,0.00858,0.99142,1201,1200,0,
+555-standard,clean/austen_dejavu-serif_8pt_200,clean,200,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_8pt_300,clean,300,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_8pt_400,clean,400,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_8pt_600,clean,600,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1201,1201,0,
+555-standard,clean/austen_dejavu-serif_8pt_70,clean,70,8,DejaVu Serif,serif,none,,0.47211,0.83262,0.21459,1201,793,0,Estimating resolution as 97
+555-standard,clean/austen_inter_100,clean,100,12,Inter,sans,none,,0.00583,0.03863,0.96137,1201,1198,0,
+555-standard,clean/austen_inter_150,clean,150,12,Inter,sans,none,,0.00416,0.02146,0.97854,1201,1201,0,
+555-standard,clean/austen_inter_200,clean,200,12,Inter,sans,none,,0.005,0.02575,0.97425,1201,1201,0,
+555-standard,clean/austen_inter_300,clean,300,12,Inter,sans,none,,0.00583,0.03004,0.96996,1201,1201,0,
+555-standard,clean/austen_inter_400,clean,400,12,Inter,sans,none,,0.00583,0.03004,0.96996,1201,1201,0,
+555-standard,clean/austen_inter_600,clean,600,12,Inter,sans,none,,0.005,0.02575,0.97425,1201,1201,0,
+555-standard,clean/austen_inter_70,clean,70,12,Inter,sans,none,,0.01582,0.08155,0.91845,1201,1187,0,Estimating resolution as 118
+555-standard,clean/carroll_caladea_100,clean,100,12,Caladea,serif,none,,0.00151,0.01186,0.98814,1326,1326,0,
+555-standard,clean/carroll_caladea_150,clean,150,12,Caladea,serif,none,,0.00075,0.00395,0.99605,1326,1327,0,
+555-standard,clean/carroll_caladea_200,clean,200,12,Caladea,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_caladea_300,clean,300,12,Caladea,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_caladea_400,clean,400,12,Caladea,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_caladea_600,clean,600,12,Caladea,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_caladea_70,clean,70,12,Caladea,serif,none,,0.03017,0.16601,0.83794,1326,1303,0,Estimating resolution as 122
+555-standard,clean/carroll_carlito_100,clean,100,12,Carlito,sans,none,,0.00151,0.01581,0.98419,1326,1324,0,
+555-standard,clean/carroll_carlito_150,clean,150,12,Carlito,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_carlito_200,clean,200,12,Carlito,sans,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_carlito_300,clean,300,12,Carlito,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_carlito_400,clean,400,12,Carlito,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_carlito_600,clean,600,12,Carlito,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_carlito_70,clean,70,12,Carlito,sans,none,,0.02715,0.13439,0.87352,1326,1310,0,Estimating resolution as 119
+555-standard,clean/carroll_carlito_8pt_100,clean,100,8,Carlito,sans,none,,0.10558,0.3913,0.62846,1326,1237,0,
+555-standard,clean/carroll_carlito_8pt_150,clean,150,8,Carlito,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_carlito_8pt_200,clean,200,8,Carlito,sans,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_carlito_8pt_300,clean,300,8,Carlito,sans,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_carlito_8pt_400,clean,400,8,Carlito,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_carlito_8pt_600,clean,600,8,Carlito,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_carlito_8pt_70,clean,70,8,Carlito,sans,none,,0.80392,0.98024,0.03953,1326,324,0,Estimating resolution as 97
+555-standard,clean/carroll_courier10_100,clean,100,12,Courier 10 Pitch,mono,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_courier10_150,clean,150,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_courier10_200,clean,200,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_courier10_300,clean,300,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_courier10_400,clean,400,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_courier10_600,clean,600,12,Courier 10 Pitch,mono,none,,0.00226,0.01186,0.98814,1326,1326,0,
+555-standard,clean/carroll_courier10_70,clean,70,12,Courier 10 Pitch,mono,none,,0.00754,0.03557,0.96443,1326,1325,0,Estimating resolution as 110
+555-standard,clean/carroll_dejavu-mono_100,clean,100,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_150,clean,150,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_200,clean,200,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_300,clean,300,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_400,clean,400,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_600,clean,600,12,DejaVu Sans Mono,mono,none,,0.00226,0.01186,0.98814,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_70,clean,70,12,DejaVu Sans Mono,mono,none,,0.00302,0.01186,0.98814,1326,1326,0,Estimating resolution as 125
+555-standard,clean/carroll_dejavu-mono_8pt_100,clean,100,8,DejaVu Sans Mono,mono,none,,0.0098,0.04348,0.95652,1326,1324,0,
+555-standard,clean/carroll_dejavu-mono_8pt_150,clean,150,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_8pt_200,clean,200,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_8pt_300,clean,300,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_8pt_400,clean,400,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_8pt_600,clean,600,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-mono_8pt_70,clean,70,8,DejaVu Sans Mono,mono,none,,0.46682,0.81028,0.21344,1326,977,0,Estimating resolution as 97
+555-standard,clean/carroll_dejavu-serif_100,clean,100,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_150,clean,150,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_200,clean,200,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_300,clean,300,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_400,clean,400,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_600,clean,600,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_70,clean,70,12,DejaVu Serif,serif,none,,0.00452,0.02372,0.97628,1326,1326,0,Estimating resolution as 128
+555-standard,clean/carroll_dejavu-serif_8pt_100,clean,100,8,DejaVu Serif,serif,none,,0.00528,0.03557,0.97233,1326,1327,0,
+555-standard,clean/carroll_dejavu-serif_8pt_150,clean,150,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_8pt_200,clean,200,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_8pt_300,clean,300,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_8pt_400,clean,400,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_8pt_600,clean,600,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1326,1326,0,
+555-standard,clean/carroll_dejavu-serif_8pt_70,clean,70,8,DejaVu Serif,serif,none,,0.49925,0.8498,0.17787,1326,847,0,Estimating resolution as 97
+555-standard,clean/carroll_inter_100,clean,100,12,Inter,sans,none,,0.00226,0.01186,0.98814,1326,1326,0,
+555-standard,clean/carroll_inter_150,clean,150,12,Inter,sans,none,,0.00226,0.01186,0.98814,1326,1326,0,
+555-standard,clean/carroll_inter_200,clean,200,12,Inter,sans,none,,0.00377,0.01976,0.98024,1326,1326,0,
+555-standard,clean/carroll_inter_300,clean,300,12,Inter,sans,none,,0.00226,0.01186,0.98814,1326,1326,0,
+555-standard,clean/carroll_inter_400,clean,400,12,Inter,sans,none,,0.00075,0.00395,0.99605,1326,1326,0,
+555-standard,clean/carroll_inter_600,clean,600,12,Inter,sans,none,,0.00302,0.01581,0.98419,1326,1326,0,
+555-standard,clean/carroll_inter_70,clean,70,12,Inter,sans,none,,0.01207,0.05534,0.94466,1326,1322,0,Estimating resolution as 118
+555-standard,clean/doyle_caladea_100,clean,100,12,Caladea,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_caladea_150,clean,150,12,Caladea,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_caladea_200,clean,200,12,Caladea,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_caladea_300,clean,300,12,Caladea,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_caladea_400,clean,400,12,Caladea,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_caladea_600,clean,600,12,Caladea,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_caladea_70,clean,70,12,Caladea,serif,none,,0.02533,0.13592,0.86893,1145,1131,0,Estimating resolution as 121
+555-standard,clean/doyle_carlito_100,clean,100,12,Carlito,sans,none,,0.00262,0.01942,0.98544,1145,1146,0,
+555-standard,clean/doyle_carlito_150,clean,150,12,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_200,clean,200,12,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_300,clean,300,12,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_400,clean,400,12,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_600,clean,600,12,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_70,clean,70,12,Carlito,sans,none,,0.01747,0.09223,0.90777,1145,1132,0,Estimating resolution as 119
+555-standard,clean/doyle_carlito_8pt_100,clean,100,8,Carlito,sans,none,,0.08821,0.33981,0.67476,1145,1078,0,
+555-standard,clean/doyle_carlito_8pt_150,clean,150,8,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_8pt_200,clean,200,8,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_8pt_300,clean,300,8,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_8pt_400,clean,400,8,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_8pt_600,clean,600,8,Carlito,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_carlito_8pt_70,clean,70,8,Carlito,sans,none,,0.80611,0.99029,0.01942,1145,287,0,Estimating resolution as 97
+555-standard,clean/doyle_courier10_100,clean,100,12,Courier 10 Pitch,mono,none,,0.00087,0.00485,0.99515,1145,1145,0,
+555-standard,clean/doyle_courier10_150,clean,150,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_courier10_200,clean,200,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_courier10_300,clean,300,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_courier10_400,clean,400,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_courier10_600,clean,600,12,Courier 10 Pitch,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_courier10_70,clean,70,12,Courier 10 Pitch,mono,none,,0.00611,0.03398,0.96602,1145,1145,0,Estimating resolution as 109
+555-standard,clean/doyle_dejavu-mono_100,clean,100,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_150,clean,150,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_200,clean,200,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_300,clean,300,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_400,clean,400,12,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_600,clean,600,12,DejaVu Sans Mono,mono,none,,0.00087,0.00485,0.99515,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_70,clean,70,12,DejaVu Sans Mono,mono,none,,0.00699,0.03398,0.96602,1145,1144,0,Estimating resolution as 120
+555-standard,clean/doyle_dejavu-mono_8pt_100,clean,100,8,DejaVu Sans Mono,mono,none,,0.01048,0.0534,0.9466,1145,1144,0,
+555-standard,clean/doyle_dejavu-mono_8pt_150,clean,150,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_8pt_200,clean,200,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_8pt_300,clean,300,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_8pt_400,clean,400,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_8pt_600,clean,600,8,DejaVu Sans Mono,mono,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-mono_8pt_70,clean,70,8,DejaVu Sans Mono,mono,none,,0.42183,0.8301,0.18932,1145,966,0,Estimating resolution as 97
+555-standard,clean/doyle_dejavu-serif_100,clean,100,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_150,clean,150,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_200,clean,200,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_300,clean,300,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_400,clean,400,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_600,clean,600,12,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_70,clean,70,12,DejaVu Serif,serif,none,,0.00611,0.02913,0.97087,1145,1148,0,Estimating resolution as 126
+555-standard,clean/doyle_dejavu-serif_8pt_100,clean,100,8,DejaVu Serif,serif,none,,0.01135,0.06311,0.93689,1145,1146,0,
+555-standard,clean/doyle_dejavu-serif_8pt_150,clean,150,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_8pt_200,clean,200,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_8pt_300,clean,300,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_8pt_400,clean,400,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_8pt_600,clean,600,8,DejaVu Serif,serif,none,,0.0,0.0,1.0,1145,1145,0,
+555-standard,clean/doyle_dejavu-serif_8pt_70,clean,70,8,DejaVu Serif,serif,none,,0.56157,0.8932,0.1165,1145,689,0,Estimating resolution as 97
+555-standard,clean/doyle_inter_100,clean,100,12,Inter,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_inter_150,clean,150,12,Inter,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_inter_200,clean,200,12,Inter,sans,none,,0.00262,0.01456,0.98544,1145,1145,0,
+555-standard,clean/doyle_inter_300,clean,300,12,Inter,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_inter_400,clean,400,12,Inter,sans,none,,0.00175,0.00971,0.99029,1145,1145,0,
+555-standard,clean/doyle_inter_600,clean,600,12,Inter,sans,none,,0.00262,0.01456,0.98544,1145,1145,0,
+555-standard,clean/doyle_inter_70,clean,70,12,Inter,sans,none,,0.00524,0.03883,0.96117,1145,1142,0,Estimating resolution as 115
+555-standard,degraded/austen_dejavu-serif_blur1,degraded,300,12,DejaVu Serif,serif,blur1,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_blur2,degraded,300,12,DejaVu Serif,serif,blur2,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_blur3,degraded,300,12,DejaVu Serif,serif,blur3,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_contrast1,degraded,300,12,DejaVu Serif,serif,contrast1,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_contrast2,degraded,300,12,DejaVu Serif,serif,contrast2,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_jpeg30,degraded,300,12,DejaVu Serif,serif,jpeg30,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,Estimating resolution as 459
+555-standard,degraded/austen_dejavu-serif_jpeg50,degraded,300,12,DejaVu Serif,serif,jpeg50,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,Estimating resolution as 459
+555-standard,degraded/austen_dejavu-serif_jpeg70,degraded,300,12,DejaVu Serif,serif,jpeg70,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,Estimating resolution as 459
+555-standard,degraded/austen_dejavu-serif_jpeg90,degraded,300,12,DejaVu Serif,serif,jpeg90,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,Estimating resolution as 459
+555-standard,degraded/austen_dejavu-serif_light50,degraded,300,12,DejaVu Serif,serif,light50,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_light75,degraded,300,12,DejaVu Serif,serif,light75,austen_dejavu-serif,0.17308,0.20202,0.79798,520,430,0,
+555-standard,degraded/austen_dejavu-serif_noise15,degraded,300,12,DejaVu Serif,serif,noise15,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_noise30,degraded,300,12,DejaVu Serif,serif,noise30,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_noise50,degraded,300,12,DejaVu Serif,serif,noise50,austen_dejavu-serif,0.06346,0.17172,0.94949,520,549,0,Detected 470 diacritics
+555-standard,degraded/austen_dejavu-serif_none,degraded,300,12,DejaVu Serif,serif,none,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_phone1,degraded,300,12,DejaVu Serif,serif,phone1,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,Estimating resolution as 469
+555-standard,degraded/austen_dejavu-serif_phone2,degraded,300,12,DejaVu Serif,serif,phone2,austen_dejavu-serif,0.00769,0.05051,0.9798,520,524,0,Estimating resolution as 373
+555-standard,degraded/austen_dejavu-serif_skew1,degraded,300,12,DejaVu Serif,serif,skew1,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_skew3,degraded,300,12,DejaVu Serif,serif,skew3,austen_dejavu-serif,0.0,0.0,1.0,520,520,0,
+555-standard,degraded/austen_dejavu-serif_skew5,degraded,300,12,DejaVu Serif,serif,skew5,austen_dejavu-serif,0.00769,0.0303,0.9697,520,520,0,
+555-standard,degraded/carroll_inter_blur1,degraded,300,12,Inter,sans,blur1,carroll_inter,0.00169,0.00893,0.99107,592,592,0,
+555-standard,degraded/carroll_inter_blur2,degraded,300,12,Inter,sans,blur2,carroll_inter,0.0,0.0,1.0,592,592,0,
+555-standard,degraded/carroll_inter_blur3,degraded,300,12,Inter,sans,blur3,carroll_inter,0.0,0.0,1.0,592,592,0,
+555-standard,degraded/carroll_inter_contrast1,degraded,300,12,Inter,sans,contrast1,carroll_inter,0.00338,0.01786,0.98214,592,592,0,
+555-standard,degraded/carroll_inter_contrast2,degraded,300,12,Inter,sans,contrast2,carroll_inter,0.00338,0.01786,0.98214,592,592,0,
+555-standard,degraded/carroll_inter_jpeg30,degraded,300,12,Inter,sans,jpeg30,carroll_inter,0.00338,0.01786,0.98214,592,592,0,Estimating resolution as 464
+555-standard,degraded/carroll_inter_jpeg50,degraded,300,12,Inter,sans,jpeg50,carroll_inter,0.00338,0.01786,0.98214,592,592,0,Estimating resolution as 464
+555-standard,degraded/carroll_inter_jpeg70,degraded,300,12,Inter,sans,jpeg70,carroll_inter,0.00338,0.01786,0.98214,592,592,0,Estimating resolution as 464
+555-standard,degraded/carroll_inter_jpeg90,degraded,300,12,Inter,sans,jpeg90,carroll_inter,0.00338,0.01786,0.98214,592,592,0,Estimating resolution as 464
+555-standard,degraded/carroll_inter_light50,degraded,300,12,Inter,sans,light50,carroll_inter,0.00338,0.01786,0.98214,592,592,0,
+555-standard,degraded/carroll_inter_light75,degraded,300,12,Inter,sans,light75,carroll_inter,0.21622,0.26786,0.73214,592,465,0,
+555-standard,degraded/carroll_inter_noise15,degraded,300,12,Inter,sans,noise15,carroll_inter,0.00338,0.01786,0.98214,592,592,0,
+555-standard,degraded/carroll_inter_noise30,degraded,300,12,Inter,sans,noise30,carroll_inter,0.00338,0.01786,0.98214,592,592,0,
+555-standard,degraded/carroll_inter_noise50,degraded,300,12,Inter,sans,noise50,carroll_inter,0.03209,0.09821,0.9375,592,601,0,Detected 295 diacritics
+555-standard,degraded/carroll_inter_none,degraded,300,12,Inter,sans,none,carroll_inter,0.00338,0.01786,0.98214,592,592,0,
+555-standard,degraded/carroll_inter_phone1,degraded,300,12,Inter,sans,phone1,carroll_inter,0.0,0.0,1.0,592,592,0,Estimating resolution as 476
+555-standard,degraded/carroll_inter_phone2,degraded,300,12,Inter,sans,phone2,carroll_inter,0.0,0.0,1.0,592,592,0,Estimating resolution as 369
+555-standard,degraded/carroll_inter_skew1,degraded,300,12,Inter,sans,skew1,carroll_inter,0.00169,0.00893,0.99107,592,592,0,
+555-standard,degraded/carroll_inter_skew3,degraded,300,12,Inter,sans,skew3,carroll_inter,0.00676,0.04464,0.96429,592,592,0,
+555-standard,degraded/carroll_inter_skew5,degraded,300,12,Inter,sans,skew5,carroll_inter,0.01014,0.04464,0.95536,592,592,0,
+555-standard,degraded/doyle_carlito_blur1,degraded,300,12,Carlito,sans,blur1,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_blur2,degraded,300,12,Carlito,sans,blur2,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_blur3,degraded,300,12,Carlito,sans,blur3,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_contrast1,degraded,300,12,Carlito,sans,contrast1,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_contrast2,degraded,300,12,Carlito,sans,contrast2,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_jpeg30,degraded,300,12,Carlito,sans,jpeg30,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,Estimating resolution as 405
+555-standard,degraded/doyle_carlito_jpeg50,degraded,300,12,Carlito,sans,jpeg50,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,Estimating resolution as 404
+555-standard,degraded/doyle_carlito_jpeg70,degraded,300,12,Carlito,sans,jpeg70,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,Estimating resolution as 404
+555-standard,degraded/doyle_carlito_jpeg90,degraded,300,12,Carlito,sans,jpeg90,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,Estimating resolution as 404
+555-standard,degraded/doyle_carlito_light50,degraded,300,12,Carlito,sans,light50,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_light75,degraded,300,12,Carlito,sans,light75,doyle_carlito,0.31915,0.3619,0.6381,564,385,0,
+555-standard,degraded/doyle_carlito_noise15,degraded,300,12,Carlito,sans,noise15,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_noise30,degraded,300,12,Carlito,sans,noise30,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_noise50,degraded,300,12,Carlito,sans,noise50,doyle_carlito,0.03723,0.10476,0.98095,564,583,0,Detected 323 diacritics
+555-standard,degraded/doyle_carlito_none,degraded,300,12,Carlito,sans,none,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_phone1,degraded,300,12,Carlito,sans,phone1,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,Estimating resolution as 407
+555-standard,degraded/doyle_carlito_phone2,degraded,300,12,Carlito,sans,phone2,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,Estimating resolution as 310
+555-standard,degraded/doyle_carlito_skew1,degraded,300,12,Carlito,sans,skew1,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_skew3,degraded,300,12,Carlito,sans,skew3,doyle_carlito,0.00355,0.01905,0.98095,564,564,0,
+555-standard,degraded/doyle_carlito_skew5,degraded,300,12,Carlito,sans,skew5,doyle_carlito,0.76241,1.04762,0.84762,564,575,0,
+555-standard,degraded/shelley_courier10_blur1,degraded,300,12,Courier 10 Pitch,mono,blur1,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_blur2,degraded,300,12,Courier 10 Pitch,mono,blur2,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_blur3,degraded,300,12,Courier 10 Pitch,mono,blur3,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_contrast1,degraded,300,12,Courier 10 Pitch,mono,contrast1,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_contrast2,degraded,300,12,Courier 10 Pitch,mono,contrast2,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_jpeg30,degraded,300,12,Courier 10 Pitch,mono,jpeg30,shelley_courier10,0.0,0.0,1.0,588,588,0,Estimating resolution as 386
+555-standard,degraded/shelley_courier10_jpeg50,degraded,300,12,Courier 10 Pitch,mono,jpeg50,shelley_courier10,0.0,0.0,1.0,588,588,0,Estimating resolution as 386
+555-standard,degraded/shelley_courier10_jpeg70,degraded,300,12,Courier 10 Pitch,mono,jpeg70,shelley_courier10,0.0,0.0,1.0,588,588,0,Estimating resolution as 386
+555-standard,degraded/shelley_courier10_jpeg90,degraded,300,12,Courier 10 Pitch,mono,jpeg90,shelley_courier10,0.0,0.0,1.0,588,588,0,Estimating resolution as 386
+555-standard,degraded/shelley_courier10_light50,degraded,300,12,Courier 10 Pitch,mono,light50,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_light75,degraded,300,12,Courier 10 Pitch,mono,light75,shelley_courier10,0.2398,0.26804,0.73196,588,447,0,
+555-standard,degraded/shelley_courier10_noise15,degraded,300,12,Courier 10 Pitch,mono,noise15,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_noise30,degraded,300,12,Courier 10 Pitch,mono,noise30,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_noise50,degraded,300,12,Courier 10 Pitch,mono,noise50,shelley_courier10,0.0119,0.07216,0.92784,588,593,0,Detected 422 diacritics
+555-standard,degraded/shelley_courier10_none,degraded,300,12,Courier 10 Pitch,mono,none,shelley_courier10,0.0,0.0,1.0,588,588,0,
+555-standard,degraded/shelley_courier10_phone1,degraded,300,12,Courier 10 Pitch,mono,phone1,shelley_courier10,0.0,0.0,1.0,588,588,0,Estimating resolution as 383
+555-standard,degraded/shelley_courier10_phone2,degraded,300,12,Courier 10 Pitch,mono,phone2,shelley_courier10,0.02551,0.04124,0.98969,588,589,0,Estimating resolution as 340
+555-standard,degraded/shelley_courier10_skew1,degraded,300,12,Courier 10 Pitch,mono,skew1,shelley_courier10,0.0017,0.01031,0.98969,588,588,0,
+555-standard,degraded/shelley_courier10_skew3,degraded,300,12,Courier 10 Pitch,mono,skew3,shelley_courier10,0.0102,0.06186,0.93814,588,588,0,
+555-standard,degraded/shelley_courier10_skew5,degraded,300,12,Courier 10 Pitch,mono,skew5,shelley_courier10,0.01531,0.08247,0.91753,588,588,0,

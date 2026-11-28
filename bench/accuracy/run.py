@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Accuracy of Tesseract on the clean (DPI x font) and degraded corpus sets, and 5.3.4 vs 5.5.4.
+"""Accuracy of Tesseract on the clean (DPI x font) and degraded corpus sets, and 5.5.5 vs 5.5.4 vs 5.3.4.
 
 Runs:
-  554-standard : Tesseract 5.5.4, tessdata (standard) eng, --oem 1 --psm 3   (the reference run)
+  555-standard : Tesseract 5.5.5, tessdata (standard) eng, --oem 1 --psm 3   (the reference run)
+  554-standard : Tesseract 5.5.4, same model files, same flags (kept to show what changed 5.5.4 -> 5.5.5)
   534-standard : Tesseract 5.3.4 (Ubuntu 24.04 apt binary), same model files, same flags
   534-apt      : Tesseract 5.3.4 with Ubuntu's packaged eng.traineddata (tesseract-ocr-eng 1:4.1.0-2)
 Usage: python3 bench/accuracy/run.py
@@ -19,6 +20,7 @@ import benchlib as B  # noqa: E402
 
 RES = HERE / "results"
 RUNS = {
+    "555-standard": dict(version="5.5.5", model="standard"),
     "554-standard": dict(version="5.5.4", model="standard"),
     "534-standard": dict(version="5.3.4", model="standard"),
     "534-apt": dict(version="5.3.4", model="apt"),
@@ -67,14 +69,18 @@ def main():
     B.write_csv(RES / "summary_degradation_font.csv",
                 summarize(("run", "level", "font"), lambda r: (r["run"], r["level"], r["font"]), deg))
     B.write_csv(RES / "summary_runs.csv", summarize(("run", "set"), lambda r: (r["run"], r["set"]), lambda r: True))
-    # 5.3.4 vs 5.5.4 on identical models: how many images give byte-identical output?
-    same = defaultdict(int)
-    for e in images:
-        a = (RES / "raw" / "554-standard" / (e["id"] + ".txt")).read_text(encoding="utf-8")
-        b = (RES / "raw" / "534-standard" / (e["id"] + ".txt")).read_text(encoding="utf-8")
-        same["identical" if a == b else "different"] += 1
-    B.write_csv(RES / "version_identical_output.csv", [dict(comparison="5.5.4 vs 5.3.4, tessdata standard eng",
-                                                             images=len(images), **same)])
+    # pairs of runs on identical models: how many images give byte-identical output?
+    out = []
+    for a_run, b_run, label in (("555-standard", "554-standard", "5.5.5 vs 5.5.4, tessdata standard eng"),
+                                ("555-standard", "534-standard", "5.5.5 vs 5.3.4, tessdata standard eng"),
+                                ("554-standard", "534-standard", "5.5.4 vs 5.3.4, tessdata standard eng")):
+        same = defaultdict(int)
+        for e in images:
+            a = (RES / "raw" / a_run / (e["id"] + ".txt")).read_text(encoding="utf-8")
+            b = (RES / "raw" / b_run / (e["id"] + ".txt")).read_text(encoding="utf-8")
+            same["identical" if a == b else "different"] += 1
+        out.append(dict(comparison=label, images=len(images), identical=same["identical"], different=same["different"]))
+    B.write_csv(RES / "version_identical_output.csv", out)
     B.write_meta(RES / "meta.json", commands, {"images": len(images), "sets": ["clean", "degraded"]})
     print("done")
 
