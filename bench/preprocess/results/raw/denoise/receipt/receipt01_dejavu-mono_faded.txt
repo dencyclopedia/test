@@ -2,8 +2,8 @@ MAPLE ROW MARKET
 12 Example Street, Sampletown
 Tel 000-555-9781
 
-Date 2026-04-26 13R707/
-Receipt #66618 HES
+Date 2026-04-26 13:27
+Receipt #66618 T4115
 Apples 1lkg 2.20
 Coffee Beans 500g
 

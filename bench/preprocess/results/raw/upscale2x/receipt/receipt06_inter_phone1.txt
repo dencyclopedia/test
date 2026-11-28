@@ -6,7 +6,7 @@ Date 2026-04-02
 Receipt #64386
 
 Cheddar 400g
-2 %x4.25
+2% 4.25
 Whole Milk 1L
 2 x 1.29
 Croissant
@@ -24,4 +24,23 @@ CASH
 
 Thank you for shopping with us
 Sample receipt - not a real store
+
+21:45
+Till 5
+
+8.50
+
+2.58
+2.40
+2.10
+
+6.80
+7.49
+235
+
+32.22
+5.37
+32.22
+
+32.22
 

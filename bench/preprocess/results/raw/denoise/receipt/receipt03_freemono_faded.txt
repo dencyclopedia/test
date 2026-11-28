@@ -9,7 +9,7 @@ Sparkling Water
 Orange Juice 1.5L
 2 x 2.79
 Paper Towels x4
-2 5 5.80
+2 Xx 3.60
 Flat White
 Cappuccino
 Coffee Beans 500g
@@ -30,16 +30,16 @@ Till 5
 
 0.65
 
-9.08
+5.358
 
-7-20
+7.20
 3.40
 3.20
 8.99
-SES
+5.75
 
-5-45
-1.729
+3.45
+1.29
 
 39.51
 6.58
