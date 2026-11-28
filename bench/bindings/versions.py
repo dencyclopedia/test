@@ -1,10 +1,13 @@
 """Versions matrix from the package registries (PyPI, npm, Maven Central, Go module proxy, NuGet, GitHub).
 usage: python3 versions.py OUT.json   -- every value is copied from a registry response; nothing typed by hand."""
-import json, sys, urllib.request
+import json, os, sys, urllib.request
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "ocr-test-lab"})
+    headers = {"User-Agent": "ocr-test-lab"}
+    if os.environ.get("GITHUB_TOKEN") and "api.github.com" in url:  # unauthenticated GitHub API calls are rate-limited on shared runner IPs
+        headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read().decode())
 

@@ -95,6 +95,8 @@ jobs:
             python3 bench/bindings/run_bindings.py "$RUNNER_TEMP/img" bench/bindings/results --passes "$PASSES"
       - name: Versions matrix (registry APIs)
         if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 bench/bindings/versions.py bench/bindings/results/versions.json
       - name: Python throughput
         run: |
