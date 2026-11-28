@@ -1,0 +1,39 @@
+{
+ "api": "d3d9",
+ "arch": "x64",
+ "ok": true,
+ "error": "",
+ "adapter": "AMD Radeon RX 6700 XT",
+ "vendorId": "0x1002",
+ "deviceId": "0x73df",
+ "modules": {
+  "d3d8": "",
+  "d3d9": "Z:\\home\\runner\\work\\test\\test\\dxvk-lab\\results\\ci7-linux-3.2\\conf-maxfps60-env-d3d9-64\\game\\d3d9.dll",
+  "d3d11": "",
+  "dxgi": ""
+ },
+ "initMs": 43.9,
+ "frames": 180,
+ "draws": 300,
+ "avgMs": 4.816,
+ "p50Ms": 3.205,
+ "p99Ms": 9.31,
+ "maxMs": 274.63,
+ "avgFps": 207.6,
+ "availableTextureMemMB": 4086,
+ "case": "conf-maxfps60-env-d3d9-64",
+ "apiRequested": "d3d9",
+ "archRequested": "64",
+ "dxvkVersion": "3.2",
+ "method": "local",
+ "exitCode": 0,
+ "wallSeconds": 1.34,
+ "env": "DXVK_FRAME_RATE=60",
+ "conf": "",
+ "dxvkActive": true,
+ "dxvkBanner": "info:  DXVK: v3.2",
+ "dxvkErrors": [],
+ "logFiles": [
+  "dxprobe64_d3d9.log"
+ ]
+}

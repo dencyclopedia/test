@@ -1,0 +1,26 @@
+{
+  "ok": false,
+  "error": "no output (crash or timeout)",
+  "case": "fail-novulkan-d3d9-32",
+  "dxvkVersion": "3.2",
+  "mode": "novulkan",
+  "exitCode": -1073741819,
+  "wallSeconds": 0.11,
+  "env": "{}",
+  "conf": "",
+  "dxvkActive": true,
+  "dxvkBanner": "info:  DXVK: v3.2",
+  "dxvkErrors": [
+    "err:   Vulkan: vkGetInstanceProcAddr not found"
+  ],
+  "gameDlls": [
+    "d3d10core.dll:180224",
+    "d3d11.dll:8384512",
+    "d3d8.dll:1691648",
+    "d3d9.dll:8097792",
+    "dxgi.dll:6107136"
+  ],
+  "logFiles": [
+    "dxprobe32_d3d9.log"
+  ]
+}

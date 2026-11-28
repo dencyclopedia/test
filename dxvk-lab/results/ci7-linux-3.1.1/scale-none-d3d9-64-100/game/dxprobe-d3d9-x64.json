@@ -1,0 +1,1 @@
+{"api":"d3d9","arch":"x64","ok":true,"error":"","adapter":"NVIDIA GeForce GTX 470","vendorId":"0x10de","deviceId":"0x06cd","modules":{"d3d8":"","d3d9":"C:\\windows\\system32\\d3d9.dll","d3d11":"","dxgi":""},"initMs":120.5,"frames":300,"draws":100,"avgMs":1.806,"p50Ms":1.664,"p99Ms":2.535,"maxMs":24.870,"avgFps":553.6,"availableTextureMemMB":4095}

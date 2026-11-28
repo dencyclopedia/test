@@ -1,0 +1,17 @@
+{
+  "ramGB": 16.0,
+  "cores": 4,
+  "machine": "windows-2022",
+  "vulkanDriversKey": "",
+  "vulkan1InSysWOW64": false,
+  "vulkan1InSystem32": false,
+  "os": "Microsoft Windows Server 2022 Datacenter",
+  "version": "10.0.20348",
+  "build": "20348",
+  "cpu": "AMD EPYC 7763 64-Core Processor                ",
+  "gpus": {
+    "Name": "Microsoft Hyper-V Video",
+    "DriverVersion": "10.0.20348.1",
+    "AdapterRAM": null
+  }
+}

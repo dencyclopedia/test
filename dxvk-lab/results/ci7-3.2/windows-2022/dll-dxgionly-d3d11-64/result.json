@@ -1,0 +1,21 @@
+{
+  "ok": false,
+  "error": "no output (crash or timeout)",
+  "case": "dll-dxgionly-d3d11-64",
+  "dxvkVersion": "3.2",
+  "mode": "only:dxgi",
+  "exitCode": -1073741819,
+  "wallSeconds": 0.13,
+  "env": "{}",
+  "conf": "",
+  "dxvkActive": true,
+  "dxvkBanner": "info:  DXVK: v3.2",
+  "dxvkErrors": [],
+  "gameDlls": [
+    "dxgi.dll:5632000",
+    "vulkan-1.dll:1632696"
+  ],
+  "logFiles": [
+    "dxprobe64_dxgi.log"
+  ]
+}

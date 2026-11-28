@@ -1,0 +1,20 @@
+[
+  {
+    "seconds": 0.5162864,
+    "version": "3.2",
+    "bytes": 18662088,
+    "sha256": "17449ED21602377971289EB2984750699825AC1BAC3BBFA2426B2BBA0F355692"
+  },
+  {
+    "seconds": 0.6049426,
+    "version": "2.7.1",
+    "bytes": 10310666,
+    "sha256": "D85CE7C79F57ECD765AAA1B9E7007CB875E6FDE9F6D331DF799BCE73D513CE87"
+  },
+  {
+    "seconds": 0.2608089,
+    "version": "1.10.3",
+    "bytes": 8509003,
+    "sha256": "8D1A3C912761B450C879F98478AE64F6F6639E40CE6848170A0F6B8596FD53C6"
+  }
+]
