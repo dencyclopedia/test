@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Preprocessing pipelines (OpenCV / scikit-image) in front of pytesseract, on degraded images.
 
-Engine: pytesseract -> Tesseract 5.5.4, tessdata (standard) eng, --oem 1 --psm 3.
+Engine: pytesseract -> Tesseract 5.5.5, tessdata (standard) eng, --oem 1 --psm 3.
 Images: corpus 'degraded' set (4 base pages x 20 levels incl. 'none') + clean pages at 150 DPI (18, 'lowres')
         + faded / phone receipts (6).
 Pipelines (each starts from the image file as loaded by OpenCV in colour, IMREAD_COLOR):
@@ -35,7 +35,7 @@ import benchlib as B  # noqa: E402
 
 RES = HERE / "results"
 CONFIG = f"--tessdata-dir {B.MODELS['standard']} --oem 1 --psm 3"
-pytesseract.pytesseract.tesseract_cmd = B.TESS["5.5.4"]
+pytesseract.pytesseract.tesseract_cmd = B.TESS[B.DEFAULT_VERSION]
 
 
 def gray(a):

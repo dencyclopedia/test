@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tessdata_fast vs tessdata (standard) vs tessdata_best, and OEM 0/1/2/3, with Tesseract 5.5.4.
+"""tessdata_fast vs tessdata (standard) vs tessdata_best, and OEM 0/1/2/3, with Tesseract 5.5.5.
 
 Image subset (from corpus/manifest.json):
   eng: clean pages at 300 DPI (18), degraded pages at 8 levels (32), clean receipts (10)

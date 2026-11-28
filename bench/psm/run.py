@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""All 14 page segmentation modes (--psm 0..13) on five kinds of image, Tesseract 5.5.4, tessdata standard eng, OEM 1.
+"""All 14 page segmentation modes (--psm 0..13) on five kinds of image, Tesseract 5.5.5, tessdata standard eng, OEM 1.
 
 Sample types (from corpus/manifest.json):
   page       clean full pages, 300 DPI, DejaVu Serif (3)

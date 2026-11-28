@@ -159,7 +159,6 @@ def meta(commands, extra=None):
                     f"run {os.environ.get('GITHUB_RUN_ID', '?')})" if os.environ.get("GITHUB_ACTIONS")
                     else "development container (accuracy only; timings from this machine are not published)"),
         "os": platform.platform(), "cpu": cpu_model(), "cores": os.cpu_count(), "engine_default": DEFAULT_VERSION,
-        "engine_default": DEFAULT_VERSION,
         "python": platform.python_version(),
         "tesseract_binaries": {v: {"path": TESS[v], "version": versions.get(v)} for v in TESS},
         "models": {k: {"path": str(p), "commit": model_commit(p)} for k, p in MODELS.items() if k != "apt"},

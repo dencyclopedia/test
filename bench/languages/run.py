@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Per-language accuracy: 14 languages x tessdata_fast / tessdata / tessdata_best, Tesseract 5.5.4, OEM 1, PSM 3.
+"""Per-language accuracy: 14 languages x tessdata_fast / tessdata / tessdata_best, Tesseract 5.5.5, OEM 1, PSM 3.
 
 Images: corpus 'multilingual' set: 2 UDHR pages per language, 300 DPI, 12 pt, rendered in a font that covers the
 script (DejaVu Serif for Latin/Cyrillic/Vietnamese, Noto Sans SC, IPAGothic, Noto Sans KR, Noto Naskh Arabic,

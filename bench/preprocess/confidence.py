@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Word-confidence study: are Tesseract's word confidences useful for flagging wrong words?
 
-Engine: pytesseract.image_to_data -> Tesseract 5.5.4, tessdata (standard) eng, --oem 1 --psm 3, no preprocessing.
+Engine: pytesseract.image_to_data -> Tesseract 5.5.5, tessdata (standard) eng, --oem 1 --psm 3, no preprocessing.
 Images: corpus clean (90), degraded (80) and receipt (16) sets.
 
 Alignment method (documented in README.md):
@@ -28,7 +28,7 @@ import benchlib as B  # noqa: E402
 
 RES = HERE / "results"
 CONFIG = f"--tessdata-dir {B.MODELS['standard']} --oem 1 --psm 3"
-pytesseract.pytesseract.tesseract_cmd = B.TESS["5.5.4"]
+pytesseract.pytesseract.tesseract_cmd = B.TESS[B.DEFAULT_VERSION]
 
 
 def work(e):

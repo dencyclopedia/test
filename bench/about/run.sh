@@ -6,7 +6,7 @@
 set -u
 cd "$(dirname "$0")/../.."
 OUT=bench/about/results; mkdir -p "$OUT"
-T=/opt/tess554/bin/tesseract
+T=${T:-/opt/tess555/bin/tesseract}
 TD=/opt/tessdata/tessdata
 IMG=corpus/receipt/receipt01_dejavu-mono.png
 W=$(mktemp -d)

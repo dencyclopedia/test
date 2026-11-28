@@ -36,7 +36,7 @@ def path(i):
 
 def make(engine):
     if engine == "tesseract":
-        tess = os.environ.get("TESS554", "/opt/tess554/bin/tesseract")
+        tess = os.environ.get("TESS555", "/opt/tess555/bin/tesseract")
         env = dict(os.environ, OMP_THREAD_LIMIT="1")
         cmd = [tess, "{}", "stdout", "--tessdata-dir", "/opt/tessdata/tessdata", "-l", "eng", "--oem", "1", "--psm", "3"]
         return lambda p: subprocess.run([c.replace("{}", p) for c in cmd], capture_output=True, env=env, check=True), 0.0

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Engine comparison: Tesseract 5.5.4 vs EasyOCR vs PaddleOCR on a shared subset (see subset.py). CPU only.
+"""Engine comparison: Tesseract 5.5.5 vs EasyOCR vs PaddleOCR on a shared subset (see subset.py). CPU only.
 
 Steps:
-  1. python3 bench/engines/run.py tesseract                 (Tesseract 5.5.4, tessdata standard, OEM 1, PSM 3)
+  1. python3 bench/engines/run.py tesseract                 (Tesseract 5.5.5, tessdata standard, OEM 1, PSM 3)
   2. <easyocr venv>/bin/python bench/engines/run_easyocr.py
   3. PADDLE_PDX_MODEL_SOURCE=huggingface <paddle venv>/bin/python bench/engines/run_paddleocr.py
   4. python3 bench/engines/run.py score                     (CER/WER for every engine with raw output present)

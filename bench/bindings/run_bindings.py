@@ -15,7 +15,7 @@ import metrics  # noqa: E402
 FAST = os.environ.get("FAST", "/opt/tessdata/tessdata_fast")
 TJS_MODEL = os.environ.get("TJS_MODEL_DIR", "")  # dir holding tesseract.js's CDN eng.traineddata (gunzipped)
 PY = os.environ.get("PYBIN", sys.executable)
-PYTESSEROCR_SRC = os.environ.get("PY_TESSEROCR_SRC", "")  # python of a venv where tesserocr is built against 5.5.4
+PYTESSEROCR_SRC = os.environ.get("PY_TESSEROCR_SRC", "")  # python of a venv where tesserocr is built against 5.5.5
 
 
 def harnesses():
@@ -25,14 +25,14 @@ def harnesses():
         "tesserocr-wheel": ([PY, f"{HERE}/python/harness.py", "tesserocr"], FAST),
         "cpp-tessbaseapi": ([os.environ.get("CPP_BIN", f"{HERE}/cpp/harness")], FAST),
         "gosseract": ([os.environ.get("GO_BIN", f"{HERE}/go/harness")], FAST),
-        "tess4j": (["java", "-Djna.library.path=/opt/tess554/lib", "-cp",
+        "tess4j": (["java", "-Djna.library.path=/opt/tess555/lib", "-cp",
                     f"{HERE}/java/target/classes:{HERE}/java/target/lib/*", "bench.Harness"], FAST),
         "dotnet-tesseract": ([os.environ.get("DOTNET_BIN", f"{HERE}/dotnet/bin/Release/net8.0/harness")], FAST),
         "tesseractjs-localmodel": (["node", f"{HERE}/node/harness.js"], FAST),
         "tesseractjs-cdnmodel": (["node", f"{HERE}/node/harness.js"], "default"),
     }
     if PYTESSEROCR_SRC:
-        h["tesserocr-source-5.5.4"] = ([PYTESSEROCR_SRC, f"{HERE}/python/harness.py", "tesserocr"], FAST)
+        h["tesserocr-source-5.5.5"] = ([PYTESSEROCR_SRC, f"{HERE}/python/harness.py", "tesserocr"], FAST)
     if TJS_MODEL:
         h["tesseract-cli-tjsmodel"] = ([PY, f"{HERE}/python/harness.py", "cli"], TJS_MODEL)
     return h

@@ -1,5 +1,5 @@
 name: bench-engines-timing
-# Tesseract 5.5.4 vs EasyOCR vs PaddleOCR: per-image seconds (CPU) and install footprint, on a GitHub runner.
+# Tesseract 5.5.5 vs EasyOCR vs PaddleOCR: per-image seconds (CPU) and install footprint, on a GitHub runner.
 on:
   push:
     branches: [claude/upbeat-volta-fdndl6]
@@ -32,21 +32,21 @@ jobs:
         with:
           python-version: '3.12'
       - name: Prepare dirs
-        run: sudo mkdir -p /opt/tess554 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess554 /opt/tessdata
-      - name: Restore Tesseract 5.5.4 build
+        run: sudo mkdir -p /opt/tess555 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess555 /opt/tessdata
+      - name: Restore Tesseract 5.5.5 build
         id: cache
         uses: actions/cache/restore@v4
         with:
-          path: /opt/tess554
-          key: tess554-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
-      - name: Build Tesseract 5.5.4 + fetch pinned models
+          path: /opt/tess555
+          key: tess555-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
+      - name: Build Tesseract 5.5.5 + fetch pinned models
         run: bash bench/accuracy/build-tesseract.sh
       - name: Save Tesseract build
         if: steps.cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: /opt/tess554
-          key: tess554-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
+          path: /opt/tess555
+          key: tess555-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
       - name: Install engines and measure footprint
         run: bash bench/engines/footprint.sh "$OUT"
       - name: Timing, 1 thread
@@ -71,8 +71,8 @@ jobs:
           m = {"machine": f"GitHub Actions runner ({os.environ.get('ImageOS')}, image {os.environ.get('ImageVersion')}, run {os.environ.get('GITHUB_RUN_ID')})",
                "os": platform.platform(), "cpu": sh("grep -m1 'model name' /proc/cpuinfo | cut -d: -f2").strip(),
                "cores": os.cpu_count(), "lscpu": sh("lscpu"), "memory": sh("free -m"),
-               "tesseract": sh("/opt/tess554/bin/tesseract --version 2>&1 | head -2"),
-               "tesseract_source_commit": sh("cat /opt/tess554/SOURCE_COMMIT"),
+               "tesseract": sh("/opt/tess555/bin/tesseract --version 2>&1 | head -2"),
+               "tesseract_source_commit": sh("cat /opt/tess555/SOURCE_COMMIT"),
                "models": {d: sh(f"cat /opt/tessdata/{d}/COMMIT") for d in ("tessdata_fast", "tessdata", "tessdata_best")},
                "easyocr_freeze": sh("~/venv-easyocr/bin/pip freeze"), "paddle_freeze": sh("~/venv-paddle/bin/pip freeze"),
                "git_sha": os.environ.get("GITHUB_SHA"), "runs_per_image": os.environ.get("RUNS"), "warmup_runs": 1,

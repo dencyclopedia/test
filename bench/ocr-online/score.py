@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Score the online tool's outputs (results/raw/browser, from run.js) and compare with native Tesseract 5.5.4 on the
+"""Score the online tool's outputs (results/raw/browser, from run.js) and compare with native Tesseract 5.5.5 on the
 same image files (no preprocessing, no rotation detection): tessdata (standard) and tessdata_best, OEM 1, PSM 3.
 Usage: python3 bench/ocr-online/score.py
 """
@@ -21,8 +21,8 @@ def main():
     for r in runs:
         e = man[r["id"]]
         for m in ("standard", "best"):
-            jobs.append(((f"native-5.5.4-{m}", r["id"]), B.tess_cmd(B.CORPUS / e["image"], model=m, lang=e["lang"]),
-                         B.gt(e), RES / "raw" / f"native-5.5.4-{m}" / (r["id"] + ".txt")))
+            jobs.append(((f"native-5.5.5-{m}", r["id"]), B.tess_cmd(B.CORPUS / e["image"], model=m, lang=e["lang"]),
+                         B.gt(e), RES / "raw" / f"native-5.5.5-{m}" / (r["id"] + ".txt")))
     native = B.run_jobs(jobs)
     items = [(("browser", r["id"]), B.gt(man[r["id"]]),
               (RES / "raw" / "browser" / (r["id"] + ".txt")).read_text(encoding="utf-8")) for r in runs]
@@ -30,8 +30,8 @@ def main():
     rows = []
     for r in runs:
         row = dict(label=r["label"], id=r["id"], lang=r["lang"], browser_status=r["status"])
-        for k, sc in (("browser", br[("browser", r["id"])]), ("native_standard", native[("native-5.5.4-standard", r["id"])]),
-                      ("native_best", native[("native-5.5.4-best", r["id"])])):
+        for k, sc in (("browser", br[("browser", r["id"])]), ("native_standard", native[("native-5.5.5-standard", r["id"])]),
+                      ("native_best", native[("native-5.5.5-best", r["id"])])):
             row[f"{k}_cer"] = sc["cer"]
             row[f"{k}_wer"] = sc["wer"]
             row[f"{k}_word_recall_unordered"] = sc["word_recall_unordered"]

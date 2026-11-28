@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Capture real Tesseract / wrapper error messages verbatim, each followed by the fix that worked.
 # usage: run_errors.sh OUTDIR       env: PY (python with pytesseract, pillow, opencv-python-headless, pdf2image),
-#        T554 (tesseract 5.5.4 binary), TD (tessdata root with tessdata_fast/ tessdata/ tessdata_best/)
+#        T555 (tesseract 5.5.5 binary), TD (tessdata root with tessdata_fast/ tessdata/ tessdata_best/)
 set -uo pipefail
 OUT=$(realpath -m "$1"); mkdir -p "$OUT"; rm -f "$OUT/captures.jsonl"
 HERE=$(cd "$(dirname "$0")" && pwd)
-PY=${PY:-python3}; T=${T554:-/opt/tess554/bin/tesseract}; TD=${TD:-/opt/tessdata}
+PY=${PY:-python3}; T=${T555:-/opt/tess555/bin/tesseract}; TD=${TD:-/opt/tessdata}
 C="python3 $HERE/capture.py $OUT"
 W=$(mktemp -d); cd "$W"
 TB=$(dirname "$T"); PYB=$(dirname "$PY")

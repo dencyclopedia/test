@@ -10,7 +10,7 @@ def sh(cmd):
 
 def main():
     out = sys.argv[1]
-    tess = os.environ.get("TESSERACT", "/opt/tess554/bin/tesseract")
+    tess = os.environ.get("TESSERACT", "/opt/tess555/bin/tesseract")
     cpu = sh("lscpu | sed -n 's/^Model name:[ ]*//p' | head -1")
     meta = {
         "date_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),

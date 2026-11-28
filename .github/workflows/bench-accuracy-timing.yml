@@ -1,5 +1,5 @@
 name: bench-accuracy-timing
-# Seconds per page for Tesseract 5.5.4 by DPI and by model (fast/standard/best). Timing is only published from
+# Seconds per page for Tesseract 5.5.5 by DPI and by model (fast/standard/best). Timing is only published from
 # GitHub Actions runners (LAB.md). Accuracy (CER/WER) is deterministic and produced by bench/*/run.py elsewhere.
 on:
   push:
@@ -28,21 +28,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Prepare dirs
-        run: sudo mkdir -p /opt/tess554 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess554 /opt/tessdata
-      - name: Restore Tesseract 5.5.4 build
+        run: sudo mkdir -p /opt/tess555 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess555 /opt/tessdata
+      - name: Restore Tesseract 5.5.5 build
         id: cache
         uses: actions/cache/restore@v4
         with:
-          path: /opt/tess554
-          key: tess554-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
-      - name: Build Tesseract 5.5.4 + fetch pinned models
+          path: /opt/tess555
+          key: tess555-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
+      - name: Build Tesseract 5.5.5 + fetch pinned models
         run: bash bench/accuracy/build-tesseract.sh
       - name: Save Tesseract build
         if: steps.cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: /opt/tess554
-          key: tess554-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
+          path: /opt/tess555
+          key: tess555-bench-${{ runner.os }}-${{ hashFiles('bench/accuracy/build-tesseract.sh') }}
       - name: Runner hardware
         run: |
           lscpu | head -20

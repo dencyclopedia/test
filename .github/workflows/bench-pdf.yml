@@ -26,21 +26,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Prepare engine dir
-        run: sudo mkdir -p /opt/tess554 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess554 /opt/tessdata
-      - name: Restore Tesseract 5.5.4 build
+        run: sudo mkdir -p /opt/tess555 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess555 /opt/tessdata
+      - name: Restore Tesseract 5.5.5 build
         id: cache
         uses: actions/cache/restore@v4
         with:
-          path: /opt/tess554
-          key: tess554-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
-      - name: Build Tesseract 5.5.4 (with training tools) + fetch pinned models
+          path: /opt/tess555
+          key: tess555-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
+      - name: Build Tesseract 5.5.5 (with training tools) + fetch pinned models
         run: bash bench/train/build-tesseract.sh
       - name: Save Tesseract build
         if: steps.cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: /opt/tess554
-          key: tess554-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
+          path: /opt/tess555
+          key: tess555-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
       - name: Install PDF tools
         run: |
           echo "--- preinstalled before apt (runner image):" | tee preinstalled.txt
@@ -49,7 +49,7 @@ jobs:
           python3 -m venv ~/venv
           ~/venv/bin/pip install -q ocrmypdf pdf2image pytesseract pypdf pdfplumber img2pdf numpy pillow
           echo "$HOME/venv/bin" >> "$GITHUB_PATH"
-          echo "/opt/tess554/bin" >> "$GITHUB_PATH"
+          echo "/opt/tess555/bin" >> "$GITHUB_PATH"
       - name: Build synthetic 20-page scan
         run: python bench/pdf/make_pdf.py "$RUNNER_TEMP/pdf" 20
       - name: Methods (OCRmyPDF, CLI, textonly, pdf2image, pdfsandwich)

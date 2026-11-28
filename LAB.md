@@ -14,7 +14,8 @@ This repo is public. It holds the reproducible tests behind the measured numbers
 - **Speed, memory and timing:** only published from GitHub Actions runners (`ubuntu-24.04`, `windows-latest`, `macos-latest`). Each runner's CPU model and core count goes into the run's `meta.json`. Development-container timings are for debugging only.
 
 ## Engine and models
-- Default engine: **Tesseract 5.5.4** (upstream release 2026-10-28). On Actions it is built from tag `5.5.4`; the build script is in `tools/`.
+- Default engine: **Tesseract 5.5.5** (tag `5.5.5`, commit `4292f6890aa86ef64eba32090358f40f69dd6d28`, upstream release 2026-11-26). On Actions it is built from tag `5.5.5` into `/opt/tess555`; the build scripts are `bench/accuracy/build-tesseract.sh` and `bench/train/build-tesseract.sh`. Both take `TESS_VERSION` (default `5.5.5`, prefix `/opt/tess<digits>`), and `benchlib.py` reads `TESS_VERSION` / `TESS555` / `TESS554`, so any other release can be built and measured next to it.
+- Tesseract **5.5.4** (upstream release 2026-10-28, `/opt/tess554`) is kept only as a comparison: results measured with it before the 5.5.5 upgrade live in `results-5.5.4/` folders next to the current `results/`, and `bench/accuracy` keeps a `554-standard` run next to the reference `555-standard`. Results with different engine versions are never mixed in one file without the version in a column or label.
 - Ubuntu 24.04's packaged 5.3.4 is used only where "the version apt gives you" is the point of the test.
 - Models: `tessdata_fast`, `tessdata` (standard) and `tessdata_best`, pinned by commit hash. Record the hash in `meta.json`.
 

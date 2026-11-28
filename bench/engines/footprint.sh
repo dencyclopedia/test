@@ -9,7 +9,7 @@ echo "item,bytes,note" > "$csv"
 sp() { "$1/bin/python" -c 'import sysconfig;print(sysconfig.get_paths()["purelib"])'; }
 
 # Tesseract: binary + libs we built, and eng model sizes
-echo "tesseract-5.5.4-install,$(du -sb /opt/tess554 | cut -f1),/opt/tess554 built from source (bin+lib+include)" >> "$csv"
+echo "tesseract-5.5.5-install,$(du -sb /opt/tess555 | cut -f1),/opt/tess555 built from source (bin+lib+include)" >> "$csv"
 for d in tessdata_fast tessdata tessdata_best; do
   echo "tesseract-model-eng-$d,$(stat -c %s /opt/tessdata/$d/eng.traineddata),eng.traineddata" >> "$csv"
 done

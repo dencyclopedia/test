@@ -72,7 +72,7 @@ def gh_release(repo, tag):
             "url": d.get("html_url")}
 
 
-add("tesseract (C++ engine, TessBaseAPI)", lambda: gh_release("tesseract-ocr/tesseract", "5.5.4"))
+add("tesseract (C++ engine, TessBaseAPI)", lambda: gh_release("tesseract-ocr/tesseract", "5.5.5"))
 add("pytesseract", lambda: pypi("pytesseract"))
 add("tesserocr", lambda: pypi("tesserocr"))
 add("tesseract.js", lambda: npm("tesseract.js"))

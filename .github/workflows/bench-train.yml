@@ -31,27 +31,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Prepare engine dir
-        run: sudo mkdir -p /opt/tess554 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess554 /opt/tessdata
-      - name: Restore Tesseract 5.5.4 build
+        run: sudo mkdir -p /opt/tess555 /opt/tessdata && sudo chown -R "$(id -u)" /opt/tess555 /opt/tessdata
+      - name: Restore Tesseract 5.5.5 build
         id: cache
         uses: actions/cache/restore@v4
         with:
-          path: /opt/tess554
-          key: tess554-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
-      - name: Build Tesseract 5.5.4 with training tools + fetch pinned models
+          path: /opt/tess555
+          key: tess555-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
+      - name: Build Tesseract 5.5.5 with training tools + fetch pinned models
         run: bash bench/train/build-tesseract.sh
       - name: Save Tesseract build
         if: steps.cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
-          path: /opt/tess554
-          key: tess554-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
+          path: /opt/tess555
+          key: tess555-training-${{ runner.os }}-${{ hashFiles('bench/train/build-tesseract.sh') }}
       - name: Fonts + Python deps
         run: |
           sudo apt-get install -y -qq --no-install-recommends fonts-ocr-a wget >/dev/null
           python3 -m pip install -q --break-system-packages numpy pillow
-          echo "/opt/tess554/bin" >> "$GITHUB_PATH"
-          ls /opt/tess554/bin > tools-installed.txt
+          echo "/opt/tess555/bin" >> "$GITHUB_PATH"
+          ls /opt/tess555/bin > tools-installed.txt
       - name: Fine-tune (tesstrain) + learning curve
         run: bash bench/train/run_train.sh "$RUNNER_TEMP/train" bench/train/results
       - name: Error captures
@@ -63,7 +63,7 @@ jobs:
           mkdir -p bench/train/results
           cp tools-installed.txt bench/train/results/ || true
           python3 bench/train/meta.py bench/train/results/meta.json \
-            training_tools='"built from source: tesseract tag 5.5.4, ./configure && make training (bench/train/build-tesseract.sh)"' \
+            training_tools='"built from source: tesseract tag 5.5.5, ./configure && make training (bench/train/build-tesseract.sh)"' \
             start_model='"eng from tessdata_best (pinned commit)"' \
             font='"OCR-A (fonts-ocr-a, John Sauter, public domain)"' sizes="\"$SIZES\"" max_iterations="$ITER" heldout_lines="$HELDOUT"
       - name: Commit results

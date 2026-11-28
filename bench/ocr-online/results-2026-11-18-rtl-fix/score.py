@@ -21,7 +21,7 @@ def main():
     for r in runs:
         e = man[r["id"]]
         for m in ("standard", "best"):
-            jobs.append(((f"native-5.5.4-{m}", r["id"]), B.tess_cmd(B.CORPUS / e["image"], model=m, lang=e["lang"]),
+            jobs.append(((f"native-5.5.4-{m}", r["id"]), B.tess_cmd(B.CORPUS / e["image"], version="5.5.4", model=m, lang=e["lang"]),
                          B.gt(e), RES / "raw" / f"native-5.5.4-{m}" / (r["id"] + ".txt")))
     native = B.run_jobs(jobs)
     items = [(("browser", r["id"]), B.gt(man[r["id"]]),
