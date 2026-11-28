@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
-# Build Tesseract 5.5.4 (upstream tag) with training tools into $PREFIX (default /opt/tess554)
+# Build Tesseract $TESS_VERSION (default 5.5.5, upstream tag) with training tools into $PREFIX (default /opt/tess<digits>)
 # and fetch models pinned by commit. Used by every bench-*.yml workflow on ubuntu-24.04.
 # The install dir is cached by actions/cache; if $PREFIX/bin/lstmtraining exists the build is skipped.
 set -euo pipefail
-PREFIX=${PREFIX:-/opt/tess554}
-TAG=5.5.4
+TESS_VERSION=${TESS_VERSION:-5.5.5}
+PREFIX=${PREFIX:-/opt/tess${TESS_VERSION//./}}
+TAG=$TESS_VERSION
 TESSDATA_ROOT=${TESSDATA_ROOT:-/opt/tessdata}
 FAST_SHA=87416418657359cb625c412a48b6e1d6d41c29bd
 STD_SHA=ced78752cc61322fb554c280d13360b35b8684e4
@@ -25,7 +26,7 @@ if [ ! -x "$PREFIX/bin/lstmtraining" ]; then
      && make -s install && make -s training-install)
   rm -rf "$src"
 fi
-echo "$PREFIX/lib" | sudo tee /etc/ld.so.conf.d/tess554.conf >/dev/null
+echo "$PREFIX/lib" | sudo tee /etc/ld.so.conf.d/tess${TESS_VERSION//./}.conf >/dev/null
 sudo ldconfig
 
 for kind in fast std best; do

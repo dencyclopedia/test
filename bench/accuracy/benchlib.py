@@ -20,7 +20,11 @@ CORPUS = REPO / "corpus"
 sys.path.insert(0, str(REPO / "tools"))
 import metrics  # noqa: E402  (tools/metrics.py)
 
-TESS = {"5.5.4": os.environ.get("TESS554", "/opt/tess554/bin/tesseract"), "5.3.4": "/usr/bin/tesseract"}
+# Engine binaries. DEFAULT_VERSION is what every bench uses unless it asks for another one (5.5.4 is kept for
+# comparison runs, 5.3.4 is the Ubuntu 24.04 apt package). Override with TESS_VERSION / TESS555 / TESS554.
+TESS = {"5.5.5": os.environ.get("TESS555", "/opt/tess555/bin/tesseract"),
+        "5.5.4": os.environ.get("TESS554", "/opt/tess554/bin/tesseract"), "5.3.4": "/usr/bin/tesseract"}
+DEFAULT_VERSION = os.environ.get("TESS_VERSION", "5.5.5")
 TESSDATA_ROOT = Path(os.environ.get("TESSDATA_ROOT", "/opt/tessdata"))
 MODELS = {"fast": TESSDATA_ROOT / "tessdata_fast", "standard": TESSDATA_ROOT / "tessdata",
           "best": TESSDATA_ROOT / "tessdata_best",
@@ -49,7 +53,8 @@ def gt(entry):
     return (CORPUS / entry["gt"]).read_text(encoding="utf-8")
 
 
-def tess_cmd(image, version="5.5.4", model="standard", lang="eng", oem=1, psm=3, extra=()):
+def tess_cmd(image, version=None, model="standard", lang="eng", oem=1, psm=3, extra=()):
+    version = version or DEFAULT_VERSION
     return [TESS[version], str(image), "stdout", "--tessdata-dir", str(MODELS.get(model, model)), "-l", lang,
             "--oem", str(oem), "--psm", str(psm), *extra]
 
@@ -153,7 +158,8 @@ def meta(commands, extra=None):
         "machine": (f"GitHub Actions runner ({os.environ.get('ImageOS', '?')}, image {os.environ.get('ImageVersion', '?')}, "
                     f"run {os.environ.get('GITHUB_RUN_ID', '?')})" if os.environ.get("GITHUB_ACTIONS")
                     else "development container (accuracy only; timings from this machine are not published)"),
-        "os": platform.platform(), "cpu": cpu_model(), "cores": os.cpu_count(),
+        "os": platform.platform(), "cpu": cpu_model(), "cores": os.cpu_count(), "engine_default": DEFAULT_VERSION,
+        "engine_default": DEFAULT_VERSION,
         "python": platform.python_version(),
         "tesseract_binaries": {v: {"path": TESS[v], "version": versions.get(v)} for v in TESS},
         "models": {k: {"path": str(p), "commit": model_commit(p)} for k, p in MODELS.items() if k != "apt"},
