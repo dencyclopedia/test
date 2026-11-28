@@ -1,13 +1,13 @@
-# Fine-tuning Tesseract 5.5.4 with tesstrain (OCR-A font)
+# Fine-tuning Tesseract 5.5.5 with tesstrain (OCR-A font)
 
 A real `make training` fine-tune of `eng` (tessdata_best) on a font the stock model reads imperfectly, with a
 held-out test set, a learning curve, verbatim logs, and a check of which tesstrain variables exist.
 
-- **Run:** GitHub Actions `ubuntu-24.04` (Intel Xeon 6975P-C, 4 vCPU, 15 GiB) — run
-  [44264145436](https://github.com/dencyclopedia/test/actions/runs/44264145436) (an earlier run,
-  [44258321396](https://github.com/dencyclopedia/test/actions/runs/44258321396), gave identical CERs).
-- **Engine + training tools:** Tesseract **5.5.4 built from the upstream tag** with `make training`
-  (`build-tesseract.sh`; not the apt package). `lstmtraining --version` → `5.5.4` (`results/tools.txt`).
+- **Run:** GitHub Actions `ubuntu-24.04` (AMD EPYC 7763, 4 vCPU, 15 GiB, image 20261122.23.1) — run
+  [46115476897](https://github.com/dencyclopedia/test/actions/runs/46115476897), 2026-11-28 (`results/meta.json`).
+  The 5.5.4 results (run [44264145436](https://github.com/dencyclopedia/test/actions/runs/44264145436), `results-5.5.4/meta.json` records an AMD EPYC 9V74 runner; the old README text said Intel Xeon 6975P-C, which did not match it) are kept in `results-5.5.4/`.
+- **Engine + training tools:** Tesseract **5.5.5 built from the upstream tag** with `make training`
+  (`build-tesseract.sh`; not the apt package). `lstmtraining --version` → `5.5.5` (`results/tools.txt`).
 - **tesstrain:** `405346a3a67d8e4e049341d1da6a4b752e0b8351` (2025-04-18, `results/tesstrain-commit.txt`).
 - **Start model:** `eng` from tessdata_best `e12c65a9…`.
 - **Font:** OCR-A (`fonts-ocr-a`, John Sauter, **public domain**).
@@ -19,7 +19,7 @@ held-out test set, a learning curve, verbatim logs, and a check of which tesstra
 ## Method
 
 ```bash
-bash build-tesseract.sh                       # 5.5.4 + training tools, pinned models
+bash build-tesseract.sh                       # 5.5.5 + training tools, pinned models
 TESSDATA_PREFIX=/opt/tessdata/tessdata_best SIZES="100 300 1000" ITER=4000 \
   bash run_train.sh WORK results              # make training per size, evaluate every checkpoint
 bash capture_errors.sh WORK results/errors
@@ -41,7 +41,7 @@ Every model (stock eng best/fast, each checkpoint, the final model) is scored on
 | Model | Held-out CER | Held-out WER |
 |---|---|---|
 | stock `eng` tessdata_best | **1.874 %** | 10.11 % |
-| stock `eng` tessdata_fast | 2.120 % | 10.73 % |
+| stock `eng` tessdata_fast | 1.929 % | 9.93 % |
 | fine-tuned, 100 lines | 0.071 % | 0.40 % |
 | fine-tuned, 300 lines | **0.040 %** | 0.18 % |
 | fine-tuned, 1000 lines | 0.064 % | 0.31 % |
@@ -51,7 +51,7 @@ Every model (stock eng best/fast, each checkpoint, the final model) is scored on
 - **Training stopped early every time**: training BCER reached 0.000 and lstmtraining ended
   (`Finished! Selected model with minimal training error rate (BCER) = 0`) at iteration **1,100 / 1,600 / 2,700**
   for 100 / 300 / 1000 lines — not at MAX_ITERATIONS=4000 (`results/training_time.jsonl`).
-- Wall time of `make training` (including .box/.lstmf generation): **119 s / 188 s / 355 s** on the 4-vCPU runner.
+- Wall time of `make training` (including .box/.lstmf generation): **115 s / 182 s / 362 s** on the 4-vCPU runner (5.5.4: 119 / 188 / 355 s on a different CPU model, so not an engine comparison).
 - **CER vs iterations** (100 lines): held-out CER 0.159 % after 100 iterations, 0.111 % at 300, 0.087 % at
   700, 0.071 % at 1,100. Most of the gain from 1.87 % happens in the first 100 iterations.
 - **CER vs lines:** on this clean, single-font synthetic data, more lines did not help beyond 300
@@ -66,6 +66,12 @@ Every model (stock eng best/fast, each checkpoint, the final model) is scored on
   At iteration 15/1100/1100, mean rms=0.063%, delta=0.000%, BCER train=0.000%, BWER train=0.000%, skip ratio=0.000%, New best BCER = 0.000 wrote best model:data/ocra100/checkpoints/ocra100_0.000_15_1100.checkpoint wrote checkpoint.
   Finished! Selected model with minimal training error rate (BCER) = 0
   ```
+
+## What changed 5.5.4 -> 5.5.5
+- **Fine-tuning results are identical**: every checkpoint's held-out CER/WER in `results/learning_curve.csv` and the three final models (0.071 % / 0.040 % / 0.064 % CER) match the 5.5.4 run
+  to the last digit; training stopped at the same iterations (1,100 / 1,600 / 2,700); the error captures are the same.
+- Stock models on the 300 held-out lines: `eng` tessdata_best 1.874 % -> 1.874 % CER (unchanged), tessdata_fast **2.120 % -> 1.929 %** CER and 10.73 % -> 9.93 % WER (better).
+- Wall times 119 / 188 / 355 s -> 115 / 182 / 362 s: the two runs used different runner CPUs (this one AMD EPYC 7763, the earlier one AMD EPYC 9V74 per its `meta.json`), so no speed claim.
 
 ## tesstrain variables (checked against the Makefile, `results/makefile-variables.json`)
 
