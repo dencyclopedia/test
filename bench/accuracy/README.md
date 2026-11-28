@@ -54,17 +54,22 @@ timing: `results/timing/timing-dpi.csv`, `results/timing/timing-models.csv`, `re
 | JPEG q90 / 70 / 50 / 30 | 0.17% each | lighting gradient 75% | 23.71% |
 | low contrast (ink 100 / 150, paper 190) | 0.17% / 0.17% | phone photo level 1 / 2 | 0.09% / 0.92% |
 
-## Results: timing on GitHub Actions (run 44258805184)
-Runner: `ubuntu-24.04` (image 20261111.127.1), Intel Xeon 6975P-C, 4 cores. Median of 5 runs after 1 warm-up, whole CLI
+## Results: timing on GitHub Actions (Tesseract 5.5.5, run 46110984826)
+Runner: `ubuntu-24.04` (image 20261122.23.1), Intel Xeon 6975P-C, 4 cores. Median of 5 runs after 1 warm-up, whole CLI
 call (start + model load + OCR), `OMP_THREAD_LIMIT=1`. Mean of the per-page medians:
 
 | DPI | 70 | 100 | 150 | 200 | 300 | 400 | 600 |
 |---|---|---|---|---|---|---|---|
-| s/page (3 pages, DejaVu Serif 12 pt, standard) | 0.47 | 0.55 | 0.78 | 0.84 | 0.98 | 1.15 | 1.59 |
+| s/page (3 pages, DejaVu Serif 12 pt, standard) | 0.41 | 0.47 | 0.66 | 0.72 | 0.85 | 1.02 | 1.46 |
 
 | model (300 DPI, 9 pages) | fast | standard | best |
 |---|---|---|---|
-| s/page | 0.74 | 0.99 | 2.13 |
+| s/page | 0.65 | 0.85 | 1.92 |
+
+Before (Tesseract 5.5.4, run 44258805184, 2026-11-18, runner image 20261111.127.1, same CPU model; files in `results-5.5.4/timing/`):
+0.47 / 0.55 / 0.77 / 0.84 / 0.98 / 1.15 / 1.59 s per page at 70-600 DPI and 0.74 / 0.99 / 2.13 s for fast / standard / best.
+5.5.5 was 8-15% faster in every cell. **Caveat:** the two runs were on different runner images and on different days, not back to back in one job,
+so part or all of that difference may be runner variance rather than the engine; the lab has no same-job 5.5.4 vs 5.5.5 timing.
 
 ## Key findings
 - Below 150 DPI accuracy collapses for small text: 8 pt text had 58.60% CER at 70 DPI and 4.04% at 100 DPI, but 0.10%
@@ -89,7 +94,8 @@ call (start + model load + OCR), `OMP_THREAD_LIMIT=1`. Mean of the per-page medi
 - The apt combination (5.3.4 + Ubuntu's 4.1.0 eng model) had a mean CER of 2.06% on the clean set vs 3.21% for 5.5.5 +
   tessdata standard, driven by the 70 DPI / 8 pt pages (36.8% vs 58.6%); from 150 DPI up all runs were within
   0.12 percentage points of each other.
-- Speed (Actions, ubuntu-24.04): see the timing section; these timings were measured with 5.5.4 until the 5.5.5 Actions run replaces them.
+- Speed (Actions, ubuntu-24.04, 5.5.5): 0.85 s per 300 DPI page with the standard model; 1.46 s at 600 DPI; tessdata_best took
+  1.92 s per page vs 0.65 s for tessdata_fast, with no English accuracy gain on these pages (see bench/models).
 
 ## What changed 5.5.4 -> 5.5.5 (same tessdata standard model, same flags; `results/compare_555_vs_554_*.csv`)
 - Output text is **byte-identical for 223 of 269 images** and differs for 46 (`results/version_identical_output.csv`).
