@@ -1,19 +1,19 @@
 $ make training MODEL_NAME=errfast START_MODEL=eng TESSDATA=/opt/tessdata/tessdata_fast MAX_ITERATIONS=10 GROUND_TRUTH_DIR=data/ocra100-ground-truth 2>&1 | tail -15
 # exit code: 0
 --- stdout ---
-Wrote data/eng/errfast.lstm-punc-dawg
-Wrote data/eng/errfast.lstm-word-dawg
-Wrote data/eng/errfast.lstm-number-dawg
-Wrote data/eng/errfast.lstm-unicharset
-Wrote data/eng/errfast.lstm-recoder
-Wrote data/eng/errfast.version
-Version:4.00.00alpha:eng:synth20170629
-17:lstm:size=401636, offset=192
-18:lstm-punc-dawg:size=4322, offset=401828
-19:lstm-word-dawg:size=3694794, offset=406150
-20:lstm-number-dawg:size=4738, offset=4100944
-21:lstm-unicharset:size=6360, offset=4105682
-22:lstm-recoder:size=1012, offset=4112042
-23:version:size=30, offset=4113054
-Makefile:221: *** found no data/ocra100-ground-truth/*.gt.txt for data/errfast/all-gt.  Stop.
+  --max_iterations 10 \
+  --target_error_rate 0.01 \
+2>&1 | tee -a data/errfast/training.log
+Loaded file data/eng/errfast.lstm, unpacking...
+Warning: LSTMTrainer deserialized an LSTMRecognizer!
+Error, data/eng/errfast.lstm is an integer (fast) model, cannot continue training
+Failed to continue from: data/eng/errfast.lstm
+
+lstmtraining \
+--stop_training \
+--continue_from data/errfast/checkpoints/errfast_checkpoint \
+--traineddata data/errfast/errfast.traineddata \
+--model_output data/errfast.traineddata
+Failed to read continue from: data/errfast/checkpoints/errfast_checkpoint
+make: *** [Makefile:325: data/errfast.traineddata] Error 1
 --- stderr ---
