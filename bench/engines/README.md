@@ -19,7 +19,7 @@ Accuracy on a shared subset of the corpus, plus speed and install footprint meas
   for Arabic). This favours row-by-row reading (receipts, tables) and fails on skewed pages (see limits).
 - Metrics: CER/WER (`tools/metrics.py`) and `word_recall_unordered` (order-independent share of ground-truth words found).
 - Speed and footprint: `.github/workflows/bench-engines-timing.yml` (`timing.py`, `footprint.sh`) on `ubuntu-24.04`,
-  run [44257198509](https://github.com/dencyclopedia/test/actions/runs/44257198509): Intel Xeon 6975P-C, 4 cores,
+  run [46115474785](https://github.com/dencyclopedia/test/actions/runs/46115474785) (2026-11-28; the 5.5.4 run 44257198509 is kept in `results-5.5.4/timing/`): Intel Xeon 6975P-C, 4 cores,
   Python 3.12. Median of 5 runs after 1 warm-up per image; model loaded once (EasyOCR/PaddleOCR), Tesseract timed as
   the whole CLI call with `OMP_THREAD_LIMIT=1`.
 
@@ -49,16 +49,16 @@ Outputs: `results/summary.csv`, `results/per_image.csv`, `results/raw/<engine>/.
 
 | image | Tesseract (CLI, 1 thread) | EasyOCR 1 thread | EasyOCR all cores | PaddleOCR 1 thread | PaddleOCR all cores |
 |---|---|---|---|---|---|
-| 300 DPI page (3 pages) | 0.83-1.10 | 22.8-39.8 | 13.6-23.1 | 31.9-47.8 | 25.3-38.8 |
-| receipt (2) | 0.36-0.37 | 7.7-8.9 | 4.2-4.8 | 10.2-12.1 | 8.7-10.4 |
-| screenshot 1000x600 (2) | 0.25-0.37 | 3.9-4.0 | 2.1-2.2 | 6.6-7.3 | 5.5-6.2 |
-| model load (once) | in each call | 3.1 s | 3.2 s | 1.8 s | 1.7 s |
+| 300 DPI page (3 pages) | 0.70-0.94 | 24.6-41.8 | 14.2-24.6 | 31.5-48.6 | 25.9-38.3 |
+| receipt (2) | 0.30-0.32 | 7.9-9.1 | 4.6-5.2 | 10.6-12.5 | 8.5-10.0 |
+| screenshot 1000x600 (2) | 0.22-0.32 | 3.9-4.1 | 2.5 | 6.7-7.5 | 5.4-6.2 |
+| model load (once) | in each call | 3.1 s | 3.3 s | 1.7 s | 1.7 s |
 
 ## Install footprint (GitHub Actions, bytes measured with `du -sb` / `stat`)
 
 | item | size |
 |---|---|
-| Tesseract 5.5.4 built from source, `/opt/tess554` (binary, shared + static libs, headers) | 265.6 MB |
+| Tesseract 5.5.5 built from source, `/opt/tess555` (binary, shared + static libs, headers) | 278.3 MB (5.5.4: 265.6 MB) |
 | eng.traineddata: fast / standard / best | 4.1 / 23.5 / 15.4 MB |
 | `pip download easyocr` default on Linux (pulls CUDA builds of torch + nvidia wheels) | 3,151 MB |
 | EasyOCR with CPU-only torch: site-packages growth | 1,405 MB |
@@ -77,8 +77,8 @@ Outputs: `results/summary.csv`, `results/per_image.csv`, `results/raw/<engine>/.
 - Arabic: with 5.5.5 Tesseract (1.21% CER) is ahead of EasyOCR (2.20%) and PaddleOCR (2.55%); with 5.5.4 it was behind EasyOCR (2.69% vs 2.20%).
 - Chinese: PaddleOCR 1.91%, EasyOCR 5.12%, Tesseract 91.82%, the last mostly from spaces between characters (1.93%
   with whitespace ignored; see bench/languages).
-- Speed: Tesseract read a 300 DPI page in 0.83-1.10 s on one core; EasyOCR needed 13.6-23.1 s and PaddleOCR 25.3-38.8 s
-  using all 4 cores, i.e. roughly 15-35x slower.
+- Speed: Tesseract read a 300 DPI page in 0.70-0.94 s on one core; EasyOCR needed 14.2-24.6 s and PaddleOCR 25.9-38.3 s
+  using all 4 cores, i.e. roughly 20-44x slower (per image, all-core time over Tesseract's one-core time).
 - Size: a default `pip install easyocr` on Linux downloads 3.15 GB (CUDA torch). With CPU-only torch EasyOCR still adds
   1.40 GB, PaddleOCR 1.33 GB, plus 98 MB / 139 MB of English models; Tesseract's English model is 4-23 MB.
 - Problems met: with paddlepaddle 3.3.1 the default oneDNN path failed on our CPU ("ConvertPirAttribute2RuntimeAttribute
@@ -93,7 +93,7 @@ Outputs: `results/summary.csv`, `results/per_image.csv`, `results/raw/<engine>/.
 - Better: Arabic 2.69% -> **1.21%** (word recall 95.2% -> 96.8%); UI screenshots 23.43% -> 23.36% (recall 90.7% -> 91.1%).
 - Worse: receipts 20.41% -> **22.49%** CER (word recall rose 83.3% -> 86.2%: the words are found more often, but 5.5.5 emits the price column as a separate block, so order-based CER gets worse);
   degraded pages 3.26% -> 3.28% (one page, phone photo level 2 DejaVu Serif, 0.39% -> 0.77%; the 75% gradient pages are unchanged at 17.31% and 31.91%).
-- Timing/footprint: see the sections above (updated from the 5.5.5 Actions run).
+- Speed (Actions run 46115474785 vs 44257198509, same CPU model): Tesseract 300 DPI pages 0.83-1.10 s -> 0.70-0.94 s, receipts 0.36-0.37 -> 0.30-0.32 s, screenshots 0.25-0.37 -> 0.22-0.32 s (about 14-17% faster; single runs on different days). EasyOCR/PaddleOCR timings are unchanged within run-to-run variation (they do not use Tesseract). Install footprint of Tesseract 265.6 -> 278.3 MB.
 
 ## Limits
 56 synthetic images; no GPU; engine defaults, no tuning. Box-to-text reconstruction for EasyOCR/PaddleOCR is our own
