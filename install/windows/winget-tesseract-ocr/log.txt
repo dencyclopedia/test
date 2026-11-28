@@ -1,4 +1,4 @@
-captured 2026-11-18T07:32:35Z on Microsoft Windows Server 2025 Datacenter build 26100
+captured 2026-11-28T05:16:47Z on Microsoft Windows Server 2025 Datacenter build 26100
 CPU: AMD EPYC 7763 64-Core Processor                 cores: 4
 
 ### before install (new cmd process, PATH re-read from registry Machine+User)
@@ -20,22 +20,21 @@ PS> winget search tesseract --accept-source-agreements --disable-interactivity
    - 
                                                                                                                         
 
-  ███████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1024 KB / 3.82 MB
-  ███████████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2.00 MB / 3.82 MB
-  ███████████████████████▒▒▒▒▒▒▒  3.00 MB / 3.82 MB
-  ██████████████████████████████  3.82 MB / 3.82 MB
+  ███████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1024 KB / 3.90 MB
+  ███████████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2.00 MB / 3.90 MB
+  ███████████████████████▒▒▒▒▒▒▒  3.00 MB / 3.90 MB
+  ██████████████████████████████  3.90 MB / 3.90 MB
                                                                                                                         
 
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1%
   ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2%
-  ███████████████████▒▒▒▒▒▒▒▒▒▒▒  65%
   ███████████████████▒▒▒▒▒▒▒▒▒▒▒  66%
   ██████████████████████▒▒▒▒▒▒▒▒  76%
   █████████████████████████▒▒▒▒▒  84%
-  ███████████████████████████▒▒▒  92%
-  ███████████████████████████▒▒▒  92%
+  ███████████████████████████▒▒▒  93%
+  ███████████████████████████▒▒▒  93%
   ██████████████████████████████  100%
                                                                                                                         
 The `msstore` source requires that you view the following agreements before using.
@@ -52,7 +51,7 @@ Tesseract-OCR - open source OCR engine UB-Mannheim.TesseractOCR      5.4.0.20240
 NormCap                                dynobo.NormCap                0.6.0          Tag: tesseract     winget
 gImageReader                           SandroMani.gImageReader       3.4.5          Tag: tesseract     winget
 UWP → MM MIDI Adapter                  TesseractCat.UWP-MIDI-Adapter 0.1.0                             winget
-[exit 0, 2.4 s]
+[exit 0, 3.5 s]
 
 ### winget show
 PS> winget show --id $id -e --accept-source-agreements --disable-interactivity
@@ -131,7 +130,7 @@ Installer:
   Installer SHA256: bee9e3434bd94fd65387d9be28cd467a41f61b1275383b55b0f59a1331270ae4
   Release Date: 2026-07-24
   Offline Distribution Supported: true
-[exit 0, 0.7 s]
+[exit 0, 1.7 s]
 
 ### winget show versions
 PS> winget show --id $id -e --versions --disable-interactivity
@@ -162,9 +161,9 @@ Downloading https://github.com/tesseract-ocr/tesseract/releases/download/5.5.3/t
    \ 
    | 
    / 
+   - 
                                                                                                                         
 
-  ██████████████████████████████  25.3 MB / 25.3 MB
   ██████████████████████████████  25.3 MB / 25.3 MB
 Successfully verified installer hash
 Starting package install...
@@ -195,11 +194,9 @@ Starting package install...
    / 
    - 
    \ 
-   | 
-   / 
                                                                                                                         
 Successfully installed
-[exit 0, 10 s]
+[exit 0, 9.8 s]
 
 ### winget list
 PS> winget list --id $id -e --disable-interactivity
@@ -212,7 +209,7 @@ PS> winget list --id $id -e --disable-interactivity
 Name                                   Id                      Version Source
 ------------------------------------------------------------------------------
 Tesseract-OCR - open source OCR engine tesseract-ocr.tesseract 5.5.3   winget
-[exit 0, 1 s]
+[exit 0, 0.9 s]
 
 ### --version (full path)
 PS> & $exe.FullName --version
@@ -263,7 +260,7 @@ INFO: Could not find files for the given pattern(s).
 operable program or batch file.
 {
   "pm": "winget-tesseract-ocr",
-  "install_seconds": 10.0,
+  "install_seconds": 9.8,
   "install_exit": 0,
   "install_dir": "C:\\Program Files\\Tesseract-OCR",
   "installed_bytes": 116376959.0,
@@ -271,9 +268,9 @@ operable program or batch file.
     "eng.traineddata",
     "osd.traineddata"
   ],
-  "free_space_delta_bytes": 141762560,
+  "free_space_delta_bytes": 163885056,
   "path_entries_added": [],
   "registry_path_has_tesseract_dir": false
 }
-[07:33:02 UTC +    2.0s] console windows-winget-tesseract-ocr-fresh-console: finished=True launcher=explorer
-[07:33:07 UTC +    6.2s] screenshot windows-winget-tesseract-ocr-fresh-console-desktop.png, windows-winget-tesseract-ocr-fresh-console.png
+[05:17:19 UTC +    2.0s] console windows-winget-tesseract-ocr-fresh-console: finished=True launcher=explorer
+[05:17:23 UTC +    6.2s] screenshot windows-winget-tesseract-ocr-fresh-console-desktop.png, windows-winget-tesseract-ocr-fresh-console.png
