@@ -25,7 +25,7 @@ Every value comes from a file under `bench/` (the table row names the file). Not
 | engines | 46115474785 | Intel Xeon 6975P-C | 44257198509 |
 | train | 46115476897 | AMD EPYC 7763 | 44264145436 (EPYC 9V74 per meta) |
 | pdf-extra (errors, breakdown) | 46116257321 | AMD EPYC 9V45 | 44303395469 (EPYC 7763) |
-| pdf (methods, dpi, optimize) | 46111409994 (see pdf section) | | 44258321538 |
+| pdf (methods, dpi, optimize) | 46111409994 (see pdf section; done) | | 44258321538 |
 | deterministic benches | `local-2026-11-28` (development container, accuracy only) | Intel Xeon @ 2.30GHz | `local-2026-11-18` |
 
 ## Deterministic benches (re-run in the container, 2026-11-28)
