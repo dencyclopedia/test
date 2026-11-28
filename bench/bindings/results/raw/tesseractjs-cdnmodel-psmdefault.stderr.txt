@@ -1,18 +1,18 @@
 	Command being timed: "node /home/runner/work/test/test/bench/bindings/node/harness.js default eng default 5 /home/runner/work/_temp/img/tiny.png /home/runner/work/_temp/img/img-01.png /home/runner/work/_temp/img/img-02.png /home/runner/work/_temp/img/img-03.png /home/runner/work/_temp/img/img-04.png /home/runner/work/_temp/img/img-05.png /home/runner/work/_temp/img/img-06.png /home/runner/work/_temp/img/img-07.png /home/runner/work/_temp/img/img-08.png /home/runner/work/_temp/img/img-09.png /home/runner/work/_temp/img/img-10.png"
-	User time (seconds): 43.81
-	System time (seconds): 0.18
+	User time (seconds): 44.12
+	System time (seconds): 0.20
 	Percent of CPU this job got: 102%
-	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.11
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.38
 	Average shared text size (kbytes): 0
 	Average unshared data size (kbytes): 0
 	Average stack size (kbytes): 0
 	Average total size (kbytes): 0
-	Maximum resident set size (kbytes): 231728
+	Maximum resident set size (kbytes): 223848
 	Average resident set size (kbytes): 0
 	Major (requiring I/O) page faults: 0
-	Minor (reclaiming a frame) page faults: 78853
-	Voluntary context switches: 3673
-	Involuntary context switches: 377
+	Minor (reclaiming a frame) page faults: 79200
+	Voluntary context switches: 3651
+	Involuntary context switches: 340
 	Swaps: 0
 	File system inputs: 0
 	File system outputs: 10160

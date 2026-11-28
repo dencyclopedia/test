@@ -41,7 +41,11 @@
   },
   {
     "package": "tess4j",
-    "error": "TimeoutError('The read operation timed out')"
+    "registry": "Maven Central",
+    "latest": "5.16.0",
+    "released": "2025-06-08T23:15:48.242000+00:00",
+    "license": "Apache License 2.0",
+    "url": "https://central.sonatype.com/artifact/net.sourceforge.tess4j/tess4j"
   },
   {
     "package": "gosseract",
