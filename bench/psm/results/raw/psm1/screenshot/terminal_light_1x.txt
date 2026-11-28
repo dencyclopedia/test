@@ -5,7 +5,7 @@ tesseract 5.5.4
 $ tesseract page.png out -1 eng —-psm 3
 Estimating resolution as 360
 
-$ we -w out. txt
+$ we -w out.txt
 
 212 out. txt
 

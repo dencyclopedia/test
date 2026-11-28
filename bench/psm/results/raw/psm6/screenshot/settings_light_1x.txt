@@ -1,7 +1,7 @@
 Acme Notes
 General Notification settings
-Notifications Choose how and when you want to be notified.
-Lezemi Email digest
+Notifications Choose how and when you want to be notified
+jccouny Email digest
 o
 Privacy A summary of activity, sent every Monday at 9:00. n
 Billing
