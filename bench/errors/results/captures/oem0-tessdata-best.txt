@@ -1,4 +1,4 @@
-$ /opt/tess554/bin/tesseract line.png - --tessdata-dir /opt/tessdata/tessdata_best --oem 0
+$ /opt/tess555/bin/tesseract line.png - --tessdata-dir /opt/tessdata/tessdata_best --oem 0
 # exit code: 1
 --- stdout ---
 --- stderr ---

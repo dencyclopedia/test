@@ -1,8 +1,8 @@
-$ node /home/user/test/bench/errors/node/pdftoppm-missing.js node-pdftoppm /tmp/tmp.eamkeiMYnW/line.pdf
-# env PATH=/opt/node22/bin:/tmp/tmp.eamkeiMYnW/wh
+$ node /home/user/test/bench/errors/node/pdftoppm-missing.js node-pdftoppm /tmp/tmp.LaDmDRnE9L/line.pdf
+# env PATH=/opt/node22/bin:/tmp/tmp.LaDmDRnE9L/wh
 # exit code: 0
 --- stdout ---
-result []
+result [ { name: 'hello-1.ppm', path: '/tmp/hello-1.ppm' } ]
 --- stderr ---
 error Error: spawn pdftoppm ENOENT
     at ChildProcess._handle.onexit (node:internal/child_process:285:19)
@@ -12,5 +12,5 @@ error Error: spawn pdftoppm ENOENT
   code: 'ENOENT',
   syscall: 'spawn pdftoppm',
   path: 'pdftoppm',
-  spawnargs: [ '/tmp/tmp.eamkeiMYnW/line.pdf', '/tmp/hello' ]
+  spawnargs: [ '/tmp/tmp.LaDmDRnE9L/line.pdf', '/tmp/hello' ]
 }

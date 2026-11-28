@@ -1,5 +1,5 @@
-$ node /home/user/test/bench/errors/node/pdftoppm-missing.js node-poppler /tmp/tmp.qfyif8HqZC/line.pdf
-# env PATH=/opt/node22/bin:/tmp/tmp.qfyif8HqZC/wh
+$ node /home/user/test/bench/errors/node/pdftoppm-missing.js node-poppler /tmp/tmp.LaDmDRnE9L/line.pdf
+# env PATH=/opt/node22/bin:/tmp/tmp.LaDmDRnE9L/wh
 # exit code: 1
 --- stdout ---
 --- stderr ---

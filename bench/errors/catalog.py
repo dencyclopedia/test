@@ -7,13 +7,13 @@ import json, sys
 # id -> (title, cause, fix capture id or None, fix text)
 META = {
     "pytesseract-not-found": ("pytesseract.TesseractNotFoundError", "the tesseract binary is not on PATH (pytesseract only wraps the CLI)", "pytesseract-not-found-fix", "install the engine, or set pytesseract.pytesseract.tesseract_cmd to its full path"),
-    "lang-missing-554": ("Failed loading language 'xyz' / Error opening data file", "no <lang>.traineddata in the tessdata directory (5.5.4)", "lang-missing-fix-tessdata-dir", "install the language pack or point --tessdata-dir / TESSDATA_PREFIX at a directory that has it"),
+    "lang-missing-554": ("Failed loading language 'xyz' / Error opening data file", "no <lang>.traineddata in the tessdata directory (5.5.5)", "lang-missing-fix-tessdata-dir", "install the language pack or point --tessdata-dir / TESSDATA_PREFIX at a directory that has it"),
     "lang-missing-fra-onlyeng": ("Error opening data file .../fra.traineddata", "TESSDATA_PREFIX directory holds only eng", "lang-missing-fix-tessdata-dir", "add fra.traineddata or use a tessdata directory that has it"),
     "lang-missing-apt-534": ("Error opening data file /usr/share/tesseract-ocr/5/tessdata/fra.traineddata (apt 5.3.4)", "Ubuntu's tesseract-ocr installs only eng + osd", None, "sudo apt install tesseract-ocr-fra"),
     "lang-plus-one-missing": ("-l eng+fra with fra missing: error printed, exit code 0", "Tesseract loads the languages it can and carries on", None, "check stderr, not only the exit code; install the missing pack"),
     "pytesseract-lang-missing": ("pytesseract.TesseractError: (1, 'Error opening data file ...')", "same missing traineddata, surfaced as a Python exception", None, "as above"),
     "tessdata-prefix-parent": ("Please make sure the TESSDATA_PREFIX environment variable is set to your \"tessdata\" directory.", "TESSDATA_PREFIX points at the parent of the directory holding *.traineddata", "tessdata-prefix-fix", "TESSDATA_PREFIX must be the directory that directly contains eng.traineddata"),
-    "tessdata-prefix-nonexistent": ("Warning: TESSDATA_PREFIX ... does not exist, ignore it", "typo / wrong path; 5.5.4 falls back to its compiled-in default", "tessdata-prefix-fix", "fix the path"),
+    "tessdata-prefix-nonexistent": ("Warning: TESSDATA_PREFIX ... does not exist, ignore it", "typo / wrong path; 5.5.5 falls back to its compiled-in default", "tessdata-prefix-fix", "fix the path"),
     "tessdata-dir-trailing-file": ("Error opening data file .../eng.traineddata/eng.traineddata", "--tessdata-dir was given the .traineddata file instead of its directory", "tessdata-prefix-fix", "pass the directory"),
     "format-svg": ("Image file <svg ...> cannot be read!", "Leptonica cannot read SVG; Tesseract then treats the file as an image LIST and tries to open its first line as a file name", None, "rasterise first (e.g. cairosvg / rsvg-convert to PNG)"),
     "format-text-as-png": ("Image file <first line of the file> cannot be read!", "not an image (wrong extension / truncated download); read as an image list", None, "check the file with `file`; re-download / convert"),
@@ -25,7 +25,7 @@ META = {
     "empty-page": ("Empty page!!", "no text found (blank image, or text too faint/small)", None, "check the image; preprocess; try another --psm"),
     "empty-page-psm7": ("blank image with --psm 7", "", None, "-"),
     "too-small-to-scale": ("Image too small to scale!! / Line cannot be recognized!!", "the image (2x2 px) is smaller than the network input", None, "upscale; text should be ~20-30 px x-height"),
-    "vbar-psm7": ("Bottom=0, top=40, base=0, x=0 / Total count=0 / Min=0.00 Really=0 ... (statistics dump)", "a 3x40 px solid bar with --psm 7: Tesseract 5.5.4 prints an internal statistics dump to stderr instead of a message", None, "crop real text; ignore the dump"),
+    "vbar-psm7": ("Bottom=0, top=40, base=0, x=0 / Total count=0 / Min=0.00 Really=0 ... (statistics dump)", "a 3x40 px solid bar with --psm 7: Tesseract 5.5.5 prints an internal statistics dump to stderr instead of a message", None, "crop real text; ignore the dump"),
     "too-small-crop": ("tiny crop of one word", "", "too-small-crop-fix-upscale", "upscale 4x with Lanczos"),
     "oem0-tessdata-fast": ("--oem 0 with tessdata_fast", "tessdata_fast models are LSTM-only: no legacy engine data", "oem0-tessdata-standard", "use --oem 1/3, or the tessdata (standard) models which still include legacy data"),
     "oem0-tessdata-best": ("--oem 0 with tessdata_best", "tessdata_best models are LSTM-only too", "oem0-tessdata-standard", "as above"),
@@ -43,7 +43,7 @@ META = {
     "node-pdftoppm-fix": ("node-pdftoppm with poppler-utils on PATH", "", None, "-"),
     "tess4j-5.16-leptonica-1.82": ("java.lang.UnsatisfiedLinkError: Error looking up function 'pixAddMultipleBlackWhiteBorders'", "Tess4J 5.15.0+ (lept4j 1.21.x) calls Leptonica >= 1.83 functions; Ubuntu 24.04 ships Leptonica 1.82", "tess4j-5.14-fix", "use Tess4J 5.14.0 with Ubuntu 24.04's libraries, or install a newer Leptonica"),
     # bench/pdf captures
-    "tesseract-reads-pdf-554": ("Error in pixReadStream: Pdf reading is not supported", "Tesseract 5.5.4 cannot read PDF", None, "rasterise (pdftoppm) or OCRmyPDF"),
+    "tesseract-reads-pdf-554": ("Error in pixReadStream: Pdf reading is not supported", "Tesseract 5.5.5 cannot read PDF", None, "rasterise (pdftoppm) or OCRmyPDF"),
     "tesseract-reads-pdf-apt": ("Error in pixReadStream: Pdf reading is not supported (apt 5.3.4)", "same", None, "same"),
     "ocrmypdf-prior-ocr": ("PriorOcrFoundError: page 1 already has text!", "input already has a text layer", "ocrmypdf-prior-ocr-fix-skip-text", "--skip-text, --redo-ocr or --force-ocr"),
     "ocrmypdf-encrypted": ("EncryptedPdfError: Input PDF is encrypted.", "password-protected input", "encrypted-fix-qpdf-decrypt", "qpdf --password=... --decrypt in.pdf out.pdf"),

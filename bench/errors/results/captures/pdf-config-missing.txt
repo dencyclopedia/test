@@ -1,4 +1,4 @@
-$ mkdir -p bare ; cp /opt/tessdata/tessdata_fast/eng.traineddata bare/ ; /opt/tess554/bin/tesseract line.png out --tessdata-dir /tmp/tmp.qfyif8HqZC/bare pdf ; ls out.*
+$ mkdir -p bare ; cp /opt/tessdata/tessdata_fast/eng.traineddata bare/ ; /opt/tess555/bin/tesseract line.png out --tessdata-dir /tmp/tmp.LaDmDRnE9L/bare pdf ; ls out.*
 # exit code: 0
 --- stdout ---
 out.txt

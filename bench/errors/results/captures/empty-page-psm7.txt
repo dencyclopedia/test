@@ -1,7 +1,7 @@
-$ /opt/tess554/bin/tesseract blank.png - --tessdata-dir /opt/tessdata/tessdata_fast --psm 7
+$ /opt/tess555/bin/tesseract blank.png - --tessdata-dir /opt/tessdata/tessdata_fast --psm 7
 # exit code: 0
 --- stdout ---
-Oe
+Oo
 --- stderr ---
 Bottom=0, top=300, base=0, x=0
 

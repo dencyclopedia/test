@@ -1,4 +1,4 @@
-$ /opt/tess554/bin/tesseract line.png - -l eng --tessdata-dir /opt/tessdata/tessdata_fast/eng.traineddata
+$ /opt/tess555/bin/tesseract line.png - -l eng --tessdata-dir /opt/tessdata/tessdata_fast/eng.traineddata
 # exit code: 1
 --- stdout ---
 --- stderr ---

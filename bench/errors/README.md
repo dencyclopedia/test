@@ -5,7 +5,7 @@ command and stores stdout, stderr and the exit code byte-for-byte (`results/capt
 `results/captures/captures.jsonl`). `catalog.py` joins them with a short cause/fix note into
 `results/errors.json` (all captures from here, `../train` and `../pdf`; `kind` = error or fix-or-check).
 
-Where it ran: the development container (Ubuntu 24.04.5, Tesseract **5.5.4** built from the upstream tag,
+Where it ran: the development container (Ubuntu 24.04.5, Tesseract **5.5.5** built from the upstream tag,
 plus Ubuntu's packaged **5.3.4** for the `*-apt-534` entries) — error text is deterministic, no timings here.
 Training errors come from the GitHub Actions run of `bench/train` (`../train/results/errors/`), PDF errors from
 `bench/pdf` (`../pdf/results/errors/`, captured on Actions).
@@ -24,7 +24,7 @@ python3 catalog.py results/errors.json results/captures/captures.jsonl ../train/
 | Situation | What Tesseract / the wrapper actually prints | Exit code |
 |---|---|---|
 | pytesseract, no `tesseract` on PATH | `pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.` | 1 |
-| `-l fra`, pack missing (5.5.4 and apt 5.3.4 print the same) | `Error opening data file /usr/share/tesseract-ocr/5/tessdata/fra.traineddata` / `Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.` / `Failed loading language 'fra'` / `Tesseract couldn't load any languages!` / `Could not initialize tesseract.` | 1 |
+| `-l fra`, pack missing (5.5.5 and apt 5.3.4 print the same) | `Error opening data file /usr/share/tesseract-ocr/5/tessdata/fra.traineddata` / `Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.` / `Failed loading language 'fra'` / `Tesseract couldn't load any languages!` / `Could not initialize tesseract.` | 1 |
 | `-l eng+fra`, only fra missing | the same three error lines, **then OCR runs with eng only** | **0** |
 | `TESSDATA_PREFIX` = parent of the model dir | `Error opening data file /opt/tessdata/eng.traineddata` … | 1 |
 | `TESSDATA_PREFIX` = path that does not exist | `Warning: TESSDATA_PREFIX /nonexistent/tessdata does not exist, ignore it` then falls back to the compiled-in dir | 1 |
@@ -32,7 +32,7 @@ python3 catalog.py results/errors.json results/captures/captures.jsonl ../train/
 | `--oem 0` (or `--oem 2`) with tessdata_fast **or tessdata_best** | `Error: Tesseract (legacy) engine requested, but components are not present in .../eng.traineddata!!` | 1 |
 | `--oem 0` with tessdata (standard) | works | 0 |
 | SVG, or a text file named `.png` | `Error in pixRead: image file not found: <svg xmlns=…` / `Image file <svg …> cannot be read!` — the unreadable file is treated as an **image list** and its first line used as a file name | 1 |
-| PDF input | `Error in pixReadStream: Pdf reading is not supported` / `Error in pixRead: pix not read` / `Error during processing.` (5.5.4 and 5.3.4) | 1 |
+| PDF input | `Error in pixReadStream: Pdf reading is not supported` / `Error in pixRead: pix not read` / `Error during processing.` (5.5.5 and 5.3.4) | 1 |
 | PNG without DPI | `Estimating resolution as 400` (warning; `--dpi 300` silences it) | 0 |
 | `--psm 14` | `Invalid PSM value, please enter a symbolic PSM value or a number between 0-13` (on **stdout**) | 1 |
 | `-psm 7` (3.x syntax) | `Error, unknown command line argument '-psm'` | 1 |
@@ -55,8 +55,8 @@ n/r = not recorded: the command was piped through `tail`/`grep`, so the captured
 ## Not reproduced
 
 - **`Empty page!!`** and **`Image too small to scale!!`**: with a blank 900×300 page, a 2×2 px image, specks,
-  a rule line and a tiny crop, neither 5.5.4 nor apt 5.3.4 printed these lines with default settings (they
-  silently return empty text). Both strings exist in 5.5.4's source (`src/textord/colfind.cpp:364`,
+  a rule line and a tiny crop, neither 5.5.5 nor apt 5.3.4 printed these lines with default settings (they
+  silently return empty text). Both strings exist in 5.5.5's source (`src/textord/colfind.cpp:364`,
   `src/lstm/input.cpp:94`), so they can appear, but we could not trigger them with these inputs; they are
   not in the catalogue as captured messages.
 
@@ -68,3 +68,14 @@ n/r = not recorded: the command was piped through `tail`/`grep`, so the captured
 - /pdf/ `tesseract scan.png out textonly_pdf` → does not create a PDF (`read_params_file: Can't open textonly_pdf`, exit 0).
 - /train/ `FINETUNE_TYPE`, `BATCH_SIZE` → not tesstrain variables (silently ignored); `make training` does not
   download the start model.
+
+## What changed 5.5.4 -> 5.5.5
+All 47 local captures (every message, exit code, the `--oem`/`--psm`/`--tessdata-dir`/language-pack/PDF/format cases) were
+re-captured with 5.5.5 and are identical to the 5.5.4 captures except for the version string and one stdout:
+`empty-page-psm7` (blank page with `--psm 7`) printed `Oe` with 5.5.4 and prints `Oo` with 5.5.5 (still garbage text for an empty page,
+still the same statistics dump on stderr). No new error messages appeared and none disappeared; the cases listed under "Not reproduced"
+are still not reproducible (the `Empty page!!` and `Image too small to scale!!` strings still exist in 5.5.5 at `src/textord/colfind.cpp:364`
+and `src/lstm/input.cpp:94`). The capture environment was rebuilt (new Python venv, so Python paths and line numbers in tracebacks differ from the
+2026-11-18 captures; `captures/pip-freeze.txt` was kept from that run). Entry ids such as `lang-missing-554` and `tesseract-reads-pdf-554`
+are unchanged on purpose (file names are linked from the site); the PDF and training captures in `errors.json` come from `bench/pdf` and
+`bench/train` and are refreshed when those Actions runs are re-run.

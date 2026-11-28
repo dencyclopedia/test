@@ -1,9 +1,9 @@
-$ /tmp/venv-pdf/bin/python -c 'import pytesseract; pytesseract.pytesseract.tesseract_cmd="/opt/tess554/bin/tesseract"; print(pytesseract.image_to_string("line.png", timeout=0.01, config="--tessdata-dir /opt/tessdata/tessdata_fast"))'
+$ /tmp/claude-0/venv-err/bin/python -c 'import pytesseract; pytesseract.pytesseract.tesseract_cmd="/opt/tess555/bin/tesseract"; print(pytesseract.image_to_string("line.png", timeout=0.01, config="--tessdata-dir /opt/tessdata/tessdata_fast"))'
 # exit code: 1
 --- stdout ---
 --- stderr ---
 Traceback (most recent call last):
-  File "/tmp/venv-pdf/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 148, in timeout_manager
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 148, in timeout_manager
     _, error_string = proc.communicate(timeout=seconds)
                       ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/subprocess.py", line 1223, in communicate
@@ -16,15 +16,15 @@ Traceback (most recent call last):
     raise TimeoutExpired(
     ...<2 lines>...
             stderr=b''.join(stderr_seq) if stderr_seq else None)
-subprocess.TimeoutExpired: Command '['/opt/tess554/bin/tesseract', '/tmp/tmp.qfyif8HqZC/line.png', '/tmp/tess_jhg_47ps', '--tessdata-dir', '/opt/tessdata/tessdata_fast', 'txt']' timed out after 0.01 seconds
+subprocess.TimeoutExpired: Command '['/opt/tess555/bin/tesseract', '/tmp/tmp.LaDmDRnE9L/line.png', '/tmp/tess_3_39gdp8', '--tessdata-dir', '/opt/tessdata/tessdata_fast', 'txt']' timed out after 0.01 seconds
 
 During handling of the above exception, another exception occurred:
 
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
-    import pytesseract; pytesseract.pytesseract.tesseract_cmd="/opt/tess554/bin/tesseract"; print(pytesseract.image_to_string("line.png", timeout=0.01, config="--tessdata-dir /opt/tessdata/tessdata_fast"))
+    import pytesseract; pytesseract.pytesseract.tesseract_cmd="/opt/tess555/bin/tesseract"; print(pytesseract.image_to_string("line.png", timeout=0.01, config="--tessdata-dir /opt/tessdata/tessdata_fast"))
                                                                                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/venv-pdf/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 486, in image_to_string
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 486, in image_to_string
     return {
            ~
     ...<2 lines>...
@@ -32,17 +32,17 @@ Traceback (most recent call last):
         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     }[output_type]()
     ~~~~~~~~~~~~~~^^
-  File "/tmp/venv-pdf/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 489, in <lambda>
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 489, in <lambda>
     Output.STRING: lambda: run_and_get_output(*args),
                            ~~~~~~~~~~~~~~~~~~^^^^^^^
-  File "/tmp/venv-pdf/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 352, in run_and_get_output
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 352, in run_and_get_output
     run_tesseract(**kwargs)
     ~~~~~~~~~~~~~^^^^^^^^^^
-  File "/tmp/venv-pdf/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 282, in run_tesseract
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 282, in run_tesseract
     with timeout_manager(proc, timeout) as error_string:
          ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
   File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
     return next(self.gen)
-  File "/tmp/venv-pdf/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 152, in timeout_manager
+  File "/tmp/claude-0/venv-err/lib/python3.13/site-packages/pytesseract/pytesseract.py", line 152, in timeout_manager
     raise RuntimeError('Tesseract process timeout')
 RuntimeError: Tesseract process timeout

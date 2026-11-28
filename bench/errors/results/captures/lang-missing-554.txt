@@ -1,4 +1,4 @@
-$ /opt/tess554/bin/tesseract line.png - -l xyz
+$ /opt/tess555/bin/tesseract line.png - -l xyz
 # env TESSDATA_PREFIX=/opt/tessdata/tessdata_fast
 # exit code: 1
 --- stdout ---

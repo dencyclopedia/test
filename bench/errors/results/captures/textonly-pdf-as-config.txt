@@ -1,4 +1,4 @@
-$ /opt/tess554/bin/tesseract line.png out2 textonly_pdf ; ls out2.*
+$ /opt/tess555/bin/tesseract line.png out2 textonly_pdf ; ls out2.*
 # env TESSDATA_PREFIX=/opt/tessdata/tessdata_fast
 # exit code: 0
 --- stdout ---
