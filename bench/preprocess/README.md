@@ -32,7 +32,7 @@ Outputs: `results/summary.csv` (category x pipeline, with `delta_vs_raw`), `resu
 | noise sigma 50 | 3.94% | 8.54% | 4.64% | 100.00% | 100.00% | 3.94% | 1.09% | **0.13%** | 0.88% |
 | skew 3 deg | 0.47% | 1.08% | 0.51% | 0.60% | 0.39% | **0.13%** | 0.47% | 0.52% | **0.13%** |
 | skew 5 deg | 1.05% | 2.03% | 1.28% | 1.19% | 1.58% | **0.09%** | 1.10% | 1.01% | **0.09%** |
-| low contrast (ink 150 / paper 190) | 0.17% | 0.13% | 0.17% | 0.17% | 105.97% | 0.17% | **0.09%** | 0.13% | 0.63% |
+| low contrast (ink 150 / paper 190) | 0.17% | 0.13% | 0.17% | 0.17% | 105.98% | 0.17% | **0.09%** | 0.13% | 0.63% |
 | blur sigma 3 | 0.09% | 0.09% | 0.31% | 0.09% | 0.26% | 0.09% | 0.13% | 0.09% | 0.62% |
 | JPEG q30 | 0.17% | **0.13%** | 0.17% | **0.13%** | **0.13%** | 0.17% | 0.17% | 0.17% | 0.17% |
 | phone photo level 2 | 0.92% | 2.56% | 1.00% | 15.67% | **0.10%** | 0.92% | 0.14% | 0.18% | 0.27% |
@@ -53,12 +53,12 @@ Receipts and low resolution (mean CER):
 | skew | deskew (1.05% -> 0.09% at 5 deg) | 2x upscale |
 | phone photo | Sauvola (0.92% -> 0.10%), denoise (0.14%) | adaptive (15.67%), 2x upscale (2.56%) |
 | faded receipts | Sauvola (25.59% -> 1.93%), denoise+Otsu (8.44%) | adaptive (95.19%) |
-| low contrast, blur, JPEG | nothing needed (already 0.09-0.17%) | Sauvola on low contrast (105.97%) |
+| low contrast, blur, JPEG | nothing needed (already 0.09-0.17%) | Sauvola on low contrast (105.98%) |
 | 150 DPI clean pages | 2x upscale, marginal (0.08% -> 0.06%) | median 3x3 (1.08%) |
 
 ### Key findings
 - No single pipeline wins: every step that rescued one kind of damage wrecked another. Sauvola took faded receipts
-  from 25.59% to 1.93% CER but made low-contrast pages unreadable (105.97%); adaptive thresholding fixed the 75%
+  from 25.59% to 1.93% CER but made low-contrast pages unreadable (105.98%); adaptive thresholding fixed the 75%
   lighting gradient (23.71% -> 0.17%) but destroyed noisy pages (95.94% at noise sigma 30).
 - Global Otsu changed little (within 0.9 percentage points of raw on every level): Tesseract already
   binarises internally with Otsu by default.
@@ -77,7 +77,7 @@ Receipts and low resolution (mean CER):
 ### What changed 5.5.4 -> 5.5.5 (`results/compare_555_vs_554_summary*.csv`; 5.5.4 files in `results-5.5.4/`)
 - The ranking of pipelines and every "helps / hurts" row is unchanged. Most cells are identical to two decimals.
 - **Better:** raw heavy noise (sigma 50) 5.56% -> 3.94% (median 3x3 stays 0.13%, NL-means 1.52% -> 1.09%); Sauvola on blur sigma 3 5.45% -> 0.26%;
-  Sauvola on low-contrast pages 107.99% -> 105.97% (still unusable); faded receipts raw 26.11% -> 25.59%.
+  Sauvola on low-contrast pages 107.99% -> 105.98% (still unusable); faded receipts raw 26.11% -> 25.59%.
 - **Worse:** raw receipt phone photos 19.71% -> **37.41%** (2 images; Sauvola 4.32% -> 4.45%, adaptive 10.53% -> 9.54%). The words are found better
   (unordered word recall 69.1% -> 86.8%) but 5.5.5 now emits the right-aligned price column as a separate block after the item names, so reading order and CER
   get worse (the same PSM 3 receipt behaviour as in bench/psm). Raw phone photo level 2 pages 0.82% -> 0.92%; adaptive on those 14.42% -> 15.67%; `full` on the 75% gradient 23.88% -> 24.01%;
