@@ -1,7 +1,11 @@
 [
   {
     "package": "tesseract (C++ engine, TessBaseAPI)",
-    "error": "<HTTPError 403: 'rate limit exceeded'>"
+    "registry": "GitHub releases",
+    "latest": "5.5.5",
+    "released": "2026-11-26T17:23:19Z",
+    "license": "Apache-2.0",
+    "url": "https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5"
   },
   {
     "package": "pytesseract",
@@ -45,7 +49,11 @@
   },
   {
     "package": "gosseract",
-    "error": "<HTTPError 403: 'rate limit exceeded'>"
+    "registry": "Go module proxy",
+    "latest": "v2.4.1",
+    "released": "2023-09-06T07:15:09Z",
+    "license": "MIT",
+    "url": "https://pkg.go.dev/github.com/otiai10/gosseract/v2"
   },
   {
     "package": "Tesseract (.NET NuGet)",
