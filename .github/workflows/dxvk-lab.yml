@@ -1,0 +1,95 @@
+name: dxvk-lab
+# dxvk.dev test lab: DXVK release re-run (Linux + Wine, Windows Server 2022/2025), software GPUs only.
+# Results are committed to dxvk-lab/results/ on the branch that ran the workflow. Nothing here is DXVK itself:
+# the release archives are downloaded from https://github.com/doitsujin/dxvk/releases during each run.
+on:
+  push:
+    branches: [claude/dxvk-lab-3-2]
+    paths: ['.github/workflows/dxvk-lab.yml', 'dxvk-lab/scripts/**', 'dxvk-lab/apps/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apps:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq g++-mingw-w64-x86-64-posix g++-mingw-w64-i686-posix
+          bash dxvk-lab/apps/build.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: dxvk-lab-apps, path: 'dxvk-lab/apps/*.exe' }
+  linux:
+    needs: apps
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: { ver: ['3.2', '3.1.1'] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: dxvk-lab-apps, path: dxvk-lab/apps }
+      - name: Install Wine (WineHQ devel), Xvfb, Mesa lavapipe (64 and 32 bit), ImageMagick
+        run: |
+          sudo dpkg --add-architecture i386
+          sudo mkdir -pm755 /etc/apt/keyrings
+          sudo wget -q -O /etc/apt/keyrings/winehq-archive.key https://dl.winehq.org/wine-builds/winehq.key
+          sudo wget -q -NP /etc/apt/sources.list.d/ https://dl.winehq.org/wine-builds/ubuntu/dists/noble/winehq-noble.sources
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --install-recommends winehq-devel xvfb imagemagick mesa-vulkan-drivers mesa-vulkan-drivers:i386 libvulkan1 libvulkan1:i386
+          wine --version
+      - name: Download DXVK archives
+        run: |
+          mkdir -p $HOME/dl; cd $HOME/dl
+          for v in ${{ matrix.ver }} 2.7.1 1.10.3; do curl -fsSL -o dxvk-$v.tar.gz https://github.com/doitsujin/dxvk/releases/download/v$v/dxvk-$v.tar.gz; done
+          sha256sum dxvk-*.tar.gz | tee $GITHUB_WORKSPACE/dxvk-lab/linux-sha256.txt
+      - name: Run Linux matrix
+        run: |
+          Xvfb :99 -screen 0 1280x720x24 & sleep 3
+          export DISPLAY=:99
+          { echo "{\"wine\": \"$(wine --version)\", \"cpu\": \"$(lscpu | sed -n 's/^Model name: *//p')\", \"cores\": $(nproc), \"os\": \"$(. /etc/os-release; echo $PRETTY_NAME)\", \"image\": \"$ImageVersion\", \"vulkan\": \"$(dpkg -s mesa-vulkan-drivers | sed -n 's/^Version: //p')\"}"; } > dxvk-lab/linux-machine.json
+          DXVK_NEW=${{ matrix.ver }} bash dxvk-lab/scripts/linux_cases.sh $HOME/dl ci7-linux-${{ matrix.ver }} 2>&1 | tail -150
+      - name: Drop caches and binaries
+        if: always()
+        run: |
+          rm -rf dxvk-lab/results/*/_shadercache
+          find dxvk-lab/results -name '*.exe' -delete -o -name '*.dll' -delete
+          cp dxvk-lab/linux-machine.json dxvk-lab/linux-sha256.txt dxvk-lab/results/ci7-linux-${{ matrix.ver }}/ || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'results-linux-${{ matrix.ver }}', path: 'dxvk-lab/results' }
+  windows:
+    needs: apps
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, windows-2022]
+        ver: ['3.2', '3.1.1']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: dxvk-lab-apps, path: dxvk-lab/apps }
+      - name: Run Windows matrix
+        shell: pwsh
+        env: { GITHUB_TOKEN: '${{ github.token }}' }
+        run: ./dxvk-lab/scripts/windows_matrix.ps1 -Run ci7-${{ matrix.ver }} -Machine ${{ matrix.os }} -Ver ${{ matrix.ver }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'results-${{ matrix.os }}-${{ matrix.ver }}', path: 'dxvk-lab/results' }
+  collect:
+    needs: [linux, windows]
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'results-*', path: dxvk-lab/results, merge-multiple: true }
+      - name: Commit results
+        run: |
+          git config user.name "dxvk-lab"; git config user.email "dxvk-lab@users.noreply.github.com"
+          echo "run: $GITHUB_RUN_ID $(date -u +%FT%TZ)" > dxvk-lab/results/RUN.txt
+          git add dxvk-lab/results && git commit -m "dxvk-lab: results for Actions run $GITHUB_RUN_ID" || exit 0
+          for i in 1 2 3; do git pull --rebase origin ${GITHUB_REF_NAME} && git push origin HEAD:${GITHUB_REF_NAME} && break; sleep 5; done
