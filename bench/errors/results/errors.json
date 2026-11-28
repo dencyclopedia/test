@@ -569,7 +569,7 @@
     "cause": "the tessdata dir has no configs/ (a bare tessdata_fast checkout used via --tessdata-dir)",
     "fix": "copy/symlink configs/ (and pdf.ttf) from the installed share/tessdata into that dir, or use -c tessedit_create_pdf=1",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:25:43+00:00",
+    "captured_utc": "2026-11-28T06:23:30+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -587,10 +587,10 @@
       "id": "textonly-pdf-as-parameter",
       "command": "tesseract one.png t2 -c textonly_pdf=1 pdf ; ls -la t2.* ; pdfimages -list t2.pdf",
       "exit_code": 0,
-      "stdout": "-rw-r--r-- 1 runner runner 7258 Nov 18 12:25 t2.pdf\npage   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n",
+      "stdout": "-rw-r--r-- 1 runner runner 8621 Nov 28 06:23 t2.pdf\npage   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n",
       "stderr": ""
     },
-    "captured_utc": "2026-11-18T12:25:39+00:00",
+    "captured_utc": "2026-11-28T06:23:28+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -668,12 +668,12 @@
       "PATH": "/home/runner/venv/bin:/usr/bin/nonexistent"
     },
     "exit_code": 1,
-    "stderr": "Traceback (most recent call last):\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 581, in pdfinfo_from_path\n    proc = Popen(command, env=env, stdout=PIPE, stderr=PIPE)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pdfinfo'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 127, in convert_from_path\n    page_count = pdfinfo_from_path(\n                 ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 607, in pdfinfo_from_path\n    raise PDFInfoNotInstalledError(\npdf2image.exceptions.PDFInfoNotInstalledError: Unable to get page count. Is poppler installed and in PATH?\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 588, in pdfinfo_from_path\n    proc = Popen(command, env=env, stdout=PIPE, stderr=PIPE)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"/usr/lib/python3.12/subprocess.py\", line 1955, in _execute_child\n    raise child_exception_type(errno_num, err_msg, err_filename)\nFileNotFoundError: [Errno 2] No such file or directory: 'pdfinfo'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 131, in convert_from_path\n    page_count = pdfinfo_from_path(\n                 ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 614, in pdfinfo_from_path\n    raise PDFInfoNotInstalledError(\npdf2image.exceptions.PDFInfoNotInstalledError: Unable to get page count. Is poppler installed and in PATH?\n",
     "stdout": "",
     "cause": "pdfinfo/pdftoppm (poppler-utils) missing",
     "fix": "apt install poppler-utils (Windows: poppler_path=)",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:17+00:00",
+    "captured_utc": "2026-11-28T06:23:52+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -781,8 +781,8 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:33:59+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:32+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "make-dry-run-finetune-batch",
@@ -796,8 +796,8 @@
     "cause": "tesstrain's Makefile has no FINETUNE_TYPE or BATCH_SIZE variable; make silently accepts unknown variables",
     "fix": "remove them; use START_MODEL / LEARNING_RATE / MAX_ITERATIONS / EPOCHS / NET_SPEC",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:33:59+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:32+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "start-model-missing",
@@ -811,8 +811,8 @@
     "cause": "tesstrain does not download the start model for `make training`",
     "fix": "put eng.traineddata (tessdata_best) in TESSDATA",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:33:59+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:32+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "start-model-fast",
@@ -826,8 +826,8 @@
     "cause": "integer (fast) models cannot be trained",
     "fix": "use tessdata_best",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:34:00+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:33+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "ground-truth-missing",
@@ -841,8 +841,8 @@
     "cause": "MODEL_NAME does not match the ground-truth folder name",
     "fix": "data/<MODEL_NAME>-ground-truth/",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:34:00+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:33+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "lstmeval-heldout",
@@ -856,8 +856,8 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:34:11+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:43+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "text2image-list-fonts",
@@ -871,8 +871,8 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:34:11+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:44+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "text2image-wrong-font",
@@ -892,8 +892,8 @@
       "stdout": " 49: Liberation Serif Bold\n 50: Liberation Serif Bold Italic\n 51: Liberation Serif Italic\n 52: Noto Color Emoji\n 53: OCRA Medium\n 54: OCRABold Bold\n 55: OCRACondensed Condensed\n 56: OCRAItalic Italic\n",
       "stderr": ""
     },
-    "captured_utc": "2026-11-18T08:34:11+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:44+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "lang-not-installed",
@@ -913,8 +913,8 @@
       "stdout": "\"Oh!\" cried Miss Bingley, \"Charles writes in the\n",
       "stderr": ""
     },
-    "captured_utc": "2026-11-18T08:34:11+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:44+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "lang-installed-tessdata-dir",
@@ -928,8 +928,8 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T08:34:11+00:00",
-    "source": "../train/results-5.5.4/errors/captures.jsonl"
+    "captured_utc": "2026-11-28T06:41:44+00:00",
+    "source": "../train/results/errors/captures.jsonl"
   },
   {
     "id": "tesseract-reads-pdf-554",
@@ -943,7 +943,7 @@
     "cause": "Tesseract 5.5.5 cannot read PDF",
     "fix": "rasterise (pdftoppm) or OCRmyPDF",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:25:37+00:00",
+    "captured_utc": "2026-11-28T06:23:26+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -954,11 +954,11 @@
     "env_changed": {},
     "exit_code": 1,
     "stderr": "Error in pixReadStream: Pdf reading is not supported\nError in pixRead: pix not read\nError during processing.\n",
-    "stdout": "tesseract 5.5.4\n",
+    "stdout": "tesseract 5.5.5\n",
     "cause": "same",
     "fix": "same",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:25:37+00:00",
+    "captured_utc": "2026-11-28T06:23:27+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -969,11 +969,11 @@
     "env_changed": {},
     "exit_code": 0,
     "stderr": "",
-    "stdout": "-rw-r--r-- 1 runner runner 7258 Nov 18 12:25 t2.pdf\npage   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n",
+    "stdout": "-rw-r--r-- 1 runner runner 8621 Nov 28 06:23 t2.pdf\npage   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n",
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:25:41+00:00",
+    "captured_utc": "2026-11-28T06:23:29+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -994,7 +994,7 @@
       "stdout": "",
       "stderr": "    1 skipping all processing on this page\nPostprocessing...\nSpeculative PDF/A conversion succeeded - skipping Ghostscript\nImage optimization ratio: 1.00 savings: 0.0%\nTotal file size ratio: 1.00 savings: 0.0%\nOutput file is a PDF/A-2b (auto mode achieved PDF/A)\n"
     },
-    "captured_utc": "2026-11-18T12:25:48+00:00",
+    "captured_utc": "2026-11-28T06:23:33+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1009,7 +1009,7 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:25:49+00:00",
+    "captured_utc": "2026-11-28T06:23:33+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1024,7 +1024,7 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:25:53+00:00",
+    "captured_utc": "2026-11-28T06:23:36+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1034,12 +1034,12 @@
     "command": "ocrmypdf --redo-ocr -l eng ocred.pdf again3.pdf",
     "env_changed": {},
     "exit_code": 0,
-    "stderr": "    1 redoing OCR\nParsing 1 pages with HocrParser\nPostprocessing...\nSpeculative PDF/A conversion succeeded - skipping Ghostscript\nImage optimization ratio: 1.00 savings: 0.0%\nTotal file size ratio: 1.00 savings: -0.0%\nOutput file is a PDF/A-2b (auto mode achieved PDF/A)\n",
+    "stderr": "    1 redoing OCR\nParsing 1 pages with HocrParser\nPostprocessing...\nSpeculative PDF/A conversion succeeded - skipping Ghostscript\nImage optimization ratio: 1.00 savings: 0.0%\nTotal file size ratio: 1.00 savings: 0.0%\nOutput file is a PDF/A-2b (auto mode achieved PDF/A)\n",
     "stdout": "",
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:25:57+00:00",
+    "captured_utc": "2026-11-28T06:23:39+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1060,7 +1060,7 @@
       "stdout": "Chapter 1\n\nIt is a truth universally acknowledged, that a single man in possession of a good fortune, must be in\n",
       "stderr": ""
     },
-    "captured_utc": "2026-11-18T12:25:58+00:00",
+    "captured_utc": "2026-11-28T06:23:39+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1081,7 +1081,7 @@
       "stdout": "encpg-1.png\n",
       "stderr": ""
     },
-    "captured_utc": "2026-11-18T12:25:58+00:00",
+    "captured_utc": "2026-11-28T06:23:39+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1096,7 +1096,7 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:13+00:00",
+    "captured_utc": "2026-11-28T06:23:49+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1106,12 +1106,12 @@
     "command": "/home/runner/venv/bin/python -c 'from pdf2image import convert_from_path; convert_from_path(\"enc.pdf\")'",
     "env_changed": {},
     "exit_code": 1,
-    "stderr": "Traceback (most recent call last):\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 602, in pdfinfo_from_path\n    raise ValueError\nValueError\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 127, in convert_from_path\n    page_count = pdfinfo_from_path(\n                 ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 611, in pdfinfo_from_path\n    raise PDFPageCountError(\npdf2image.exceptions.PDFPageCountError: Unable to get page count.\nCommand Line Error: Incorrect password\n\n",
+    "stderr": "Traceback (most recent call last):\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 609, in pdfinfo_from_path\n    raise ValueError\nValueError\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 131, in convert_from_path\n    page_count = pdfinfo_from_path(\n                 ^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/venv/lib/python3.12/site-packages/pdf2image/pdf2image.py\", line 618, in pdfinfo_from_path\n    raise PDFPageCountError(\npdf2image.exceptions.PDFPageCountError: Unable to get page count.\nCommand Line Error: Incorrect password\n\n",
     "stdout": "",
     "cause": "encrypted PDF",
     "fix": "convert_from_path(..., userpw='...')",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:13+00:00",
+    "captured_utc": "2026-11-28T06:23:49+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1126,7 +1126,7 @@
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:17+00:00",
+    "captured_utc": "2026-11-28T06:23:52+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1143,7 +1143,7 @@
     "cause": "neither is required any more",
     "fix": "-",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:21+00:00",
+    "captured_utc": "2026-11-28T06:23:55+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1160,7 +1160,7 @@
     "cause": "--output-type pdfa forces the Ghostscript path",
     "fix": "apt install ghostscript, or use the default --output-type auto",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:22+00:00",
+    "captured_utc": "2026-11-28T06:23:55+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1177,7 +1177,7 @@
     "cause": "--optimize 2/3 need pngquant",
     "fix": "apt install pngquant (and jbig2 for JBIG2)",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:22+00:00",
+    "captured_utc": "2026-11-28T06:23:55+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1194,7 +1194,7 @@
     "cause": "--optimize 2/3 need pngquant",
     "fix": "apt install pngquant",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:23+00:00",
+    "captured_utc": "2026-11-28T06:23:56+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1211,7 +1211,7 @@
     "cause": "",
     "fix": "install tesseract",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:23+00:00",
+    "captured_utc": "2026-11-28T06:23:56+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   },
   {
@@ -1221,12 +1221,12 @@
     "command": "pdfsandwich -verbose -lang eng -o sw.pdf one.pdf ; pdfimages -list sw.pdf",
     "env_changed": {},
     "exit_code": 0,
-    "stderr": "pdfinfo version 24.02.0\nCopyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC\npdfunite version 24.02.0\nCopyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC\n[image2 @ 0x558c81bbeb40] Encoder did not produce proper pts, making some up.\n[image2 @ 0x558c81bbeb40] The specified filename '/tmp/pdfsandwich_tmpe0eae6/pdfsandwich93b438_unpaper.pbm' does not contain an image sequence pattern or a pattern is invalid.\n[image2 @ 0x558c81bbeb40] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.\n",
-    "stdout": " rights reserved.\nChecking for pdfinfo:\npdfinfo -v\nChecking for pdfunite:\npdfunite -v\nInput file: \"one.pdf\"\nOutput file: \"sw.pdf\"\nNumber of pages in inputfile: 1\nMore threads than pages. Using 1 threads instead.\nProcessing page 1.\nidentify -format \"%w\\n%h\\n\"  \"/tmp/pdfsandwich_tmpe0eae6/pdfsandwich_inputfile724df1.pdf[0]\" \nconvert -units PixelsPerInch  -type Bilevel -density 300x300  \"/tmp/pdfsandwich_tmpe0eae6/pdfsandwich_inputfile724df1.pdf[0]\" /tmp/pdfsandwich_tmpe0eae6/pdfsandwich76e6d6.pbm\nunpaper --overwrite  --no-grayfilter --layout none /tmp/pdfsandwich_tmpe0eae6/pdfsandwich76e6d6.pbm /tmp/pdfsandwich_tmpe0eae6/pdfsandwich93b438_unpaper.pbm\nProcessing sheet #1: /tmp/pdfsandwich_tmpe0eae6/pdfsandwich76e6d6.pbm -> /tmp/pdfsandwich_tmpe0eae6/pdfsandwich93b438_unpaper.pbm\nconvert -units PixelsPerInch -density 300x300 /tmp/pdfsandwich_tmpe0eae6/pdfsandwich93b438_unpaper.pbm /tmp/pdfsandwich_tmpe0eae6/pdfsandwich177d89.tif\nOMP_THREAD_LIMIT=1 tesseract /tmp/pdfsandwich_tmpe0eae6/pdfsandwich177d89.tif /tmp/pdfsandwich_tmpe0eae6/pdfsandwich12c769  -l eng pdf \nOCR pdf generated. Renaming output file to /tmp/pdfsandwich_tmpe0eae6/pdfsandwich46b117.pdf\n\nOCR done. Writing \"sw.pdf\"\n\nsw.pdf generated.\n\nDone.\npage   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n   1     0 image    2481  3507  gray    1   1  ccitt  no        11  0   300   300 34.6K 3.3%\n",
+    "stderr": "pdfinfo version 24.02.0\nCopyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC\npdfunite version 24.02.0\nCopyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC\n[image2 @ 0x5608c4661b40] Encoder did not produce proper pts, making some up.\n[image2 @ 0x5608c4661b40] The specified filename '/tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm' does not contain an image sequence pattern or a pattern is invalid.\n[image2 @ 0x5608c4661b40] Use a pattern such as %03d for an image sequence or use the -update option (with -frames:v 1 if needed) to write a single image.\n",
+    "stdout": " rights reserved.\nChecking for pdfinfo:\npdfinfo -v\nChecking for pdfunite:\npdfunite -v\nInput file: \"one.pdf\"\nOutput file: \"sw.pdf\"\nNumber of pages in inputfile: 1\nMore threads than pages. Using 1 threads instead.\nProcessing page 1.\nidentify -format \"%w\\n%h\\n\"  \"/tmp/pdfsandwich_tmp552639/pdfsandwich_inputfile1a1289.pdf[0]\" \nconvert -units PixelsPerInch  -type Bilevel -density 300x300  \"/tmp/pdfsandwich_tmp552639/pdfsandwich_inputfile1a1289.pdf[0]\" /tmp/pdfsandwich_tmp552639/pdfsandwich8934cd.pbm\nunpaper --overwrite  --no-grayfilter --layout none /tmp/pdfsandwich_tmp552639/pdfsandwich8934cd.pbm /tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm\nProcessing sheet #1: /tmp/pdfsandwich_tmp552639/pdfsandwich8934cd.pbm -> /tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm\nconvert -units PixelsPerInch -density 300x300 /tmp/pdfsandwich_tmp552639/pdfsandwich3827e5_unpaper.pbm /tmp/pdfsandwich_tmp552639/pdfsandwich89a21f.tif\nOMP_THREAD_LIMIT=1 tesseract /tmp/pdfsandwich_tmp552639/pdfsandwich89a21f.tif /tmp/pdfsandwich_tmp552639/pdfsandwichfce9d9  -l eng pdf \nOCR pdf generated. Renaming output file to /tmp/pdfsandwich_tmp552639/pdfsandwichd3cd07.pdf\n\nOCR done. Writing \"sw.pdf\"\n\nsw.pdf generated.\n\nDone.\npage   num  type   width height color comp bpc  enc interp  object ID x-ppi y-ppi size ratio\n--------------------------------------------------------------------------------------------\n   1     0 image    2481  3507  gray    1   1  ccitt  no        11  0   300   300 34.6K 3.3%\n",
     "cause": "",
     "fix": "",
     "fix_capture": null,
-    "captured_utc": "2026-11-18T12:26:31+00:00",
+    "captured_utc": "2026-11-28T06:24:00+00:00",
     "source": "../pdf/results/errors/captures.jsonl"
   }
 ]
