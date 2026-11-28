@@ -2,96 +2,96 @@ INFO:     Started server process [1]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
-INFO:     172.17.0.1:34132 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:34148 - "POST /ocr?lang=eng HTTP/1.1" 200 OK
-INFO:     172.17.0.1:49732 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49770 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:34148 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49742 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:40448 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:49786 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49782 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49750 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49766 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:49580 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:49732 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:34148 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49766 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49786 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49770 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49742 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49750 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49782 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:55504 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:49732 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49742 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49766 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49750 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49770 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49782 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49786 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:34148 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:40982 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:34148 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49732 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49786 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49782 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49770 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49750 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49766 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49742 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:45230 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:49742 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49782 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49766 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49750 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:34148 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49770 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49732 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:49786 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47260 - "POST /ocr?lang=eng HTTP/1.1" 200 OK
-INFO:     127.0.0.1:49378 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:47292 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47260 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47290 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47274 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47300 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47296 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47316 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47304 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:44018 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:47260 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47274 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47290 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47292 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47296 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47300 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47316 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47304 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:37602 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:47260 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47274 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47290 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47292 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47296 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47300 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47304 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47316 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:43810 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:47292 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47290 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47274 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47260 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47316 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47304 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47300 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47296 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     127.0.0.1:50384 - "GET /health HTTP/1.1" 200 OK
-INFO:     172.17.0.1:47292 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47290 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47274 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47260 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47296 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47300 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47304 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
-INFO:     172.17.0.1:47316 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34308 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34310 - "POST /ocr?lang=eng HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34342 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34328 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34332 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34324 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:52362 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34318 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34358 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34364 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34310 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:59486 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34318 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34324 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34332 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34364 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34310 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34358 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34342 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34328 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:40780 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34342 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34324 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34364 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34328 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34318 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34332 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34358 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34310 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:38624 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34358 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34324 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34328 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34332 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34310 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34318 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34364 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34342 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:45188 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:34324 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34318 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34328 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34332 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34342 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34310 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34358 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:34364 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:43436 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:38514 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:38514 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56878 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56854 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56866 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56880 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56892 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56894 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56882 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:40186 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:38514 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56854 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56866 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56878 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56880 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56882 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56894 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56892 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:36466 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:56878 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56866 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56854 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:38514 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56880 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56882 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56894 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56892 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:36310 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:38514 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56878 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56866 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56854 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56880 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56882 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56894 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56892 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     127.0.0.1:59800 - "GET /health HTTP/1.1" 200 OK
+INFO:     172.17.0.1:38514 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56854 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56882 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56880 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56878 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56866 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56892 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
+INFO:     172.17.0.1:56894 - "POST /ocr?lang=eng HTTP/1.1" 504 Gateway Timeout
