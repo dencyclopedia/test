@@ -230,6 +230,7 @@ chop_min_outline_area	2000	Min Outline Area
 chop_centered_maxwidth	90	Width of (smaller) chopped blobs above which we don't care that a chop is not near the center.
 chop_max_seam_evals	200000	Max number of seam evaluations per word. Bounds the seam search on degenerate inputs where it never converges.
 chop_max_seam_evals_pass	500000	Max number of seam evaluations per recognition pass and per language (all words on one page, or all boxes of one ApplyBoxes call). Each language gets its own budget, so the worst case for a multilingual page is the number of languages times this value. The per-word seam evaluation budget (chop_max_seam_evals) is refreshed for every word, so a page with many degenerate words can take proportionally long in total; this cap bounds the total cost of the seam search over the whole pass. Read at the start of the pass; change it before Recognize() to take effect. A value changed with SetVariable() after Init() applies to the primary language only. 0 disables chopping.
+chop_max_classifications_pass	2147483647	Max number of blob classifications of the legacy engine per page and language. Further words are not recognized.
 chop_x_y_weight	3	X / Y  length weight
 wordrec_debug_level	0	Debug level for wordrec
 wordrec_max_join_chunks	4	Max number of broken pieces to associate
@@ -423,12 +424,14 @@ tessedit_override_permuter	1	According to dict_word
 tessedit_use_primary_params_model	0	In multilingual mode use params model of the primary language
 textord_tabfind_show_vlines	0	Debug line finding
 textord_use_cjk_fp_model	0	Use CJK fixed pitch model
+textord_auto_columns	0	Automatically detect and split multi-column (newspaper) layouts, recognising each column independently and merging the results in column-major reading order
 poly_allow_detailed_fx	0	Allow feature extractors to see the original outline
 tessedit_init_config_only	0	Only initialize with the config file. Useful if the instance is not going to be used for OCR but say only for layout analysis.
 textord_equation_detect	0	Turn on equation detector
 textord_tabfind_vertical_text	1	Enable vertical detection
 textord_tabfind_force_vertical_text	0	Force using vertical text page mode
 preserve_interword_spaces	0	Preserve multiple interword spaces
+lstm_font_attributes	0	Estimate bold, italic and underlined for the words recognized by LSTM.
 pageseg_apply_music_mask	0	Detect music staff and remove intersecting components
 textord_single_height_mode	0	Script has no xheight, so use a single mode
 tosp_old_to_method	0	Space stats use prechopping?

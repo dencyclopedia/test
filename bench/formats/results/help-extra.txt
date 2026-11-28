@@ -1,9 +1,9 @@
 Usage:
-  /opt/tess554/bin/tesseract --help | --help-extra | --help-psm | --help-oem | --version
-  /opt/tess554/bin/tesseract --list-langs [--tessdata-dir PATH]
-  /opt/tess554/bin/tesseract --print-fonts-table [options...] [configfile...]
-  /opt/tess554/bin/tesseract --print-parameters [options...] [configfile...]
-  /opt/tess554/bin/tesseract imagename|imagelist|stdin outputbase|stdout [options...] [configfile...]
+  /opt/tess555/bin/tesseract --help | --help-extra | --help-psm | --help-oem | --version
+  /opt/tess555/bin/tesseract --list-langs [--tessdata-dir PATH]
+  /opt/tess555/bin/tesseract --print-fonts-table [options...] [configfile...]
+  /opt/tess555/bin/tesseract --print-parameters [options...] [configfile...]
+  /opt/tess555/bin/tesseract imagename|imagelist|stdin outputbase|stdout [options...] [configfile...]
 
 OCR options:
   --tessdata-dir PATH   Specify the location of tessdata path.
