@@ -1,0 +1,11 @@
+id,alto_styled_words_off,alto_styled_words_on,alto_words_on,cer_off,cer_on,hocr_aligned,hocr_bold_any_style,hocr_bold_exact,hocr_bold_n,hocr_bolditalic_any_style,hocr_bolditalic_exact,hocr_bolditalic_n,hocr_italic_any_style,hocr_italic_exact,hocr_italic_n,hocr_regular_any_style,hocr_regular_exact,hocr_regular_n,hocr_styled_words_off,hocr_styled_words_on,hocr_underline_any_style,hocr_underline_exact,hocr_underline_n,hocr_words_on,off_equals_no_option_alto,off_equals_no_option_hocr,off_equals_no_option_txt,txt_identical_on_off,wer_off,wer_on,words_truth
+fmt_allbold_sans,0,0,90,0.00411,0.00411,False,,,,,,,,,,,,,0,0,,,,90,True,True,True,True,0.02222,0.02222,90
+fmt_allbold_serif,0,0,90,0.0,0.0,True,0,0,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,90,True,True,True,True,0.0,0.0,90
+fmt_allitalic_sans,0,90,90,0.00742,0.00742,False,,,,,,,,,,,,,0,90,,,,90,True,True,True,True,0.04444,0.04444,90
+fmt_allitalic_serif,0,90,90,0.0,0.0,True,0,0,0,0,0,0,90,90,90,0,0,0,0,90,0,0,0,90,True,True,True,True,0.0,0.0,90
+fmt_allunderline_sans,0,64,70,0.0,0.0,True,0,0,0,0,0,0,0,0,0,0,0,0,0,64,64,64,70,70,True,True,True,True,0.0,0.0,70
+fmt_allunderline_serif,0,68,70,0.0,0.0,True,0,0,0,0,0,0,0,0,0,0,0,0,0,68,68,68,70,70,True,True,True,True,0.0,0.0,70
+fmt_mixed_sans,0,30,89,0.0,0.0,True,9,9,9,6,6,7,9,9,9,0,58,58,0,30,6,6,6,89,True,True,True,True,0.0,0.0,89
+fmt_mixed_serif,0,29,89,0.0,0.0,True,9,9,9,5,5,7,9,9,9,0,58,58,0,29,6,6,6,89,True,True,True,True,0.0,0.0,89
+fmt_plain_sans,0,0,0,0.0,0.0,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,True,True,True,0.0,0.0,0
+fmt_plain_serif,0,0,0,0.0,0.0,True,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,True,True,True,True,0.0,0.0,0

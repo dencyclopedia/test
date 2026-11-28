@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/home/user/test/bench/newopts/images/fmt_mixed_sans.png</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>Tesseract</softwareName>
+					<softwareVersion>5.5.5</softwareVersion>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="2550" HEIGHT="720" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="2550" HEIGHT="720">
+				<ComposedBlock ID="cblock_0" HPOS="301" VPOS="160" WIDTH="1937" HEIGHT="396">
+					<TextBlock ID="block_0" HPOS="301" VPOS="160" WIDTH="1937" HEIGHT="396">
+						<TextLine ID="line_0" HPOS="303" VPOS="160" WIDTH="1844" HEIGHT="46">
+							<String ID="string_0" HPOS="303" VPOS="160" WIDTH="33" HEIGHT="36" WC="0.95" CONTENT="in"/><SP WIDTH="20" VPOS="160" HPOS="336"/>
+							<String ID="string_1" HPOS="356" VPOS="160" WIDTH="244" HEIGHT="46" WC="0.96" CONTENT="possession"/><SP WIDTH="19" VPOS="160" HPOS="600"/>
+							<String ID="string_2" HPOS="619" VPOS="160" WIDTH="40" HEIGHT="37" WC="0.96" CONTENT="of"/><SP WIDTH="15" VPOS="160" HPOS="659"/>
+							<String ID="string_3" HPOS="674" VPOS="169" WIDTH="26" HEIGHT="28" WC="0.96" CONTENT="a"/><SP WIDTH="16" VPOS="169" HPOS="700"/>
+							<String ID="string_4" HPOS="716" VPOS="160" WIDTH="107" HEIGHT="46" WC="0.96" CONTENT="good"/><SP WIDTH="17" VPOS="160" HPOS="823"/>
+							<String ID="string_5" HPOS="840" VPOS="160" WIDTH="153" HEIGHT="37" WC="0.96" CONTENT="fortune"/><SP WIDTH="19" VPOS="160" HPOS="993"/>
+							<String ID="string_6" HPOS="1012" VPOS="164" WIDTH="116" HEIGHT="33" WC="0.96" CONTENT="must" STYLE="bold"/><SP WIDTH="17" VPOS="164" HPOS="1128"/>
+							<String ID="string_7" HPOS="1145" VPOS="160" WIDTH="54" HEIGHT="37" WC="0.96" CONTENT="be" STYLE="bold"/><SP WIDTH="19" VPOS="160" HPOS="1199"/>
+							<String ID="string_8" HPOS="1218" VPOS="160" WIDTH="37" HEIGHT="36" WC="0.96" CONTENT="in" STYLE="bold"/><SP WIDTH="18" VPOS="160" HPOS="1255"/>
+							<String ID="string_9" HPOS="1273" VPOS="164" WIDTH="106" HEIGHT="33" WC="0.96" CONTENT="want"/><SP WIDTH="15" VPOS="164" HPOS="1379"/>
+							<String ID="string_10" HPOS="1394" VPOS="160" WIDTH="40" HEIGHT="37" WC="0.96" CONTENT="of"/><SP WIDTH="16" VPOS="160" HPOS="1434"/>
+							<String ID="string_11" HPOS="1450" VPOS="169" WIDTH="26" HEIGHT="28" WC="0.96" CONTENT="a"/><SP WIDTH="14" VPOS="169" HPOS="1476"/>
+							<String ID="string_12" HPOS="1490" VPOS="160" WIDTH="98" HEIGHT="37" WC="0.96" CONTENT="wife."/><SP WIDTH="20" VPOS="160" HPOS="1588"/>
+							<String ID="string_13" HPOS="1608" VPOS="162" WIDTH="197" HEIGHT="35" WC="0.96" CONTENT="However" STYLE="italics"/><SP WIDTH="14" VPOS="162" HPOS="1805"/>
+							<String ID="string_14" HPOS="1819" VPOS="160" WIDTH="86" HEIGHT="37" WC="0.96" CONTENT="little" STYLE="italics"/><SP WIDTH="16" VPOS="160" HPOS="1905"/>
+							<String ID="string_15" HPOS="1921" VPOS="160" WIDTH="142" HEIGHT="37" WC="0.95" CONTENT="known" STYLE="italics"/><SP WIDTH="17" VPOS="160" HPOS="2063"/>
+							<String ID="string_16" HPOS="2080" VPOS="160" WIDTH="67" HEIGHT="37" WC="0.96" CONTENT="the"/>
+						</TextLine>
+						<TextLine ID="line_1" HPOS="301" VPOS="230" WIDTH="1934" HEIGHT="46">
+							<String ID="string_17" HPOS="301" VPOS="230" WIDTH="169" HEIGHT="46" WC="0.96" CONTENT="feelings"/><SP WIDTH="18" VPOS="230" HPOS="470"/>
+							<String ID="string_18" HPOS="488" VPOS="239" WIDTH="42" HEIGHT="28" WC="0.96" CONTENT="or"/><SP WIDTH="15" VPOS="239" HPOS="530"/>
+							<String ID="string_19" HPOS="545" VPOS="230" WIDTH="123" HEIGHT="37" WC="0.96" CONTENT="views"/><SP WIDTH="18" VPOS="230" HPOS="668"/>
+							<String ID="string_20" HPOS="686" VPOS="230" WIDTH="49" HEIGHT="37" WC="0.96" CONTENT="of" STYLE="bold italics"/><SP WIDTH="11" VPOS="230" HPOS="735"/>
+							<String ID="string_21" HPOS="746" VPOS="230" WIDTH="113" HEIGHT="37" WC="0.96" CONTENT="such" STYLE="bold italics"/><SP WIDTH="29" VPOS="230" HPOS="859"/>
+							<String ID="string_22" HPOS="888" VPOS="239" WIDTH="13" HEIGHT="28" WC="0.96" CONTENT="a"/><SP WIDTH="19" VPOS="239" HPOS="901"/>
+							<String ID="string_23" HPOS="920" VPOS="239" WIDTH="91" HEIGHT="28" WC="0.96" CONTENT="man"/><SP WIDTH="20" VPOS="239" HPOS="1011"/>
+							<String ID="string_24" HPOS="1031" VPOS="239" WIDTH="92" HEIGHT="37" WC="0.96" CONTENT="may"/><SP WIDTH="16" VPOS="239" HPOS="1123"/>
+							<String ID="string_25" HPOS="1139" VPOS="230" WIDTH="51" HEIGHT="37" WC="0.96" CONTENT="be"/><SP WIDTH="18" VPOS="230" HPOS="1190"/>
+							<String ID="string_26" HPOS="1208" VPOS="239" WIDTH="51" HEIGHT="28" WC="0.96" CONTENT="on"/><SP WIDTH="16" VPOS="239" HPOS="1259"/>
+							<String ID="string_27" HPOS="1275" VPOS="230" WIDTH="65" HEIGHT="43" WC="0.95" CONTENT="his" STYLE="underline"/><SP WIDTH="13" VPOS="230" HPOS="1340"/>
+							<String ID="string_28" HPOS="1353" VPOS="230" WIDTH="81" HEIGHT="43" WC="0.96" CONTENT="first" STYLE="underline"/><SP WIDTH="16" VPOS="230" HPOS="1434"/>
+							<String ID="string_29" HPOS="1450" VPOS="230" WIDTH="176" HEIGHT="46" WC="0.95" CONTENT="entering" STYLE="underline"/><SP WIDTH="18" VPOS="230" HPOS="1626"/>
+							<String ID="string_30" HPOS="1644" VPOS="239" WIDTH="26" HEIGHT="28" WC="0.96" CONTENT="a"/><SP WIDTH="17" VPOS="239" HPOS="1670"/>
+							<String ID="string_31" HPOS="1687" VPOS="230" WIDTH="340" HEIGHT="46" WC="0.96" CONTENT="neighbourhood,"/><SP WIDTH="20" VPOS="230" HPOS="2027"/>
+							<String ID="string_32" HPOS="2047" VPOS="230" WIDTH="74" HEIGHT="37" WC="0.95" CONTENT="this"/><SP WIDTH="17" VPOS="230" HPOS="2121"/>
+							<String ID="string_33" HPOS="2138" VPOS="230" WIDTH="97" HEIGHT="37" WC="0.95" CONTENT="truth"/>
+						</TextLine>
+						<TextLine ID="line_2" HPOS="303" VPOS="300" WIDTH="1866" HEIGHT="46">
+							<String ID="string_34" HPOS="303" VPOS="300" WIDTH="31" HEIGHT="37" WC="0.94" CONTENT="is"/><SP WIDTH="18" VPOS="300" HPOS="334"/>
+							<String ID="string_35" HPOS="352" VPOS="309" WIDTH="49" HEIGHT="28" WC="0.94" CONTENT="so"/><SP WIDTH="16" VPOS="309" HPOS="401"/>
+							<String ID="string_36" HPOS="417" VPOS="300" WIDTH="83" HEIGHT="37" WC="0.96" CONTENT="well"/><SP WIDTH="18" VPOS="300" HPOS="500"/>
+							<String ID="string_37" HPOS="518" VPOS="300" WIDTH="102" HEIGHT="37" WC="0.96" CONTENT="fixed"/><SP WIDTH="19" VPOS="300" HPOS="620"/>
+							<String ID="string_38" HPOS="639" VPOS="300" WIDTH="33" HEIGHT="36" WC="0.95" CONTENT="in"/><SP WIDTH="18" VPOS="300" HPOS="672"/>
+							<String ID="string_39" HPOS="690" VPOS="300" WIDTH="67" HEIGHT="37" WC="0.96" CONTENT="the"/><SP WIDTH="18" VPOS="300" HPOS="757"/>
+							<String ID="string_40" HPOS="775" VPOS="300" WIDTH="143" HEIGHT="37" WC="0.95" CONTENT="minds" STYLE="bold"/><SP WIDTH="18" VPOS="300" HPOS="918"/>
+							<String ID="string_41" HPOS="936" VPOS="300" WIDTH="45" HEIGHT="37" WC="0.95" CONTENT="of" STYLE="bold"/><SP WIDTH="15" VPOS="300" HPOS="981"/>
+							<String ID="string_42" HPOS="996" VPOS="300" WIDTH="72" HEIGHT="37" WC="0.95" CONTENT="the" STYLE="bold"/><SP WIDTH="18" VPOS="300" HPOS="1068"/>
+							<String ID="string_43" HPOS="1086" VPOS="300" WIDTH="259" HEIGHT="46" WC="0.96" CONTENT="surrounding"/><SP WIDTH="18" VPOS="300" HPOS="1345"/>
+							<String ID="string_44" HPOS="1363" VPOS="300" WIDTH="177" HEIGHT="43" WC="0.95" CONTENT="families,"/><SP WIDTH="20" VPOS="300" HPOS="1540"/>
+							<String ID="string_45" HPOS="1560" VPOS="300" WIDTH="82" HEIGHT="37" WC="0.96" CONTENT="that"/><SP WIDTH="17" VPOS="300" HPOS="1642"/>
+							<String ID="string_46" HPOS="1659" VPOS="300" WIDTH="51" HEIGHT="37" WC="0.96" CONTENT="he"/><SP WIDTH="17" VPOS="300" HPOS="1710"/>
+							<String ID="string_47" HPOS="1727" VPOS="300" WIDTH="34" HEIGHT="37" WC="0.96" CONTENT="is" STYLE="italics"/><SP WIDTH="17" VPOS="300" HPOS="1761"/>
+							<String ID="string_48" HPOS="1778" VPOS="300" WIDTH="244" HEIGHT="37" WC="0.96" CONTENT="considered" STYLE="italics"/><SP WIDTH="13" VPOS="300" HPOS="2022"/>
+							<String ID="string_49" HPOS="2035" VPOS="309" WIDTH="51" HEIGHT="28" WC="0.96" CONTENT="as" STYLE="italics"/><SP WIDTH="16" VPOS="309" HPOS="2086"/>
+							<String ID="string_50" HPOS="2102" VPOS="300" WIDTH="67" HEIGHT="37" WC="0.96" CONTENT="the"/>
+						</TextLine>
+						<TextLine ID="line_3" HPOS="303" VPOS="370" WIDTH="1935" HEIGHT="46">
+							<String ID="string_51" HPOS="303" VPOS="370" WIDTH="144" HEIGHT="46" WC="0.96" CONTENT="rightful"/><SP WIDTH="20" VPOS="370" HPOS="447"/>
+							<String ID="string_52" HPOS="467" VPOS="374" WIDTH="180" HEIGHT="42" WC="0.95" CONTENT="property"/><SP WIDTH="16" VPOS="374" HPOS="647"/>
+							<String ID="string_53" HPOS="663" VPOS="370" WIDTH="40" HEIGHT="37" WC="0.95" CONTENT="of"/><SP WIDTH="15" VPOS="370" HPOS="703"/>
+							<String ID="string_54" HPOS="718" VPOS="379" WIDTH="128" HEIGHT="28" WC="0.96" CONTENT="some" STYLE="bold italics"/><SP WIDTH="17" VPOS="379" HPOS="846"/>
+							<String ID="string_55" HPOS="863" VPOS="379" WIDTH="86" HEIGHT="28" WC="0.96" CONTENT="one" STYLE="bold italics"/><SP WIDTH="17" VPOS="379" HPOS="949"/>
+							<String ID="string_56" HPOS="966" VPOS="379" WIDTH="51" HEIGHT="28" WC="0.96" CONTENT="or" STYLE="bold italics"/><SP WIDTH="13" VPOS="379" HPOS="1017"/>
+							<String ID="string_57" HPOS="1030" VPOS="370" WIDTH="111" HEIGHT="37" WC="0.96" CONTENT="other"/><SP WIDTH="17" VPOS="370" HPOS="1141"/>
+							<String ID="string_58" HPOS="1158" VPOS="370" WIDTH="40" HEIGHT="37" WC="0.96" CONTENT="of"/><SP WIDTH="15" VPOS="370" HPOS="1198"/>
+							<String ID="string_59" HPOS="1213" VPOS="370" WIDTH="95" HEIGHT="37" WC="0.96" CONTENT="their"/><SP WIDTH="17" VPOS="370" HPOS="1308"/>
+							<String ID="string_60" HPOS="1325" VPOS="370" WIDTH="229" HEIGHT="46" WC="0.96" CONTENT="daughters."/><SP WIDTH="18" VPOS="370" HPOS="1554"/>
+							<String ID="string_61" HPOS="1572" VPOS="372" WIDTH="85" HEIGHT="44" WC="0.70" CONTENT="“My" STYLE="underline"/><SP WIDTH="13" VPOS="372" HPOS="1657"/>
+							<String ID="string_62" HPOS="1670" VPOS="370" WIDTH="101" HEIGHT="43" WC="0.96" CONTENT="dear" STYLE="underline"/><SP WIDTH="13" VPOS="370" HPOS="1771"/>
+							<String ID="string_63" HPOS="1784" VPOS="372" WIDTH="70" HEIGHT="41" WC="0.96" CONTENT="Mr." STYLE="underline"/><SP WIDTH="17" VPOS="372" HPOS="1854"/>
+							<String ID="string_64" HPOS="1871" VPOS="372" WIDTH="184" HEIGHT="41" WC="0.96" CONTENT="Bennet,”"/><SP WIDTH="17" VPOS="372" HPOS="2055"/>
+							<String ID="string_65" HPOS="2072" VPOS="370" WIDTH="87" HEIGHT="37" WC="0.96" CONTENT="said"/><SP WIDTH="20" VPOS="370" HPOS="2159"/>
+							<String ID="string_66" HPOS="2179" VPOS="370" WIDTH="59" HEIGHT="37" WC="0.96" CONTENT="his"/>
+						</TextLine>
+						<TextLine ID="line_4" HPOS="303" VPOS="440" WIDTH="1889" HEIGHT="46">
+							<String ID="string_67" HPOS="303" VPOS="440" WIDTH="89" HEIGHT="46" WC="0.96" CONTENT="lady"/><SP WIDTH="15" VPOS="440" HPOS="392"/>
+							<String ID="string_68" HPOS="407" VPOS="444" WIDTH="39" HEIGHT="33" WC="0.96" CONTENT="to"/><SP WIDTH="18" VPOS="444" HPOS="446"/>
+							<String ID="string_69" HPOS="464" VPOS="440" WIDTH="74" HEIGHT="36" WC="0.96" CONTENT="him"/><SP WIDTH="20" VPOS="440" HPOS="538"/>
+							<String ID="string_70" HPOS="558" VPOS="449" WIDTH="79" HEIGHT="28" WC="0.96" CONTENT="one"/><SP WIDTH="18" VPOS="449" HPOS="637"/>
+							<String ID="string_71" HPOS="655" VPOS="440" WIDTH="84" HEIGHT="46" WC="0.96" CONTENT="day,"/><SP WIDTH="21" VPOS="440" HPOS="739"/>
+							<String ID="string_72" HPOS="760" VPOS="440" WIDTH="121" HEIGHT="37" WC="0.95" CONTENT="“have"/><SP WIDTH="16" VPOS="440" HPOS="881"/>
+							<String ID="string_73" HPOS="897" VPOS="449" WIDTH="77" HEIGHT="37" WC="0.96" CONTENT="you"/><SP WIDTH="20" VPOS="449" HPOS="974"/>
+							<String ID="string_74" HPOS="994" VPOS="440" WIDTH="130" HEIGHT="37" WC="0.96" CONTENT="heard" STYLE="bold"/><SP WIDTH="18" VPOS="440" HPOS="1124"/>
+							<String ID="string_75" HPOS="1142" VPOS="440" WIDTH="90" HEIGHT="37" WC="0.93" CONTENT="that" STYLE="bold"/><SP WIDTH="18" VPOS="440" HPOS="1232"/>
+							<String ID="string_76" HPOS="1250" VPOS="440" WIDTH="254" HEIGHT="37" WC="0.92" CONTENT="Netherfield" STYLE="bold"/><SP WIDTH="22" VPOS="440" HPOS="1504"/>
+							<String ID="string_77" HPOS="1526" VPOS="440" WIDTH="99" HEIGHT="37" WC="0.94" CONTENT="Park"/><SP WIDTH="17" VPOS="440" HPOS="1625"/>
+							<String ID="string_78" HPOS="1642" VPOS="440" WIDTH="31" HEIGHT="37" WC="0.94" CONTENT="is"/><SP WIDTH="19" VPOS="440" HPOS="1673"/>
+							<String ID="string_79" HPOS="1692" VPOS="440" WIDTH="50" HEIGHT="37" WC="0.96" CONTENT="let"/><SP WIDTH="15" VPOS="440" HPOS="1742"/>
+							<String ID="string_80" HPOS="1757" VPOS="444" WIDTH="40" HEIGHT="33" WC="0.96" CONTENT="at"/><SP WIDTH="15" VPOS="444" HPOS="1797"/>
+							<String ID="string_81" HPOS="1812" VPOS="440" WIDTH="123" HEIGHT="37" WC="0.53" CONTENT="last?”" STYLE="italics"/><SP WIDTH="14" VPOS="440" HPOS="1935"/>
+							<String ID="string_82" HPOS="1949" VPOS="442" WIDTH="63" HEIGHT="34" WC="0.95" CONTENT="Mr." STYLE="italics"/><SP WIDTH="21" VPOS="442" HPOS="2012"/>
+							<String ID="string_83" HPOS="2033" VPOS="442" WIDTH="159" HEIGHT="35" WC="0.96" CONTENT="Bennet" STYLE="italics"/>
+						</TextLine>
+						<TextLine ID="line_5" HPOS="303" VPOS="510" WIDTH="513" HEIGHT="46">
+							<String ID="string_84" HPOS="303" VPOS="510" WIDTH="144" HEIGHT="46" WC="0.96" CONTENT="replied"/><SP WIDTH="18" VPOS="510" HPOS="447"/>
+							<String ID="string_85" HPOS="465" VPOS="510" WIDTH="83" HEIGHT="37" WC="0.96" CONTENT="that"/><SP WIDTH="16" VPOS="510" HPOS="548"/>
+							<String ID="string_86" HPOS="564" VPOS="510" WIDTH="51" HEIGHT="37" WC="0.96" CONTENT="he"/><SP WIDTH="19" VPOS="510" HPOS="615"/>
+							<String ID="string_87" HPOS="634" VPOS="510" WIDTH="77" HEIGHT="37" WC="0.95" CONTENT="had"/><SP WIDTH="18" VPOS="510" HPOS="711"/>
+							<String ID="string_88" HPOS="729" VPOS="514" WIDTH="87" HEIGHT="33" WC="0.96" CONTENT="not." STYLE="bold italics"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

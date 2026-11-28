@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <title></title>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <meta name='ocr-system' content='tesseract 5.5.5' />
+  <meta name='ocr-capabilities' content='ocr_page ocr_carea ocr_par ocr_line ocrx_word ocrp_dir ocrp_lang ocrp_wconf'/>
+ </head>
+ <body>
+  <div class='ocr_page' id='page_1' title='image "/home/user/test/bench/newopts/images/fmt_mixed_sans.png"; bbox 0 0 2550 720; ppageno 0; scan_res 300 300'>
+   <div class='ocr_carea' id='block_1_1' title="bbox 301 160 2238 556">
+    <p class='ocr_par' id='par_1_1' lang='eng' title="bbox 301 160 2238 556">
+     <span class='ocr_line' id='line_1_1' title="bbox 303 160 2147 206; baseline -0.001 -9; x_size 47; x_descenders 10; x_ascenders 9">
+      <span class='ocrx_word' id='word_1_1' title='bbox 303 160 336 196; x_wconf 95'>in</span>
+      <span class='ocrx_word' id='word_1_2' title='bbox 356 160 600 206; x_wconf 96'>possession</span>
+      <span class='ocrx_word' id='word_1_3' title='bbox 619 160 659 197; x_wconf 96'>of</span>
+      <span class='ocrx_word' id='word_1_4' title='bbox 674 169 700 197; x_wconf 96'>a</span>
+      <span class='ocrx_word' id='word_1_5' title='bbox 716 160 823 206; x_wconf 96'>good</span>
+      <span class='ocrx_word' id='word_1_6' title='bbox 840 160 993 197; x_wconf 96'>fortune</span>
+      <span class='ocrx_word' id='word_1_7' title='bbox 1012 164 1128 197; x_wconf 96'>must</span>
+      <span class='ocrx_word' id='word_1_8' title='bbox 1145 160 1199 197; x_wconf 96'>be</span>
+      <span class='ocrx_word' id='word_1_9' title='bbox 1218 160 1255 196; x_wconf 96'>in</span>
+      <span class='ocrx_word' id='word_1_10' title='bbox 1273 164 1379 197; x_wconf 96'>want</span>
+      <span class='ocrx_word' id='word_1_11' title='bbox 1394 160 1434 197; x_wconf 96'>of</span>
+      <span class='ocrx_word' id='word_1_12' title='bbox 1450 169 1476 197; x_wconf 96'>a</span>
+      <span class='ocrx_word' id='word_1_13' title='bbox 1490 160 1588 197; x_wconf 96'>wife.</span>
+      <span class='ocrx_word' id='word_1_14' title='bbox 1608 162 1805 197; x_wconf 96'>However</span>
+      <span class='ocrx_word' id='word_1_15' title='bbox 1819 160 1905 197; x_wconf 96'>little</span>
+      <span class='ocrx_word' id='word_1_16' title='bbox 1921 160 2063 197; x_wconf 95'>known</span>
+      <span class='ocrx_word' id='word_1_17' title='bbox 2080 160 2147 197; x_wconf 96'>the</span>
+     </span>
+     <span class='ocr_line' id='line_1_2' title="bbox 301 230 2235 276; baseline 0.001 -10; x_size 47; x_descenders 10; x_ascenders 9">
+      <span class='ocrx_word' id='word_1_18' title='bbox 301 230 470 276; x_wconf 96'>feelings</span>
+      <span class='ocrx_word' id='word_1_19' title='bbox 488 239 530 267; x_wconf 96'>or</span>
+      <span class='ocrx_word' id='word_1_20' title='bbox 545 230 668 267; x_wconf 96'>views</span>
+      <span class='ocrx_word' id='word_1_21' title='bbox 686 230 735 267; x_wconf 96'>of</span>
+      <span class='ocrx_word' id='word_1_22' title='bbox 746 230 859 267; x_wconf 96'>such</span>
+      <span class='ocrx_word' id='word_1_23' title='bbox 888 239 901 267; x_wconf 96'>a</span>
+      <span class='ocrx_word' id='word_1_24' title='bbox 920 239 1011 267; x_wconf 96'>man</span>
+      <span class='ocrx_word' id='word_1_25' title='bbox 1031 239 1123 276; x_wconf 96'>may</span>
+      <span class='ocrx_word' id='word_1_26' title='bbox 1139 230 1190 267; x_wconf 96'>be</span>
+      <span class='ocrx_word' id='word_1_27' title='bbox 1208 239 1259 267; x_wconf 96'>on</span>
+      <span class='ocrx_word' id='word_1_28' title='bbox 1275 230 1340 273; x_wconf 95'>his</span>
+      <span class='ocrx_word' id='word_1_29' title='bbox 1353 230 1434 273; x_wconf 96'>first</span>
+      <span class='ocrx_word' id='word_1_30' title='bbox 1450 230 1626 276; x_wconf 95'>entering</span>
+      <span class='ocrx_word' id='word_1_31' title='bbox 1644 239 1670 267; x_wconf 96'>a</span>
+      <span class='ocrx_word' id='word_1_32' title='bbox 1687 230 2027 276; x_wconf 96'>neighbourhood,</span>
+      <span class='ocrx_word' id='word_1_33' title='bbox 2047 230 2121 267; x_wconf 95'>this</span>
+      <span class='ocrx_word' id='word_1_34' title='bbox 2138 230 2235 267; x_wconf 95'>truth</span>
+     </span>
+     <span class='ocr_line' id='line_1_3' title="bbox 303 300 2169 346; baseline 0.001 -10; x_size 46; x_descenders 9; x_ascenders 9">
+      <span class='ocrx_word' id='word_1_35' title='bbox 303 300 334 337; x_wconf 94'>is</span>
+      <span class='ocrx_word' id='word_1_36' title='bbox 352 309 401 337; x_wconf 94'>so</span>
+      <span class='ocrx_word' id='word_1_37' title='bbox 417 300 500 337; x_wconf 96'>well</span>
+      <span class='ocrx_word' id='word_1_38' title='bbox 518 300 620 337; x_wconf 96'>fixed</span>
+      <span class='ocrx_word' id='word_1_39' title='bbox 639 300 672 336; x_wconf 95'>in</span>
+      <span class='ocrx_word' id='word_1_40' title='bbox 690 300 757 337; x_wconf 96'>the</span>
+      <span class='ocrx_word' id='word_1_41' title='bbox 775 300 918 337; x_wconf 95'>minds</span>
+      <span class='ocrx_word' id='word_1_42' title='bbox 936 300 981 337; x_wconf 95'>of</span>
+      <span class='ocrx_word' id='word_1_43' title='bbox 996 300 1068 337; x_wconf 95'>the</span>
+      <span class='ocrx_word' id='word_1_44' title='bbox 1086 300 1345 346; x_wconf 96'>surrounding</span>
+      <span class='ocrx_word' id='word_1_45' title='bbox 1363 300 1540 343; x_wconf 95'>families,</span>
+      <span class='ocrx_word' id='word_1_46' title='bbox 1560 300 1642 337; x_wconf 96'>that</span>
+      <span class='ocrx_word' id='word_1_47' title='bbox 1659 300 1710 337; x_wconf 96'>he</span>
+      <span class='ocrx_word' id='word_1_48' title='bbox 1727 300 1761 337; x_wconf 96'>is</span>
+      <span class='ocrx_word' id='word_1_49' title='bbox 1778 300 2022 337; x_wconf 96'>considered</span>
+      <span class='ocrx_word' id='word_1_50' title='bbox 2035 309 2086 337; x_wconf 96'>as</span>
+      <span class='ocrx_word' id='word_1_51' title='bbox 2102 300 2169 337; x_wconf 96'>the</span>
+     </span>
+     <span class='ocr_line' id='line_1_4' title="bbox 303 370 2238 416; baseline 0.001 -10; x_size 47; x_descenders 10; x_ascenders 9">
+      <span class='ocrx_word' id='word_1_52' title='bbox 303 370 447 416; x_wconf 96'>rightful</span>
+      <span class='ocrx_word' id='word_1_53' title='bbox 467 374 647 416; x_wconf 95'>property</span>
+      <span class='ocrx_word' id='word_1_54' title='bbox 663 370 703 407; x_wconf 95'>of</span>
+      <span class='ocrx_word' id='word_1_55' title='bbox 718 379 846 407; x_wconf 96'>some</span>
+      <span class='ocrx_word' id='word_1_56' title='bbox 863 379 949 407; x_wconf 96'>one</span>
+      <span class='ocrx_word' id='word_1_57' title='bbox 966 379 1017 407; x_wconf 96'>or</span>
+      <span class='ocrx_word' id='word_1_58' title='bbox 1030 370 1141 407; x_wconf 96'>other</span>
+      <span class='ocrx_word' id='word_1_59' title='bbox 1158 370 1198 407; x_wconf 96'>of</span>
+      <span class='ocrx_word' id='word_1_60' title='bbox 1213 370 1308 407; x_wconf 96'>their</span>
+      <span class='ocrx_word' id='word_1_61' title='bbox 1325 370 1554 416; x_wconf 96'>daughters.</span>
+      <span class='ocrx_word' id='word_1_62' title='bbox 1572 372 1657 416; x_wconf 70'>“My</span>
+      <span class='ocrx_word' id='word_1_63' title='bbox 1670 370 1771 413; x_wconf 96'>dear</span>
+      <span class='ocrx_word' id='word_1_64' title='bbox 1784 372 1854 413; x_wconf 96'>Mr.</span>
+      <span class='ocrx_word' id='word_1_65' title='bbox 1871 372 2055 413; x_wconf 96'>Bennet,”</span>
+      <span class='ocrx_word' id='word_1_66' title='bbox 2072 370 2159 407; x_wconf 96'>said</span>
+      <span class='ocrx_word' id='word_1_67' title='bbox 2179 370 2238 407; x_wconf 96'>his</span>
+     </span>
+     <span class='ocr_line' id='line_1_5' title="bbox 303 440 2192 486; baseline -0.001 -9; x_size 46; x_descenders 9; x_ascenders 9">
+      <span class='ocrx_word' id='word_1_68' title='bbox 303 440 392 486; x_wconf 96'>lady</span>
+      <span class='ocrx_word' id='word_1_69' title='bbox 407 444 446 477; x_wconf 96'>to</span>
+      <span class='ocrx_word' id='word_1_70' title='bbox 464 440 538 476; x_wconf 96'>him</span>
+      <span class='ocrx_word' id='word_1_71' title='bbox 558 449 637 477; x_wconf 96'>one</span>
+      <span class='ocrx_word' id='word_1_72' title='bbox 655 440 739 486; x_wconf 96'>day,</span>
+      <span class='ocrx_word' id='word_1_73' title='bbox 760 440 881 477; x_wconf 95'>“have</span>
+      <span class='ocrx_word' id='word_1_74' title='bbox 897 449 974 486; x_wconf 96'>you</span>
+      <span class='ocrx_word' id='word_1_75' title='bbox 994 440 1124 477; x_wconf 96'>heard</span>
+      <span class='ocrx_word' id='word_1_76' title='bbox 1142 440 1232 477; x_wconf 93'>that</span>
+      <span class='ocrx_word' id='word_1_77' title='bbox 1250 440 1504 477; x_wconf 92'>Netherfield</span>
+      <span class='ocrx_word' id='word_1_78' title='bbox 1526 440 1625 477; x_wconf 94'>Park</span>
+      <span class='ocrx_word' id='word_1_79' title='bbox 1642 440 1673 477; x_wconf 94'>is</span>
+      <span class='ocrx_word' id='word_1_80' title='bbox 1692 440 1742 477; x_wconf 96'>let</span>
+      <span class='ocrx_word' id='word_1_81' title='bbox 1757 444 1797 477; x_wconf 96'>at</span>
+      <span class='ocrx_word' id='word_1_82' title='bbox 1812 440 1935 477; x_wconf 53'>last?”</span>
+      <span class='ocrx_word' id='word_1_83' title='bbox 1949 442 2012 476; x_wconf 95'>Mr.</span>
+      <span class='ocrx_word' id='word_1_84' title='bbox 2033 442 2192 477; x_wconf 96'>Bennet</span>
+     </span>
+     <span class='ocr_line' id='line_1_6' title="bbox 303 510 816 556; baseline 0 -9; x_size 47; x_descenders 10; x_ascenders 9">
+      <span class='ocrx_word' id='word_1_85' title='bbox 303 510 447 556; x_wconf 96'>replied</span>
+      <span class='ocrx_word' id='word_1_86' title='bbox 465 510 548 547; x_wconf 96'>that</span>
+      <span class='ocrx_word' id='word_1_87' title='bbox 564 510 615 547; x_wconf 96'>he</span>
+      <span class='ocrx_word' id='word_1_88' title='bbox 634 510 711 547; x_wconf 95'>had</span>
+      <span class='ocrx_word' id='word_1_89' title='bbox 729 514 816 547; x_wconf 96'>not.</span>
+     </span>
+    </p>
+   </div>
+  </div>
+ </body>
+</html>

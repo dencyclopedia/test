@@ -31,9 +31,9 @@ CARD
 
 Till 5
 
-Oo owWW II
+Oo owWwW I
 
-Ww
+w
 
 39.
 58
@@ -51,7 +51,7 @@ Sample receipt - not a real store
 -40
 20
 99
-~75
+75
 
 45
 29

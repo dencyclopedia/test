@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+ <head>
+  <title></title>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <meta name='ocr-system' content='tesseract 5.5.5' />
+  <meta name='ocr-capabilities' content='ocr_page ocr_carea ocr_par ocr_line ocrx_word ocrp_dir ocrp_lang ocrp_wconf'/>
+ </head>
+ <body>
+  <div class='ocr_page' id='page_1' title='image "/home/user/test/bench/newopts/images/fmt_allitalic_serif.png"; bbox 0 0 2550 720; ppageno 0; scan_res 300 300'>
+   <div class='ocr_carea' id='block_1_1' title="bbox 300 160 2243 556">
+    <p class='ocr_par' id='par_1_1' lang='eng' title="bbox 300 160 2243 556">
+     <span class='ocr_line' id='line_1_1' title="bbox 300 160 2052 206; baseline 0 -11; x_size 46; x_descenders 11; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_1' title='bbox 300 162 319 195; x_wconf 94'>I</span>
+      <span class='ocrx_word' id='word_1_2' title='bbox 331 160 497 195; x_wconf 95'>resolved</span>
+      <span class='ocrx_word' id='word_1_3' title='bbox 510 172 557 195; x_wconf 96'>on</span>
+      <span class='ocrx_word' id='word_1_4' title='bbox 574 172 630 206; x_wconf 96'>my</span>
+      <span class='ocrx_word' id='word_1_5' title='bbox 639 167 789 206; x_wconf 96'>present</span>
+      <span class='ocrx_word' id='word_1_6' title='bbox 802 160 1050 206; x_wconf 96'>undertaking.</span>
+      <span class='ocrx_word' id='word_1_7' title='bbox 1067 162 1086 195; x_wconf 94'>I</span>
+      <span class='ocrx_word' id='word_1_8' title='bbox 1098 172 1177 203; x_wconf 96'>can,</span>
+      <span class='ocrx_word' id='word_1_9' title='bbox 1195 172 1283 195; x_wconf 96'>even</span>
+      <span class='ocrx_word' id='word_1_10' title='bbox 1299 172 1386 203; x_wconf 95'>now,</span>
+      <span class='ocrx_word' id='word_1_11' title='bbox 1404 160 1603 195; x_wconf 96'>remember</span>
+      <span class='ocrx_word' id='word_1_12' title='bbox 1617 160 1675 195; x_wconf 96'>the</span>
+      <span class='ocrx_word' id='word_1_13' title='bbox 1691 160 1784 195; x_wconf 96'>hour</span>
+      <span class='ocrx_word' id='word_1_14' title='bbox 1797 160 1886 206; x_wconf 96'>from</span>
+      <span class='ocrx_word' id='word_1_15' title='bbox 1902 160 2018 195; x_wconf 96'>which</span>
+      <span class='ocrx_word' id='word_1_16' title='bbox 2033 162 2052 195; x_wconf 83'>I</span>
+     </span>
+     <span class='ocr_line' id='line_1_2' title="bbox 302 230 2076 276; baseline 0 -11; x_size 46; x_descenders 11; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_17' title='bbox 302 230 494 265; x_wconf 96'>dedicated</span>
+      <span class='ocrx_word' id='word_1_18' title='bbox 509 230 640 276; x_wconf 96'>myself</span>
+      <span class='ocrx_word' id='word_1_19' title='bbox 649 237 685 265; x_wconf 96'>to</span>
+      <span class='ocrx_word' id='word_1_20' title='bbox 700 230 769 265; x_wconf 96'>this</span>
+      <span class='ocrx_word' id='word_1_21' title='bbox 783 237 888 276; x_wconf 96'>great</span>
+      <span class='ocrx_word' id='word_1_22' title='bbox 901 232 1110 276; x_wconf 96'>enterprise.</span>
+      <span class='ocrx_word' id='word_1_23' title='bbox 1127 232 1146 265; x_wconf 92'>I</span>
+      <span class='ocrx_word' id='word_1_24' title='bbox 1158 230 1392 265; x_wconf 96'>commenced</span>
+      <span class='ocrx_word' id='word_1_25' title='bbox 1407 230 1452 276; x_wconf 93'>by</span>
+      <span class='ocrx_word' id='word_1_26' title='bbox 1467 232 1610 276; x_wconf 91'>inuring</span>
+      <span class='ocrx_word' id='word_1_27' title='bbox 1626 242 1682 276; x_wconf 96'>my</span>
+      <span class='ocrx_word' id='word_1_28' title='bbox 1697 230 1792 276; x_wconf 96'>body</span>
+      <span class='ocrx_word' id='word_1_29' title='bbox 1807 237 1842 265; x_wconf 96'>to</span>
+      <span class='ocrx_word' id='word_1_30' title='bbox 1858 230 2040 276; x_wconf 96'>hardship.</span>
+      <span class='ocrx_word' id='word_1_31' title='bbox 2057 232 2076 265; x_wconf 66'>I</span>
+     </span>
+     <span class='ocr_line' id='line_1_3' title="bbox 301 300 2173 346; baseline 0 -11; x_size 46; x_descenders 11; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_32' title='bbox 301 300 567 346; x_wconf 96'>accompanied</span>
+      <span class='ocrx_word' id='word_1_33' title='bbox 581 300 639 335; x_wconf 93'>the</span>
+      <span class='ocrx_word' id='word_1_34' title='bbox 654 300 921 346; x_wconf 92'>whale-fishers</span>
+      <span class='ocrx_word' id='word_1_35' title='bbox 936 312 983 335; x_wconf 96'>on</span>
+      <span class='ocrx_word' id='word_1_36' title='bbox 998 300 1141 335; x_wconf 96'>several</span>
+      <span class='ocrx_word' id='word_1_37' title='bbox 1156 300 1380 346; x_wconf 96'>expeditions</span>
+      <span class='ocrx_word' id='word_1_38' title='bbox 1396 307 1432 335; x_wconf 96'>to</span>
+      <span class='ocrx_word' id='word_1_39' title='bbox 1447 300 1505 335; x_wconf 96'>the</span>
+      <span class='ocrx_word' id='word_1_40' title='bbox 1519 300 1634 335; x_wconf 96'>North</span>
+      <span class='ocrx_word' id='word_1_41' title='bbox 1649 302 1733 343; x_wconf 96'>Sea;</span>
+      <span class='ocrx_word' id='word_1_42' title='bbox 1750 302 1769 335; x_wconf 96'>I</span>
+      <span class='ocrx_word' id='word_1_43' title='bbox 1780 300 1998 346; x_wconf 96'>voluntarily</span>
+      <span class='ocrx_word' id='word_1_44' title='bbox 2013 300 2173 335; x_wconf 96'>endured</span>
+     </span>
+     <span class='ocr_line' id='line_1_4' title="bbox 302 370 2243 416; baseline 0 -11; x_size 46; x_descenders 11; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_45' title='bbox 302 370 395 413; x_wconf 96'>cold,</span>
+      <span class='ocrx_word' id='word_1_46' title='bbox 412 370 556 416; x_wconf 95'>famine,</span>
+      <span class='ocrx_word' id='word_1_47' title='bbox 574 370 687 413; x_wconf 96'>thirst,</span>
+      <span class='ocrx_word' id='word_1_48' title='bbox 704 370 778 405; x_wconf 95'>and</span>
+      <span class='ocrx_word' id='word_1_49' title='bbox 791 377 889 405; x_wconf 96'>want</span>
+      <span class='ocrx_word' id='word_1_50' title='bbox 901 370 944 416; x_wconf 97'>of</span>
+      <span class='ocrx_word' id='word_1_51' title='bbox 952 370 1067 416; x_wconf 95'>sleep;</span>
+      <span class='ocrx_word' id='word_1_52' title='bbox 1083 372 1102 405; x_wconf 96'>I</span>
+      <span class='ocrx_word' id='word_1_53' title='bbox 1113 370 1210 416; x_wconf 96'>often</span>
+      <span class='ocrx_word' id='word_1_54' title='bbox 1226 370 1372 405; x_wconf 96'>worked</span>
+      <span class='ocrx_word' id='word_1_55' title='bbox 1387 370 1519 405; x_wconf 96'>harder</span>
+      <span class='ocrx_word' id='word_1_56' title='bbox 1533 370 1618 405; x_wconf 96'>than</span>
+      <span class='ocrx_word' id='word_1_57' title='bbox 1635 370 1693 405; x_wconf 96'>the</span>
+      <span class='ocrx_word' id='word_1_58' title='bbox 1708 382 1874 405; x_wconf 96'>common</span>
+      <span class='ocrx_word' id='word_1_59' title='bbox 1889 370 2023 405; x_wconf 96'>sailors</span>
+      <span class='ocrx_word' id='word_1_60' title='bbox 2039 370 2168 416; x_wconf 96'>during</span>
+      <span class='ocrx_word' id='word_1_61' title='bbox 2185 370 2243 405; x_wconf 96'>the</span>
+     </span>
+     <span class='ocr_line' id='line_1_5' title="bbox 302 440 2080 486; baseline 0 -11; x_size 46; x_descenders 11; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_62' title='bbox 302 440 372 486; x_wconf 96'>day</span>
+      <span class='ocrx_word' id='word_1_63' title='bbox 386 440 460 475; x_wconf 96'>and</span>
+      <span class='ocrx_word' id='word_1_64' title='bbox 474 440 628 475; x_wconf 96'>devoted</span>
+      <span class='ocrx_word' id='word_1_65' title='bbox 642 452 698 486; x_wconf 96'>my</span>
+      <span class='ocrx_word' id='word_1_66' title='bbox 713 440 832 486; x_wconf 96'>nights</span>
+      <span class='ocrx_word' id='word_1_67' title='bbox 848 447 884 475; x_wconf 96'>to</span>
+      <span class='ocrx_word' id='word_1_68' title='bbox 899 440 957 475; x_wconf 96'>the</span>
+      <span class='ocrx_word' id='word_1_69' title='bbox 972 440 1076 486; x_wconf 96'>study</span>
+      <span class='ocrx_word' id='word_1_70' title='bbox 1090 440 1133 486; x_wconf 96'>of</span>
+      <span class='ocrx_word' id='word_1_71' title='bbox 1142 440 1402 483; x_wconf 96'>mathematics,</span>
+      <span class='ocrx_word' id='word_1_72' title='bbox 1420 440 1478 475; x_wconf 97'>the</span>
+      <span class='ocrx_word' id='word_1_73' title='bbox 1493 440 1619 486; x_wconf 96'>theory</span>
+      <span class='ocrx_word' id='word_1_74' title='bbox 1633 440 1676 486; x_wconf 96'>of</span>
+      <span class='ocrx_word' id='word_1_75' title='bbox 1685 440 1872 483; x_wconf 96'>medicine,</span>
+      <span class='ocrx_word' id='word_1_76' title='bbox 1889 440 1963 475; x_wconf 96'>and</span>
+      <span class='ocrx_word' id='word_1_77' title='bbox 1978 440 2080 475; x_wconf 96'>those</span>
+     </span>
+     <span class='ocr_line' id='line_1_6' title="bbox 302 510 2012 556; baseline 0 -11; x_size 46; x_descenders 11; x_ascenders 12">
+      <span class='ocrx_word' id='word_1_78' title='bbox 302 510 482 545; x_wconf 96'>branches</span>
+      <span class='ocrx_word' id='word_1_79' title='bbox 497 510 540 556; x_wconf 96'>of</span>
+      <span class='ocrx_word' id='word_1_80' title='bbox 544 510 713 556; x_wconf 96'>physical</span>
+      <span class='ocrx_word' id='word_1_81' title='bbox 727 512 872 545; x_wconf 96'>science</span>
+      <span class='ocrx_word' id='word_1_82' title='bbox 887 510 976 556; x_wconf 96'>from</span>
+      <span class='ocrx_word' id='word_1_83' title='bbox 992 510 1108 545; x_wconf 95'>which</span>
+      <span class='ocrx_word' id='word_1_84' title='bbox 1124 522 1146 545; x_wconf 96'>a</span>
+      <span class='ocrx_word' id='word_1_85' title='bbox 1162 510 1271 545; x_wconf 96'>naval</span>
+      <span class='ocrx_word' id='word_1_86' title='bbox 1285 510 1502 545; x_wconf 96'>adventurer</span>
+      <span class='ocrx_word' id='word_1_87' title='bbox 1516 510 1629 556; x_wconf 96'>might</span>
+      <span class='ocrx_word' id='word_1_88' title='bbox 1642 510 1764 545; x_wconf 96'>derive</span>
+      <span class='ocrx_word' id='word_1_89' title='bbox 1780 510 1838 545; x_wconf 96'>the</span>
+      <span class='ocrx_word' id='word_1_90' title='bbox 1851 517 2012 556; x_wconf 96'>greatest</span>
+     </span>
+    </p>
+   </div>
+  </div>
+ </body>
+</html>

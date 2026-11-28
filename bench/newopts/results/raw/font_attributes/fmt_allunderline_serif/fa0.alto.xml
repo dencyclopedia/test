@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns="http://www.loc.gov/standards/alto/ns-v3#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v3# http://www.loc.gov/alto/v3/alto-3-0.xsd">
+	<Description>
+		<MeasurementUnit>pixel</MeasurementUnit>
+		<sourceImageInformation>
+			<fileName>/home/user/test/bench/newopts/images/fmt_allunderline_serif.png</fileName>
+		</sourceImageInformation>
+		<OCRProcessing ID="OCR_0">
+			<ocrProcessingStep>
+				<processingSoftware>
+					<softwareName>Tesseract</softwareName>
+					<softwareVersion>5.5.5</softwareVersion>
+				</processingSoftware>
+			</ocrProcessingStep>
+		</OCRProcessing>
+	</Description>
+	<Layout>
+		<Page WIDTH="2550" HEIGHT="580" PHYSICAL_IMG_NR="0" ID="page_0">
+			<PrintSpace HPOS="0" VPOS="0" WIDTH="2550" HEIGHT="580">
+				<ComposedBlock ID="cblock_0" HPOS="300" VPOS="160" WIDTH="1925" HEIGHT="46">
+					<TextBlock ID="block_0" HPOS="300" VPOS="160" WIDTH="1925" HEIGHT="46">
+						<TextLine ID="line_0" HPOS="300" VPOS="160" WIDTH="1925" HEIGHT="46">
+							<String ID="string_0" HPOS="300" VPOS="172" WIDTH="89" HEIGHT="28" WC="0.95" CONTENT="very"/><SP WIDTH="12" VPOS="172" HPOS="389"/>
+							<String ID="string_1" HPOS="401" VPOS="160" WIDTH="91" HEIGHT="35" WC="0.95" CONTENT="tired"/><SP WIDTH="13" VPOS="160" HPOS="492"/>
+							<String ID="string_2" HPOS="505" VPOS="160" WIDTH="43" HEIGHT="43" WC="0.96" CONTENT="of"/><SP WIDTH="14" VPOS="160" HPOS="548"/>
+							<String ID="string_3" HPOS="562" VPOS="162" WIDTH="122" HEIGHT="38" WC="0.95" CONTENT="sitting"/><SP WIDTH="13" VPOS="162" HPOS="684"/>
+							<String ID="string_4" HPOS="697" VPOS="160" WIDTH="51" HEIGHT="46" WC="0.95" CONTENT="by"/><SP WIDTH="11" VPOS="160" HPOS="748"/>
+							<String ID="string_5" HPOS="759" VPOS="160" WIDTH="65" HEIGHT="43" WC="0.96" CONTENT="her"/><SP WIDTH="14" VPOS="160" HPOS="824"/>
+							<String ID="string_6" HPOS="838" VPOS="162" WIDTH="103" HEIGHT="33" WC="0.96" CONTENT="sister"/><SP WIDTH="13" VPOS="162" HPOS="941"/>
+							<String ID="string_7" HPOS="954" VPOS="172" WIDTH="51" HEIGHT="31" WC="0.96" CONTENT="on"/><SP WIDTH="11" VPOS="172" HPOS="1005"/>
+							<String ID="string_8" HPOS="1016" VPOS="160" WIDTH="62" HEIGHT="43" WC="0.96" CONTENT="the"/><SP WIDTH="12" VPOS="160" HPOS="1078"/>
+							<String ID="string_9" HPOS="1090" VPOS="160" WIDTH="106" HEIGHT="43" WC="0.96" CONTENT="bank,"/><SP WIDTH="18" VPOS="160" HPOS="1196"/>
+							<String ID="string_10" HPOS="1214" VPOS="160" WIDTH="69" HEIGHT="35" WC="0.96" CONTENT="and"/><SP WIDTH="13" VPOS="160" HPOS="1283"/>
+							<String ID="string_11" HPOS="1296" VPOS="160" WIDTH="43" HEIGHT="43" WC="0.96" CONTENT="of"/><SP WIDTH="12" VPOS="160" HPOS="1339"/>
+							<String ID="string_12" HPOS="1351" VPOS="160" WIDTH="135" HEIGHT="40" WC="0.96" CONTENT="having"/><SP WIDTH="15" VPOS="160" HPOS="1486"/>
+							<String ID="string_13" HPOS="1501" VPOS="160" WIDTH="150" HEIGHT="40" WC="0.96" CONTENT="nothing"/><SP WIDTH="13" VPOS="160" HPOS="1651"/>
+							<String ID="string_14" HPOS="1664" VPOS="167" WIDTH="40" HEIGHT="36" WC="0.96" CONTENT="to"/><SP WIDTH="12" VPOS="167" HPOS="1704"/>
+							<String ID="string_15" HPOS="1716" VPOS="160" WIDTH="65" HEIGHT="43" WC="0.96" CONTENT="do:"/><SP WIDTH="14" VPOS="160" HPOS="1781"/>
+							<String ID="string_16" HPOS="1795" VPOS="172" WIDTH="90" HEIGHT="23" WC="0.96" CONTENT="once"/><SP WIDTH="14" VPOS="172" HPOS="1885"/>
+							<String ID="string_17" HPOS="1899" VPOS="172" WIDTH="43" HEIGHT="31" WC="0.96" CONTENT="or"/><SP WIDTH="12" VPOS="172" HPOS="1942"/>
+							<String ID="string_18" HPOS="1954" VPOS="162" WIDTH="106" HEIGHT="33" WC="0.96" CONTENT="twice"/><SP WIDTH="14" VPOS="162" HPOS="2060"/>
+							<String ID="string_19" HPOS="2074" VPOS="160" WIDTH="68" HEIGHT="43" WC="0.96" CONTENT="she"/><SP WIDTH="12" VPOS="160" HPOS="2142"/>
+							<String ID="string_20" HPOS="2154" VPOS="160" WIDTH="71" HEIGHT="35" WC="0.96" CONTENT="had"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_1" HPOS="301" VPOS="200" WIDTH="384" HEIGHT="3"></GraphicalElement >
+				<GraphicalElement ID="cblock_2" HPOS="1351" VPOS="200" WIDTH="712" HEIGHT="3"></GraphicalElement >
+				<ComposedBlock ID="cblock_3" HPOS="301" VPOS="230" WIDTH="1863" HEIGHT="43">
+					<TextBlock ID="block_1" HPOS="301" VPOS="230" WIDTH="1863" HEIGHT="43">
+						<TextLine ID="line_1" HPOS="301" VPOS="230" WIDTH="1863" HEIGHT="43">
+							<String ID="string_21" HPOS="301" VPOS="230" WIDTH="140" HEIGHT="40" WC="0.92" CONTENT="peeped"/><SP WIDTH="14" VPOS="230" HPOS="441"/>
+							<String ID="string_22" HPOS="455" VPOS="232" WIDTH="75" HEIGHT="33" WC="0.95" CONTENT="into"/><SP WIDTH="14" VPOS="232" HPOS="530"/>
+							<String ID="string_23" HPOS="544" VPOS="230" WIDTH="62" HEIGHT="43" WC="0.96" CONTENT="the"/><SP WIDTH="12" VPOS="230" HPOS="606"/>
+							<String ID="string_24" HPOS="618" VPOS="230" WIDTH="100" HEIGHT="35" WC="0.96" CONTENT="book"/><SP WIDTH="12" VPOS="230" HPOS="718"/>
+							<String ID="string_25" HPOS="730" VPOS="230" WIDTH="65" HEIGHT="43" WC="0.95" CONTENT="her"/><SP WIDTH="14" VPOS="230" HPOS="795"/>
+							<String ID="string_26" HPOS="809" VPOS="232" WIDTH="103" HEIGHT="33" WC="0.96" CONTENT="sister"/><SP WIDTH="13" VPOS="232" HPOS="912"/>
+							<String ID="string_27" HPOS="925" VPOS="242" WIDTH="76" HEIGHT="23" WC="0.96" CONTENT="was"/><SP WIDTH="15" VPOS="242" HPOS="1001"/>
+							<String ID="string_28" HPOS="1016" VPOS="230" WIDTH="158" HEIGHT="40" WC="0.96" CONTENT="reading,"/><SP WIDTH="15" VPOS="230" HPOS="1174"/>
+							<String ID="string_29" HPOS="1189" VPOS="230" WIDTH="65" HEIGHT="43" WC="0.96" CONTENT="but"/><SP WIDTH="12" VPOS="230" HPOS="1254"/>
+							<String ID="string_30" HPOS="1266" VPOS="232" WIDTH="29" HEIGHT="41" WC="0.96" CONTENT="it"/><SP WIDTH="12" VPOS="232" HPOS="1295"/>
+							<String ID="string_31" HPOS="1307" VPOS="230" WIDTH="71" HEIGHT="35" WC="0.96" CONTENT="had"/><SP WIDTH="13" VPOS="230" HPOS="1378"/>
+							<String ID="string_32" HPOS="1391" VPOS="242" WIDTH="51" HEIGHT="31" WC="0.96" CONTENT="no"/><SP WIDTH="13" VPOS="242" HPOS="1442"/>
+							<String ID="string_33" HPOS="1455" VPOS="232" WIDTH="156" HEIGHT="38" WC="0.96" CONTENT="pictures"/><SP WIDTH="13" VPOS="232" HPOS="1611"/>
+							<String ID="string_34" HPOS="1624" VPOS="242" WIDTH="43" HEIGHT="31" WC="0.96" CONTENT="or"/><SP WIDTH="14" VPOS="242" HPOS="1667"/>
+							<String ID="string_35" HPOS="1681" VPOS="232" WIDTH="271" HEIGHT="33" WC="0.96" CONTENT="conversations"/><SP WIDTH="14" VPOS="232" HPOS="1952"/>
+							<String ID="string_36" HPOS="1966" VPOS="232" WIDTH="40" HEIGHT="41" WC="0.96" CONTENT="in"/><SP WIDTH="11" VPOS="232" HPOS="2006"/>
+							<String ID="string_37" HPOS="2017" VPOS="232" WIDTH="41" HEIGHT="41" WC="0.96" CONTENT="it,"/><SP WIDTH="14" VPOS="232" HPOS="2058"/>
+							<String ID="string_38" HPOS="2072" VPOS="230" WIDTH="92" HEIGHT="35" WC="0.96" CONTENT="“and"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_4" HPOS="301" VPOS="270" WIDTH="877" HEIGHT="3"></GraphicalElement >
+				<GraphicalElement ID="cblock_5" HPOS="1453" VPOS="270" WIDTH="712" HEIGHT="3"></GraphicalElement >
+				<ComposedBlock ID="cblock_6" HPOS="300" VPOS="300" WIDTH="1795" HEIGHT="43">
+					<TextBlock ID="block_2" HPOS="300" VPOS="300" WIDTH="1795" HEIGHT="43">
+						<TextLine ID="line_2" HPOS="300" VPOS="300" WIDTH="1795" HEIGHT="43">
+							<String ID="string_39" HPOS="300" VPOS="300" WIDTH="97" HEIGHT="35" WC="0.96" CONTENT="what"/><SP WIDTH="14" VPOS="300" HPOS="397"/>
+							<String ID="string_40" HPOS="411" VPOS="302" WIDTH="31" HEIGHT="33" WC="0.96" CONTENT="is"/><SP WIDTH="14" VPOS="302" HPOS="442"/>
+							<String ID="string_41" HPOS="456" VPOS="300" WIDTH="58" HEIGHT="35" WC="0.96" CONTENT="the"/><SP WIDTH="16" VPOS="300" HPOS="514"/>
+							<String ID="string_42" HPOS="530" VPOS="312" WIDTH="64" HEIGHT="23" WC="0.96" CONTENT="use"/><SP WIDTH="16" VPOS="312" HPOS="594"/>
+							<String ID="string_43" HPOS="610" VPOS="300" WIDTH="40" HEIGHT="35" WC="0.96" CONTENT="of"/><SP WIDTH="14" VPOS="300" HPOS="650"/>
+							<String ID="string_44" HPOS="664" VPOS="312" WIDTH="20" HEIGHT="23" WC="0.96" CONTENT="a"/><SP WIDTH="13" VPOS="312" HPOS="684"/>
+							<String ID="string_45" HPOS="697" VPOS="300" WIDTH="133" HEIGHT="40" WC="0.95" CONTENT="book,”"/><SP WIDTH="14" VPOS="300" HPOS="830"/>
+							<String ID="string_46" HPOS="844" VPOS="300" WIDTH="153" HEIGHT="40" WC="0.95" CONTENT="thought"/><SP WIDTH="13" VPOS="300" HPOS="997"/>
+							<String ID="string_47" HPOS="1010" VPOS="300" WIDTH="106" HEIGHT="35" WC="0.95" CONTENT="Alice"/><SP WIDTH="16" VPOS="300" HPOS="1116"/>
+							<String ID="string_48" HPOS="1132" VPOS="300" WIDTH="173" HEIGHT="35" WC="0.96" CONTENT="“without"/><SP WIDTH="14" VPOS="300" HPOS="1305"/>
+							<String ID="string_49" HPOS="1319" VPOS="302" WIDTH="156" HEIGHT="38" WC="0.95" CONTENT="pictures"/><SP WIDTH="13" VPOS="302" HPOS="1475"/>
+							<String ID="string_50" HPOS="1488" VPOS="312" WIDTH="43" HEIGHT="31" WC="0.96" CONTENT="or"/><SP WIDTH="14" VPOS="312" HPOS="1531"/>
+							<String ID="string_51" HPOS="1545" VPOS="302" WIDTH="315" HEIGHT="33" WC="0.96" CONTENT="conversations?”"/><SP WIDTH="14" VPOS="302" HPOS="1860"/>
+							<String ID="string_52" HPOS="1874" VPOS="302" WIDTH="54" HEIGHT="41" WC="0.96" CONTENT="So"/><SP WIDTH="11" VPOS="302" HPOS="1928"/>
+							<String ID="string_53" HPOS="1939" VPOS="300" WIDTH="68" HEIGHT="43" WC="0.95" CONTENT="she"/><SP WIDTH="12" VPOS="300" HPOS="2007"/>
+							<String ID="string_54" HPOS="2019" VPOS="312" WIDTH="76" HEIGHT="23" WC="0.96" CONTENT="was"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_7" HPOS="697" VPOS="340" WIDTH="1166" HEIGHT="3"></GraphicalElement >
+				<ComposedBlock ID="cblock_8" HPOS="302" VPOS="370" WIDTH="1436" HEIGHT="46">
+					<TextBlock ID="block_3" HPOS="302" VPOS="370" WIDTH="1436" HEIGHT="46">
+						<TextLine ID="line_3" HPOS="302" VPOS="370" WIDTH="1436" HEIGHT="46">
+							<String ID="string_55" HPOS="302" VPOS="370" WIDTH="229" HEIGHT="46" WC="0.96" CONTENT="considering"/><SP WIDTH="14" VPOS="370" HPOS="531"/>
+							<String ID="string_56" HPOS="545" VPOS="372" WIDTH="40" HEIGHT="41" WC="0.96" CONTENT="in"/><SP WIDTH="12" VPOS="372" HPOS="585"/>
+							<String ID="string_57" HPOS="597" VPOS="370" WIDTH="65" HEIGHT="43" WC="0.96" CONTENT="her"/><SP WIDTH="14" VPOS="370" HPOS="662"/>
+							<String ID="string_58" HPOS="676" VPOS="382" WIDTH="83" HEIGHT="23" WC="0.96" CONTENT="own"/><SP WIDTH="14" VPOS="382" HPOS="759"/>
+							<String ID="string_59" HPOS="773" VPOS="370" WIDTH="101" HEIGHT="35" WC="0.96" CONTENT="mind"/><SP WIDTH="13" VPOS="370" HPOS="874"/>
+							<String ID="string_60" HPOS="887" VPOS="370" WIDTH="59" HEIGHT="46" WC="0.96" CONTENT="(as"/><SP WIDTH="12" VPOS="370" HPOS="946"/>
+							<String ID="string_61" HPOS="958" VPOS="370" WIDTH="85" HEIGHT="35" WC="0.94" CONTENT="well"/><SP WIDTH="13" VPOS="370" HPOS="1043"/>
+							<String ID="string_62" HPOS="1056" VPOS="382" WIDTH="43" HEIGHT="31" WC="0.96" CONTENT="as"/><SP WIDTH="11" VPOS="382" HPOS="1099"/>
+							<String ID="string_63" HPOS="1110" VPOS="370" WIDTH="68" HEIGHT="43" WC="0.96" CONTENT="she"/><SP WIDTH="14" VPOS="370" HPOS="1178"/>
+							<String ID="string_64" HPOS="1192" VPOS="370" WIDTH="118" HEIGHT="40" WC="0.96" CONTENT="could,"/><SP WIDTH="16" VPOS="370" HPOS="1310"/>
+							<String ID="string_65" HPOS="1326" VPOS="370" WIDTH="59" HEIGHT="43" WC="0.96" CONTENT="for"/><SP WIDTH="11" VPOS="370" HPOS="1385"/>
+							<String ID="string_66" HPOS="1396" VPOS="370" WIDTH="63" HEIGHT="43" WC="0.96" CONTENT="the"/><SP WIDTH="11" VPOS="370" HPOS="1459"/>
+							<String ID="string_67" HPOS="1470" VPOS="370" WIDTH="65" HEIGHT="43" WC="0.96" CONTENT="hot"/><SP WIDTH="11" VPOS="370" HPOS="1535"/>
+							<String ID="string_68" HPOS="1546" VPOS="370" WIDTH="74" HEIGHT="46" WC="0.96" CONTENT="day"/><SP WIDTH="13" VPOS="370" HPOS="1620"/>
+							<String ID="string_69" HPOS="1633" VPOS="370" WIDTH="105" HEIGHT="35" WC="0.96" CONTENT="made"/>
+						</TextLine>
+					</TextBlock>
+				</ComposedBlock>
+				<GraphicalElement ID="cblock_9" HPOS="673" VPOS="410" WIDTH="641" HEIGHT="3"></GraphicalElement >
+			</PrintSpace>
+		</Page>
+	</Layout>
+</alto>

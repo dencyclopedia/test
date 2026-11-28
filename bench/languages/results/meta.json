@@ -1,11 +1,19 @@
 {
- "date_utc": "2026-11-18T07:49:14Z",
+ "date_utc": "2026-11-28T05:20:05Z",
  "machine": "development container (accuracy only; timings from this machine are not published)",
- "os": "Linux-6.18.44-fc-v595-x86_64-with-glibc2.39",
- "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "os": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
  "cores": 4,
+ "engine_default": "5.5.5",
  "python": "3.13.18",
  "tesseract_binaries": {
+  "5.5.5": {
+   "path": "/opt/tess555/bin/tesseract",
+   "version": [
+    "tesseract 5.5.5",
+    " leptonica-1.82.0"
+   ]
+  },
   "5.5.4": {
    "path": "/opt/tess554/bin/tesseract",
    "version": [
@@ -35,17 +43,17 @@
    "commit": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
   }
  },
- "repo_git_sha": "1c4e20231682930dba61abec5f99209115d3a955",
+ "repo_git_sha": "d7bd94c02eb20c8d7ed9d6553f326dd0be039215",
  "corpus_manifest": "corpus/manifest.json",
  "env": {
   "OMP_THREAD_LIMIT": "1"
  },
  "metrics": "tools/metrics.py (CER/WER after NFC + whitespace collapse; case and punctuation kept)",
  "commands": {
-  "fast": "/opt/tess554/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata_fast -l <lang> --oem 1 --psm 3",
-  "standard": "/opt/tess554/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata -l <lang> --oem 1 --psm 3",
-  "best": "/opt/tess554/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata_best -l <lang> --oem 1 --psm 3",
-  "standard+pis1": "/opt/tess554/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata -l <lang> --oem 1 --psm 3 -c preserve_interword_spaces=1"
+  "fast": "/opt/tess555/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata_fast -l <lang> --oem 1 --psm 3",
+  "standard": "/opt/tess555/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata -l <lang> --oem 1 --psm 3",
+  "best": "/opt/tess555/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata_best -l <lang> --oem 1 --psm 3",
+  "standard+pis1": "/opt/tess555/bin/tesseract <image> stdout --tessdata-dir /opt/tessdata/tessdata -l <lang> --oem 1 --psm 3 -c preserve_interword_spaces=1"
  },
  "images": 28
 }
