@@ -1,5 +1,5 @@
 {
-  "date_utc": "2026-11-28T07:37:07+00:00",
+  "date_utc": "2026-11-28T08:15:58+00:00",
   "runner": "github-actions",
   "runner_image": "ubuntu24 20261122.23.1",
   "os": "Ubuntu 24.04.5 LTS",
@@ -14,8 +14,8 @@
     "tessdata": "ced78752cc61322fb554c280d13360b35b8684e4",
     "tessdata_best": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
   },
-  "git_sha": "9804af372b4229e27a8d1608cebcf4a1d9c2b4db",
-  "run_url": "https://github.com/dencyclopedia/test/actions/runs/46119392458",
+  "git_sha": "42262cc01c6e8fb5dc90ea27c2a13d45a7da6420",
+  "run_url": "https://github.com/dencyclopedia/test/actions/runs/46122410162",
   "python": "3.12.3",
   "input": "synthetic: 10 images 2481x1170 px 300 DPI (Pride and Prejudice, Liberation Serif 11pt, seeded scan noise) + tiny.png (one word)",
   "model": "eng from tessdata_fast (pinned commit) unless a row says otherwise",
