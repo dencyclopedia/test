@@ -1,23 +1,12 @@
 {
- "date_utc": "2026-11-28T05:20:38Z",
- "machine": "GitHub Actions runner (ubuntu24, image 20261122.23.1, run 46110984826)",
+ "date_utc": "2026-11-29T04:24:33Z",
+ "machine": "GitHub Actions runner (ubuntu24, image 20261122.23.1, run 46224247966)",
  "os": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
  "cpu": "Intel(R) Xeon(R) 6975P-C",
  "cores": 4,
  "engine_default": "5.5.5",
  "python": "3.12.3",
  "tesseract_binaries": {
-  "5.5.5": {
-   "path": "/opt/tess555/bin/tesseract",
-   "version": [
-    "tesseract 5.5.5",
-    " leptonica-1.82.0"
-   ]
-  },
-  "5.5.4": {
-   "path": "/opt/tess554/bin/tesseract",
-   "version": null
-  },
   "5.3.4": {
    "path": "/usr/bin/tesseract",
    "version": null
@@ -37,7 +26,7 @@
    "commit": "e12c65a915945e4c28e237a9b52bc4a8f39a0cec"
   }
  },
- "repo_git_sha": "a6fa865540abd61fa98e77ec279920788a6ea746",
+ "repo_git_sha": "7ffcd33286c0fd67c4592b8dceaea6f3cf2e2ffb",
  "corpus_manifest": "corpus/manifest.json",
  "env": {
   "OMP_THREAD_LIMIT": "1"
