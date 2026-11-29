@@ -20,10 +20,17 @@ CORPUS = REPO / "corpus"
 sys.path.insert(0, str(REPO / "tools"))
 import metrics  # noqa: E402  (tools/metrics.py)
 
-# Engine binaries. DEFAULT_VERSION is what every bench uses unless it asks for another one (5.5.4 is kept for
-# comparison runs, 5.3.4 is the Ubuntu 24.04 apt package). Override with TESS_VERSION / TESS555 / TESS554.
-TESS = {"5.5.5": os.environ.get("TESS555", "/opt/tess555/bin/tesseract"),
-        "5.5.4": os.environ.get("TESS554", "/opt/tess554/bin/tesseract"), "5.3.4": "/usr/bin/tesseract"}
+# Engine binaries. DEFAULT_VERSION is what every bench uses unless it asks for another one (older versions are kept for
+# comparison runs, 5.3.4 is the Ubuntu 24.04 apt package). Any version X.Y.Z resolves to $TESSXYZ (e.g. TESS556) or,
+# when that is not set, to /opt/tessXYZ/bin/tesseract (what bench/accuracy/build-tesseract.sh builds), so a new
+# release needs no code change: set TESS_VERSION=X.Y.Z (see tools/bump_version.sh for the rest).
+class _Engines(dict):
+    def __missing__(self, version):
+        digits = version.replace(".", "")
+        return os.environ.get("TESS" + digits, f"/opt/tess{digits}/bin/tesseract")
+
+
+TESS = _Engines({"5.3.4": "/usr/bin/tesseract"})
 DEFAULT_VERSION = os.environ.get("TESS_VERSION", "5.5.5")
 TESSDATA_ROOT = Path(os.environ.get("TESSDATA_ROOT", "/opt/tessdata"))
 MODELS = {"fast": TESSDATA_ROOT / "tessdata_fast", "standard": TESSDATA_ROOT / "tessdata",
