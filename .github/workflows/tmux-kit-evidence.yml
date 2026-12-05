@@ -48,10 +48,11 @@ jobs:
           tar xjf busybox-1.36.1.tar.bz2 && cd busybox-1.36.1
           make allnoconfig > /dev/null
           for o in BUSYBOX ASH SH_IS_ASH AWK GREP SED TR CUT SORT TAIL HEAD WC FIND CAT ID DIRNAME LS SLEEP TOUCH MKDIR CP RM MV ENV BASE64 STTY TEST ECHO PRINTF; do echo "CONFIG_$o=y" >> .config; done
+          printf 'CONFIG_SHA1_HWACCEL=n\nCONFIG_SHA256_HWACCEL=n\n' >> .config
           yes "" | make oldconfig > /dev/null
           # macOS ar refuses to make an archive with no members, and allnoconfig leaves many directories empty: write an empty archive
           printf '#!/bin/sh\nif [ $# -le 2 ]; then printf "!<arch>\\n" > "$2"; exit 0; fi\nexec /usr/bin/ar "$@"\n' > "$PWD/ar-wrap" && chmod +x "$PWD/ar-wrap"
-          make -j4 AR="$PWD/ar-wrap" busybox > "$RUNNER_TEMP/busybox-build.log" 2>&1 || { tail -60 "$RUNNER_TEMP/busybox-build.log"; exit 1; }
+          make -j4 AR="$PWD/ar-wrap" EXTRA_CFLAGS="-D__bswap16=__builtin_bswap16 -D__bswap32=__builtin_bswap32 -D__bswap64=__builtin_bswap64" busybox > "$RUNNER_TEMP/busybox-build.log" 2>&1 || { tail -60 "$RUNNER_TEMP/busybox-build.log"; exit 1; }
           cp busybox "$RUNNER_TEMP/bbbin/busybox" && "$RUNNER_TEMP/bbbin/busybox" sh -c 'echo busybox sh works'
           echo "$RUNNER_TEMP/bbbin" >> "$GITHUB_PATH"
       - name: Build tmux 3.2a, 3.4 and 3.8 from the official tarballs
@@ -59,6 +60,7 @@ jobs:
           if [ "$RUNNER_OS" = macOS ]; then
             export PATH="$(brew --prefix bison)/bin:$PATH" PKG_CONFIG_PATH="$(brew --prefix ncurses)/lib/pkgconfig:$(brew --prefix libevent)/lib/pkgconfig:$(brew --prefix utf8proc)/lib/pkgconfig"
             UTF8PROC=--enable-utf8proc
+            export CPPFLAGS="-I$(brew --prefix utf8proc)/include" LDFLAGS="-L$(brew --prefix utf8proc)/lib"
           else
             UTF8PROC=
           fi
