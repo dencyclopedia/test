@@ -50,6 +50,8 @@ jobs:
           for o in BUSYBOX ASH SH_IS_ASH AWK GREP SED TR CUT SORT TAIL HEAD WC FIND CAT ID DIRNAME LS SLEEP TOUCH MKDIR CP RM MV ENV BASE64 STTY TEST ECHO PRINTF; do echo "CONFIG_$o=y" >> .config; done
           printf 'CONFIG_SHA1_HWACCEL=n\nCONFIG_SHA256_HWACCEL=n\n' >> .config
           yes "" | make oldconfig > /dev/null
+          # Apple's linker has none of the GNU ld options busybox passes with -Wl,--...
+          sed -i '' -E 's/-Wl,--[a-zA-Z-]+(=[^ ]*)?//g' Makefile Makefile.flags
           # macOS ar refuses to make an archive with no members, and allnoconfig leaves many directories empty: write an empty archive
           printf '#!/bin/sh\nif [ $# -le 2 ]; then printf "!<arch>\\n" > "$2"; exit 0; fi\nexec /usr/bin/ar "$@"\n' > "$PWD/ar-wrap" && chmod +x "$PWD/ar-wrap"
           make -j4 AR="$PWD/ar-wrap" EXTRA_CFLAGS="-Wno-error=implicit-function-declaration -Wno-implicit-function-declaration -Wno-int-conversion -D__bswap16=__builtin_bswap16 -D__bswap32=__builtin_bswap32 -D__bswap64=__builtin_bswap64" busybox > "$RUNNER_TEMP/busybox-build.log" 2>&1 || { tail -60 "$RUNNER_TEMP/busybox-build.log"; exit 1; }
