@@ -1,0 +1,66 @@
+# Runs the tmux Setup Kit suite on Linux and macOS: against the tmux the OS package manager installs, and against tmux 3.8
+# built from the official tarball. Uploads the results JSON as an artifact; add those files to RESULTS.md with
+#   python3 docs/kit/build_kit.py --tmux-dir ... --reuse ... --matrix FILE...
+# This file is not active until someone copies it to .github/workflows/.
+name: tmux-kit-evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/upbeat-volta-fdndl6]
+    paths: ['tmux-kit/**', '.github/workflows/tmux-kit-evidence.yml']
+permissions:
+  contents: read
+jobs:
+  suite:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      TMUX_VERSION: "3.8"
+      TMUX_SHA256: e79c699c7e949dccd0a4a125e17b8d1261e311b16979dbc8eb34542f3966d82e
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tmux-kit
+      - name: Unpack the shipped zip
+        run: cd tmux-kit && unzip -q tmux-setup-kit-1.0.zip
+      - name: Install tmux from the OS package manager and build dependencies
+        run: |
+          if [ "$RUNNER_OS" = Linux ]; then
+            sudo apt-get update
+            sudo apt-get install -y tmux libevent-dev libncurses-dev bison busybox-static strace shellcheck devscripts
+          else
+            brew install tmux libevent ncurses bison pkg-config
+          fi
+          tmux -V
+      - name: Build tmux ${{ env.TMUX_VERSION }} from the official tarball
+        run: |
+          mkdir -p "$RUNNER_TEMP/tmux-src" && cd "$RUNNER_TEMP/tmux-src"
+          curl -fsSLO "https://github.com/tmux/tmux/releases/download/${TMUX_VERSION}/tmux-${TMUX_VERSION}.tar.gz"
+          if [ "$RUNNER_OS" = Linux ]; then
+            echo "${TMUX_SHA256}  tmux-${TMUX_VERSION}.tar.gz" | sha256sum -c -
+          else
+            echo "${TMUX_SHA256}  tmux-${TMUX_VERSION}.tar.gz" | shasum -a 256 -c -
+          fi
+          tar xzf "tmux-${TMUX_VERSION}.tar.gz" && cd "tmux-${TMUX_VERSION}"
+          if [ "$RUNNER_OS" = macOS ]; then
+            export PATH="$(brew --prefix bison)/bin:$PATH" PKG_CONFIG_PATH="$(brew --prefix ncurses)/lib/pkgconfig:$(brew --prefix libevent)/lib/pkgconfig"
+          fi
+          ./configure --prefix="$RUNNER_TEMP/tmux-${TMUX_VERSION}"
+          make -j4
+          make install
+          "$RUNNER_TEMP/tmux-${TMUX_VERSION}/bin/tmux" -V
+      - name: Run the suite
+        run: |
+          mkdir -p "$RUNNER_TEMP/kit-out"
+          python3 tmux-kit/tmux-setup-kit-1.0/tests/run_all.py \
+            --tmux "system=$(command -v tmux)" \
+            --tmux "${TMUX_VERSION}=$RUNNER_TEMP/tmux-${TMUX_VERSION}/bin/tmux" \
+            --json "$RUNNER_TEMP/kit-out/results-${{ matrix.os }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kit-results-${{ matrix.os }}
+          path: ${{ runner.temp }}/kit-out/results-${{ matrix.os }}.json
