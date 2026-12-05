@@ -1,0 +1,47 @@
+name: pdfplumber-kit-evidence
+# Runs the built field-guide zip on Linux, Windows and macOS across Python versions; uploads run_all.py's JSON.
+on:
+  push:
+    branches: [claude/upbeat-volta-fdndl6]
+    paths: ['pdfplumber-kit/**', '.github/workflows/pdfplumber-kit-evidence.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  run-kit:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest, macos-latest]
+        python: ["3.10", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: pdfplumber-kit
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          allow-prereleases: true
+      - name: Install the pinned dependencies
+        run: python -m pip install pdfplumber==0.11.11 pandas openpyxl
+      - name: Unzip the kit (Python, so the same step works on every OS)
+        run: python -c "import zipfile; zipfile.ZipFile('pdfplumber-kit/pdfplumber-table-field-guide-1.0.zip').extractall('unzipped')"
+      - name: Run every recipe
+        working-directory: unzipped/pdfplumber-table-field-guide-1.0
+        run: python run_all.py --json "../../results-${{ matrix.os }}-py${{ matrix.python }}.json"
+      - name: Runner details
+        if: always()
+        shell: python
+        run: |
+          import platform, os, json
+          print(json.dumps({"os": os.environ.get("RUNNER_OS"), "image": os.environ.get("ImageOS"), "platform": platform.platform(),
+                            "machine": platform.machine(), "cpus": os.cpu_count()}))
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kit-results-${{ matrix.os }}-py${{ matrix.python }}
+          path: results-${{ matrix.os }}-py${{ matrix.python }}.json
+          if-no-files-found: warn
