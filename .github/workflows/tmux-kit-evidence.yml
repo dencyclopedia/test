@@ -34,10 +34,24 @@ jobs:
             sudo apt-get update
             sudo apt-get install -y tmux libevent-dev libncurses-dev bison busybox-static strace shellcheck devscripts
           else
-            brew install tmux libevent ncurses bison pkg-config busybox shellcheck checkbashisms
+            brew install tmux libevent ncurses bison pkg-config shellcheck checkbashisms
           fi
           tmux -V
           command -v busybox shellcheck checkbashisms || true
+      - name: Build busybox 1.36.1 from source (macOS has no package for it; best effort, the suite says when it is missing)
+        if: runner.os == 'macOS'
+        continue-on-error: true
+        run: |
+          mkdir -p "$RUNNER_TEMP/bbsrc" "$RUNNER_TEMP/bbbin" && cd "$RUNNER_TEMP/bbsrc"
+          curl -fsSLO https://busybox.net/downloads/busybox-1.36.1.tar.bz2
+          echo "b8cc24c9574d809e7279c3be349795c5d5ceb6fdf19ca709f80cde50e47de314  busybox-1.36.1.tar.bz2" | shasum -a 256 -c -
+          tar xjf busybox-1.36.1.tar.bz2 && cd busybox-1.36.1
+          make allnoconfig > /dev/null
+          for o in BUSYBOX ASH SH_IS_ASH AWK GREP SED TR CUT SORT TAIL HEAD WC FIND CAT ID DIRNAME LS SLEEP TOUCH MKDIR CP RM MV ENV BASE64 STTY TEST ECHO PRINTF; do echo "CONFIG_$o=y" >> .config; done
+          yes "" | make oldconfig > /dev/null
+          make -j4 busybox > "$RUNNER_TEMP/busybox-build.log" 2>&1 || { tail -30 "$RUNNER_TEMP/busybox-build.log"; exit 1; }
+          cp busybox "$RUNNER_TEMP/bbbin/busybox" && "$RUNNER_TEMP/bbbin/busybox" sh -c 'echo busybox sh works'
+          echo "$RUNNER_TEMP/bbbin" >> "$GITHUB_PATH"
       - name: Build tmux 3.2a, 3.4 and 3.8 from the official tarballs
         run: |
           if [ "$RUNNER_OS" = macOS ]; then
