@@ -1,7 +1,10 @@
-# Runs the tmux Setup Kit suite on Linux and macOS: against the tmux the OS package manager installs, and against tmux 3.8
-# built from the official tarball. Uploads the results JSON as an artifact; add those files to RESULTS.md with
+# Runs the tmux Setup Kit suite on Linux and macOS. Each OS runs the suite against
+#   system  the tmux the OS package manager installs (apt / brew), whatever version that is,
+#   3.2a, 3.4, 3.8  tmux built from the official tarballs (sha256 checked),
+# so there are always genuinely different versions for the cross-version tests. The four runs go in parallel, are merged,
+# and the merged results JSON is uploaded. Put the files in RESULTS.md with
 #   python3 docs/kit/build_kit.py --tmux-dir ... --reuse ... --matrix FILE...
-# This file is not active until someone copies it to .github/workflows/.
+# Not active until copied to .github/workflows/. KIT is where the kit lives in the repository.
 name: tmux-kit-evidence
 on:
   workflow_dispatch:
@@ -18,49 +21,59 @@ jobs:
         os: [ubuntu-24.04, macos-latest]
     runs-on: ${{ matrix.os }}
     env:
-      TMUX_VERSION: "3.8"
-      TMUX_SHA256: e79c699c7e949dccd0a4a125e17b8d1261e311b16979dbc8eb34542f3966d82e
+      KIT: tmux-kit/tmux-setup-kit-1.0
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: tmux-kit
       - name: Unpack the shipped zip
         run: cd tmux-kit && unzip -q tmux-setup-kit-1.0.zip
-      - name: Install tmux from the OS package manager and build dependencies
+      - name: Install tmux and tools from the OS package manager
         run: |
           if [ "$RUNNER_OS" = Linux ]; then
             sudo apt-get update
             sudo apt-get install -y tmux libevent-dev libncurses-dev bison busybox-static strace shellcheck devscripts
           else
-            brew install tmux libevent ncurses bison pkg-config
+            brew install tmux libevent ncurses bison pkg-config busybox shellcheck checkbashisms
           fi
           tmux -V
-      - name: Build tmux ${{ env.TMUX_VERSION }} from the official tarball
+          command -v busybox shellcheck checkbashisms || true
+      - name: Build tmux 3.2a, 3.4 and 3.8 from the official tarballs
         run: |
-          mkdir -p "$RUNNER_TEMP/tmux-src" && cd "$RUNNER_TEMP/tmux-src"
-          curl -fsSLO "https://github.com/tmux/tmux/releases/download/${TMUX_VERSION}/tmux-${TMUX_VERSION}.tar.gz"
-          if [ "$RUNNER_OS" = Linux ]; then
-            echo "${TMUX_SHA256}  tmux-${TMUX_VERSION}.tar.gz" | sha256sum -c -
-          else
-            echo "${TMUX_SHA256}  tmux-${TMUX_VERSION}.tar.gz" | shasum -a 256 -c -
-          fi
-          tar xzf "tmux-${TMUX_VERSION}.tar.gz" && cd "tmux-${TMUX_VERSION}"
           if [ "$RUNNER_OS" = macOS ]; then
             export PATH="$(brew --prefix bison)/bin:$PATH" PKG_CONFIG_PATH="$(brew --prefix ncurses)/lib/pkgconfig:$(brew --prefix libevent)/lib/pkgconfig"
           fi
-          ./configure --prefix="$RUNNER_TEMP/tmux-${TMUX_VERSION}"
-          make -j4
-          make install
-          "$RUNNER_TEMP/tmux-${TMUX_VERSION}/bin/tmux" -V
-      - name: Run the suite
+          sha() { if [ "$RUNNER_OS" = Linux ]; then sha256sum -c -; else shasum -a 256 -c -; fi; }
+          for spec in 3.2a:551553a4f82beaa8dadc9256800bcc284d7c000081e47aa6ecbb6ff36eacd05f \
+                      3.4:551ab8dea0bf505c0ad6b7bb35ef567cdde0ccb84357df142c254f35a23e19aa \
+                      3.8:e79c699c7e949dccd0a4a125e17b8d1261e311b16979dbc8eb34542f3966d82e; do
+            v=${spec%%:*}; h=${spec#*:}
+            mkdir -p "$RUNNER_TEMP/src-$v" && cd "$RUNNER_TEMP/src-$v"
+            curl -fsSLO "https://github.com/tmux/tmux/releases/download/$v/tmux-$v.tar.gz"
+            echo "$h  tmux-$v.tar.gz" | sha
+            tar xzf "tmux-$v.tar.gz" && cd "tmux-$v"
+            ./configure --prefix="$RUNNER_TEMP/tmux-$v" > "$RUNNER_TEMP/configure-$v.log" 2>&1 || { tail -30 "$RUNNER_TEMP/configure-$v.log"; exit 1; }
+            make -j4 > "$RUNNER_TEMP/make-$v.log" 2>&1 || { tail -40 "$RUNNER_TEMP/make-$v.log"; exit 1; }
+            make install > /dev/null
+            "$RUNNER_TEMP/tmux-$v/bin/tmux" -V
+          done
+      - name: Run the suite (one process per tmux build, in parallel)
         run: |
-          mkdir -p "$RUNNER_TEMP/kit-out"
-          python3 tmux-kit/tmux-setup-kit-1.0/tests/run_all.py \
-            --tmux "system=$(command -v tmux)" \
-            --tmux "${TMUX_VERSION}=$RUNNER_TEMP/tmux-${TMUX_VERSION}/bin/tmux" \
-            --json "$RUNNER_TEMP/kit-out/results-${{ matrix.os }}.json"
+          out="$RUNNER_TEMP/kit-out"; mkdir -p "$out"
+          args="--tmux system=$(command -v tmux) --tmux 3.2a=$RUNNER_TEMP/tmux-3.2a/bin/tmux --tmux 3.4=$RUNNER_TEMP/tmux-3.4/bin/tmux --tmux 3.8=$RUNNER_TEMP/tmux-3.8/bin/tmux"
+          pids=""
+          for label in system 3.2a 3.4 3.8; do
+            python3 "$KIT/tests/run_all.py" $args --version "$label" --json "$out/part-$label.json" > "$out/log-$label.txt" 2>&1 &
+            pids="$pids $!"
+          done
+          rc=0; for p in $pids; do wait "$p" || rc=1; done
+          for label in system 3.2a 3.4 3.8; do echo "=== $label"; grep -E "FAIL|skip|passed|^        " "$out/log-$label.txt" | head -60; done
+          python3 "$KIT/tests/run_all.py" --merge "$out/results-${{ matrix.os }}.json" "$out"/part-*.json
+          exit $rc
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: kit-results-${{ matrix.os }}
-          path: ${{ runner.temp }}/kit-out/results-${{ matrix.os }}.json
+          path: |
+            ${{ runner.temp }}/kit-out/results-${{ matrix.os }}.json
+            ${{ runner.temp }}/kit-out/log-*.txt
