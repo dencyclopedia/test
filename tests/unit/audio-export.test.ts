@@ -1,4 +1,4 @@
-import { execFileSync } from "node:child_process";
+import { execFileSync, spawnSync } from "node:child_process";
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -106,31 +106,36 @@ describe("stitch", () => {
   });
 });
 
-describe("MP3 writer (LAME via wasm-media-encoders)", () => {
-  it("encodes speech-rate audio to a decodable MP3 of the right duration", async () => {
-    const mp3 = await encodeMp3(sine(220, 1.5, 24000), 24000);
-    expect(mp3.length).toBeGreaterThan(1000);
-    // MPEG frame sync: 11 set bits at the start (no ID3 tag expected from this encoder).
-    expect(mp3[0]).toBe(0xff);
-    expect(mp3[1]! & 0xe0).toBe(0xe0);
+const hasFfprobe = spawnSync("ffprobe", ["-version"]).status === 0;
 
-    const dir = mkdtempSync(join(tmpdir(), "mp3-"));
-    const file = join(dir, "t.mp3");
-    writeFileSync(file, mp3);
-    const duration = Number(
-      execFileSync("ffprobe", [
-        "-v",
-        "error",
-        "-show_entries",
-        "format=duration",
-        "-of",
-        "csv=p=0",
-        file,
-      ]).toString(),
-    );
-    expect(duration).toBeGreaterThan(1.4);
-    expect(duration).toBeLessThan(1.7);
-  });
+describe("MP3 writer (LAME via wasm-media-encoders)", () => {
+  it.skipIf(!hasFfprobe)(
+    "encodes speech-rate audio to a decodable MP3 of the right duration",
+    async () => {
+      const mp3 = await encodeMp3(sine(220, 1.5, 24000), 24000);
+      expect(mp3.length).toBeGreaterThan(1000);
+      // MPEG frame sync: 11 set bits at the start (no ID3 tag expected from this encoder).
+      expect(mp3[0]).toBe(0xff);
+      expect(mp3[1]! & 0xe0).toBe(0xe0);
+
+      const dir = mkdtempSync(join(tmpdir(), "mp3-"));
+      const file = join(dir, "t.mp3");
+      writeFileSync(file, mp3);
+      const duration = Number(
+        execFileSync("ffprobe", [
+          "-v",
+          "error",
+          "-show_entries",
+          "format=duration",
+          "-of",
+          "csv=p=0",
+          file,
+        ]).toString(),
+      );
+      expect(duration).toBeGreaterThan(1.4);
+      expect(duration).toBeLessThan(1.7);
+    },
+  );
 
   it("accepts a sample rate LAME does not list by resampling", async () => {
     const mp3 = await encodeMp3(sine(220, 0.5, 20000), 20000);
