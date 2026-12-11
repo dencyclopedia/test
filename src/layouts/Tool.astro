@@ -1,0 +1,29 @@
+---
+// Tool layout (docs/DESIGN.md §3.6): tool surface in columns 1-8, 300 px rail in columns 9-12.
+// Below 1280 px the rail content moves under the tool and the ad zone is not shown.
+import Base from "./Base.astro";
+import AdSlot from "../components/ads/AdSlot.astro";
+
+interface Props {
+  title: string;
+  description?: string | undefined;
+  noindex?: boolean | undefined;
+  lang?: string;
+}
+const { lang, ...head } = Astro.props;
+---
+
+<Base {...head} {...(lang ? { lang } : {})}>
+  <div class="shell" data-layout="tool" data-rail="true">
+    <div class="shell__main">
+      <section aria-label="Text to speech tool" class="tool-surface">
+        <slot name="tool" />
+      </section>
+      <slot />
+    </div>
+    <aside class="shell__rail" aria-label="Sidebar">
+      <slot name="rail" />
+      <AdSlot zone="rail" id="rail" class="mt-6" />
+    </aside>
+  </div>
+</Base>

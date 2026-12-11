@@ -1,0 +1,21 @@
+---
+// A useful panel that stands in for an ad (docs/ADS.md §3). Never styled like an ad.
+interface Props {
+  title: string;
+  href?: string;
+  cta?: string;
+}
+const { title, href, cta } = Astro.props;
+---
+
+<div class="house-panel">
+  <p class="house-panel__title">{title}</p>
+  <div class="house-panel__body">
+    <slot />
+  </div>
+  {href && cta && (
+    <a class="house-panel__cta" href={href}>
+      {cta}
+    </a>
+  )}
+</div>

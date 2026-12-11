@@ -1,0 +1,76 @@
+---
+// Real-engine harness (docs/BUILD.md step 10). noindex, not in the sitemap. Loads an engine in its
+// worker and reports timing, so tests and manual runs can check it in a real browser.
+import Page from "../layouts/Page.astro";
+---
+
+<Page title="Engine harness (dev)" noindex>
+  <h1>Engine harness</h1>
+  <p id="engine-status">idle</p>
+  <script>
+    import { createSupertonicClient } from "../engines/supertonic";
+    import { selfCheck } from "../core/selfcheck";
+
+    interface RunOptions {
+      device: "webgpu" | "wasm";
+      text: string;
+      voice?: string;
+      settings?: Record<string, unknown>;
+    }
+    const status = document.getElementById("engine-status")!;
+    (window as unknown as { runSupertonic: unknown }).runSupertonic = async (
+      o: RunOptions,
+    ) => {
+      const client = createSupertonicClient();
+      try {
+        const t0 = performance.now();
+        status.textContent = "loading";
+        const r = await client.load({
+          device: o.device,
+          onProgress: (l, t) => (status.textContent = `loading ${l}/${t}`),
+        });
+        const loadMs = performance.now() - t0;
+        if (!r.ok) return { load: r, loadMs };
+        const parts: Float32Array[] = [];
+        let sr = 0;
+        let firstMs = 0;
+        const t1 = performance.now();
+        await client.speak(
+          {
+            text: o.text,
+            voiceId: o.voice ?? "F1",
+            settings: o.settings ?? {},
+          },
+          (c) => {
+            if (!parts.length) firstMs = performance.now() - t1;
+            parts.push(c.audio);
+            sr = c.sampleRate;
+          },
+        );
+        const totalMs = performance.now() - t1;
+        const all = new Float32Array(parts.reduce((n, p) => n + p.length, 0));
+        let at = 0;
+        for (const p of parts) {
+          all.set(p, at);
+          at += p.length;
+        }
+        const audioSec = all.length / sr;
+        const check = selfCheck(all, sr, { chars: o.text.length });
+        status.textContent = "done";
+        return {
+          load: r,
+          loadMs,
+          firstMs,
+          totalMs,
+          audioSec,
+          rtf: totalMs / 1000 / audioSec,
+          chunks: parts.length,
+          sampleRate: sr,
+          check,
+        };
+      } finally {
+        client.dispose();
+      }
+    };
+  </script>
+</Page>

@@ -1,0 +1,12 @@
+---
+// Voice Field playground and poster source (docs/BUILD.md step 8). noindex, not in the sitemap.
+import Page from "../layouts/Page.astro";
+import FieldDemo from "../visual/FieldDemo";
+---
+
+<Page title="Voice Field (dev)" noindex>
+  <h1>Voice Field</h1>
+  <FieldDemo client:only="react">
+    <p slot="fallback">Loading…</p>
+  </FieldDemo>
+</Page>

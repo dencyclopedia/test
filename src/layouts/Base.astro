@@ -1,0 +1,32 @@
+---
+import { ClientRouter } from "astro:transitions";
+import Head from "../seo/Head.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+interface Props {
+  title: string;
+  description?: string | undefined;
+  noindex?: boolean | undefined;
+  lang?: string;
+}
+const { title, description, noindex, lang = "en" } = Astro.props;
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <Head title={title} description={description} noindex={noindex} />
+    <ClientRouter />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">
+      Skip to content
+    </a>
+    <Header />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

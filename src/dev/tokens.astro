@@ -1,0 +1,67 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
+
+const tokens = [
+  "bg",
+  "bg-raised",
+  "bg-sunken",
+  "line",
+  "text",
+  "text-muted",
+  "text-faint",
+  "accent",
+  "good",
+  "warn",
+  "bad",
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <BaseHead />
+    <meta name="robots" content="noindex" />
+    <title>Design tokens (dev)</title>
+  </head>
+  <body class="p-6">
+    <main class="mx-auto max-w-5xl">
+      <div class="flex items-center justify-between">
+        <h1 class="font-display text-5xl">
+          Design <em>tokens</em>
+        </h1>
+        <ThemeToggle />
+      </div>
+      <p class="text-muted">
+        Body text in Geist. Numbers in mono:{" "}
+        <span class="tabular">0123456789 1:24.50</span>
+      </p>
+      <h2 class="mt-8 text-3xl font-semibold">Both themes side by side</h2>
+      <div class="mt-4 grid gap-6 md:grid-cols-2">
+        {["dark", "light"].map((theme) => (
+          <section
+            data-theme={theme}
+            data-testid={`panel-${theme}`}
+            class="rounded-card border border-line bg-bg p-6 text-text"
+          >
+            <h3 class="text-xl font-semibold">{theme}</h3>
+            <ul class="mt-4 grid gap-2">
+              {tokens.map((t) => (
+                <li class="flex items-center gap-3">
+                  <span
+                    class="inline-block h-6 w-6 rounded-control border border-line"
+                    style={`background: var(--${t})`}
+                  />
+                  <code class="tabular">--{t}</code>
+                </li>
+              ))}
+            </ul>
+            <button class="mt-4 rounded-control bg-accent px-4 py-2 text-accent-ink">
+              Primary
+            </button>
+          </section>
+        ))}
+      </div>
+    </main>
+  </body>
+</html>

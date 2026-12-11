@@ -1,0 +1,16 @@
+---
+// Minimal head for now; step 14 adds canonical, hreflang, Open Graph, Twitter and JSON-LD.
+import BaseHead from "../components/BaseHead.astro";
+
+interface Props {
+  title: string;
+  description?: string | undefined;
+  noindex?: boolean | undefined;
+}
+const { title, description, noindex = false } = Astro.props;
+---
+
+<BaseHead />
+<title>{title}</title>
+{description && <meta name="description" content={description} />}
+{noindex && <meta name="robots" content="noindex" />}

@@ -1,0 +1,67 @@
+---
+// Heatmap matrix: rows x columns. Cell fill is capped so the printed value always keeps AA contrast.
+import { fmt } from "./scale";
+
+interface Props {
+  title: string;
+  rows: string[];
+  cols: string[];
+  /** values[row][col]; null = not measured (shown as an en dash). */
+  values: (number | null)[][];
+  unit?: string;
+  /** Larger is better (default) or smaller is better (flips the fill). */
+  higherIsBetter?: boolean;
+}
+const {
+  title,
+  rows,
+  cols,
+  values,
+  unit = "",
+  higherIsBetter = true,
+} = Astro.props;
+const flat = values.flat().filter((v): v is number => v !== null);
+const lo = Math.min(...flat);
+const hi = Math.max(...flat);
+const t = (v: number) => {
+  const f = hi === lo ? 0.5 : (v - lo) / (hi - lo);
+  return higherIsBetter ? f : 1 - f;
+};
+---
+
+<figure class="chart chart--matrix">
+  <div class="chart__scroll">
+    <table class="matrix">
+      <caption>{title}</caption>
+      <thead>
+        <tr>
+          <td></td>
+          {cols.map((c) => (
+            <th scope="col">{c}</th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((r, i) => (
+          <tr>
+            <th scope="row">{r}</th>
+            {cols.map((_, j) => {
+              const v = values[i]?.[j] ?? null;
+              return v === null ? (
+                <td class="matrix__cell matrix__cell--empty tabular">–</td>
+              ) : (
+                <td
+                  class="matrix__cell tabular"
+                  style={`background: color-mix(in oklab, var(--accent) ${Math.round(8 + t(v) * 47)}%, var(--bg-raised))`}
+                >
+                  {fmt(v)}
+                  {unit}
+                </td>
+              );
+            })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</figure>

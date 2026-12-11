@@ -1,0 +1,204 @@
+---
+// Gallery of every component in every state (docs/BUILD.md step 4). noindex, not in the sitemap.
+import Page from "../layouts/Page.astro";
+import Button from "../components/Button.astro";
+import Badge from "../components/Badge.astro";
+import Tabs from "../components/Tabs.astro";
+import DataTable from "../components/DataTable.astro";
+import AudioPlayer from "../components/AudioPlayer.astro";
+import BarChart from "../components/charts/BarChart.astro";
+import DotPlot from "../components/charts/DotPlot.astro";
+import Matrix from "../components/charts/Matrix.astro";
+import Sparkline from "../components/charts/Sparkline.astro";
+import AdSlot from "../components/ads/AdSlot.astro";
+import HousePanel from "../components/ads/HousePanel.astro";
+import { Demos } from "../components/react/Demos";
+import { voiceColor } from "../design/voiceColor";
+import { toneDataUri } from "./tone";
+
+const tone = toneDataUri();
+const peaks = Array.from(
+  { length: 40 },
+  (_, i) => 0.2 + 0.7 * Math.abs(Math.sin(i / 4)) * Math.abs(Math.cos(i / 9)),
+);
+const columns = [
+  { key: "voice", label: "Voice", sortable: true },
+  { key: "model", label: "Model", sortable: true },
+  { key: "ms", label: "First audio (ms)", numeric: true, sortable: true },
+];
+const rows = [
+  { voice: "af_heart", model: "Kokoro", ms: 410 },
+  { voice: "M1", model: "Supertonic", ms: 180 },
+  { voice: "alba", model: "Piper", ms: 95 },
+];
+const swatches: [string, string][] = [
+  ["kokoro", "af_heart"],
+  ["supertonic", "M1"],
+  ["kitten", "expr-voice-2-m"],
+  ["phonon", "v1"],
+  ["piper", "alba"],
+  ["pocket", "cosette"],
+  ["espeak", "en"],
+];
+---
+
+<Page title="Component gallery (dev)" noindex>
+  <div class="gallery">
+    <h1 class="font-display text-5xl">
+      Component <em>gallery</em>
+    </h1>
+    <p class="text-muted">
+      Every component in every state. Toggle the theme in the header.
+    </p>
+
+    <section aria-labelledby="g-buttons">
+      <h2 id="g-buttons">Buttons and badges</h2>
+      <div class="row">
+        <Button variant="primary">Speak</Button>
+        <Button>Download</Button>
+        <Button variant="ghost">Cancel</Button>
+        <Button variant="primary" disabled>
+          Disabled
+        </Button>
+        <Button href="/voices/">As a link</Button>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <Badge>Apache-2.0</Badge>
+        <Badge tone="good">Commercial use OK</Badge>
+        <Badge tone="warn">Check voice license</Badge>
+        <Badge tone="bad">Non-commercial</Badge>
+        <Badge tone="accent">Experimental</Badge>
+      </div>
+    </section>
+
+    <section aria-labelledby="g-voice">
+      <h2 id="g-voice">Voice colours</h2>
+      <div class="row">
+        {swatches.map(([m, v]) => {
+          const c = voiceColor(m, v, "dark");
+          const l = voiceColor(m, v, "light");
+          return (
+            <span class="badge">
+              <svg width="12" height="12" aria-hidden="true">
+                <circle cx="6" cy="6" r="6" fill={c.core} class="dark-only" />
+                <circle cx="6" cy="6" r="6" fill={l.core} class="light-only" />
+              </svg>
+              &nbsp;{m}/{v}
+            </span>
+          );
+        })}
+      </div>
+    </section>
+
+    <section aria-labelledby="g-audio">
+      <h2 id="g-audio">Audio player</h2>
+      <AudioPlayer src={tone} title="Sample tone" peaks={peaks} duration={1} />
+    </section>
+
+    <section aria-labelledby="g-table">
+      <h2 id="g-table">Data table</h2>
+      <DataTable
+        caption="First audio by voice"
+        columns={columns}
+        rows={rows}
+        filterable
+        filterLabel="Filter voices"
+      />
+    </section>
+
+    <section aria-labelledby="g-charts">
+      <h2 id="g-charts">Charts</h2>
+      <div class="grid gap-8 md:grid-cols-2">
+        <BarChart
+          title="Dates read correctly (%)"
+          unit="%"
+          max={100}
+          items={[
+            { label: "Supertonic", value: 98 },
+            { label: "Kokoro", value: 92 },
+            { label: "Piper", value: 81 },
+          ]}
+        />
+        <DotPlot
+          title="Word error rate (%)"
+          unit="%"
+          items={[
+            { label: "Kokoro", value: 3.1, low: 2.4, high: 3.9 },
+            { label: "Piper", value: 5.2, low: 4.1, high: 6.3 },
+          ]}
+        />
+        <Matrix
+          title="Words per minute"
+          rows={["Kokoro", "Piper"]}
+          cols={["English", "Spanish", "French"]}
+          values={[
+            [160, 150, null],
+            [140, 135, 130],
+          ]}
+        />
+        <div>
+          <p class="text-muted">
+            Sparkline{" "}
+            <Sparkline values={[3, 5, 4, 8, 7, 9]} label="Speed, last 6 runs" />
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="g-tabs">
+      <h2 id="g-tabs">Tabs (all panels in the DOM)</h2>
+      <Tabs
+        label="Example tabs"
+        tabs={[
+          { id: "a", label: "Voices" },
+          { id: "b", label: "Speed" },
+          { id: "c", label: "Licenses" },
+        ]}
+      >
+        <p slot="tab-a">The voices panel.</p>
+        <p slot="tab-b">The speed panel.</p>
+        <p slot="tab-c">The licenses panel.</p>
+      </Tabs>
+    </section>
+
+    <section aria-labelledby="g-controls">
+      <h2 id="g-controls">
+        Controls: slider, knob, popover, sheet, tooltip, toast, copy
+      </h2>
+      <Demos client:load />
+    </section>
+
+    <section aria-labelledby="g-ads">
+      <h2 id="g-ads">Ad zones (house panels, ADS_ENABLED=false)</h2>
+      <AdSlot zone="inline" id="dev-inline">
+        <HousePanel
+          title="Kokoro reads dates correctly 92% of the time"
+          href="/arena/"
+          cta="See the data"
+        >
+          Measured in our accuracy lab.
+        </HousePanel>
+      </AdSlot>
+      <AdSlot zone="table" id="dev-table">
+        <HousePanel
+          title="Compare these in the arena"
+          href="/arena/"
+          cta="Open the arena"
+        >
+          Blind battles, ratings and device data.
+        </HousePanel>
+      </AdSlot>
+    </section>
+  </div>
+
+  <HousePanel slot="rail" title="Your device">
+    Detected backend and cached voices appear here.
+  </HousePanel>
+</Page>
+
+<style is:global>
+  :root:not([data-theme="light"]) .light-only,
+  [data-theme="light"] .dark-only {
+    display: none;
+  }
+</style>

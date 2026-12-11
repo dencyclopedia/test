@@ -1,0 +1,222 @@
+---
+import { SITE_NAME } from "../site.config";
+import { MODELS, TOOLS, LANGUAGES, LOCALE_LINKS } from "../content/nav";
+import ThemeToggle from "./ThemeToggle.astro";
+
+const path = Astro.url.pathname;
+const current = (href: string) => (path === href ? "page" : undefined);
+const groups = [
+  { id: "models", label: "Models", links: MODELS },
+  { id: "tools", label: "Tools", links: TOOLS },
+  { id: "languages", label: "Languages", links: LANGUAGES },
+];
+---
+
+<header class="site-header" data-site-header data-compact="false">
+  <div class="site-header__inner">
+    <a href="/" class="logo" aria-label={`${SITE_NAME} home`}>
+      <svg
+        viewBox="0 0 24 24"
+        width="28"
+        height="28"
+        aria-hidden="true"
+        data-logo-ring
+      >
+        <circle
+          cx="12"
+          cy="12"
+          r="9"
+          fill="none"
+          stroke="var(--accent)"
+          stroke-width="2"
+        ></circle>
+        <circle cx="12" cy="12" r="4" fill="var(--accent)"></circle>
+      </svg>
+      <span>{SITE_NAME}</span>
+    </a>
+
+    <button
+      type="button"
+      class="menu-button"
+      aria-expanded="false"
+      aria-controls="site-nav"
+      data-menu-button
+    >
+      <span class="sr-only">Menu</span>
+      <svg
+        viewBox="0 0 24 24"
+        width="22"
+        height="22"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        aria-hidden="true"
+      >
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main" data-nav>
+      <ul class="site-nav__list">
+        <li>
+          <a href="/voices/" aria-current={current("/voices/")}>
+            Voices
+          </a>
+        </li>
+        {groups.slice(0, 1).map((g) => (
+          <li class="dropdown" data-dropdown data-open="false">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls={`menu-${g.id}`}
+              data-dropdown-button
+            >
+              {g.label}
+              <span aria-hidden="true">▾</span>
+            </button>
+            <ul id={`menu-${g.id}`} class="dropdown__menu">
+              {g.links.map((l) => (
+                <li>
+                  <a href={l.href} aria-current={current(l.href)}>
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+        <li>
+          <a href="/arena/" aria-current={current("/arena/")}>
+            Arena
+          </a>
+        </li>
+        {groups.slice(1).map((g) => (
+          <li class="dropdown" data-dropdown data-open="false">
+            <button
+              type="button"
+              aria-expanded="false"
+              aria-controls={`menu-${g.id}`}
+              data-dropdown-button
+            >
+              {g.label}
+              <span aria-hidden="true">▾</span>
+            </button>
+            <ul id={`menu-${g.id}`} class="dropdown__menu">
+              {g.links.map((l) => (
+                <li>
+                  <a href={l.href} aria-current={current(l.href)}>
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+        <li class="dropdown dropdown--end" data-dropdown data-open="false">
+          <button
+            type="button"
+            aria-expanded="false"
+            aria-controls="menu-locale"
+            data-dropdown-button
+          >
+            Language
+            <span aria-hidden="true">▾</span>
+          </button>
+          <ul id="menu-locale" class="dropdown__menu">
+            {LOCALE_LINKS.map((l) => (
+              <li>
+                <a
+                  href={l.href}
+                  lang={l.lang}
+                  hreflang={l.lang}
+                  aria-current={current(l.href)}
+                >
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <ThemeToggle />
+  </div>
+</header>
+
+<script>
+  let ctrl: AbortController | undefined;
+  function init() {
+    ctrl?.abort();
+    ctrl = new AbortController();
+    const { signal } = ctrl;
+    const header = document.querySelector<HTMLElement>("[data-site-header]");
+    if (!header) return;
+    const menuBtn =
+      header.querySelector<HTMLButtonElement>("[data-menu-button]");
+    const nav = header.querySelector<HTMLElement>("[data-nav]");
+    const dropdowns = [
+      ...header.querySelectorAll<HTMLElement>("[data-dropdown]"),
+    ];
+
+    const setDropdown = (d: HTMLElement, open: boolean) => {
+      d.dataset.open = String(open);
+      d.querySelector("[data-dropdown-button]")?.setAttribute(
+        "aria-expanded",
+        String(open),
+      );
+    };
+    const closeAll = (except?: HTMLElement) =>
+      dropdowns.forEach((d) => d !== except && setDropdown(d, false));
+
+    menuBtn?.addEventListener("click", () => {
+      const open = menuBtn.getAttribute("aria-expanded") !== "true";
+      menuBtn.setAttribute("aria-expanded", String(open));
+      nav?.setAttribute("data-open", String(open));
+    });
+    dropdowns.forEach((d) => {
+      d.querySelector("[data-dropdown-button]")?.addEventListener(
+        "click",
+        () => {
+          const open = d.dataset.open !== "true";
+          closeAll(d);
+          setDropdown(d, open);
+        },
+      );
+    });
+    header.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      const openOne = dropdowns.find((d) => d.dataset.open === "true");
+      closeAll();
+      if (openOne)
+        openOne.querySelector<HTMLElement>("[data-dropdown-button]")?.focus();
+      else if (menuBtn?.getAttribute("aria-expanded") === "true") {
+        menuBtn.setAttribute("aria-expanded", "false");
+        nav?.setAttribute("data-open", "false");
+        menuBtn.focus();
+      }
+    });
+    document.addEventListener(
+      "click",
+      (e) => {
+        if (!header.contains(e.target as Node)) closeAll();
+      },
+      { signal },
+    );
+    // Close dropdowns when keyboard focus leaves the header's dropdown.
+    header.addEventListener("focusout", (e) => {
+      const next = e.relatedTarget as Node | null;
+      dropdowns.forEach((d) => {
+        if (d.dataset.open === "true" && next && !d.contains(next))
+          setDropdown(d, false);
+      });
+    });
+
+    const onScroll = () => {
+      header.dataset.compact = String(window.scrollY > 24);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true, signal });
+  }
+  document.addEventListener("astro:page-load", init);
+</script>

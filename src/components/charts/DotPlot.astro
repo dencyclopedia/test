@@ -1,0 +1,78 @@
+---
+// Dot plot: one dot per item on a shared numeric axis, with an optional low-high interval.
+import { linear, ticks, fmt } from "./scale";
+
+interface Props {
+  title: string;
+  items: {
+    label: string;
+    value: number;
+    low?: number;
+    high?: number;
+    color?: string;
+  }[];
+  unit?: string;
+  min?: number;
+  max?: number;
+}
+const { title, items, unit = "", min, max } = Astro.props;
+const W = 640;
+const labelW = 150;
+const valueW = 80;
+const rowH = 32;
+const top = 8;
+const H = top + items.length * rowH + 24;
+const lo = min ?? Math.min(0, ...items.map((i) => i.low ?? i.value));
+const hi = max ?? Math.max(...items.map((i) => i.high ?? i.value));
+const x = linear([lo, hi], [labelW, W - valueW]);
+const grid = ticks(lo, hi, 5);
+const uid = `dot-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+---
+
+<figure class="chart">
+  <svg viewBox={`0 0 ${W} ${H}`} width="100%" aria-labelledby={uid}>
+    <title id={uid}>{title}</title>
+    {grid.map((t) => (
+      <g>
+        <line x1={x(t)} x2={x(t)} y1={top} y2={H - 24} stroke="var(--line)" />
+        <text x={x(t)} y={H - 8} text-anchor="middle" class="chart__tick">
+          {fmt(t)}
+        </text>
+      </g>
+    ))}
+    {items.map((it, i) => {
+      const cy = top + i * rowH + rowH / 2;
+      const color = it.color ?? "var(--accent)";
+      return (
+        <g>
+          <text
+            x={labelW - 10}
+            y={cy + 5}
+            text-anchor="end"
+            class="chart__label"
+          >
+            {it.label}
+          </text>
+          {it.low !== undefined && it.high !== undefined && (
+            <line
+              x1={x(it.low)}
+              x2={x(it.high)}
+              y1={cy}
+              y2={cy}
+              stroke={color}
+              stroke-width="3"
+              stroke-linecap="round"
+              opacity="0.5"
+            />
+          )}
+          <circle cx={x(it.value)} cy={cy} r="6" fill={color} />
+          <text x={x(it.high ?? it.value) + 12} y={cy + 5} class="chart__value">
+            {fmt(it.value)}
+            {unit}
+          </text>
+        </g>
+      );
+    })}
+  </svg>
+  <figcaption class="chart__caption">{title}</figcaption>
+</figure>

@@ -1,0 +1,27 @@
+---
+import type { HTMLAttributes } from "astro/types";
+
+interface Props extends Omit<HTMLAttributes<"button">, "type"> {
+  variant?: "primary" | "secondary" | "ghost";
+  href?: string;
+  type?: "button" | "submit" | "reset";
+}
+const {
+  variant = "secondary",
+  href,
+  type = "button",
+  class: cls,
+  ...rest
+} = Astro.props;
+const classes = ["btn", `btn-${variant}`, cls].filter(Boolean).join(" ");
+---
+
+{href ? (
+  <a href={href} class={classes} {...(rest as Record<string, unknown>)}>
+    <slot />
+  </a>
+) : (
+  <button type={type} class={classes} {...rest}>
+    <slot />
+  </button>
+)}

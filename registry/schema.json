@@ -1,0 +1,372 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opentts.invalid/registry/schema.json",
+  "title": "OpenTTS model registry",
+  "description": "One entry per model; voices nested. Structural rules live here; cross-field rules (unique ids, pinned revisions, hashes on shipped models, commercial-use gating) are enforced by scripts/lib/registry-check.ts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["models"],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/model"
+      }
+    }
+  },
+  "$defs": {
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "url", "commercialUse", "attribution", "restrictions"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "SPDX id, or a short name when no SPDX id exists (e.g. OpenRAIL-M), or per-voice."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "commercialUse": {
+          "type": ["boolean", "null"],
+          "description": "null only on a model whose voices carry their own licenses (e.g. Piper)."
+        },
+        "attribution": {
+          "type": ["string", "null"]
+        },
+        "restrictions": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "voiceLicense": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "commercialUse", "attribution"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "commercialUse": {
+          "type": "boolean"
+        },
+        "attribution": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "weight": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["file", "url", "bytes", "sha256", "variant"],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "variant": {
+          "type": "string",
+          "minLength": 1,
+          "description": "e.g. webgpu-fp32, wasm-q8"
+        }
+      }
+    },
+    "setting": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "label", "type"],
+      "properties": {
+        "key": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "type": {
+          "enum": ["range", "select", "toggle"]
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        },
+        "step": {
+          "type": "number"
+        },
+        "default": {},
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["value", "label"],
+            "properties": {
+              "value": {},
+              "label": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "tier": {
+          "enum": ["main", "advanced"]
+        },
+        "help": {
+          "type": "string"
+        }
+      }
+    },
+    "voice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "languages",
+        "accent",
+        "gender",
+        "genderAsPublished",
+        "license",
+        "sample",
+        "sampleText",
+        "measured"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "languages": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "description": "BCP 47 tags; must be a subset of the model's languages."
+        },
+        "accent": {
+          "type": ["string", "null"],
+          "description": "e.g. American, British; null if not applicable."
+        },
+        "gender": {
+          "enum": ["female", "male", "neutral"],
+          "description": "Used for filters."
+        },
+        "genderAsPublished": {
+          "type": ["string", "null"],
+          "description": "What the source says, verbatim (e.g. F, female)."
+        },
+        "grade": {
+          "type": ["string", "null"],
+          "description": "Upstream quality grade where published (Kokoro: A to F)."
+        },
+        "hidden": {
+          "type": "boolean",
+          "description": "Excluded from the site (e.g. non-commercial voice). Hidden voices are never counted or shipped."
+        },
+        "license": {
+          "$ref": "#/$defs/voiceLicense"
+        },
+        "sample": {
+          "type": ["string", "null"],
+          "description": "Path under R2_BASE; filled by step 12a."
+        },
+        "sampleText": {
+          "type": ["string", "null"]
+        },
+        "measured": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["medianPitchHz", "wordsPerMinute"],
+          "properties": {
+            "medianPitchHz": {
+              "type": "number"
+            },
+            "wordsPerMinute": {
+              "type": "number"
+            }
+          },
+          "description": "Filled by step 12e."
+        }
+      }
+    },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "family",
+        "pageSlug",
+        "engine",
+        "version",
+        "status",
+        "upstreamStatus",
+        "source",
+        "weights",
+        "sampleRate",
+        "device",
+        "languages",
+        "license",
+        "settings",
+        "voices"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9.-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "family": {
+          "enum": [
+            "kokoro",
+            "supertonic",
+            "kitten",
+            "phonon",
+            "piper",
+            "pocket",
+            "espeak"
+          ],
+          "description": "Groups models for colour (voiceColor hue) and the model page."
+        },
+        "pageSlug": {
+          "type": ["string", "null"],
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Model page /models/<slug>/. Same for every model of one family; null when the family has no model page."
+        },
+        "engine": {
+          "type": "string",
+          "pattern": "^[a-z0-9-]+$",
+          "description": "Which adapter in src/engines/ handles it."
+        },
+        "version": {
+          "type": "string"
+        },
+        "status": {
+          "enum": ["stable", "experimental", "hidden"]
+        },
+        "hiddenReason": {
+          "type": "string",
+          "description": "Why it is hidden (required when status is hidden)."
+        },
+        "upstreamStatus": {
+          "enum": ["maintained", "archived", "unknown"]
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["homepage", "repo", "revision"],
+          "properties": {
+            "homepage": {
+              "type": "string",
+              "format": "uri"
+            },
+            "repo": {
+              "type": "string",
+              "format": "uri"
+            },
+            "revision": {
+              "type": ["string", "null"],
+              "description": "Full 40-character commit hash, never a branch. null only while hidden."
+            },
+            "weightsRepo": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["repo", "revision"],
+              "properties": {
+                "repo": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "revision": {
+                  "type": ["string", "null"]
+                }
+              },
+              "description": "Separate repo that holds the browser (ONNX/GGUF) weights, if different."
+            }
+          }
+        },
+        "weights": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/weight"
+          }
+        },
+        "sampleRate": {
+          "type": ["integer", "null"],
+          "minimum": 8000
+        },
+        "device": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["webgpu", "wasm", "minMemoryMB"],
+          "properties": {
+            "webgpu": {
+              "enum": ["preferred", "supported", "unsupported", "unknown"]
+            },
+            "wasm": {
+              "enum": ["preferred", "supported", "unsupported", "unknown"]
+            },
+            "minMemoryMB": {
+              "type": ["integer", "null"],
+              "description": "null until measured in the spike."
+            }
+          }
+        },
+        "languages": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "license": {
+          "$ref": "#/$defs/license"
+        },
+        "settings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/setting"
+          }
+        },
+        "voices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/voice"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

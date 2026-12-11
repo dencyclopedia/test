@@ -1,0 +1,92 @@
+---
+// Accessible tabs with ALL panels in the server-rendered DOM (good for SEO); inactive panels
+// are only hidden. Pass the panels as named slots: <div slot="tab-<id>">...</div>.
+// Keyboard: Left/Right (and Home/End) move between tabs; the tab is activated on focus.
+interface Props {
+  label: string;
+  tabs: { id: string; label: string }[];
+  /** Id of the tab shown first. Defaults to the first. */
+  active?: string;
+}
+const { label, tabs, active } = Astro.props;
+const first = active ?? tabs[0]?.id;
+const uid = `tabs-${label.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
+---
+
+<div class="tabs" data-tabs>
+  <div role="tablist" aria-label={label} class="tabs__list">
+    {tabs.map((t) => (
+      <button
+        type="button"
+        role="tab"
+        id={`${uid}-${t.id}-tab`}
+        aria-controls={`${uid}-${t.id}-panel`}
+        aria-selected={t.id === first ? "true" : "false"}
+        tabindex={t.id === first ? 0 : -1}
+        class="tabs__tab"
+      >
+        {t.label}
+      </button>
+    ))}
+  </div>
+  {tabs.map((t) => (
+    <div
+      role="tabpanel"
+      id={`${uid}-${t.id}-panel`}
+      aria-labelledby={`${uid}-${t.id}-tab`}
+      tabindex="0"
+      class="tabs__panel"
+      hidden={t.id !== first}
+    >
+      <slot name={`tab-${t.id}`} />
+    </div>
+  ))}
+</div>
+
+<script>
+  function init() {
+    document.querySelectorAll<HTMLElement>("[data-tabs]").forEach((root) => {
+      if (root.dataset.ready) return;
+      root.dataset.ready = "1";
+      const tabs = [
+        ...root.querySelectorAll<HTMLButtonElement>('[role="tab"]'),
+      ];
+      const panels = [
+        ...root.querySelectorAll<HTMLElement>('[role="tabpanel"]'),
+      ];
+      const select = (i: number, focus: boolean) => {
+        tabs.forEach((t, j) => {
+          t.setAttribute("aria-selected", String(i === j));
+          t.tabIndex = i === j ? 0 : -1;
+        });
+        panels.forEach((p, j) => (p.hidden = i !== j));
+        if (focus) tabs[i]?.focus();
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener("click", () => select(i, false));
+        t.addEventListener("keydown", (e) => {
+          const last = tabs.length - 1;
+          const to =
+            e.key === "ArrowRight"
+              ? i === last
+                ? 0
+                : i + 1
+              : e.key === "ArrowLeft"
+                ? i === 0
+                  ? last
+                  : i - 1
+                : e.key === "Home"
+                  ? 0
+                  : e.key === "End"
+                    ? last
+                    : -1;
+          if (to >= 0) {
+            e.preventDefault();
+            select(to, true);
+          }
+        });
+      });
+    });
+  }
+  document.addEventListener("astro:page-load", init);
+</script>

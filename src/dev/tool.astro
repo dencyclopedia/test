@@ -1,0 +1,19 @@
+---
+// The tool with the fake engine (docs/BUILD.md step 7). noindex, not in the sitemap.
+import ToolLayout from "../layouts/Tool.astro";
+import Tool from "../islands/tool/Tool";
+import { catalogFromRegistry } from "../tool/catalog";
+
+const models = catalogFromRegistry();
+---
+
+<ToolLayout title="Tool (dev)" noindex>
+  <Fragment slot="tool">
+    <Tool client:only="react" models={models} allowFake language="en">
+      <p slot="fallback">Loading the tool…</p>
+    </Tool>
+  </Fragment>
+  <Fragment slot="rail">
+    <p>Rail</p>
+  </Fragment>
+</ToolLayout>

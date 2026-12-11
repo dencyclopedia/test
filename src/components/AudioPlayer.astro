@@ -1,0 +1,139 @@
+---
+// Player for pre-rendered samples: round play button with a progress ring, waveform thumbnail
+// (bars from precomputed peaks), duration in mono. Audio is not fetched until first play.
+interface Props {
+  src: string;
+  /** What is playing, for the accessible name, e.g. "Kokoro, af_heart". */
+  title: string;
+  /** Peaks in 0..1 (precomputed JSON from step 12a). */
+  peaks?: number[];
+  /** Length in seconds, shown as m:ss. */
+  duration: number;
+}
+const { src, title, peaks = [], duration } = Astro.props;
+const bars = peaks.length
+  ? peaks
+  : Array.from({ length: 40 }, (_, i) => 0.25 + 0.2 * Math.sin(i / 3));
+const W = 160;
+const H = 32;
+const step = W / bars.length;
+const mmss = `${Math.floor(duration / 60)}:${String(Math.round(duration % 60)).padStart(2, "0")}`;
+const R = 20;
+const C = 2 * Math.PI * R;
+---
+
+<div class="audio-player" data-audio-player data-title={title}>
+  <button
+    type="button"
+    class="audio-player__button"
+    aria-label={`Play ${title}`}
+    data-play
+  >
+    <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+      <circle
+        cx="24"
+        cy="24"
+        r={R}
+        fill="none"
+        stroke="var(--line)"
+        stroke-width="3"
+      ></circle>
+      <circle
+        class="audio-player__ring"
+        cx="24"
+        cy="24"
+        r={R}
+        fill="none"
+        stroke="var(--accent)"
+        stroke-width="3"
+        stroke-linecap="round"
+        stroke-dasharray={C}
+        stroke-dashoffset={C}
+        transform="rotate(-90 24 24)"
+        data-ring={C}
+      ></circle>
+      <path
+        class="audio-player__play"
+        d="M20 16l13 8-13 8z"
+        fill="currentColor"
+      ></path>
+      <path
+        class="audio-player__pause"
+        d="M18 16h4v16h-4zM26 16h4v16h-4z"
+        fill="currentColor"
+        style="display:none"
+      ></path>
+    </svg>
+  </button>
+  <svg
+    class="audio-player__wave"
+    viewBox={`0 0 ${W} ${H}`}
+    preserveAspectRatio="none"
+    aria-hidden="true"
+    focusable="false"
+  >
+    {bars.map((p, i) => {
+      const h = Math.max(2, p * H);
+      return (
+        <rect
+          x={i * step + step * 0.2}
+          y={(H - h) / 2}
+          width={step * 0.6}
+          height={h}
+          rx="1"
+          fill="currentColor"
+        />
+      );
+    })}
+  </svg>
+  <span class="tabular audio-player__time">{mmss}</span>
+  {/* Samples are speech for text shown on the page: no separate captions track. */}
+  {/* eslint-disable-next-line astro/jsx-a11y/media-has-caption */}
+  <audio preload="none" src={src} data-audio></audio>
+</div>
+
+<script>
+  let current: HTMLAudioElement | null = null;
+  function init() {
+    document
+      .querySelectorAll<HTMLElement>("[data-audio-player]")
+      .forEach((root) => {
+        if (root.dataset.ready) return;
+        root.dataset.ready = "1";
+        const audio = root.querySelector<HTMLAudioElement>("[data-audio]")!;
+        const btn = root.querySelector<HTMLButtonElement>("[data-play]")!;
+        const ring = root.querySelector<SVGCircleElement>("[data-ring]")!;
+        const play = root.querySelector<SVGElement>(".audio-player__play")!;
+        const pause = root.querySelector<SVGElement>(".audio-player__pause")!;
+        const title = root.dataset.title ?? "audio";
+        const C = Number(ring.dataset.ring);
+        const sync = () => {
+          const playing = !audio.paused;
+          btn.setAttribute(
+            "aria-label",
+            `${playing ? "Pause" : "Play"} ${title}`,
+          );
+          play.style.display = playing ? "none" : "";
+          pause.style.display = playing ? "" : "none";
+        };
+        btn.addEventListener("click", () => {
+          if (audio.paused) {
+            if (current && current !== audio) current.pause();
+            current = audio;
+            void audio.play();
+          } else audio.pause();
+        });
+        audio.addEventListener("play", sync);
+        audio.addEventListener("pause", sync);
+        audio.addEventListener("ended", () => {
+          ring.style.strokeDashoffset = String(C);
+          sync();
+        });
+        audio.addEventListener("timeupdate", () => {
+          const f = audio.duration ? audio.currentTime / audio.duration : 0;
+          ring.style.strokeDashoffset = String(C * (1 - f));
+        });
+      });
+  }
+  document.addEventListener("astro:page-load", init);
+</script>

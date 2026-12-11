@@ -1,0 +1,56 @@
+---
+import { SITE_NAME, REPO_URL } from "../site.config";
+import {
+  MODELS,
+  TOOLS,
+  LANGUAGES,
+  DATA_LINKS,
+  ABOUT_LINKS,
+} from "../content/nav";
+
+const columns = [
+  {
+    title: "Product",
+    links: [
+      { href: "/", label: "Text to speech" },
+      { href: "/voices/", label: "Voices" },
+      { href: "/arena/", label: "Arena" },
+    ],
+  },
+  { title: "Models", links: MODELS },
+  { title: "Tools", links: TOOLS },
+  { title: "Languages", links: LANGUAGES },
+  { title: "Data", links: DATA_LINKS.filter((l) => l.href !== "/arena/") },
+  {
+    title: "About",
+    links: [...ABOUT_LINKS, { href: REPO_URL, label: "Source code (GPL-3.0)" }],
+  },
+];
+---
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__statement">
+      <strong>Runs on your device.</strong> The text you type and the audio you
+      make are never uploaded by us.
+    </p>
+    <nav aria-label="Footer" class="site-footer__cols">
+      {columns.map((c) => (
+        <div>
+          <h2 class="site-footer__title">{c.title}</h2>
+          <ul>
+            {c.links.map((l) => (
+              <li>
+                <a href={l.href}>{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </nav>
+    <p class="site-footer__legal">
+      {SITE_NAME} is free software under the GNU GPL v3. Models and voices keep
+      their own licenses: see <a href="/licenses/">licenses</a>.
+    </p>
+  </div>
+</footer>

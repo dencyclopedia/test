@@ -1,0 +1,41 @@
+---
+// Tiny trend line with an end dot. `label` is the accessible name, e.g. "Kokoro speed, last 8 runs".
+import { linear } from "./scale";
+
+interface Props {
+  values: number[];
+  label: string;
+  width?: number;
+  height?: number;
+}
+const { values, label, width = 120, height = 32 } = Astro.props;
+const pad = 4;
+const x = linear([0, Math.max(1, values.length - 1)], [pad, width - pad]);
+const y = linear(
+  [Math.min(...values), Math.max(...values)],
+  [height - pad, pad],
+);
+const pts = values.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`);
+const last = values.length - 1;
+---
+
+<svg
+  class="sparkline"
+  viewBox={`0 0 ${width} ${height}`}
+  width={width}
+  height={height}
+  role="img"
+  aria-label={label}
+>
+  <polyline
+    points={pts.join(" ")}
+    fill="none"
+    stroke="var(--accent)"
+    stroke-width="2"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  ></polyline>
+  {last >= 0 && (
+    <circle cx={x(last)} cy={y(values[last] ?? 0)} r="3" fill="var(--accent)" />
+  )}
+</svg>

@@ -1,0 +1,12 @@
+---
+// License / status / commercial-use badge. Colour is never the only signal: the label says it.
+interface Props {
+  tone?: "neutral" | "good" | "warn" | "bad" | "accent";
+  class?: string;
+}
+const { tone = "neutral", class: cls } = Astro.props;
+---
+
+<span class:list={["badge", `badge-${tone}`, cls]}>
+  <slot />
+</span>

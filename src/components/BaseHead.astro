@@ -1,0 +1,44 @@
+---
+// Shared <head> parts (step 3). Step 4 wraps this in layouts/Base.astro and
+// step 14 adds titles, canonical, hreflang and social tags.
+import "../styles/global.css";
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- Sets data-theme before first paint (localStorage, else prefers-color-scheme, else dark). -->
+<script is:inline>
+  (() => {
+    function apply() {
+      let t = null;
+      try {
+        t = localStorage.getItem("theme");
+      } catch {
+        /* storage blocked: fall through to the system preference */
+      }
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: light)").matches
+          ? "light"
+          : "dark";
+      }
+      document.documentElement.setAttribute("data-theme", t);
+    }
+    apply();
+    document.addEventListener("astro:after-swap", apply);
+  })();
+</script>
+<!-- Only the two critical fonts are preloaded. -->
+<link
+  rel="preload"
+  href="/fonts/geist-latin.woff2"
+  as="font"
+  type="font/woff2"
+  crossorigin
+/>
+<link
+  rel="preload"
+  href="/fonts/instrument-serif-latin.woff2"
+  as="font"
+  type="font/woff2"
+  crossorigin
+/>

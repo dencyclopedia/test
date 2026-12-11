@@ -1,0 +1,2057 @@
+{
+  "$schema": "./schema.json",
+  "models": [
+    {
+      "id": "kokoro-82m",
+      "name": "Kokoro",
+      "family": "kokoro",
+      "pageSlug": "kokoro",
+      "engine": "kokoro",
+      "version": "v1.0",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes.",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://github.com/hexgrad/kokoro",
+        "repo": "https://huggingface.co/hexgrad/Kokoro-82M",
+        "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+        "weightsRepo": {
+          "repo": "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX",
+          "revision": "1939ad2a8e416c0acfeecc08a694d14ef25f2231"
+        }
+      },
+      "weights": [],
+      "sampleRate": 24000,
+      "device": {
+        "webgpu": "preferred",
+        "wasm": "supported",
+        "minMemoryMB": null
+      },
+      "languages": [
+        "en-US",
+        "en-GB",
+        "ja",
+        "zh-CN",
+        "es",
+        "fr-FR",
+        "hi",
+        "it",
+        "pt-BR"
+      ],
+      "license": {
+        "id": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "commercialUse": true,
+        "attribution": "Kokoro-82M by hexgrad, Apache-2.0",
+        "restrictions": null
+      },
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "type": "range",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.05,
+          "default": 1
+        }
+      ],
+      "voices": [
+        {
+          "id": "af_alloy",
+          "name": "Alloy",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_aoede",
+          "name": "Aoede",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_bella",
+          "name": "Bella",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "A-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_heart",
+          "name": "Heart",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "A",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_jessica",
+          "name": "Jessica",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_kore",
+          "name": "Kore",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_nicole",
+          "name": "Nicole",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "B-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_nova",
+          "name": "Nova",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_river",
+          "name": "River",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_sarah",
+          "name": "Sarah",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "af_sky",
+          "name": "Sky",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_adam",
+          "name": "Adam",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "F+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_echo",
+          "name": "Echo",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_eric",
+          "name": "Eric",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_fenrir",
+          "name": "Fenrir",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_liam",
+          "name": "Liam",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_michael",
+          "name": "Michael",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_onyx",
+          "name": "Onyx",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_puck",
+          "name": "Puck",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "am_santa",
+          "name": "Santa",
+          "languages": ["en-US"],
+          "accent": "American",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bf_alice",
+          "name": "Alice",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bf_emma",
+          "name": "Emma",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "B-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bf_isabella",
+          "name": "Isabella",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bf_lily",
+          "name": "Lily",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bm_daniel",
+          "name": "Daniel",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bm_fable",
+          "name": "Fable",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bm_george",
+          "name": "George",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "bm_lewis",
+          "name": "Lewis",
+          "languages": ["en-GB"],
+          "accent": "British",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "ef_dora",
+          "name": "Dora",
+          "languages": ["es"],
+          "accent": "Spanish",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": null,
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "em_alex",
+          "name": "Alex",
+          "languages": ["es"],
+          "accent": "Spanish",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": null,
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "em_santa",
+          "name": "Santa",
+          "languages": ["es"],
+          "accent": "Spanish",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": null,
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "ff_siwis",
+          "name": "Siwis",
+          "languages": ["fr-FR"],
+          "accent": "French",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "B-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "hf_alpha",
+          "name": "Alpha",
+          "languages": ["hi"],
+          "accent": "Hindi",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "hf_beta",
+          "name": "Beta",
+          "languages": ["hi"],
+          "accent": "Hindi",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "hm_omega",
+          "name": "Omega",
+          "languages": ["hi"],
+          "accent": "Hindi",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "hm_psi",
+          "name": "Psi",
+          "languages": ["hi"],
+          "accent": "Hindi",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "if_sara",
+          "name": "Sara",
+          "languages": ["it"],
+          "accent": "Italian",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "im_nicola",
+          "name": "Nicola",
+          "languages": ["it"],
+          "accent": "Italian",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "jf_alpha",
+          "name": "Alpha",
+          "languages": ["ja"],
+          "accent": "Japanese",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C+",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "jf_gongitsune",
+          "name": "Gongitsune",
+          "languages": ["ja"],
+          "accent": "Japanese",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "jf_nezumi",
+          "name": "Nezumi",
+          "languages": ["ja"],
+          "accent": "Japanese",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "jf_tebukuro",
+          "name": "Tebukuro",
+          "languages": ["ja"],
+          "accent": "Japanese",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "C",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "jm_kumo",
+          "name": "Kumo",
+          "languages": ["ja"],
+          "accent": "Japanese",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "C-",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "pf_dora",
+          "name": "Dora",
+          "languages": ["pt-BR"],
+          "accent": "Brazilian",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": null,
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "pm_alex",
+          "name": "Alex",
+          "languages": ["pt-BR"],
+          "accent": "Brazilian",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": null,
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "pm_santa",
+          "name": "Santa",
+          "languages": ["pt-BR"],
+          "accent": "Brazilian",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": null,
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zf_xiaobei",
+          "name": "Xiaobei",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zf_xiaoni",
+          "name": "Xiaoni",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zf_xiaoxiao",
+          "name": "Xiaoxiao",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zf_xiaoyi",
+          "name": "Xiaoyi",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "female",
+          "genderAsPublished": "F",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zm_yunjian",
+          "name": "Yunjian",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zm_yunxi",
+          "name": "Yunxi",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zm_yunxia",
+          "name": "Yunxia",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "zm_yunyang",
+          "name": "Yunyang",
+          "languages": ["zh-CN"],
+          "accent": "Mandarin",
+          "gender": "male",
+          "genderAsPublished": "M",
+          "grade": "D",
+          "license": {
+            "id": "Apache-2.0",
+            "url": "https://www.apache.org/licenses/LICENSE-2.0",
+            "commercialUse": true,
+            "attribution": "Kokoro-82M by hexgrad, Apache-2.0"
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        }
+      ],
+      "notes": "54 voices from the pinned VOICES.md (grades are upstream's estimates of training data quality). ONNX variants (fp32 326 MB, q8 92 MB and others) are in the weights repo; the final sizes, hashes and hosting come from scripts/fetch-models.ts in step 10c."
+    },
+    {
+      "id": "supertonic-3",
+      "name": "Supertonic 3",
+      "family": "supertonic",
+      "pageSlug": "supertonic",
+      "engine": "supertonic",
+      "version": "3",
+      "status": "hidden",
+      "hiddenReason": "Spike passed (docs/spikes/supertonic-3.md). Hidden until the weights are uploaded to the models bucket and the browser matrix is run.",
+      "upstreamStatus": "archived",
+      "source": {
+        "homepage": "https://github.com/supertone-inc/supertonic",
+        "repo": "https://huggingface.co/Supertone/supertonic-3",
+        "revision": "3cadd1ee6394adea1bd021217a0e650ede09a323"
+      },
+      "weights": [],
+      "sampleRate": 44100,
+      "device": {
+        "webgpu": "supported",
+        "wasm": "supported",
+        "minMemoryMB": null
+      },
+      "languages": [
+        "en",
+        "ko",
+        "ja",
+        "ar",
+        "bg",
+        "cs",
+        "da",
+        "de",
+        "el",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "hi",
+        "hr",
+        "hu",
+        "id",
+        "it",
+        "lt",
+        "lv",
+        "nl",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sk",
+        "sl",
+        "sv",
+        "tr",
+        "uk",
+        "vi"
+      ],
+      "license": {
+        "id": "OpenRAIL-M",
+        "url": "https://huggingface.co/Supertone/supertonic-3",
+        "commercialUse": true,
+        "attribution": null,
+        "restrictions": "BigScience OpenRAIL-M. The use-based restrictions (Attachment A: no unlawful use, no harming minors, no false information to harm, no defamation or harassment, no impersonation or deepfakes without consent, no fully automated decisions that adversely affect legal rights, and others) must be passed on to users in the terms, with a copy of the licence. Source: LICENSE in the pinned revision."
+      },
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "type": "range",
+          "min": 0.8,
+          "max": 1.3,
+          "step": 0.05,
+          "default": 1
+        },
+        {
+          "key": "language",
+          "label": "Language",
+          "type": "select",
+          "options": [
+            {
+              "value": "en",
+              "label": "English"
+            },
+            {
+              "value": "ko",
+              "label": "Korean"
+            },
+            {
+              "value": "ja",
+              "label": "Japanese"
+            },
+            {
+              "value": "ar",
+              "label": "Arabic"
+            },
+            {
+              "value": "bg",
+              "label": "Bulgarian"
+            },
+            {
+              "value": "cs",
+              "label": "Czech"
+            },
+            {
+              "value": "da",
+              "label": "Danish"
+            },
+            {
+              "value": "de",
+              "label": "German"
+            },
+            {
+              "value": "el",
+              "label": "Greek"
+            },
+            {
+              "value": "es",
+              "label": "Spanish"
+            },
+            {
+              "value": "et",
+              "label": "Estonian"
+            },
+            {
+              "value": "fi",
+              "label": "Finnish"
+            },
+            {
+              "value": "fr",
+              "label": "French"
+            },
+            {
+              "value": "hi",
+              "label": "Hindi"
+            },
+            {
+              "value": "hr",
+              "label": "Croatian"
+            },
+            {
+              "value": "hu",
+              "label": "Hungarian"
+            },
+            {
+              "value": "id",
+              "label": "Indonesian"
+            },
+            {
+              "value": "it",
+              "label": "Italian"
+            },
+            {
+              "value": "lt",
+              "label": "Lithuanian"
+            },
+            {
+              "value": "lv",
+              "label": "Latvian"
+            },
+            {
+              "value": "nl",
+              "label": "Dutch"
+            },
+            {
+              "value": "pl",
+              "label": "Polish"
+            },
+            {
+              "value": "pt",
+              "label": "Portuguese"
+            },
+            {
+              "value": "ro",
+              "label": "Romanian"
+            },
+            {
+              "value": "ru",
+              "label": "Russian"
+            },
+            {
+              "value": "sk",
+              "label": "Slovak"
+            },
+            {
+              "value": "sl",
+              "label": "Slovenian"
+            },
+            {
+              "value": "sv",
+              "label": "Swedish"
+            },
+            {
+              "value": "tr",
+              "label": "Turkish"
+            },
+            {
+              "value": "uk",
+              "label": "Ukrainian"
+            },
+            {
+              "value": "vi",
+              "label": "Vietnamese"
+            }
+          ],
+          "default": "en",
+          "tier": "main",
+          "help": "The language the text is written in; the voices work in all of them."
+        },
+        {
+          "key": "steps",
+          "label": "Quality steps",
+          "type": "range",
+          "min": 2,
+          "max": 16,
+          "step": 1,
+          "default": 5,
+          "tier": "advanced",
+          "help": "More steps sound cleaner but take longer. 2 to 5 keeps up with playback on a modest processor."
+        }
+      ],
+      "voices": [
+        {
+          "id": "F1",
+          "name": "F1",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "female",
+          "genderAsPublished": "F",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "F2",
+          "name": "F2",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "female",
+          "genderAsPublished": "F",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "F3",
+          "name": "F3",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "female",
+          "genderAsPublished": "F",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "F4",
+          "name": "F4",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "female",
+          "genderAsPublished": "F",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "F5",
+          "name": "F5",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "female",
+          "genderAsPublished": "F",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "M1",
+          "name": "M1",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "male",
+          "genderAsPublished": "M",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "M2",
+          "name": "M2",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "male",
+          "genderAsPublished": "M",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "M3",
+          "name": "M3",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "male",
+          "genderAsPublished": "M",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "M4",
+          "name": "M4",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "male",
+          "genderAsPublished": "M",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        },
+        {
+          "id": "M5",
+          "name": "M5",
+          "languages": [
+            "en",
+            "ko",
+            "ja",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "lt",
+            "lv",
+            "nl",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "tr",
+            "uk",
+            "vi"
+          ],
+          "accent": null,
+          "gender": "male",
+          "genderAsPublished": "M",
+          "license": {
+            "id": "OpenRAIL-M",
+            "url": "https://huggingface.co/Supertone/supertonic-3",
+            "commercialUse": true,
+            "attribution": null
+          },
+          "sample": null,
+          "sampleText": null,
+          "measured": null
+        }
+      ],
+      "notes": "Upstream repo archived 2026-09-09: no fixes or support, so pin, self-host and own any fixes. Ten preset voice styles (F1-F5, M1-M5, from voice_styles/ in the pinned revision); they work for all 31 languages."
+    },
+    {
+      "id": "kitten-tts-2-pico",
+      "name": "KittenTTS 2 Pico",
+      "family": "kitten",
+      "pageSlug": "kittentts",
+      "engine": "kitten",
+      "version": "2",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes. Open question: does the bundled G2P run in JS/WASM?",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://github.com/KittenML/KittenTTS",
+        "repo": "https://huggingface.co/KittenML/kitten-tts-2-pico",
+        "revision": "a5632deac7d92f6178db814d933eba746a97f2dc"
+      },
+      "weights": [],
+      "sampleRate": null,
+      "device": {
+        "webgpu": "unknown",
+        "wasm": "unknown",
+        "minMemoryMB": null
+      },
+      "languages": ["en", "de", "es", "it", "pt-BR", "ru", "hi", "fr"],
+      "license": {
+        "id": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "commercialUse": true,
+        "attribution": "KittenTTS 2 by KittenML (Stellon Labs), Apache-2.0",
+        "restrictions": null
+      },
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "type": "range",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.05,
+          "default": 1
+        }
+      ],
+      "voices": [],
+      "notes": "Pico 7M parameters, about 8 MB ONNX per language. Only the small models are Apache-2.0; the 1.7B kitten-tts-2 is excluded (Stellon Labs Community License). Voices are filled in the spike."
+    },
+    {
+      "id": "kitten-tts-2-nano",
+      "name": "KittenTTS 2 Nano",
+      "family": "kitten",
+      "pageSlug": "kittentts",
+      "engine": "kitten",
+      "version": "2",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes. Open question: does the bundled G2P run in JS/WASM?",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://github.com/KittenML/KittenTTS",
+        "repo": "https://huggingface.co/KittenML/kitten-tts-2-nano",
+        "revision": "0843ae614780b04e4260c91b601e374c4b81250d"
+      },
+      "weights": [],
+      "sampleRate": null,
+      "device": {
+        "webgpu": "unknown",
+        "wasm": "unknown",
+        "minMemoryMB": null
+      },
+      "languages": ["en", "de", "es", "it", "pt-BR", "ru", "hi", "fr"],
+      "license": {
+        "id": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "commercialUse": true,
+        "attribution": "KittenTTS 2 by KittenML (Stellon Labs), Apache-2.0",
+        "restrictions": null
+      },
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "type": "range",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.05,
+          "default": 1
+        }
+      ],
+      "voices": [],
+      "notes": "Nano 17M parameters, about 17 MB ONNX per language. Only the small models are Apache-2.0; the 1.7B kitten-tts-2 is excluded (Stellon Labs Community License). Voices are filled in the spike."
+    },
+    {
+      "id": "kitten-tts-2-mini",
+      "name": "KittenTTS 2 Mini",
+      "family": "kitten",
+      "pageSlug": "kittentts",
+      "engine": "kitten",
+      "version": "2",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes. Open question: does the bundled G2P run in JS/WASM?",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://github.com/KittenML/KittenTTS",
+        "repo": "https://huggingface.co/KittenML/kitten-tts-2-mini",
+        "revision": "8e89ae2a718ee4bb893c67d67657e520e6112faf"
+      },
+      "weights": [],
+      "sampleRate": null,
+      "device": {
+        "webgpu": "unknown",
+        "wasm": "unknown",
+        "minMemoryMB": null
+      },
+      "languages": [
+        "en",
+        "de",
+        "es",
+        "it",
+        "pt-BR",
+        "ru",
+        "hi",
+        "fr",
+        "da",
+        "fi",
+        "ja",
+        "ko",
+        "nl",
+        "sv",
+        "sw",
+        "tr"
+      ],
+      "license": {
+        "id": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "commercialUse": true,
+        "attribution": "KittenTTS 2 by KittenML (Stellon Labs), Apache-2.0",
+        "restrictions": null
+      },
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "type": "range",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.05,
+          "default": 1
+        }
+      ],
+      "voices": [],
+      "notes": "Mini 82M parameters, one 83 MB ONNX (47 MB int4) for 16 languages and 118 voices. Only the small models are Apache-2.0; the 1.7B kitten-tts-2 is excluded (Stellon Labs Community License). Voices are filled in the spike."
+    },
+    {
+      "id": "phonon-31m-en",
+      "name": "Phonon 31m",
+      "family": "phonon",
+      "pageSlug": "phonon",
+      "engine": "phonon",
+      "version": "31m-en",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes.",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://huggingface.co/gradium/phonon-31m-en",
+        "repo": "https://huggingface.co/gradium/phonon-31m-en",
+        "revision": "0a1604157a6c659480e779361a61f809451d0d49",
+        "weightsRepo": {
+          "repo": "https://huggingface.co/gradium/phonon-voices",
+          "revision": "bedb08b99d9e5470eb17fc0005b0049c7e54f748"
+        }
+      },
+      "weights": [],
+      "sampleRate": null,
+      "device": {
+        "webgpu": "unknown",
+        "wasm": "unknown",
+        "minMemoryMB": null
+      },
+      "languages": ["en"],
+      "license": {
+        "id": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "commercialUse": true,
+        "attribution": "Phonon 31m by Gradium, Apache-2.0",
+        "restrictions": null
+      },
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "type": "range",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.05,
+          "default": 1
+        }
+      ],
+      "voices": [],
+      "notes": "Only the 31m English model is Apache-2.0. The 40m models (single-language and multilingual) are CC BY-NC and excluded. Files: model.q8.gguf 64.5 MB, model.q4k.gguf 55.1 MB. The voices repo (apache-2.0 tag) is large; pick and license-check the voices in the spike."
+    },
+    {
+      "id": "pocket-tts",
+      "name": "Pocket TTS",
+      "family": "pocket",
+      "pageSlug": "pocket-tts",
+      "engine": "pocket",
+      "version": "1",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes. Needs the Hugging Face gate text from the owner first (PLAN.md section 16 item 12).",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://huggingface.co/kyutai/pocket-tts",
+        "repo": "https://huggingface.co/kyutai/pocket-tts",
+        "revision": "64d365c78d353ddeadadf12dd2a2baaeeb7ae602"
+      },
+      "weights": [],
+      "sampleRate": null,
+      "device": {
+        "webgpu": "unsupported",
+        "wasm": "unknown",
+        "minMemoryMB": null
+      },
+      "languages": ["en", "fr", "de", "pt", "it", "es"],
+      "license": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "commercialUse": true,
+        "attribution": "Pocket TTS by Kyutai, CC-BY-4.0",
+        "restrictions": "The Hugging Face repo is gated with prohibited-use terms (no impersonation or cloning without consent, no fraud or misinformation). Only CC0 and CC-BY voices may be used; the expresso and ears voice sets (CC-BY-NC) are excluded."
+      },
+      "settings": [],
+      "voices": [],
+      "notes": "No official browser build: community ONNX ports only, CPU only, single-threaded without cross-origin isolation. The repo also lists a Dutch model not in the plan; check in the spike."
+    },
+    {
+      "id": "piper",
+      "name": "Piper",
+      "family": "piper",
+      "pageSlug": "piper",
+      "engine": "piper",
+      "version": "voices-v1.0",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes. Voices are added one by one from each voice's own dataset license.",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://github.com/OHF-Voice/piper1-gpl",
+        "repo": "https://huggingface.co/rhasspy/piper-voices",
+        "revision": "b955d4c0b44d917ff51af8cd5710545f874ccc54"
+      },
+      "weights": [],
+      "sampleRate": null,
+      "device": {
+        "webgpu": "unsupported",
+        "wasm": "supported",
+        "minMemoryMB": null
+      },
+      "languages": [],
+      "license": {
+        "id": "per-voice",
+        "url": "https://huggingface.co/rhasspy/piper-voices",
+        "commercialUse": null,
+        "attribution": null,
+        "restrictions": "Each voice carries the license of its training dataset; some are non-commercial and must stay out. The engine is GPL-3.0-or-later."
+      },
+      "settings": [
+        {
+          "key": "speed",
+          "label": "Speed",
+          "type": "range",
+          "min": 0.5,
+          "max": 2,
+          "step": 0.05,
+          "default": 1
+        }
+      ],
+      "voices": [],
+      "notes": "Languages and voices are chosen in the 10f spike. Hundreds of voices exist upstream; only commercially usable ones are listed."
+    },
+    {
+      "id": "espeak-ng",
+      "name": "eSpeak NG",
+      "family": "espeak",
+      "pageSlug": null,
+      "engine": "espeak",
+      "version": "1",
+      "status": "hidden",
+      "hiddenReason": "Candidate: hidden until its spike in docs/BUILD.md step 10 passes. Revision is pinned in the 10h spike.",
+      "upstreamStatus": "maintained",
+      "source": {
+        "homepage": "https://github.com/espeak-ng/espeak-ng",
+        "repo": "https://github.com/espeak-ng/espeak-ng",
+        "revision": null
+      },
+      "weights": [],
+      "sampleRate": null,
+      "device": {
+        "webgpu": "unsupported",
+        "wasm": "supported",
+        "minMemoryMB": null
+      },
+      "languages": [],
+      "license": {
+        "id": "GPL-3.0-or-later",
+        "url": "https://github.com/espeak-ng/espeak-ng",
+        "commercialUse": true,
+        "attribution": "eSpeak NG, GPL-3.0-or-later",
+        "restrictions": null
+      },
+      "settings": [],
+      "voices": [],
+      "notes": "Formant synthesis for the robot voice tool and as a labelled fallback. Size and language list of the WASM build are measured in the spike."
+    }
+  ]
+}

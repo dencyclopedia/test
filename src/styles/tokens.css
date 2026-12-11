@@ -1,0 +1,47 @@
+/* Design tokens (docs/DESIGN.md §3.2). Dark ("studio") is the default. */
+:root:not([data-theme]),
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0a0c10;
+  --bg-raised: #12151c;
+  --bg-sunken: #07080b;
+  --line: #232733;
+  --text: #eceef3;
+  --text-muted: #9aa1b2;
+  --text-faint: #646b7d;
+  --accent: #7c8cff;
+  --accent-ink: #0a0c10;
+  --good: #3dd68c;
+  --warn: #f5b547;
+  --bad: #ff6b6b;
+  --glow: 0 0 40px rgb(124 140 255 / 0.35);
+}
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f7f6f2;
+  --bg-raised: #ffffff;
+  --bg-sunken: #efede7;
+  --line: #e2dfd6;
+  --text: #15171c;
+  --text-muted: #555b68;
+  --text-faint: #858b97;
+  --accent: #4352e8;
+  --accent-ink: #ffffff;
+  --good: #127a4a;
+  --warn: #916018;
+  --bad: #be3d3d;
+  --glow: 0 0 32px rgb(67 82 232 / 0.18);
+}
+
+:root {
+  --font-sans: "Geist", "Geist Fallback", system-ui, "Noto Sans", sans-serif;
+  --font-mono:
+    "Geist Mono", "Geist Mono Fallback", ui-monospace, "Noto Sans Mono",
+    monospace;
+  --font-display:
+    "Instrument Serif", "Instrument Serif Fallback", "Times New Roman", serif;
+
+  --radius-control: 10px;
+  --radius-card: 16px;
+  --radius-tool: 28px;
+}

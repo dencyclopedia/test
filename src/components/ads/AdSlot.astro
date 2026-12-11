@@ -1,0 +1,42 @@
+---
+// Reserves the space for an ad zone (docs/ADS.md §2 to §4). While ADS_ENABLED is false this
+// renders the house panel only: no ad script, no label. Turning ads on later swaps the
+// content of the same box, never its size.
+import { ADS_ENABLED } from "../../site.config";
+
+export type Zone = "rail" | "inline" | "anchor" | "table";
+interface Props {
+  zone: Zone;
+  /** Stable slot id, e.g. "home-inline-1". */
+  id: string;
+  class?: string;
+}
+const { zone, id, class: cls } = Astro.props;
+const hasHouse = Astro.slots.has("default");
+---
+
+{
+  /* Z-ANCHOR has no house content (ADS §3): nothing is rendered until ads are on. */
+  (zone !== "anchor" || ADS_ENABLED) && (
+    <div
+      class:list={["adslot", `adslot--${zone}`, cls]}
+      data-zone={zone}
+      data-slot-id={id}
+      data-ads={ADS_ENABLED ? "on" : "off"}
+    >
+      {ADS_ENABLED && <span class="adslot__label">Advertisement</span>}
+      <div class="adslot__box">
+        <div class="adslot__house">
+          {hasHouse ? (
+            <slot />
+          ) : (
+            <p class="adslot__fallback">
+              Runs on your device. Nothing you type is uploaded by us.
+            </p>
+          )}
+        </div>
+        {ADS_ENABLED && <div class="adslot__ad" data-ad-target />}
+      </div>
+    </div>
+  )
+}

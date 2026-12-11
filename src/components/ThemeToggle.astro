@@ -1,0 +1,85 @@
+---
+// Light/dark toggle. State lives in <html data-theme>; the choice is saved in localStorage.
+---
+
+<button
+  type="button"
+  class="theme-toggle"
+  data-theme-toggle
+  aria-label="Switch to light theme"
+>
+  <svg
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="2"
+    stroke-linecap="round"
+    aria-hidden="true"
+  >
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+  </svg>
+</button>
+
+<style>
+  .theme-toggle {
+    display: inline-grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 9999px;
+    border: 1px solid var(--line);
+    background: var(--bg-raised);
+    color: var(--text);
+    cursor: pointer;
+    transition:
+      transform 0.12s,
+      border-color 0.12s;
+  }
+  .theme-toggle:hover {
+    border-color: var(--text-muted);
+  }
+  .theme-toggle:active {
+    transform: scale(0.97);
+  }
+</style>
+
+<script>
+  function sync() {
+    const dark = document.documentElement.dataset.theme !== "light";
+    document
+      .querySelectorAll<HTMLButtonElement>("[data-theme-toggle]")
+      .forEach((b) => {
+        b.setAttribute(
+          "aria-label",
+          dark ? "Switch to light theme" : "Switch to dark theme",
+        );
+      });
+  }
+  function bind() {
+    document
+      .querySelectorAll<HTMLButtonElement>("[data-theme-toggle]")
+      .forEach((b) => {
+        if (b.dataset.bound) return;
+        b.dataset.bound = "1";
+        b.addEventListener("click", () => {
+          const next =
+            document.documentElement.dataset.theme === "light"
+              ? "dark"
+              : "light";
+          document.documentElement.dataset.theme = next;
+          try {
+            localStorage.setItem("theme", next);
+          } catch {
+            /* storage unavailable: the choice lasts for this page view only */
+          }
+          sync();
+        });
+      });
+    sync();
+  }
+  bind(); // pages without the ClientRouter never fire astro:page-load
+  document.addEventListener("astro:page-load", bind);
+</script>
