@@ -1,0 +1,6542 @@
+{
+ "os_shells": {
+  "windows": [
+   "powershell7",
+   "powershell5",
+   "cmd"
+  ],
+  "macos": [
+   "zsh",
+   "bash",
+   "fish"
+  ],
+  "linux": [
+   "bash",
+   "zsh",
+   "fish"
+  ]
+ },
+ "routes": [
+  "pip",
+  "uv-tool",
+  "uvx",
+  "pipx",
+  "conda",
+  "docker",
+  "source"
+ ],
+ "cases": [
+  {
+   "id": "windows-pip-powershell7-all",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell7-multi",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell5-all",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell5",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell5-multi",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell5",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-cmd-all",
+   "os": "windows",
+   "route": "pip",
+   "shell": "cmd",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\activate.bat"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-cmd-multi",
+   "os": "windows",
+   "route": "pip",
+   "shell": "cmd",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\activate.bat"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-powershell7-all",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "powershell7",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-powershell7-multi",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "powershell7",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-powershell5-all",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "powershell5",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-powershell5-multi",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "powershell5",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-cmd-all",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "cmd",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-cmd-multi",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "cmd",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-powershell7-all",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "powershell7",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-powershell7-multi",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "powershell7",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-powershell5-all",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "powershell5",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-powershell5-multi",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "powershell5",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-cmd-all",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "cmd",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-cmd-multi",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "cmd",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-powershell7-all",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "powershell7",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-powershell7-multi",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "powershell7",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-powershell5-all",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "powershell5",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-powershell5-multi",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "powershell5",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-cmd-all",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "cmd",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-cmd-multi",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "cmd",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-conda-powershell7-all",
+   "os": "windows",
+   "route": "conda",
+   "shell": "powershell7",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-conda-powershell7-multi",
+   "os": "windows",
+   "route": "conda",
+   "shell": "powershell7",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-conda-powershell5-all",
+   "os": "windows",
+   "route": "conda",
+   "shell": "powershell5",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-conda-powershell5-multi",
+   "os": "windows",
+   "route": "conda",
+   "shell": "powershell5",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-conda-cmd-all",
+   "os": "windows",
+   "route": "conda",
+   "shell": "cmd",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-conda-cmd-multi",
+   "os": "windows",
+   "route": "conda",
+   "shell": "cmd",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-powershell7-all",
+   "os": "windows",
+   "route": "source",
+   "shell": "powershell7",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-powershell7-multi",
+   "os": "windows",
+   "route": "source",
+   "shell": "powershell7",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-powershell5-all",
+   "os": "windows",
+   "route": "source",
+   "shell": "powershell5",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-powershell5-multi",
+   "os": "windows",
+   "route": "source",
+   "shell": "powershell5",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-cmd-all",
+   "os": "windows",
+   "route": "source",
+   "shell": "cmd",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\activate.bat"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-cmd-multi",
+   "os": "windows",
+   "route": "source",
+   "shell": "cmd",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\activate.bat"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-all",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-multi",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-bash-all",
+   "os": "macos",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-bash-multi",
+   "os": "macos",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-fish-all",
+   "os": "macos",
+   "route": "pip",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-fish-multi",
+   "os": "macos",
+   "route": "pip",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-zsh-all",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-zsh-multi",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-bash-all",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-bash-multi",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-fish-all",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-fish-multi",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-zsh-all",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-zsh-multi",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-bash-all",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-bash-multi",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-fish-all",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-fish-multi",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-zsh-all",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-zsh-multi",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-bash-all",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-bash-multi",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-fish-all",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-fish-multi",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-conda-zsh-all",
+   "os": "macos",
+   "route": "conda",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-conda-zsh-multi",
+   "os": "macos",
+   "route": "conda",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-conda-bash-all",
+   "os": "macos",
+   "route": "conda",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-conda-bash-multi",
+   "os": "macos",
+   "route": "conda",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-conda-fish-all",
+   "os": "macos",
+   "route": "conda",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-conda-fish-multi",
+   "os": "macos",
+   "route": "conda",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-zsh-all",
+   "os": "macos",
+   "route": "source",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-zsh-multi",
+   "os": "macos",
+   "route": "source",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-bash-all",
+   "os": "macos",
+   "route": "source",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-bash-multi",
+   "os": "macos",
+   "route": "source",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-fish-all",
+   "os": "macos",
+   "route": "source",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-fish-multi",
+   "os": "macos",
+   "route": "source",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-all",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-multi",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-zsh-all",
+   "os": "linux",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-zsh-multi",
+   "os": "linux",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-fish-all",
+   "os": "linux",
+   "route": "pip",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-fish-multi",
+   "os": "linux",
+   "route": "pip",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-bash-all",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-bash-multi",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-zsh-all",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-zsh-multi",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-fish-all",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-fish-multi",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-bash-all",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-bash-multi",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-zsh-all",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-zsh-multi",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-fish-all",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-fish-multi",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-bash-all",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-bash-multi",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-zsh-all",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-zsh-multi",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-fish-all",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-fish-multi",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-conda-bash-all",
+   "os": "linux",
+   "route": "conda",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-conda-bash-multi",
+   "os": "linux",
+   "route": "conda",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-conda-zsh-all",
+   "os": "linux",
+   "route": "conda",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-conda-zsh-multi",
+   "os": "linux",
+   "route": "conda",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-conda-fish-all",
+   "os": "linux",
+   "route": "conda",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-conda-fish-multi",
+   "os": "linux",
+   "route": "conda",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-docker-bash-all",
+   "os": "linux",
+   "route": "docker",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "build",
+     "title": "Build the image",
+     "template": "docker build -t markitdown:latest markitdown"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "docker run --rm markitdown:latest --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "docker run --rm -i markitdown:latest < {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-docker-bash-multi",
+   "os": "linux",
+   "route": "docker",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "build",
+     "title": "Build the image",
+     "template": "docker build -t markitdown:latest markitdown"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "docker run --rm markitdown:latest --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "docker run --rm -i markitdown:latest < {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-bash-all",
+   "os": "linux",
+   "route": "source",
+   "shell": "bash",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-bash-multi",
+   "os": "linux",
+   "route": "source",
+   "shell": "bash",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-zsh-all",
+   "os": "linux",
+   "route": "source",
+   "shell": "zsh",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-zsh-multi",
+   "os": "linux",
+   "route": "source",
+   "shell": "zsh",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-fish-all",
+   "os": "linux",
+   "route": "source",
+   "shell": "fish",
+   "extras_id": "all",
+   "extras": "[all]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-fish-multi",
+   "os": "linux",
+   "route": "source",
+   "shell": "fish",
+   "extras_id": "multi",
+   "extras": "[pdf,docx]",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone the repository over HTTPS",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "install",
+     "title": "Install the package folder in editable mode",
+     "template": "pip install -e \"packages/markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown ../{SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell7-bare",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-powershell7-bare",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "powershell7",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-powershell7-bare",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "powershell7",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-powershell7-bare",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "powershell7",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-conda-powershell7-bare",
+   "os": "windows",
+   "route": "conda",
+   "shell": "powershell7",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-bare",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-zsh-bare",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "zsh",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-zsh-bare",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "zsh",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-zsh-bare",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "zsh",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-conda-zsh-bare",
+   "os": "macos",
+   "route": "conda",
+   "shell": "zsh",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-bare",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-bash-bare",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "bash",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown as a tool",
+     "template": "uv tool install --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "uvpath",
+     "title": "Put uv's tool folder on your PATH (once)",
+     "template": "uv tool update-shell"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-bash-bare",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "bash",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "uvcheck",
+     "title": "Check that uv is 0.12.0 or newer",
+     "template": "uv --version"
+    },
+    {
+     "id": "verify",
+     "title": "Run it once and check the version",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "uvx --python 3.13 --from \"markitdown{EXTRAS}\" markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-bash-bare",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "bash",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pipx",
+     "template": "pipx install --fetch-missing-python --python 3.13 \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "ensurepath",
+     "title": "Put pipx's folder on your PATH (once)",
+     "template": "pipx ensurepath"
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-conda-bash-bare",
+   "os": "linux",
+   "route": "conda",
+   "shell": "bash",
+   "extras_id": "bare",
+   "extras": "",
+   "sample": "data.csv",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create an environment with a supported Python",
+     "template": "conda create -n markitdown python=3.12 pip -y"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "conda activate markitdown"
+    },
+    {
+     "id": "install",
+     "title": "Install MarkItDown with pip",
+     "template": "pip install \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell7-lifecycle",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "i0",
+     "title": "Install an exact version",
+     "template": "pip install \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Upgrade to the latest",
+     "template": "pip install --upgrade markitdown"
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "pip uninstall -y markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "windows-uv-tool-powershell7-lifecycle",
+   "os": "windows",
+   "route": "uv-tool",
+   "shell": "powershell7",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "i0",
+     "title": "Install the latest",
+     "template": "uv tool install --python 3.13 markitdown"
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "pin",
+     "title": "Pin an exact version",
+     "template": "uv tool install --python 3.13 --force \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Try uv tool upgrade",
+     "template": "uv tool upgrade markitdown"
+    },
+    {
+     "id": "v2",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "back",
+     "title": "Go back to the latest",
+     "template": "uv tool install --python 3.13 --force markitdown@latest"
+    },
+    {
+     "id": "v3",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "uv tool uninstall markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "windows-pipx-powershell7-lifecycle",
+   "os": "windows",
+   "route": "pipx",
+   "shell": "powershell7",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "i0",
+     "title": "Install the latest",
+     "template": "pipx install --fetch-missing-python --python 3.13 markitdown"
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "pin",
+     "title": "Pin an exact version",
+     "template": "pipx install --fetch-missing-python --python 3.13 --force \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Try pipx upgrade",
+     "template": "pipx upgrade markitdown"
+    },
+    {
+     "id": "v2",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "back",
+     "title": "Go back to the latest",
+     "template": "pipx install --fetch-missing-python --python 3.13 --force markitdown"
+    },
+    {
+     "id": "v3",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "pipx uninstall markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-lifecycle",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "i0",
+     "title": "Install an exact version",
+     "template": "pip install \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Upgrade to the latest",
+     "template": "pip install --upgrade markitdown"
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "pip uninstall -y markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "macos-uv-tool-zsh-lifecycle",
+   "os": "macos",
+   "route": "uv-tool",
+   "shell": "zsh",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "i0",
+     "title": "Install the latest",
+     "template": "uv tool install --python 3.13 markitdown"
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "pin",
+     "title": "Pin an exact version",
+     "template": "uv tool install --python 3.13 --force \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Try uv tool upgrade",
+     "template": "uv tool upgrade markitdown"
+    },
+    {
+     "id": "v2",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "back",
+     "title": "Go back to the latest",
+     "template": "uv tool install --python 3.13 --force markitdown@latest"
+    },
+    {
+     "id": "v3",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "uv tool uninstall markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "macos-pipx-zsh-lifecycle",
+   "os": "macos",
+   "route": "pipx",
+   "shell": "zsh",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "i0",
+     "title": "Install the latest",
+     "template": "pipx install --fetch-missing-python --python 3.13 markitdown"
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "pin",
+     "title": "Pin an exact version",
+     "template": "pipx install --fetch-missing-python --python 3.13 --force \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Try pipx upgrade",
+     "template": "pipx upgrade markitdown"
+    },
+    {
+     "id": "v2",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "back",
+     "title": "Go back to the latest",
+     "template": "pipx install --fetch-missing-python --python 3.13 --force markitdown"
+    },
+    {
+     "id": "v3",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "pipx uninstall markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-lifecycle",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "i0",
+     "title": "Install an exact version",
+     "template": "pip install \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Upgrade to the latest",
+     "template": "pip install --upgrade markitdown"
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "pip uninstall -y markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "linux-uv-tool-bash-lifecycle",
+   "os": "linux",
+   "route": "uv-tool",
+   "shell": "bash",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "i0",
+     "title": "Install the latest",
+     "template": "uv tool install --python 3.13 markitdown"
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "pin",
+     "title": "Pin an exact version",
+     "template": "uv tool install --python 3.13 --force \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Try uv tool upgrade",
+     "template": "uv tool upgrade markitdown"
+    },
+    {
+     "id": "v2",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "back",
+     "title": "Go back to the latest",
+     "template": "uv tool install --python 3.13 --force markitdown@latest"
+    },
+    {
+     "id": "v3",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "uv tool uninstall markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "linux-pipx-bash-lifecycle",
+   "os": "linux",
+   "route": "pipx",
+   "shell": "bash",
+   "extras_id": "lifecycle",
+   "extras": "",
+   "lifecycle": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "i0",
+     "title": "Install the latest",
+     "template": "pipx install --fetch-missing-python --python 3.13 markitdown"
+    },
+    {
+     "id": "v0",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "pin",
+     "title": "Pin an exact version",
+     "template": "pipx install --fetch-missing-python --python 3.13 --force \"markitdown==0.1.8\""
+    },
+    {
+     "id": "v1",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "up",
+     "title": "Try pipx upgrade",
+     "template": "pipx upgrade markitdown"
+    },
+    {
+     "id": "v2",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "back",
+     "title": "Go back to the latest",
+     "template": "pipx install --fetch-missing-python --python 3.13 --force markitdown"
+    },
+    {
+     "id": "v3",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "rm",
+     "title": "Uninstall",
+     "template": "pipx uninstall markitdown"
+    },
+    {
+     "id": "gone",
+     "title": "Check that the command is gone",
+     "template": "markitdown --version"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell7-offline",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "offline",
+   "extras": "[pdf,docx]",
+   "offline": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "dl",
+     "title": "On a connected machine: download the wheels",
+     "template": "pip download \"markitdown{EXTRAS}\" --dest wheels"
+    },
+    {
+     "id": "create",
+     "title": "On the offline machine: create a virtual environment",
+     "template": "python -m venv .venv2"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv2\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install from the folder, with the index switched off",
+     "template": "pip install --no-index --find-links wheels \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-offline",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "offline",
+   "extras": "[pdf,docx]",
+   "offline": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "dl",
+     "title": "On a connected machine: download the wheels",
+     "template": "pip download \"markitdown{EXTRAS}\" --dest wheels"
+    },
+    {
+     "id": "create",
+     "title": "On the offline machine: create a virtual environment",
+     "template": "python3 -m venv .venv2"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv2/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install from the folder, with the index switched off",
+     "template": "pip install --no-index --find-links wheels \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-offline",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "offline",
+   "extras": "[pdf,docx]",
+   "offline": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "dl",
+     "title": "On a connected machine: download the wheels",
+     "template": "pip download \"markitdown{EXTRAS}\" --dest wheels"
+    },
+    {
+     "id": "create",
+     "title": "On the offline machine: create a virtual environment",
+     "template": "python3 -m venv .venv2"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv2/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install from the folder, with the index switched off",
+     "template": "pip install --no-index --find-links wheels \"markitdown{EXTRAS}\""
+    },
+    {
+     "id": "verify",
+     "title": "Check the version",
+     "template": "markitdown --version"
+    },
+    {
+     "id": "convert",
+     "title": "Convert a first file",
+     "template": "markitdown {SAMPLE}"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-powershell7-quoting",
+   "os": "windows",
+   "route": "source",
+   "shell": "powershell7",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-powershell5-quoting",
+   "os": "windows",
+   "route": "source",
+   "shell": "powershell5",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "windows-source-cmd-quoting",
+   "os": "windows",
+   "route": "source",
+   "shell": "cmd",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\activate.bat"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-zsh-quoting",
+   "os": "macos",
+   "route": "source",
+   "shell": "zsh",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-bash-quoting",
+   "os": "macos",
+   "route": "source",
+   "shell": "bash",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "macos-source-fish-quoting",
+   "os": "macos",
+   "route": "source",
+   "shell": "fish",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-bash-quoting",
+   "os": "linux",
+   "route": "source",
+   "shell": "bash",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-zsh-quoting",
+   "os": "linux",
+   "route": "source",
+   "shell": "zsh",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "linux-source-fish-quoting",
+   "os": "linux",
+   "route": "source",
+   "shell": "fish",
+   "extras_id": "quoting",
+   "extras": "",
+   "diagnostic": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "clone",
+     "title": "Clone",
+     "template": "git clone https://github.com/microsoft/markitdown.git"
+    },
+    {
+     "id": "cd",
+     "title": "Go into it",
+     "template": "cd markitdown"
+    },
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "quoted",
+     "title": "Quoted extras",
+     "template": "pip install --dry-run -e \"packages/markitdown[all]\""
+    },
+    {
+     "id": "unquoted",
+     "title": "Unquoted extras",
+     "template": "pip install --dry-run -e packages/markitdown[all]"
+    },
+    {
+     "id": "escaped",
+     "title": "Backslash-escaped extras",
+     "template": "pip install --dry-run -e packages/markitdown\\[all\\]"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell7-extras-syntax",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell5-extras-syntax",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell5",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-cmd-extras-syntax",
+   "os": "windows",
+   "route": "pip",
+   "shell": "cmd",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\activate.bat"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-extras-syntax",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-bash-extras-syntax",
+   "os": "macos",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-fish-extras-syntax",
+   "os": "macos",
+   "route": "pip",
+   "shell": "fish",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-extras-syntax",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-zsh-extras-syntax",
+   "os": "linux",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-fish-extras-syntax",
+   "os": "linux",
+   "route": "pip",
+   "shell": "fish",
+   "extras_id": "extras-syntax",
+   "extras": "",
+   "extras_syntax": true,
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate.fish"
+    },
+    {
+     "id": "x0",
+     "title": "Resolve markitdown[pdf]",
+     "template": "pip install --dry-run \"markitdown[pdf]\""
+    },
+    {
+     "id": "x1",
+     "title": "Resolve markitdown[docx]",
+     "template": "pip install --dry-run \"markitdown[docx]\""
+    },
+    {
+     "id": "x2",
+     "title": "Resolve markitdown[pptx]",
+     "template": "pip install --dry-run \"markitdown[pptx]\""
+    },
+    {
+     "id": "x3",
+     "title": "Resolve markitdown[xlsx]",
+     "template": "pip install --dry-run \"markitdown[xlsx]\""
+    },
+    {
+     "id": "x4",
+     "title": "Resolve markitdown[xls]",
+     "template": "pip install --dry-run \"markitdown[xls]\""
+    },
+    {
+     "id": "x5",
+     "title": "Resolve markitdown[outlook]",
+     "template": "pip install --dry-run \"markitdown[outlook]\""
+    },
+    {
+     "id": "x6",
+     "title": "Resolve markitdown[audio-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription]\""
+    },
+    {
+     "id": "x7",
+     "title": "Resolve markitdown[youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[youtube-transcription]\""
+    },
+    {
+     "id": "x8",
+     "title": "Resolve markitdown[az-doc-intel]",
+     "template": "pip install --dry-run \"markitdown[az-doc-intel]\""
+    },
+    {
+     "id": "x9",
+     "title": "Resolve markitdown[az-content-understanding]",
+     "template": "pip install --dry-run \"markitdown[az-content-understanding]\""
+    },
+    {
+     "id": "x10",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx]\""
+    },
+    {
+     "id": "x11",
+     "title": "Resolve markitdown[audio-transcription,youtube-transcription]",
+     "template": "pip install --dry-run \"markitdown[audio-transcription,youtube-transcription]\""
+    },
+    {
+     "id": "x12",
+     "title": "Resolve markitdown[pdf,docx,pptx,xlsx,xls,outlook]",
+     "template": "pip install --dry-run \"markitdown[pdf,docx,pptx,xlsx,xls,outlook]\""
+    },
+    {
+     "id": "x13",
+     "title": "Resolve markitdown[all]",
+     "template": "pip install --dry-run \"markitdown[all]\""
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell7-addon-mcp",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "addon-mcp",
+   "extras": "",
+   "addon": "mcp",
+   "verify_expect": "usage: markitdown-mcp",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install markitdown-mcp",
+     "template": "pip install markitdown-mcp"
+    },
+    {
+     "id": "verify",
+     "title": "Check that it is installed",
+     "template": "markitdown-mcp --help"
+    }
+   ]
+  },
+  {
+   "id": "windows-pip-powershell7-addon-ocr",
+   "os": "windows",
+   "route": "pip",
+   "shell": "powershell7",
+   "extras_id": "addon-ocr",
+   "extras": "",
+   "addon": "ocr",
+   "verify_expect": "Name: markitdown-ocr",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": ".venv\\Scripts\\Activate.ps1"
+    },
+    {
+     "id": "install",
+     "title": "Install markitdown-ocr",
+     "template": "pip install markitdown-ocr"
+    },
+    {
+     "id": "verify",
+     "title": "Check that it is installed",
+     "template": "pip show markitdown-ocr"
+    }
+   ]
+  },
+  {
+   "id": "windows-uvx-powershell7-addon-mcp",
+   "os": "windows",
+   "route": "uvx",
+   "shell": "powershell7",
+   "extras_id": "addon-mcp",
+   "extras": "",
+   "addon": "mcp",
+   "verify_expect": "usage: markitdown-mcp",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "verify",
+     "title": "Run the MCP server's help once",
+     "template": "uvx --python 3.13 markitdown-mcp --help"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-addon-mcp",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "addon-mcp",
+   "extras": "",
+   "addon": "mcp",
+   "verify_expect": "usage: markitdown-mcp",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install markitdown-mcp",
+     "template": "pip install markitdown-mcp"
+    },
+    {
+     "id": "verify",
+     "title": "Check that it is installed",
+     "template": "markitdown-mcp --help"
+    }
+   ]
+  },
+  {
+   "id": "macos-pip-zsh-addon-ocr",
+   "os": "macos",
+   "route": "pip",
+   "shell": "zsh",
+   "extras_id": "addon-ocr",
+   "extras": "",
+   "addon": "ocr",
+   "verify_expect": "Name: markitdown-ocr",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install markitdown-ocr",
+     "template": "pip install markitdown-ocr"
+    },
+    {
+     "id": "verify",
+     "title": "Check that it is installed",
+     "template": "pip show markitdown-ocr"
+    }
+   ]
+  },
+  {
+   "id": "macos-uvx-zsh-addon-mcp",
+   "os": "macos",
+   "route": "uvx",
+   "shell": "zsh",
+   "extras_id": "addon-mcp",
+   "extras": "",
+   "addon": "mcp",
+   "verify_expect": "usage: markitdown-mcp",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "verify",
+     "title": "Run the MCP server's help once",
+     "template": "uvx --python 3.13 markitdown-mcp --help"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-addon-mcp",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "addon-mcp",
+   "extras": "",
+   "addon": "mcp",
+   "verify_expect": "usage: markitdown-mcp",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install markitdown-mcp",
+     "template": "pip install markitdown-mcp"
+    },
+    {
+     "id": "verify",
+     "title": "Check that it is installed",
+     "template": "markitdown-mcp --help"
+    }
+   ]
+  },
+  {
+   "id": "linux-pip-bash-addon-ocr",
+   "os": "linux",
+   "route": "pip",
+   "shell": "bash",
+   "extras_id": "addon-ocr",
+   "extras": "",
+   "addon": "ocr",
+   "verify_expect": "Name: markitdown-ocr",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "create",
+     "title": "Create a virtual environment",
+     "template": "python3 -m venv .venv"
+    },
+    {
+     "id": "activate",
+     "title": "Activate it",
+     "template": "source .venv/bin/activate"
+    },
+    {
+     "id": "install",
+     "title": "Install markitdown-ocr",
+     "template": "pip install markitdown-ocr"
+    },
+    {
+     "id": "verify",
+     "title": "Check that it is installed",
+     "template": "pip show markitdown-ocr"
+    }
+   ]
+  },
+  {
+   "id": "linux-uvx-bash-addon-mcp",
+   "os": "linux",
+   "route": "uvx",
+   "shell": "bash",
+   "extras_id": "addon-mcp",
+   "extras": "",
+   "addon": "mcp",
+   "verify_expect": "usage: markitdown-mcp",
+   "sample": "report.docx",
+   "steps": [
+    {
+     "id": "verify",
+     "title": "Run the MCP server's help once",
+     "template": "uvx --python 3.13 markitdown-mcp --help"
+    }
+   ]
+  }
+ ]
+}
