@@ -14,12 +14,17 @@ jobs:
         with:
           python-version: "3.13"
       - run: python -m pip install -q pipx
-      - name: pipx details and a verbose install
+      - name: pipx pin lifecycle, verbose
         shell: bash
         run: |
           set +e
-          which -a pipx; pipx --version; pipx environment; which uv; uv --version
-          echo "=== install"; pipx install --fetch-missing-python --python 3.13 "markitdown[all]"; echo "exit $?"
-          echo "=== install verbose"; pipx install --verbose --fetch-missing-python --python 3.13 "markitdown[all]" 2>&1 | tail -60; echo "exit ${PIPESTATUS[0]}"
-          echo "=== without --fetch-missing-python"; pipx install --python 3.13 "markitdown[all]" 2>&1 | tail -20; echo "exit ${PIPESTATUS[0]}"
+          echo "PIPX_HOME=$HOME/.local/share/pipx" >> "$GITHUB_ENV"
+          export PIPX_HOME=$HOME/.local/share/pipx PIPX_BIN_DIR=$HOME/.local/bin PATH=$HOME/.local/bin:$PATH
+          pipx --version
+          pipx install --fetch-missing-python --python 3.13 markitdown 2>&1 | tail -5; echo "exit ${PIPESTATUS[0]}"
+          echo "=== pin verbose"; pipx install --verbose --fetch-missing-python --python 3.13 --force "markitdown==0.1.8" 2>&1 | tail -40; echo "exit ${PIPESTATUS[0]}"
           markitdown --version
+          echo "=== upgrade verbose"; pipx upgrade --verbose markitdown 2>&1 | tail -40; echo "exit ${PIPESTATUS[0]}"
+          echo "=== pin without --python"; pipx install --force "markitdown==0.1.8" 2>&1 | tail -8; echo "exit ${PIPESTATUS[0]}"; markitdown --version
+          echo "=== upgrade"; pipx upgrade markitdown 2>&1 | tail -8; echo "exit ${PIPESTATUS[0]}"; markitdown --version
+          echo "=== logs"; ls -t $PIPX_HOME/logs | head -3; tail -40 "$PIPX_HOME/logs/$(ls -t $PIPX_HOME/logs | head -1)"
