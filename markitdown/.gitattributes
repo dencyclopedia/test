@@ -1,0 +1,2 @@
+# Corpus and sample files must reach Windows runners byte for byte (no CRLF conversion).
+* -text
