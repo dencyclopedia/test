@@ -61,3 +61,123 @@ Homebrew 7.0.19
 /usr/local
 [exit 0]
 
+### brew-python-install [bash]
+$ brew install python@3.13 2>&1 | tail -3; $(brew --prefix)/bin/python3.13 --version
+Please do not file Homebrew issues for problems specific to Tier 3.
+Ask the community on Homebrew Discussions:
+  [4mhttps://github.com/orgs/Homebrew/discussions[24m
+Python 3.13.17
+[exit 0]
+
+### brew-python-global-pip [bash]
+$ PY=$(brew --prefix)/bin/python3.13; $PY -m pip install markitdown 2>&1 | head -12
+Collecting markitdown
+  Downloading markitdown-0.1.10-py3-none-any.whl.metadata (5.0 kB)
+Collecting beautifulsoup4 (from markitdown)
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Requirement already satisfied: certifi>=2026.10.19 in /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages (from markitdown) (2026.11.20)
+Collecting charset-normalizer (from markitdown)
+  Downloading charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl.metadata (43 kB)
+Collecting defusedxml (from markitdown)
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Collecting magika<2,>=0.6.1 (from markitdown)
+  Downloading magika-1.0.3-py3-none-any.whl.metadata (10 kB)
+Collecting markdownify (from markitdown)
+[exit 0]
+
+### brew-python-venv [bash]
+$ PY=$(brew --prefix)/bin/python3.13; $PY -m venv bv && source bv/bin/activate && pip install "markitdown[all]" 2>&1 | tail -2; markitdown --version
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+markitdown 0.1.10
+[exit 0]
+
+### zsh-unquoted [zsh]
+$ source bv/bin/activate; pip install --dry-run markitdown[all] 2>&1 | head -3
+zsh:1: no matches found: markitdown[all]
+[exit 0]
+
+### zsh-quoted [zsh]
+$ source bv/bin/activate; pip install --dry-run "markitdown[all]" 2>&1 | tail -2
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[exit 0]
+
+### zsh-escaped [zsh]
+$ source bv/bin/activate; pip install --dry-run markitdown\[all\] 2>&1 | tail -2
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[exit 0]
+
+### uv-standalone [bash]
+$ curl -LsSf https://astral.sh/uv/install.sh | sh 2>&1 | tail -6; export PATH="$HOME/.local/bin:$PATH"; uv --version; uv tool install "markitdown[all]" 2>&1 | tail -4; markitdown --version
+everything's installed!
+
+To add $HOME/.local/bin to your PATH, either restart your shell or run:
+
+    source $HOME/.local/bin/env (sh, bash, zsh)
+    source $HOME/.local/bin/env.fish (fish)
+uv 0.13.15 (4beab0863 2026-12-12 x86_64-apple-darwin)
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+warning: The package `markitdown==0.0.2` does not have an extra named `all`
+Installed 1 executable: markitdown
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.14/site-packages/pydub/utils.py:300: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  m = re.match('([su]([0-9]{1,2})p?) \(([0-9]{1,2}) bit\)$', token)
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.14/site-packages/pydub/utils.py:301: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  m2 = re.match('([su]([0-9]{1,2})p?)( \(default\))?$', token)
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.14/site-packages/pydub/utils.py:310: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  elif re.match('(flt)p?( \(default\))?$', token):
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.14/site-packages/pydub/utils.py:314: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  elif re.match('(dbl)p?( \(default\))?$', token):
+markitdown 0.0.2
+[exit 0]
+
+### uv-python-private [bash]
+$ export PATH="$HOME/.local/bin:$PATH"; uv python list --only-installed 2>&1 | head -5; uv tool list; ls ~/.local/share/uv/tools/markitdown/bin | head -3; ~/.local/share/uv/tools/markitdown/bin/python --version
+cpython-3.15.2-macos-x86_64-none                 /usr/local/bin/python3.15 -> ../../../Library/Frameworks/Python.framework/Versions/3.15/bin/python3.15
+cpython-3.15.2-macos-x86_64-none                 /Library/Frameworks/Python.framework/Versions/Current/bin/python3.15
+cpython-3.15.2-macos-x86_64-none                 /Library/Frameworks/Python.framework/Versions/Current/bin/python3 -> python3.15
+cpython-3.15.2-macos-x86_64-none                 /Library/Frameworks/Python.framework/Versions/Current/bin/python -> python3.15
+cpython-3.15.2+freethreaded-macos-x86_64-none    /usr/local/bin/python3.15t -> ../../../Library/Frameworks/PythonT.framework/Versions/3.15/bin/python3.15t
+markitdown v0.0.2
+- markitdown
+activate
+activate_this.py
+activate.bat
+Python 3.14.7
+[exit 0]
+
+### brew-uv [bash]
+$ brew info uv 2>&1 | head -2
+[32m==>[0m [1muv[0m: stable 0.13.13, HEAD
+Extremely fast Python package installer and resolver, written in Rust
+[exit 0]
+
+### brew-pipx [bash]
+$ brew install pipx 2>&1 | tail -2; pipx ensurepath 2>&1 | tail -3; pipx install "markitdown[all]" 2>&1 | tail -3; ~/.local/bin/markitdown --version
+Ask the community on Homebrew Discussions:
+  [4mhttps://github.com/orgs/Homebrew/discussions[24m
+you want to proceed, try again with the '--force' flag.
+
+Otherwise pipx is ready to go! ✨ 🌟 ✨
+  installed package markitdown 0.0.2, installed using Python 3.14.7
+  These apps are now available
+    - markitdown
+markitdown 0.0.2
+[exit 0]
+
+### audio-without-ffmpeg [bash]
+$ source bv/bin/activate; for f in test.wav test.mp3 test.m4a; do echo "== $f"; markitdown "/Users/runner/work/test/test/markitdown/corpus/synthetic/$f" 2>&1 | tail -3; done
+== test.wav
+### Audio Transcript:
+12345
+== test.mp3
+markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:
+ - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'
+
+== test.m4a
+ - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'
+ - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'
+[exit 0]
+

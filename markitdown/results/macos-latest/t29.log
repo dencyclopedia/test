@@ -1,0 +1,256 @@
+date: 2026-12-14
+label: macos-latest
+
+### os [bash]
+$ sw_vers; uname -m; sysctl -n machdep.cpu.brand_string; sysctl -n sysctl.proc_translated 2>/dev/null || true
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
+arm64
+Apple M1 (Virtual)
+0
+[exit 0]
+
+### pythons [bash]
+$ which -a python3 python pip pip3 2>&1; echo ---; for p in /usr/bin/python3 /opt/homebrew/bin/python3 /usr/local/bin/python3; do [ -x $p ] && echo "$p -> $($p --version 2>&1)"; done; ls /Library/Developer/CommandLineTools/usr/bin/python3 2>&1; xcode-select -p
+/opt/homebrew/bin/python3
+/usr/local/bin/python3
+/Library/Frameworks/Python.framework/Versions/Current/bin/python3
+/usr/bin/python3
+/Library/Frameworks/Python.framework/Versions/Current/bin/python
+/Library/Frameworks/Python.framework/Versions/Current/bin/pip
+/opt/homebrew/bin/pip3
+/usr/local/bin/pip3
+/Library/Frameworks/Python.framework/Versions/Current/bin/pip3
+/usr/bin/pip3
+---
+/usr/bin/python3 -> Python 3.9.6
+/opt/homebrew/bin/python3 -> Python 3.15.2
+/usr/local/bin/python3 -> Python 3.15.2
+/Library/Developer/CommandLineTools/usr/bin/python3
+/Applications/Xcode_26.6.app/Contents/Developer
+[exit 0]
+
+### apple-python-version [bash]
+$ /usr/bin/python3 --version; /usr/bin/python3 -c "import sys;print(sys.executable, sys.version_info[:3])"
+Python 3.9.6
+/Applications/Xcode_26.6.app/Contents/Developer/usr/bin/python3 (3, 9, 6)
+[exit 0]
+
+### apple-python-pip-user [bash]
+$ /usr/bin/python3 -m pip install --user "markitdown" 2>&1 | tail -6; echo ---; ls ~/Library/Python/*/bin 2>&1 | head; echo PATH=$PATH | tr ":" "\n" | grep -c "Library/Python"; markitdown --version 2>&1 | head -2
+Collecting markitdown
+  Downloading markitdown-0.0.1a1-py3-none-any.whl (2.6 kB)
+Installing collected packages: markitdown
+Successfully installed markitdown-0.0.1a1
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Applications/Xcode_26.6.app/Contents/Developer/usr/bin/python3 -m pip install --upgrade pip' command.
+---
+ls: /Users/runner/Library/Python/*/bin: No such file or directory
+0
+bash: markitdown: command not found
+[exit 0]
+
+### apple-python-pip-venv [bash]
+$ /usr/bin/python3 -m venv av && av/bin/pip install "markitdown" 2>&1 | tail -3; av/bin/markitdown --version
+Successfully installed markitdown-0.0.1a1
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Users/runner/work/test/test/markitdown/av/bin/python3 -m pip install --upgrade pip' command.
+bash: av/bin/markitdown: No such file or directory
+[exit 127]
+
+### brew-version [bash]
+$ brew --version; brew --prefix
+Homebrew 7.0.19
+/opt/homebrew
+[exit 0]
+
+### brew-python-install [bash]
+$ brew install python@3.13 2>&1 | tail -3; $(brew --prefix)/bin/python3.13 --version
+  brew install python-gdbm@3.13
+
+For more information about Homebrew and Python, see: https://docs.brew.sh/Homebrew-and-Python
+Python 3.13.18
+[exit 0]
+
+### brew-python-global-pip [bash]
+$ PY=$(brew --prefix)/bin/python3.13; $PY -m pip install markitdown 2>&1 | head -12
+error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try brew install
+    xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a Python library that isn't in Homebrew,
+    use a virtual environment:
+    
+    python3 -m venv path/to/venv
+    source path/to/venv/bin/activate
+[exit 0]
+
+### brew-python-venv [bash]
+$ PY=$(brew --prefix)/bin/python3.13; $PY -m venv bv && source bv/bin/activate && pip install "markitdown[all]" 2>&1 | tail -2; markitdown --version
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+markitdown 0.1.10
+[exit 0]
+
+### zsh-unquoted [zsh]
+$ source bv/bin/activate; pip install --dry-run markitdown[all] 2>&1 | head -3
+zsh:1: no matches found: markitdown[all]
+[exit 0]
+
+### zsh-quoted [zsh]
+$ source bv/bin/activate; pip install --dry-run "markitdown[all]" 2>&1 | tail -2
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[exit 0]
+
+### zsh-escaped [zsh]
+$ source bv/bin/activate; pip install --dry-run markitdown\[all\] 2>&1 | tail -2
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[exit 0]
+
+### uv-standalone [bash]
+$ curl -LsSf https://astral.sh/uv/install.sh | sh 2>&1 | tail -6; export PATH="$HOME/.local/bin:$PATH"; uv --version; uv tool install "markitdown[all]" 2>&1 | tail -4; markitdown --version
+downloading uv 0.13.15 aarch64-apple-darwin
+installing to /Users/runner/.local/bin
+  uv
+  uvx
+everything's installed!
+uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+warning: The package `markitdown==0.0.2` does not have an extra named `all`
+Installed 1 executable: markitdown
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.15/site-packages/pydub/utils.py:300: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  m = re.match('([su]([0-9]{1,2})p?) \(([0-9]{1,2}) bit\)$', token)
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.15/site-packages/pydub/utils.py:301: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  m2 = re.match('([su]([0-9]{1,2})p?)( \(default\))?$', token)
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.15/site-packages/pydub/utils.py:310: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  elif re.match('(flt)p?( \(default\))?$', token):
+/Users/runner/.local/share/uv/tools/markitdown/lib/python3.15/site-packages/pydub/utils.py:314: SyntaxWarning: "\(" is an invalid escape sequence. Such sequences will not work in the future. Did you mean "\\("? A raw string is also an option.
+  elif re.match('(dbl)p?( \(default\))?$', token):
+markitdown 0.0.2
+[exit 0]
+
+### uv-python-private [bash]
+$ export PATH="$HOME/.local/bin:$PATH"; uv python list --only-installed 2>&1 | head -5; uv tool list; ls ~/.local/share/uv/tools/markitdown/bin | head -3; ~/.local/share/uv/tools/markitdown/bin/python --version
+cpython-3.15.2-macos-aarch64-none                 /usr/local/bin/python3.15 -> ../../../Library/Frameworks/Python.framework/Versions/3.15/bin/python3.15
+cpython-3.15.2-macos-aarch64-none                 /usr/local/bin/python3 -> ../../../Library/Frameworks/Python.framework/Versions/3.15/bin/python3
+cpython-3.15.2-macos-aarch64-none                 /opt/homebrew/bin/python3.15 -> ../Cellar/python@3.15/3.15.2/bin/python3.15
+cpython-3.15.2-macos-aarch64-none                 /opt/homebrew/bin/python3 -> ../Cellar/python@3.15/3.15.2/bin/python3
+cpython-3.15.2-macos-aarch64-none                 /Library/Frameworks/Python.framework/Versions/Current/bin/python3.15
+markitdown v0.0.2
+- markitdown
+activate
+activate_this.py
+activate.bat
+Python 3.15.2
+[exit 0]
+
+### brew-uv [bash]
+$ brew info uv 2>&1 | head -2
+[32m==>[0m [1muv[0m: stable 0.13.13 (bottled), HEAD
+Extremely fast Python package installer and resolver, written in Rust
+[exit 0]
+
+### brew-pipx [bash]
+$ brew install pipx 2>&1 | tail -2; pipx ensurepath 2>&1 | tail -3; pipx install "markitdown[all]" 2>&1 | tail -3; ~/.local/bin/markitdown --version
+To reinstall 1.19.2, run:
+  brew reinstall pipx
+try again with the '--force' flag.
+
+Otherwise pipx is ready to go! ✨ 🌟 ✨
+  installed package markitdown 0.0.2, installed using Python 3.15.2
+  These apps are now available
+    - markitdown (symlink missing or pointing to unexpected location)
+markitdown 0.0.2
+[exit 0]
+
+### audio-without-ffmpeg [bash]
+$ source bv/bin/activate; for f in test.wav test.mp3 test.m4a; do echo "== $f"; markitdown "/Users/runner/work/test/test/markitdown/corpus/synthetic/$f" 2>&1 | tail -3; done
+== test.wav
+### Audio Transcript:
+12345
+== test.mp3
+markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:
+ - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'
+
+== test.m4a
+ - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'
+ - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'
+[exit 0]
+
+### brew-ffmpeg-exiftool [bash]
+$ brew install ffmpeg exiftool 2>&1 | tail -3; ffmpeg -version | head -1; exiftool -ver
+[32m==>[0m [1mCaveats[0m
+[34m==>[0m [1mffmpeg[0m
+ffmpeg-full includes additional tools and libraries that are not included in the regular ffmpeg formula.
+ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers
+13.66
+[exit 0]
+
+### audio-with-ffmpeg [bash]
+$ source bv/bin/activate; for f in test.wav test.mp3 test.m4a; do echo "== $f"; markitdown "/Users/runner/work/test/test/markitdown/corpus/synthetic/$f" 2>&1 | tail -3; done
+== test.wav
+
+### Audio Transcript:
+12345
+== test.mp3
+
+### Audio Transcript:
+12345
+== test.m4a
+
+### Audio Transcript:
+12345
+[exit 0]
+
+### exif-with-exiftool [bash]
+$ source bv/bin/activate; markitdown "/Users/runner/work/test/test/markitdown/corpus/synthetic/photo-exif.jpg" 2>&1 | head -8
+ImageSize: 640x360
+Artist: MarkItDown pilot
+[exit 0]
+
+### wheels-only [bash]
+$ python3 -m venv wv && wv/bin/pip install --only-binary=:all: "markitdown[all]" 2>&1 | tail -2; wv/bin/markitdown --version; wv/bin/pip list 2>/dev/null | grep -i "onnxruntime\|numpy\|cryptography\|pillow\|pypdfium"
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /Users/runner/work/test/test/markitdown/wv/bin/python3.15 -m pip install --upgrade pip
+markitdown 0.0.2
+cryptography                  51.0.1
+numpy                         2.5.5
+pillow                        13.0.0
+[exit 0]
+
+### install-time [bash]
+$ python3 -m venv tv && /usr/bin/time -p tv/bin/pip install "markitdown[all]" 2>&1 | tail -4; du -sk tv/lib | cut -f1
+[notice] To update, run: /Users/runner/work/test/test/markitdown/tv/bin/python3.15 -m pip install --upgrade pip
+real 16.30
+user 11.97
+sys 3.01
+314832
+[exit 0]
+
+### spaces-output [bash]
+$ source bv/bin/activate; mkdir -p "my files"; cp "/Users/runner/work/test/test/markitdown/corpus/synthetic/report.docx" "my files/my report 東京.docx"; markitdown "my files/my report 東京.docx" -o "my files/out.md" && head -3 "my files/out.md"; file "my files/out.md"
+Pilot Report: Field Station Alpha
+
+# 1. Summary
+my files/out.md: Unicode text, UTF-8 text
+[exit 0]
+
+### apple-python-uninstall [bash]
+$ /usr/bin/python3 -m pip uninstall -y markitdown 2>&1 | tail -2; ls ~/Library/Python/*/bin 2>&1 | head -3
+Uninstalling markitdown-0.0.1a1:
+  Successfully uninstalled markitdown-0.0.1a1
+ls: /Users/runner/Library/Python/*/bin: No such file or directory
+[exit 0]
+
+### protected-folder [bash]
+$ ls ~/Desktop 2>&1 | head -2; ls ~/Documents 2>&1 | head -2; echo "tcc: no interactive prompt on a runner"
+tcc: no interactive prompt on a runner
+[exit 0]
+
