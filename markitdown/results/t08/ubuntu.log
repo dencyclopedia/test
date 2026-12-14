@@ -17,6 +17,7 @@ markitdown --version
 
 [notice] A new release of pip is available: 26.2.2 -> 26.3.1
 [notice] To update, run: /home/runner/work/test/test/markitdown/v/bin/python -m pip install --upgrade pip
+[0;93m2026-12-14 12:18:01.582758820 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 0.1.10
 [exit 0]
 
