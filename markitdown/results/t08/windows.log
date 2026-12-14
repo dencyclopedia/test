@@ -1,0 +1,266 @@
+PowerShell 7.6.10; Python Python 3.13.17
+### PowerShell 7: bash activate syntax
+Invoke-Expression: D:\a\test\test\markitdown\ci\t08_win.ps1:9
+Line |
+   9 |  … : bash activate syntax' { Invoke-Expression 'source v/bin/activate' }
+     |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | The term 'source' is not recognized as a name of a cmdlet, function, script file, or executable program. Check
+     | the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+
+
+### PowerShell 7: markitdown is not installed on PATH
+Invoke-Expression: D:\a\test\test\markitdown\ci\t08_win.ps1:10
+Line |
+  10 |  … s not installed on PATH' { Invoke-Expression 'markitdown --version' }
+     |                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | The term 'markitdown' is not recognized as a name of a cmdlet, function, script file, or executable program.
+     | Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+
+
+### cmd.exe: markitdown is not installed on PATH
+'markitdown' is not recognized as an internal or external command,
+operable program or batch file.
+
+
+### Windows PowerShell 5.1: markitdown is not installed on PATH
+markitdown : The term 'markitdown' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ markitdown --version
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (markitdown:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+
+### Windows PowerShell 5.1: Activate.ps1 under the Restricted policy
+& : File D:\a\test\test\markitdown\v\Scripts\Activate.ps1 cannot be loaded because running scripts is disabled on this 
+system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+At line:1 char:3
++ & .\v\Scripts\Activate.ps1
++   ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+
+
+### PowerShell 7: Activate.ps1 under the AllSigned policy
+&: AuthorizationManager check failed.
+
+
+### PowerShell 7: pip install -e with an escaped bracket
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+ERROR: Exception:
+Traceback (most recent call last):
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\req\constructors.py", line 132, in parse_editable
+    package_name, url, extras = _parse_direct_url_editable(editable_req)
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\req\constructors.py", line 96, in _parse_direct_url_editable
+    raise ValueError
+ValueError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_vendor\packaging\requirements.py", line 84, in __init__
+    parsed = _parse_requirement(requirement_string)
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_vendor\packaging\_parser.py", line 107, in parse_requirement
+    return _parse_requirement(Tokenizer(source, rules=DEFAULT_RULES))
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_vendor\packaging\_parser.py", line 122, in _parse_requirement
+    extras = _parse_extras(tokenizer)
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_vendor\packaging\_parser.py", line 212, in _parse_extras
+    with tokenizer.enclosing_tokens(
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        "LEFT_BRACKET",
+        ^^^^^^^^^^^^^^^
+        "RIGHT_BRACKET",
+        ^^^^^^^^^^^^^^^^
+        around="extras",
+        ^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\contextlib.py", line 148, in __exit__
+    next(self.gen)
+    ~~~~^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_vendor\packaging\_tokenizer.py", line 195, in enclosing_tokens
+    self.raise_syntax_error(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        f"Expected matching {close_token} for {open_token}, after {around}",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        span_start=open_position,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_vendor\packaging\_tokenizer.py", line 173, in raise_syntax_error
+    raise ParserSyntaxError(
+    ...<3 lines>...
+    )
+pip._vendor.packaging._tokenizer.ParserSyntaxError: Expected matching RIGHT_BRACKET for LEFT_BRACKET, after extras
+    placeholder[all\]
+               ~~~~^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\cli\base_command.py", line 110, in _run_wrapper
+    status = _inner_run()
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\cli\base_command.py", line 103, in _inner_run
+    return self.run(options, args)
+           ~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\cli\req_command.py", line 162, in wrapper
+    return func(self, options, args)
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\commands\install.py", line 626, in run
+    reqs = self.get_requirements(args, options, finder, session)
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\cli\req_command.py", line 426, in get_requirements
+    req_to_add = install_req_from_editable(
+        req,
+    ...<2 lines>...
+        config_settings=getattr(options, "config_settings", None),
+    )
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\req\constructors.py", line 248, in install_req_from_editable
+    parts = parse_req_from_editable(editable_req)
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\req\constructors.py", line 217, in parse_req_from_editable
+    name, url, extras_override = parse_editable(editable_req)
+                                 ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\req\constructors.py", line 134, in parse_editable
+    package_name, url, extras = _parse_pip_syntax_editable(editable_req)
+                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\req\constructors.py", line 103, in _parse_pip_syntax_editable
+    url_no_extras, extras = strip_extras(url)
+                            ~~~~~~~~~~~~^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\utils\urls.py", line 78, in strip_extras
+    return path_no_extras, _convert_extras(extras)
+                           ~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\utils\urls.py", line 66, in _convert_extras
+    return get_requirement("placeholder" + extras.lower()).extras
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_internal\utils\packaging.py", line 45, in get_requirement
+    return Requirement(req_string)
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip\_vendor\packaging\requirements.py", line 86, in __init__
+    raise InvalidRequirement(str(e)) from e
+pip._vendor.packaging.requirements.InvalidRequirement: Expected matching RIGHT_BRACKET for LEFT_BRACKET, after extras
+    placeholder[all\]
+               ~~~~^
+
+
+### cmd.exe: pip install -e with quotes kept
+Obtaining file:///D:/a/test/test/markitdown/upstream/packages/markitdown
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Collecting beautifulsoup4 (from markitdown==0.1.10)
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting certifi>=2026.10.19 (from markitdown==0.1.10)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting charset-normalizer (from markitdown==0.1.10)
+  Downloading charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl.metadata (44 kB)
+Collecting defusedxml (from markitdown==0.1.10)
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Collecting magika<2,>=0.6.1 (from markitdown==0.1.10)
+  Downloading magika-1.0.3-py3-none-win_amd64.whl.metadata (10 kB)
+Collecting markdownify (from markitdown==0.1.10)
+  Downloading markdownify-1.2.4-py3-none-any.whl.metadata (10 kB)
+Collecting requests (from markitdown==0.1.10)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting azure-ai-contentunderstanding>=1.2.0b3 (from markitdown==0.1.10)
+  Downloading azure_ai_contentunderstanding-1.2.0b3-py3-none-any.whl.metadata (43 kB)
+Collecting azure-ai-documentintelligence (from markitdown==0.1.10)
+  Downloading azure_ai_documentintelligence-1.0.2-py3-none-any.whl.metadata (53 kB)
+Collecting azure-identity (from markitdown==0.1.10)
+  Downloading azure_identity-1.27.1-py3-none-any.whl.metadata (97 kB)
+Collecting lxml (from markitdown==0.1.10)
+  Downloading lxml-6.2.1-cp313-cp313-win_amd64.whl.metadata (4.7 kB)
+Collecting mammoth<2,>=1.12.2 (from markitdown==0.1.10)
+  Downloading mammoth-1.13.1-py2.py3-none-any.whl.metadata (26 kB)
+Collecting olefile (from markitdown==0.1.10)
+  Downloading olefile-0.47-py2.py3-none-any.whl.metadata (9.7 kB)
+Collecting openpyxl (from markitdown==0.1.10)
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas (from markitdown==0.1.10)
+  Downloading pandas-3.1.2-cp313-cp313-win_amd64.whl.metadata (16 kB)
+Collecting pdfminer-six>=20251230 (from markitdown==0.1.10)
+  Downloading pdfminer_six-20260107-py3-none-any.whl.metadata (4.3 kB)
+Collecting pdfplumber>=0.11.9 (from markitdown==0.1.10)
+  Downloading pdfplumber-0.11.11-py3-none-any.whl.metadata (43 kB)
+Collecting pydub (from markitdown==0.1.10)
+  Downloading pydub-0.25.1-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting python-pptx (from markitdown==0.1.10)
+  Downloading python_pptx-1.0.2-py3-none-any.whl.metadata (2.5 kB)
+Collecting speechrecognition>=3.10.4 (from markitdown==0.1.10)
+  Downloading speechrecognition-3.18.0-py3-none-any.whl.metadata (29 kB)
+Collecting xlrd (from markitdown==0.1.10)
+  Downloading xlrd-2.0.2-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting youtube-transcript-api~=1.2.3 (from markitdown==0.1.10)
+  Downloading youtube_transcript_api-1.2.6-py3-none-any.whl.metadata (26 kB)
+Collecting click>=8.1.7 (from magika<2,>=0.6.1->markitdown==0.1.10)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting onnxruntime>=1.21.0 (from magika<2,>=0.6.1->markitdown==0.1.10)
+  Downloading onnxruntime-1.32.0-cp313-cp313-win_amd64.whl.metadata (6.1 kB)
+Collecting cobble<0.2,>=0.1.3 (from mammoth<2,>=1.12.2->markitdown==0.1.10)
+  Downloading cobble-0.1.4-py3-none-any.whl.metadata (2.7 kB)
+Collecting isodate>=0.6.1 (from azure-ai-contentunderstanding>=1.2.0b3->markitdown==0.1.10)
+  Downloading isodate-0.7.2-py3-none-any.whl.metadata (11 kB)
+Collecting azure-core>=1.37.0 (from azure-ai-contentunderstanding>=1.2.0b3->markitdown==0.1.10)
+  Downloading azure_core-1.41.0-py3-none-any.whl.metadata (49 kB)
+Collecting typing-extensions>=4.6.0 (from azure-ai-contentunderstanding>=1.2.0b3->markitdown==0.1.10)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting flatbuffers (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown==0.1.10)
+  Downloading flatbuffers-26.12.11-py3-none-any.whl.metadata (937 bytes)
+Collecting numpy>=1.21.6 (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown==0.1.10)
+  Downloading numpy-2.5.5-cp313-cp313-win_amd64.whl.metadata (6.6 kB)
+Collecting packaging (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown==0.1.10)
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting protobuf>=4.25.8 (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown==0.1.10)
+  Downloading protobuf-7.37.0-cp310-abi3-win_amd64.whl.metadata (587 bytes)
+Collecting cryptography>=36.0.0 (from pdfminer-six>=20251230->markitdown==0.1.10)
+  Downloading cryptography-51.0.1-cp311-abi3-win_amd64.whl.metadata (4.5 kB)
+Collecting cffi>=2.0.0 (from cryptography>=36.0.0->pdfminer-six>=20251230->markitdown==0.1.10)
+  Downloading cffi-2.1.1-cp313-cp313-win_amd64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=36.0.0->pdfminer-six>=20251230->markitdown==0.1.10)
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting Pillow>=13.0.0 (from pdfplumber>=0.11.9->markitdown==0.1.10)
+  Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)
+Collecting pypdfium2>=5.15.2 (from pdfplumber>=0.11.9->markitdown==0.1.10)
+  Downloading pypdfium2-5.15.2-py3-none-win_amd64.whl.metadata (65 kB)
+Collecting idna<4,>=2.5 (from requests->markitdown==0.1.10)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->markitdown==0.1.10)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting standard-aifc (from speechrecognition>=3.10.4->markitdown==0.1.10)
+  Downloading standard_aifc-3.13.0-py3-none-any.whl.metadata (969 bytes)
+Collecting audioop-lts (from speechrecognition>=3.10.4->markitdown==0.1.10)
+  Downloading audioop_lts-0.2.2-cp313-abi3-win_amd64.whl.metadata (2.0 kB)
+Collecting msal>=1.39.0 (from azure-identity->markitdown==0.1.10)
+  Downloading msal-1.40.0-py3-none-any.whl.metadata (11 kB)
+Collecting msal-extensions>=1.2.0 (from azure-identity->markitdown==0.1.10)
+  Downloading msal_extensions-1.3.1-py3-none-any.whl.metadata (7.8 kB)
+Collecting PyJWT<3,>=1.7.1 (from PyJWT[crypto]<3,>=1.7.1->msal>=1.39.0->azure-identity->markitdown==0.1.10)
+  Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)
+  Downloading soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)
+Collecting et-xmlfile (from openpyxl->markitdown==0.1.10)
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from pandas->markitdown==0.1.10)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)
+  Downloading xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)
+Collecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)
+  Downloading standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)
+Would install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+

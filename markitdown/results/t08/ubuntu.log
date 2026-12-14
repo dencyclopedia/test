@@ -1,0 +1,29 @@
+### bash -c 'markitdown --version'
+bash: line 1: markitdown: command not found
+[exit 127]
+
+### zsh -c 'markitdown --version'
+zsh:1: command not found: markitdown
+[exit 127]
+
+### fish -c 'markitdown --version'
+fish: Unknown command: markitdown
+fish: 
+markitdown --version
+^~~~~~~~~^
+[exit 127]
+
+### v/bin/pip install -q 'markitdown==0.1.10' && v/bin/python -c 'import markitdown;print(markitdown.__version__)'
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /home/runner/work/test/test/markitdown/v/bin/python -m pip install --upgrade pip
+0.1.10
+[exit 0]
+
+### python -c 'import markitdown'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import markitdown
+ModuleNotFoundError: No module named 'markitdown'
+[exit 1]
+
