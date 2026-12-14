@@ -1,0 +1,45 @@
+name: markitdown-t29-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t29.yml", "markitdown/ci/t29_macos.sh"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  macos:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-15-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: T29
+        shell: bash
+        run: bash ci/t29_macos.sh "${{ matrix.os }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: t29-${{ matrix.os }}
+          path: markitdown/results
+  collect:
+    needs: [macos]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: markitdown/results, merge-multiple: true }
+      - name: Commit results back to the branch
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add markitdown/results
+          git commit -qm "MarkItDown 0.1.10 T29 results from run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && break; sleep $((i*7)); done

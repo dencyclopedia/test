@@ -1,0 +1,70 @@
+name: markitdown-t19-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t19.yml", "markitdown/ci/t19_audio.py"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  audio:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: python -m pip install -q "markitdown[all]==0.1.10"
+      - name: base without ffmpeg
+        shell: bash
+        run: python ci/t19_audio.py "${{ matrix.os }}" base --no-ffmpeg
+      - name: install ffmpeg
+        shell: bash
+        run: |
+          case "$RUNNER_OS" in
+            Linux) sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng ;;
+            macOS) brew install ffmpeg ;;
+            Windows) choco install ffmpeg -y --no-progress ;;
+          esac
+      - name: base with ffmpeg
+        shell: bash
+        run: python ci/t19_audio.py "${{ matrix.os }}" base
+      - name: clips (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          python ci/t19_audio.py "${{ matrix.os }}" clips
+          python ci/t19_audio.py "${{ matrix.os }}" clips --no-ffmpeg || true
+      - name: youtube (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: python ci/t19_audio.py "${{ matrix.os }}" youtube
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: t19-${{ matrix.os }}
+          path: markitdown/results
+  collect:
+    needs: [audio]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: markitdown/results, merge-multiple: true }
+      - name: Commit results back to the branch
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add markitdown/results
+          git commit -qm "MarkItDown 0.1.10 T19 results from run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && break; sleep $((i*7)); done

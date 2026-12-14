@@ -1,0 +1,53 @@
+name: markitdown-t31-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t31.yml", "markitdown/ci/t31_path.sh", "markitdown/ci/t31_path.ps1"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  path:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: T31 posix
+        if: runner.os != 'Windows'
+        shell: bash
+        run: bash ci/t31_path.sh "${{ matrix.os }}"
+      - name: T31 windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: ./ci/t31_path.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: t31-${{ matrix.os }}
+          path: markitdown/results
+  collect:
+    needs: [path]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: markitdown/results, merge-multiple: true }
+      - name: Commit results back to the branch
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add markitdown/results
+          git commit -qm "MarkItDown 0.1.10 T31 results from run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && break; sleep $((i*7)); done
