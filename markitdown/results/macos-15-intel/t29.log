@@ -1,0 +1,63 @@
+date: 2026-12-14
+label: macos-15-intel
+
+### os [bash]
+$ sw_vers; uname -m; sysctl -n machdep.cpu.brand_string; sysctl -n sysctl.proc_translated 2>/dev/null || true
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+x86_64
+Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
+[exit 0]
+
+### pythons [bash]
+$ which -a python3 python pip pip3 2>&1; echo ---; for p in /usr/bin/python3 /opt/homebrew/bin/python3 /usr/local/bin/python3; do [ -x $p ] && echo "$p -> $($p --version 2>&1)"; done; ls /Library/Developer/CommandLineTools/usr/bin/python3 2>&1; xcode-select -p
+/usr/local/bin/python3
+/Library/Frameworks/Python.framework/Versions/Current/bin/python3
+/usr/bin/python3
+/Library/Frameworks/Python.framework/Versions/Current/bin/python
+/Library/Frameworks/Python.framework/Versions/Current/bin/pip
+/usr/local/bin/pip3
+/Library/Frameworks/Python.framework/Versions/Current/bin/pip3
+/usr/bin/pip3
+---
+/usr/bin/python3 -> Python 3.9.6
+/usr/local/bin/python3 -> Python 3.14.7
+/Library/Developer/CommandLineTools/usr/bin/python3
+/Applications/Xcode_16.4.app/Contents/Developer
+[exit 0]
+
+### apple-python-version [bash]
+$ /usr/bin/python3 --version; /usr/bin/python3 -c "import sys;print(sys.executable, sys.version_info[:3])"
+Python 3.9.6
+/Applications/Xcode_16.4.app/Contents/Developer/usr/bin/python3 (3, 9, 6)
+[exit 0]
+
+### apple-python-pip-user [bash]
+$ /usr/bin/python3 -m pip install --user "markitdown" 2>&1 | tail -6; echo ---; ls ~/Library/Python/*/bin 2>&1 | head; echo PATH=$PATH | tr ":" "\n" | grep -c "Library/Python"; markitdown --version 2>&1 | head -2
+Collecting markitdown
+  Downloading markitdown-0.0.1a1-py3-none-any.whl (2.6 kB)
+Installing collected packages: markitdown
+Successfully installed markitdown-0.0.1a1
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Applications/Xcode_16.4.app/Contents/Developer/usr/bin/python3 -m pip install --upgrade pip' command.
+---
+ls: /Users/runner/Library/Python/*/bin: No such file or directory
+0
+bash: markitdown: command not found
+[exit 0]
+
+### apple-python-pip-venv [bash]
+$ /usr/bin/python3 -m venv av && av/bin/pip install "markitdown" 2>&1 | tail -3; av/bin/markitdown --version
+Successfully installed markitdown-0.0.1a1
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/Users/runner/work/test/test/markitdown/av/bin/python3 -m pip install --upgrade pip' command.
+bash: av/bin/markitdown: No such file or directory
+[exit 127]
+
+### brew-version [bash]
+$ brew --version; brew --prefix
+Homebrew 7.0.19
+/usr/local
+[exit 0]
+
