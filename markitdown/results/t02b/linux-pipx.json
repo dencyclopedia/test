@@ -6,15 +6,15 @@
   "shell": "bash",
   "extras_id": "all",
   "extras": "[all]",
-  "status": "fail",
-  "version": null,
-  "seconds": 0.7,
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 23.5,
   "steps": [
    {
     "id": "install",
     "command": "pipx install --fetch-missing-python --python 3.13 \"markitdown[all]\"",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "ensurepath",
@@ -25,23 +25,23 @@
    {
     "id": "verify",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "convert",
     "command": "markitdown report.docx",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
    }
   ],
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
-   "exit": 127,
-   "output": "Please ask your administrator.\nbash: cannot set terminal process group (2164): Inappropriate ioctl for device\nbash: no job control in this shell\nCommand 'markitdown' not found, but can be installed with:\nsnap install markitdown"
+   "exit": 0,
+   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 12:36:44.500727340 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
-  "failed_step": "install",
+  "failed_step": null,
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  },
@@ -52,15 +52,15 @@
   "shell": "bash",
   "extras_id": "multi",
   "extras": "[pdf,docx]",
-  "status": "fail",
-  "version": null,
-  "seconds": 0.5,
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 9.6,
   "steps": [
    {
     "id": "install",
     "command": "pipx install --fetch-missing-python --python 3.13 \"markitdown[pdf,docx]\"",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "ensurepath",
@@ -71,23 +71,23 @@
    {
     "id": "verify",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "convert",
     "command": "markitdown report.docx",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
    }
   ],
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
-   "exit": 127,
-   "output": "Please ask your administrator.\nbash: cannot set terminal process group (2164): Inappropriate ioctl for device\nbash: no job control in this shell\nCommand 'markitdown' not found, but can be installed with:\nsnap install markitdown"
+   "exit": 0,
+   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 12:36:55.050528352 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
-  "failed_step": "install",
+  "failed_step": null,
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  },
@@ -98,15 +98,15 @@
   "shell": "zsh",
   "extras_id": "all",
   "extras": "[all]",
-  "status": "fail",
-  "version": null,
-  "seconds": 0.4,
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 18.9,
   "steps": [
    {
     "id": "install",
     "command": "pipx install --fetch-missing-python --python 3.13 \"markitdown[all]\"",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "ensurepath",
@@ -117,23 +117,23 @@
    {
     "id": "verify",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "convert",
     "command": "markitdown report.docx",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
    }
   ],
   "fresh_terminal": {
    "command": "zsh -ic 'markitdown --version'",
-   "exit": 127,
-   "output": "not interactive and can't open terminal\ncompinit: initialization aborted\nzsh:1: command not found: markitdown"
+   "exit": 0,
+   "output": "compinit: initialization aborted\n\u001b[0;93m2026-12-14 12:37:13.751888255 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
-  "failed_step": "install",
+  "failed_step": null,
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  },
@@ -144,15 +144,15 @@
   "shell": "zsh",
   "extras_id": "multi",
   "extras": "[pdf,docx]",
-  "status": "fail",
-  "version": null,
-  "seconds": 0.4,
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 9.6,
   "steps": [
    {
     "id": "install",
     "command": "pipx install --fetch-missing-python --python 3.13 \"markitdown[pdf,docx]\"",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "ensurepath",
@@ -163,23 +163,23 @@
    {
     "id": "verify",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "convert",
     "command": "markitdown report.docx",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
    }
   ],
   "fresh_terminal": {
    "command": "zsh -ic 'markitdown --version'",
-   "exit": 127,
-   "output": "not interactive and can't open terminal\ncompinit: initialization aborted\nzsh:1: command not found: markitdown"
+   "exit": 0,
+   "output": "compinit: initialization aborted\n\u001b[0;93m2026-12-14 12:37:24.307129178 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
-  "failed_step": "install",
+  "failed_step": null,
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  },
@@ -190,15 +190,15 @@
   "shell": "fish",
   "extras_id": "all",
   "extras": "[all]",
-  "status": "fail",
-  "version": null,
-  "seconds": 0.6,
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 18.9,
   "steps": [
    {
     "id": "install",
     "command": "pipx install --fetch-missing-python --python 3.13 \"markitdown[all]\"",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "ensurepath",
@@ -209,23 +209,23 @@
    {
     "id": "verify",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "convert",
     "command": "markitdown report.docx",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
    }
   ],
   "fresh_terminal": {
    "command": "fish -ic 'markitdown --version'",
-   "exit": 127,
-   "output": "Command 'markitdown' not found, but can be installed with:\nsnap install markitdown\nPlease ask your administrator.\nfish: \nmarkitdown --version\n^~~~~~~~~^"
+   "exit": 0,
+   "output": "markitdown 0.1.10\n\u001b[0;93m2026-12-14 12:37:42.958382921 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
-  "failed_step": "install",
+  "failed_step": null,
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  },
@@ -236,15 +236,15 @@
   "shell": "fish",
   "extras_id": "multi",
   "extras": "[pdf,docx]",
-  "status": "fail",
-  "version": null,
-  "seconds": 0.5,
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 9.6,
   "steps": [
    {
     "id": "install",
     "command": "pipx install --fetch-missing-python --python 3.13 \"markitdown[pdf,docx]\"",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "ensurepath",
@@ -255,23 +255,23 @@
    {
     "id": "verify",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "convert",
     "command": "markitdown report.docx",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
    }
   ],
   "fresh_terminal": {
    "command": "fish -ic 'markitdown --version'",
-   "exit": 127,
-   "output": "Command 'markitdown' not found, but can be installed with:\nsnap install markitdown\nPlease ask your administrator.\nfish: \nmarkitdown --version\n^~~~~~~~~^"
+   "exit": 0,
+   "output": "markitdown 0.1.10\n\u001b[0;93m2026-12-14 12:37:53.515709044 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
-  "failed_step": "install",
+  "failed_step": null,
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  },
@@ -282,15 +282,15 @@
   "shell": "bash",
   "extras_id": "bare",
   "extras": "",
-  "status": "fail",
-  "version": null,
-  "seconds": 0.6,
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 7.0,
   "steps": [
    {
     "id": "install",
     "command": "pipx install --fetch-missing-python --python 3.13 \"markitdown\"",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "ensurepath",
@@ -301,23 +301,23 @@
    {
     "id": "verify",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "convert",
     "command": "markitdown data.csv",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "| station | rainfall_mm | notes |\n| --- | --- | --- |\n| Alpha | 412.5 | Battery, low |\n| Bravo | 388.0 | OK \\| stable |\n| Charlie | 451.3 | café |"
    }
   ],
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
-   "exit": 127,
-   "output": "Please ask your administrator.\nbash: cannot set terminal process group (2164): Inappropriate ioctl for device\nbash: no job control in this shell\nCommand 'markitdown' not found, but can be installed with:\nsnap install markitdown"
+   "exit": 0,
+   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 12:38:00.870547772 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
-  "failed_step": "install",
+  "failed_step": null,
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  },
@@ -330,31 +330,31 @@
   "extras": "",
   "status": "recorded",
   "version": "lifecycle",
-  "seconds": 1.3,
+  "seconds": 9.4,
   "steps": [
    {
     "id": "i0",
     "command": "pipx install --fetch-missing-python --python 3.13 markitdown",
-    "exit": 1,
-    "output": ""
+    "exit": 0,
+    "output": "installed package markitdown 0.1.10, installed using Python 3.13.18\n  These apps are now available\n    - markitdown"
    },
    {
     "id": "v0",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "pin",
     "command": "pipx install --fetch-missing-python --python 3.13 --force \"markitdown==0.1.8\"",
     "exit": 1,
-    "output": ""
+    "output": "pipx ignores --python when you pass --force. To switch interpreters, run:\npipx reinstall markitdown --python /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3.13\nInstalling to existing venv 'markitdown'"
    },
    {
     "id": "v1",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "up",
@@ -365,26 +365,26 @@
    {
     "id": "v2",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "back",
     "command": "pipx install --fetch-missing-python --python 3.13 --force markitdown",
     "exit": 1,
-    "output": ""
+    "output": "pipx ignores --python when you pass --force. To switch interpreters, run:\npipx reinstall markitdown --python /opt/hostedtoolcache/Python/3.13.18/x64/bin/python3.13\nInstalling to existing venv 'markitdown'"
    },
    {
     "id": "v3",
     "command": "markitdown --version",
-    "exit": 127,
-    "output": ""
+    "exit": 0,
+    "output": "markitdown 0.1.10"
    },
    {
     "id": "rm",
     "command": "pipx uninstall markitdown",
-    "exit": 1,
-    "output": "Nothing to uninstall for markitdown 😴"
+    "exit": 0,
+    "output": "uninstalled markitdown! ✨ 🌟 ✨"
    },
    {
     "id": "gone",
@@ -396,10 +396,10 @@
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
    "exit": 127,
-   "output": "Please ask your administrator.\nbash: cannot set terminal process group (2164): Inappropriate ioctl for device\nbash: no job control in this shell\nCommand 'markitdown' not found, but can be installed with:\nsnap install markitdown"
+   "output": "Please ask your administrator.\nbash: cannot set terminal process group (2154): Inappropriate ioctl for device\nbash: no job control in this shell\nCommand 'markitdown' not found, but can be installed with:\nsnap install markitdown"
   },
   "extra_info": null,
-  "failed_step": "i0",
+  "failed_step": "pin",
   "python": "Python 3.13.18",
   "date": "2026-12-14"
  }
