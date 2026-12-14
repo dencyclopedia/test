@@ -43,7 +43,7 @@ Run "user-install" "pwsh" 'python -m pip install --user "markitdown" 2>&1 | Sele
 Run "user-scripts-dir" "pwsh" 'python -c "import site,sysconfig;print(sysconfig.get_path(''scripts'',''nt_user''))"; $env:PATH -split ";" | Select-String -SimpleMatch "Scripts" | Select-Object -First 5'
 # --- paths: spaces, non-ASCII names, UNC, mapped drive, device path, CRLF, long path ---
 New-Item -ItemType Directory -Force "p a t h" | Out-Null
-Copy-Item "$env:GITHUB_WORKSPACE\corpus\synthetic\report.docx" "p a t h\my report 東京.docx" -ErrorAction SilentlyContinue
+Copy-Item "$env:GITHUB_WORKSPACE\markitdown\corpus\synthetic\report.docx" "p a t h\my report 東京.docx" -ErrorAction SilentlyContinue
 Run "path-spaces-nonascii" "pwsh" '.\v\Scripts\markitdown.exe "p a t h\my report 東京.docx" -o "p a t h\out 東京.md"; $b=[IO.File]::ReadAllBytes("p a t h\out 東京.md"); "bytes=$($b.Length) crlf=" + (([regex]::Matches([Text.Encoding]::UTF8.GetString($b), "`r`n")).Count) + " bom=" + ($b[0] -eq 0xEF)'
 $abs = (Resolve-Path "p a t h\my report 東京.docx").Path
 $unc = "\\localhost\" + $abs.Substring(0,1) + "`$" + $abs.Substring(2)
@@ -61,6 +61,6 @@ Run "winget-search-microsoft-markitdown" "pwsh" 'winget search "microsoft markit
 # --- python install sources: winget install and machine/user PATH afterwards ---
 Run "winget-install-python" "pwsh" 'winget install --id Python.Python.3.12 --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 4; $u=[Environment]::GetEnvironmentVariable("Path","User"); $m=[Environment]::GetEnvironmentVariable("Path","Machine"); "user path python entries: " + (($u -split ";") | Where-Object { $_ -match "Python3" }); "machine path python entries: " + (($m -split ";") | Where-Object { $_ -match "Python3" }); py -0p'
 Run "winget-ffmpeg-exiftool" "pwsh" 'winget install --id Gyan.FFmpeg --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; winget install --id OliverBetz.ExifTool --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; $env:PATH = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User"); (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source; (Get-Command exiftool -ErrorAction SilentlyContinue).Source; ffmpeg -version | Select-Object -First 1; exiftool -ver'
-Run "markitdown-sees-ffmpeg" "pwsh" '$env:PATH = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User"); Copy-Item "$env:GITHUB_WORKSPACE\corpus\synthetic\*.mp3" . -ErrorAction SilentlyContinue; Get-ChildItem *.mp3 | Select-Object -First 1 | ForEach-Object { .\v\Scripts\markitdown.exe $_.Name 2>&1 | Select-Object -First 5 }'
+Run "markitdown-sees-ffmpeg" "pwsh" '$env:PATH = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User"); Copy-Item "$env:GITHUB_WORKSPACE\markitdown\corpus\synthetic\*.mp3" . -ErrorAction SilentlyContinue; Get-ChildItem *.mp3 | Select-Object -First 1 | ForEach-Object { .\v\Scripts\markitdown.exe $_.Name 2>&1 | Select-Object -First 5 }'
 $json | ConvertTo-Json -Depth 4 | Set-Content (Join-Path $out "t28.json") -Encoding utf8
 Get-ChildItem $out -Filter "_c_*" | Remove-Item -Force

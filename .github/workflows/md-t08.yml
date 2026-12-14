@@ -18,6 +18,9 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
+      - name: Start without checked-in results
+        shell: bash
+        run: rm -rf results
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
@@ -41,12 +44,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: { path: markitdown/results/t08, merge-multiple: true }
+        with: { path: "${{ runner.temp }}/art", merge-multiple: true }
       - name: Commit results back to the branch
         working-directory: .
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add markitdown/results
-          git commit -qm "MarkItDown 0.1.10 T08 results from run ${{ github.run_id }}" || exit 0
-          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && break; sleep $((i*7)); done
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin "${GITHUB_REF_NAME}" && git reset -q --hard FETCH_HEAD
+            mkdir -p markitdown/results/t08 && cp -r "${{ runner.temp }}/art/." markitdown/results/t08/
+            git add markitdown/results
+            git commit -qm "MarkItDown 0.1.10 T08 results from run ${{ github.run_id }}" || exit 0
+            git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i*9))
+          done
+          exit 1

@@ -20,7 +20,7 @@ $o = & ".\v1\Scripts\pip.exe" download --only-binary=:all: --dest wl2 "markitdow
 python -m venv vfix | Out-Null
 $o = & ".\vfix\Scripts\pip.exe" install --only-binary=:all: "markitdown[all]" 2>&1 | Out-String; $c = $LASTEXITCODE
 $ver = (& ".\vfix\Scripts\python.exe" -m markitdown --version 2>&1 | Out-String).Trim()
-$conv = (& ".\vfix\Scripts\python.exe" -m markitdown "$env:GITHUB_WORKSPACE\corpus\synthetic\report.docx" 2>&1 | Select-Object -First 3 | Out-String).Trim()
+$conv = (& ".\vfix\Scripts\python.exe" -m markitdown "$env:GITHUB_WORKSPACE\markitdown\corpus\synthetic\report.docx" 2>&1 | Select-Object -First 3 | Out-String).Trim()
 $cr = (& ".\vfix\Scripts\pip.exe" list 2>&1 | Select-String "cryptography" | Out-String).Trim()
 Add-Content $log ("### pip install --only-binary=:all: markitdown[all] [pwsh]`n[exit $c]`nversion: $ver`n$cr`n--- first lines of a conversion`n$conv`n") -Encoding utf8
 $rows | ConvertTo-Json | Set-Content (Join-Path $out "t28b.json") -Encoding utf8

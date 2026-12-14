@@ -23,8 +23,8 @@ Run "not-recognized-cmd" "cmd" 'markitdown --version'
 Run "get-command-pwsh" "pwsh" 'Get-Command markitdown'
 Run "where-cmd" "cmd" 'where markitdown'
 Run "python-m" "pwsh" 'python -m markitdown --version; py -m markitdown --version'
-Run "python-m-convert" "pwsh" 'python -m markitdown "$env:GITHUB_WORKSPACE\corpus\synthetic\csv-semicolon.csv" | Select-Object -First 4'
-Run "fix-path" "pwsh" "`$env:PATH = `"$userScripts;`$env:PATH`"; markitdown --version; (Get-Command markitdown).Source; markitdown `"$env:GITHUB_WORKSPACE\corpus\synthetic\csv-semicolon.csv`" | Select-Object -First 4"
+Run "python-m-convert" "pwsh" 'python -m markitdown "$env:GITHUB_WORKSPACE\markitdown\corpus\synthetic\csv-semicolon.csv" | Select-Object -First 4'
+Run "fix-path" "pwsh" "`$env:PATH = `"$userScripts;`$env:PATH`"; markitdown --version; (Get-Command markitdown).Source; markitdown `"$env:GITHUB_WORKSPACE\markitdown\corpus\synthetic\csv-semicolon.csv`" | Select-Object -First 4"
 Run "venv-not-active-pwsh" "pwsh" 'python -m venv v | Out-Null; .\v\Scripts\pip.exe install -q markitdown 2>&1 | Select-Object -Last 1; markitdown --version 2>&1 | Select-Object -First 3'
 Run "venv-by-path" "pwsh" '.\v\Scripts\markitdown.exe --version; "--- active:"; .\v\Scripts\Activate.ps1; markitdown --version; (Get-Command markitdown).Source'
 Run "pip-python-mismatch" "pwsh" '.\v\Scripts\pip.exe --version; python -m pip --version'
