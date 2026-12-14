@@ -1,6 +1,9 @@
 name: markitdown-t01-0.1.10
 on:
   workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t01.yml"]
 permissions:
   contents: read
 defaults:
