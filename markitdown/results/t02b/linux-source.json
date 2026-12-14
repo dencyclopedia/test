@@ -1,0 +1,542 @@
+[
+ {
+  "id": "linux-source-bash-all",
+  "os": "linux",
+  "route": "source",
+  "shell": "bash",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 22.3,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install -e \"packages/markitdown[all]\"",
+    "exit": 0,
+    "output": "05f4e0be5f51ee51b4f62e7aca6893302b1d55cb4b98d0d4894c5c23fff\n  Stored in directory: /tmp/pip-ephem-wheel-cache-nzp5x9s4/wheels/e2/95/89/c232374b650ef489c5920b7fa48d36fa215eeadf39df56a960\nSuccessfully built markitdown\nInstalling collected packages: standard-chunk, pydub, flatbuffers, XlsxWriter, xlrd, urllib3, tzdata, typing-extensions, soupsieve, pypdfium2, PyJWT, pycparser, protobuf, Pillow, packaging, olefile, numpy, lxml, isodate, idna, et-xmlfile, defusedxml, cobble, click, charset-normalizer, certifi, audioop-lts, standard-aifc, requests, python-pptx, python-dateutil, openpyxl, onnxruntime, mammoth, cffi, beautifulsoup4, youtube-transcript-api, speechrecognition, pandas, markdownify, magika, cryptography, azure-core, pdfminer-six, markitdown, azure-ai-documentintelligence, azure-ai-contentunderstanding, pdfplumber, msal, msal-extensions, azure-identity\n\nSuccessfully installed Pillow-13.0.0 PyJWT-2.15.1 XlsxWriter-3.3.6 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et-xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 speechrecognition-3.18.0 standard-aifc-3.13.0 standard-chunk-3.13.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown ../report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-bash-multi",
+  "os": "linux",
+  "route": "source",
+  "shell": "bash",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 12.2,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install -e \"packages/markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": "Using cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)\nUsing cached markdownify-1.2.4-py3-none-any.whl (15 kB)\nUsing cached packaging-26.4-py3-none-any.whl (140 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached requests-2.34.2-py3-none-any.whl (73 kB)\nUsing cached idna-3.22-py3-none-any.whl (70 kB)\nUsing cached urllib3-2.8.0-py3-none-any.whl (135 kB)\nBuilding wheels for collected packages: markitdown\n  Building editable for markitdown (pyproject.toml): started\n  Building editable for markitdown (pyproject.toml): finished with status 'done'\n  Created wheel for markitdown: filename=markitdown-0.1.10-py3-none-any.whl size=2762 sha256=148b691c62918c23777b333047b813e3afe4245fc24d5107cf15a764896a82d6\n  Stored in directory: /tmp/pip-ephem-wheel-cache-o2zbmlmy/wheels/23/f7/64/3b866f9552d75b779ce98ff01e4fe9568bf7b3e8c2309fc284\nSuccessfully built markitdown\nInstalling collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, pypdfium2, pycparser, protobuf, Pillow, packaging, numpy, lxml, idna, defusedxml, cobble, click, charset-normalizer, certifi, requests, onnxruntime, mammoth, cffi, beautifulsoup4, markdownify, magika, cryptography, pdfminer-six, markitdown, pdfplumber\n\nSuccessfully installed Pillow-13.0.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pypdfium2-5.15.2 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown ../report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-zsh-all",
+  "os": "linux",
+  "route": "source",
+  "shell": "zsh",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 20.2,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install -e \"packages/markitdown[all]\"",
+    "exit": 0,
+    "output": "84bff5500673f884e1b3b31a78c2e2db9dc442664d3232571880988a52b\n  Stored in directory: /tmp/pip-ephem-wheel-cache-ka41qbho/wheels/05/29/78/69e532c86c01247f31dc7e354229bf0ec0e06210004f2de6f7\nSuccessfully built markitdown\nInstalling collected packages: standard-chunk, pydub, flatbuffers, XlsxWriter, xlrd, urllib3, tzdata, typing-extensions, soupsieve, pypdfium2, PyJWT, pycparser, protobuf, Pillow, packaging, olefile, numpy, lxml, isodate, idna, et-xmlfile, defusedxml, cobble, click, charset-normalizer, certifi, audioop-lts, standard-aifc, requests, python-pptx, python-dateutil, openpyxl, onnxruntime, mammoth, cffi, beautifulsoup4, youtube-transcript-api, speechrecognition, pandas, markdownify, magika, cryptography, azure-core, pdfminer-six, markitdown, azure-ai-documentintelligence, azure-ai-contentunderstanding, pdfplumber, msal, msal-extensions, azure-identity\n\nSuccessfully installed Pillow-13.0.0 PyJWT-2.15.1 XlsxWriter-3.3.6 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et-xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 speechrecognition-3.18.0 standard-aifc-3.13.0 standard-chunk-3.13.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown ../report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-zsh-multi",
+  "os": "linux",
+  "route": "source",
+  "shell": "zsh",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 12.4,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install -e \"packages/markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": "Using cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)\nUsing cached markdownify-1.2.4-py3-none-any.whl (15 kB)\nUsing cached packaging-26.4-py3-none-any.whl (140 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached requests-2.34.2-py3-none-any.whl (73 kB)\nUsing cached idna-3.22-py3-none-any.whl (70 kB)\nUsing cached urllib3-2.8.0-py3-none-any.whl (135 kB)\nBuilding wheels for collected packages: markitdown\n  Building editable for markitdown (pyproject.toml): started\n  Building editable for markitdown (pyproject.toml): finished with status 'done'\n  Created wheel for markitdown: filename=markitdown-0.1.10-py3-none-any.whl size=2763 sha256=7e3e2bb68d379ac626ed9c715fb6138de2fd19848728ae897e6a7d8b4df15382\n  Stored in directory: /tmp/pip-ephem-wheel-cache-hljqiial/wheels/f5/91/fb/bdb4379b8ce9541782e626a3128d651eb9c6e0b2531e4604c8\nSuccessfully built markitdown\nInstalling collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, pypdfium2, pycparser, protobuf, Pillow, packaging, numpy, lxml, idna, defusedxml, cobble, click, charset-normalizer, certifi, requests, onnxruntime, mammoth, cffi, beautifulsoup4, markdownify, magika, cryptography, pdfminer-six, markitdown, pdfplumber\n\nSuccessfully installed Pillow-13.0.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pypdfium2-5.15.2 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown ../report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-fish-all",
+  "os": "linux",
+  "route": "source",
+  "shell": "fish",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 19.5,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate.fish",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install -e \"packages/markitdown[all]\"",
+    "exit": 0,
+    "output": "b493e61615434a6d242c5532e5c60c0c620a8c1d19adbd4678811400082\n  Stored in directory: /tmp/pip-ephem-wheel-cache-2b0_f96h/wheels/01/ca/c8/b1b4bd88aff728bfe23b549110bb4fb9eec8fde37ba744b979\nSuccessfully built markitdown\nInstalling collected packages: standard-chunk, pydub, flatbuffers, XlsxWriter, xlrd, urllib3, tzdata, typing-extensions, soupsieve, pypdfium2, PyJWT, pycparser, protobuf, Pillow, packaging, olefile, numpy, lxml, isodate, idna, et-xmlfile, defusedxml, cobble, click, charset-normalizer, certifi, audioop-lts, standard-aifc, requests, python-pptx, python-dateutil, openpyxl, onnxruntime, mammoth, cffi, beautifulsoup4, youtube-transcript-api, speechrecognition, pandas, markdownify, magika, cryptography, azure-core, pdfminer-six, markitdown, azure-ai-documentintelligence, azure-ai-contentunderstanding, pdfplumber, msal, msal-extensions, azure-identity\n\nSuccessfully installed Pillow-13.0.0 PyJWT-2.15.1 XlsxWriter-3.3.6 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et-xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 speechrecognition-3.18.0 standard-aifc-3.13.0 standard-chunk-3.13.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown ../report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-fish-multi",
+  "os": "linux",
+  "route": "source",
+  "shell": "fish",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 12.1,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate.fish",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install -e \"packages/markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": "Using cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached lxml-6.2.1-cp313-cp313-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)\nUsing cached markdownify-1.2.4-py3-none-any.whl (15 kB)\nUsing cached packaging-26.4-py3-none-any.whl (140 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached requests-2.34.2-py3-none-any.whl (73 kB)\nUsing cached idna-3.22-py3-none-any.whl (70 kB)\nUsing cached urllib3-2.8.0-py3-none-any.whl (135 kB)\nBuilding wheels for collected packages: markitdown\n  Building editable for markitdown (pyproject.toml): started\n  Building editable for markitdown (pyproject.toml): finished with status 'done'\n  Created wheel for markitdown: filename=markitdown-0.1.10-py3-none-any.whl size=2763 sha256=6f99cf837a20cebd8d757e5ec0c2205c2917ad23f66cb804ee309fff39ebfaed\n  Stored in directory: /tmp/pip-ephem-wheel-cache-k4rv9g5r/wheels/81/b8/6b/f0a70de2bbfd80efd7d789db8f7013d0a55bba819243fd3cdb\nSuccessfully built markitdown\nInstalling collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, pypdfium2, pycparser, protobuf, Pillow, packaging, numpy, lxml, idna, defusedxml, cobble, click, charset-normalizer, certifi, requests, onnxruntime, mammoth, cffi, beautifulsoup4, markdownify, magika, cryptography, pdfminer-six, markitdown, pdfplumber\n\nSuccessfully installed Pillow-13.0.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pypdfium2-5.15.2 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown ../report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-bash-quoting",
+  "os": "linux",
+  "route": "source",
+  "shell": "bash",
+  "extras_id": "quoting",
+  "extras": "",
+  "status": "recorded",
+  "version": "diagnostic",
+  "seconds": 12.4,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "quoted",
+    "command": "pip install --dry-run -e \"packages/markitdown[all]\"",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "unquoted",
+    "command": "pip install --dry-run -e packages/markitdown[all]",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "escaped",
+    "command": "pip install --dry-run -e packages/markitdown\\[all\\]",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-zsh-quoting",
+  "os": "linux",
+  "route": "source",
+  "shell": "zsh",
+  "extras_id": "quoting",
+  "extras": "",
+  "status": "recorded",
+  "version": "diagnostic",
+  "seconds": 9.1,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "quoted",
+    "command": "pip install --dry-run -e \"packages/markitdown[all]\"",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "unquoted",
+    "command": "pip install --dry-run -e packages/markitdown[all]",
+    "exit": 1,
+    "output": ""
+   },
+   {
+    "id": "escaped",
+    "command": "pip install --dry-run -e packages/markitdown\\[all\\]",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": "unquoted",
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-source-fish-quoting",
+  "os": "linux",
+  "route": "source",
+  "shell": "fish",
+  "extras_id": "quoting",
+  "extras": "",
+  "status": "recorded",
+  "version": "diagnostic",
+  "seconds": 12.2,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "cd",
+    "command": "cd markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "create",
+    "command": "python3 -m venv .venv",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "activate",
+    "command": "source .venv/bin/activate.fish",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "quoted",
+    "command": "pip install --dry-run -e \"packages/markitdown[all]\"",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "unquoted",
+    "command": "pip install --dry-run -e packages/markitdown[all]",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "escaped",
+    "command": "pip install --dry-run -e packages/markitdown\\[all\\]",
+    "exit": 0,
+    "output": "one-any.whl.metadata (3.5 kB)\nCollecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown==0.1.10)\n  Using cached soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)\nCollecting et-xmlfile (from openpyxl->markitdown==0.1.10)\n  Using cached et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)\nCollecting python-dateutil>=2.9.0 (from pandas->markitdown==0.1.10)\n  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)\nCollecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown==0.1.10)\n  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)\nCollecting XlsxWriter>=0.5.7 (from python-pptx->markitdown==0.1.10)\n  Using cached xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)\nCollecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown==0.1.10)\n  Using cached standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)\nWould install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6"
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ }
+]

@@ -1,0 +1,338 @@
+[
+ {
+  "id": "linux-conda-bash-all",
+  "os": "linux",
+  "route": "conda",
+  "shell": "bash",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 19.1,
+  "steps": [
+   {
+    "id": "create",
+    "command": "conda create -n markitdown python=3.12 pip -y",
+    "exit": 0,
+    "output": "libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 \n  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_8 \n  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_8 \n  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 \n  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 \n  libpython          conda-forge/linux-64::libpython-3.12.16-ha57cdbe_0_cpython \n  libsqlite          conda-forge/linux-64::libsqlite-3.55.0-h0737f62_100 \n  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 \n  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 \n  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 \n  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 \n  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 \n  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 \n  pip                conda-forge/noarch::pip-26.3.1-pyh8b19718_0 \n  python             conda-forge/linux-64::python-3.12.16-h5f976f7_0_cpython \n  readline           conda-forge/linux-64::readline-8.3-h45f7bd0_2 \n  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 \n  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 \n  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 \n  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 \n  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 \n\n\n\nDownloading and Extracting Packages: ...working... done\nPreparing transaction: ...working... done\nVerifying transaction: ...working... done\nExecuting transaction: ...working... done\n#\n# To activate this environment, use\n#\n#     $ conda activate markitdown\n#\n# To deactivate an active environment, use\n#\n#     $ conda deactivate"
+   },
+   {
+    "id": "activate",
+    "command": "conda activate markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install \"markitdown[all]\"",
+    "exit": 0,
+    "output": "-none-any.whl (92 kB)\nDownloading pycparser-3.12-py3-none-any.whl (62 kB)\nDownloading pydub-0.25.1-py2.py3-none-any.whl (32 kB)\nDownloading python_pptx-1.0.2-py3-none-any.whl (472 kB)\nDownloading xlsxwriter-3.3.6-py3-none-any.whl (194 kB)\nDownloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)\nDownloading xlrd-2.0.2-py2.py3-none-any.whl (96 kB)\nInstalling collected packages: pydub, flatbuffers, XlsxWriter, xlrd, urllib3, tzdata, typing-extensions, soupsieve, pypdfium2, PyJWT, pycparser, protobuf, Pillow, olefile, numpy, lxml, isodate, idna, et-xmlfile, defusedxml, cobble, click, charset-normalizer, certifi, speechrecognition, requests, python-pptx, python-dateutil, openpyxl, onnxruntime, mammoth, cffi, beautifulsoup4, youtube-transcript-api, pandas, markdownify, magika, cryptography, azure-core, pdfminer-six, markitdown, azure-ai-documentintelligence, azure-ai-contentunderstanding, pdfplumber, msal, msal-extensions, azure-identity\n\nSuccessfully installed Pillow-13.0.0 PyJWT-2.15.1 XlsxWriter-3.3.6 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et-xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 pandas-3.1.2 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 speechrecognition-3.18.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-conda-bash-multi",
+  "os": "linux",
+  "route": "conda",
+  "shell": "bash",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 10.0,
+  "steps": [
+   {
+    "id": "create",
+    "command": "conda create -n markitdown python=3.12 pip -y",
+    "exit": 0,
+    "output": "libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 \n  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_8 \n  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_8 \n  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 \n  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 \n  libpython          conda-forge/linux-64::libpython-3.12.16-ha57cdbe_0_cpython \n  libsqlite          conda-forge/linux-64::libsqlite-3.55.0-h0737f62_100 \n  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 \n  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 \n  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 \n  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 \n  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 \n  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 \n  pip                conda-forge/noarch::pip-26.3.1-pyh8b19718_0 \n  python             conda-forge/linux-64::python-3.12.16-h5f976f7_0_cpython \n  readline           conda-forge/linux-64::readline-8.3-h45f7bd0_2 \n  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 \n  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 \n  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 \n  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 \n  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 \n\n\n\nDownloading and Extracting Packages: ...working... done\nPreparing transaction: ...working... done\nVerifying transaction: ...working... done\nExecuting transaction: ...working... done\n#\n# To activate this environment, use\n#\n#     $ conda activate markitdown\n#\n# To deactivate an active environment, use\n#\n#     $ conda deactivate"
+   },
+   {
+    "id": "activate",
+    "command": "conda activate markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install \"markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": "ux_2_17_x86_64.whl (221 kB)\nUsing cached pdfplumber-0.11.11-py3-none-any.whl (60 kB)\nUsing cached pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)\nUsing cached protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl (360 kB)\nUsing cached pypdfium2-5.15.2-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.0 MB)\nUsing cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)\nUsing cached soupsieve-4.1.5-py3-none-any.whl (62 kB)\nUsing cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nUsing cached defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)\nUsing cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached lxml-6.2.1-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)\nUsing cached markdownify-1.2.4-py3-none-any.whl (15 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached requests-2.34.2-py3-none-any.whl (73 kB)\nUsing cached idna-3.22-py3-none-any.whl (70 kB)\nUsing cached urllib3-2.8.0-py3-none-any.whl (135 kB)\nInstalling collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, pypdfium2, pycparser, protobuf, Pillow, numpy, lxml, idna, defusedxml, cobble, click, charset-normalizer, certifi, requests, onnxruntime, mammoth, cffi, beautifulsoup4, markdownify, magika, cryptography, pdfminer-six, markitdown, pdfplumber\n\nSuccessfully installed Pillow-13.0.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pypdfium2-5.15.2 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-conda-zsh-all",
+  "os": "linux",
+  "route": "conda",
+  "shell": "zsh",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 16.0,
+  "steps": [
+   {
+    "id": "create",
+    "command": "conda create -n markitdown python=3.12 pip -y",
+    "exit": 0,
+    "output": "libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 \n  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_8 \n  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_8 \n  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 \n  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 \n  libpython          conda-forge/linux-64::libpython-3.12.16-ha57cdbe_0_cpython \n  libsqlite          conda-forge/linux-64::libsqlite-3.55.0-h0737f62_100 \n  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 \n  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 \n  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 \n  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 \n  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 \n  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 \n  pip                conda-forge/noarch::pip-26.3.1-pyh8b19718_0 \n  python             conda-forge/linux-64::python-3.12.16-h5f976f7_0_cpython \n  readline           conda-forge/linux-64::readline-8.3-h45f7bd0_2 \n  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 \n  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 \n  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 \n  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 \n  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 \n\n\n\nDownloading and Extracting Packages: ...working... done\nPreparing transaction: ...working... done\nVerifying transaction: ...working... done\nExecuting transaction: ...working... done\n#\n# To activate this environment, use\n#\n#     $ conda activate markitdown\n#\n# To deactivate an active environment, use\n#\n#     $ conda deactivate"
+   },
+   {
+    "id": "activate",
+    "command": "conda activate markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install \"markitdown[all]\"",
+    "exit": 0,
+    "output": "any.whl (92 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached pydub-0.25.1-py2.py3-none-any.whl (32 kB)\nUsing cached python_pptx-1.0.2-py3-none-any.whl (472 kB)\nUsing cached xlsxwriter-3.3.6-py3-none-any.whl (194 kB)\nUsing cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)\nUsing cached xlrd-2.0.2-py2.py3-none-any.whl (96 kB)\nInstalling collected packages: pydub, flatbuffers, XlsxWriter, xlrd, urllib3, tzdata, typing-extensions, soupsieve, pypdfium2, PyJWT, pycparser, protobuf, Pillow, olefile, numpy, lxml, isodate, idna, et-xmlfile, defusedxml, cobble, click, charset-normalizer, certifi, speechrecognition, requests, python-pptx, python-dateutil, openpyxl, onnxruntime, mammoth, cffi, beautifulsoup4, youtube-transcript-api, pandas, markdownify, magika, cryptography, azure-core, pdfminer-six, markitdown, azure-ai-documentintelligence, azure-ai-contentunderstanding, pdfplumber, msal, msal-extensions, azure-identity\n\nSuccessfully installed Pillow-13.0.0 PyJWT-2.15.1 XlsxWriter-3.3.6 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et-xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 pandas-3.1.2 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 speechrecognition-3.18.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-conda-zsh-multi",
+  "os": "linux",
+  "route": "conda",
+  "shell": "zsh",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 10.0,
+  "steps": [
+   {
+    "id": "create",
+    "command": "conda create -n markitdown python=3.12 pip -y",
+    "exit": 0,
+    "output": "libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 \n  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_8 \n  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_8 \n  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 \n  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 \n  libpython          conda-forge/linux-64::libpython-3.12.16-ha57cdbe_0_cpython \n  libsqlite          conda-forge/linux-64::libsqlite-3.55.0-h0737f62_100 \n  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 \n  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 \n  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 \n  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 \n  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 \n  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 \n  pip                conda-forge/noarch::pip-26.3.1-pyh8b19718_0 \n  python             conda-forge/linux-64::python-3.12.16-h5f976f7_0_cpython \n  readline           conda-forge/linux-64::readline-8.3-h45f7bd0_2 \n  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 \n  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 \n  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 \n  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 \n  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 \n\n\n\nDownloading and Extracting Packages: ...working... done\nPreparing transaction: ...working... done\nVerifying transaction: ...working... done\nExecuting transaction: ...working... done\n#\n# To activate this environment, use\n#\n#     $ conda activate markitdown\n#\n# To deactivate an active environment, use\n#\n#     $ conda deactivate"
+   },
+   {
+    "id": "activate",
+    "command": "conda activate markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install \"markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": "ux_2_17_x86_64.whl (221 kB)\nUsing cached pdfplumber-0.11.11-py3-none-any.whl (60 kB)\nUsing cached pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)\nUsing cached protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl (360 kB)\nUsing cached pypdfium2-5.15.2-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.0 MB)\nUsing cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)\nUsing cached soupsieve-4.1.5-py3-none-any.whl (62 kB)\nUsing cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nUsing cached defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)\nUsing cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached lxml-6.2.1-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)\nUsing cached markdownify-1.2.4-py3-none-any.whl (15 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached requests-2.34.2-py3-none-any.whl (73 kB)\nUsing cached idna-3.22-py3-none-any.whl (70 kB)\nUsing cached urllib3-2.8.0-py3-none-any.whl (135 kB)\nInstalling collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, pypdfium2, pycparser, protobuf, Pillow, numpy, lxml, idna, defusedxml, cobble, click, charset-normalizer, certifi, requests, onnxruntime, mammoth, cffi, beautifulsoup4, markdownify, magika, cryptography, pdfminer-six, markitdown, pdfplumber\n\nSuccessfully installed Pillow-13.0.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pypdfium2-5.15.2 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-conda-fish-all",
+  "os": "linux",
+  "route": "conda",
+  "shell": "fish",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 16.3,
+  "steps": [
+   {
+    "id": "create",
+    "command": "conda create -n markitdown python=3.12 pip -y",
+    "exit": 0,
+    "output": "libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 \n  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_8 \n  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_8 \n  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 \n  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 \n  libpython          conda-forge/linux-64::libpython-3.12.16-ha57cdbe_0_cpython \n  libsqlite          conda-forge/linux-64::libsqlite-3.55.0-h0737f62_100 \n  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 \n  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 \n  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 \n  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 \n  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 \n  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 \n  pip                conda-forge/noarch::pip-26.3.1-pyh8b19718_0 \n  python             conda-forge/linux-64::python-3.12.16-h5f976f7_0_cpython \n  readline           conda-forge/linux-64::readline-8.3-h45f7bd0_2 \n  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 \n  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 \n  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 \n  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 \n  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 \n\n\n\nDownloading and Extracting Packages: ...working... done\nPreparing transaction: ...working... done\nVerifying transaction: ...working... done\nExecuting transaction: ...working... done\n#\n# To activate this environment, use\n#\n#     $ conda activate markitdown\n#\n# To deactivate an active environment, use\n#\n#     $ conda deactivate"
+   },
+   {
+    "id": "activate",
+    "command": "conda activate markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install \"markitdown[all]\"",
+    "exit": 0,
+    "output": "any.whl (92 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached pydub-0.25.1-py2.py3-none-any.whl (32 kB)\nUsing cached python_pptx-1.0.2-py3-none-any.whl (472 kB)\nUsing cached xlsxwriter-3.3.6-py3-none-any.whl (194 kB)\nUsing cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)\nUsing cached xlrd-2.0.2-py2.py3-none-any.whl (96 kB)\nInstalling collected packages: pydub, flatbuffers, XlsxWriter, xlrd, urllib3, tzdata, typing-extensions, soupsieve, pypdfium2, PyJWT, pycparser, protobuf, Pillow, olefile, numpy, lxml, isodate, idna, et-xmlfile, defusedxml, cobble, click, charset-normalizer, certifi, speechrecognition, requests, python-pptx, python-dateutil, openpyxl, onnxruntime, mammoth, cffi, beautifulsoup4, youtube-transcript-api, pandas, markdownify, magika, cryptography, azure-core, pdfminer-six, markitdown, azure-ai-documentintelligence, azure-ai-contentunderstanding, pdfplumber, msal, msal-extensions, azure-identity\n\nSuccessfully installed Pillow-13.0.0 PyJWT-2.15.1 XlsxWriter-3.3.6 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et-xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 pandas-3.1.2 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 speechrecognition-3.18.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 youtube-transcript-api-1.2.6"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-conda-fish-multi",
+  "os": "linux",
+  "route": "conda",
+  "shell": "fish",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 10.5,
+  "steps": [
+   {
+    "id": "create",
+    "command": "conda create -n markitdown python=3.12 pip -y",
+    "exit": 0,
+    "output": "libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 \n  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_8 \n  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_8 \n  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 \n  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 \n  libpython          conda-forge/linux-64::libpython-3.12.16-ha57cdbe_0_cpython \n  libsqlite          conda-forge/linux-64::libsqlite-3.55.0-h0737f62_100 \n  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 \n  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 \n  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 \n  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 \n  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 \n  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 \n  pip                conda-forge/noarch::pip-26.3.1-pyh8b19718_0 \n  python             conda-forge/linux-64::python-3.12.16-h5f976f7_0_cpython \n  readline           conda-forge/linux-64::readline-8.3-h45f7bd0_2 \n  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 \n  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 \n  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 \n  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 \n  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 \n\n\n\nDownloading and Extracting Packages: ...working... done\nPreparing transaction: ...working... done\nVerifying transaction: ...working... done\nExecuting transaction: ...working... done\n#\n# To activate this environment, use\n#\n#     $ conda activate markitdown\n#\n# To deactivate an active environment, use\n#\n#     $ conda deactivate"
+   },
+   {
+    "id": "activate",
+    "command": "conda activate markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install \"markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": "ux_2_17_x86_64.whl (221 kB)\nUsing cached pdfplumber-0.11.11-py3-none-any.whl (60 kB)\nUsing cached pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)\nUsing cached protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl (360 kB)\nUsing cached pypdfium2-5.15.2-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (4.0 MB)\nUsing cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)\nUsing cached soupsieve-4.1.5-py3-none-any.whl (62 kB)\nUsing cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nUsing cached defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)\nUsing cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached lxml-6.2.1-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)\nUsing cached markdownify-1.2.4-py3-none-any.whl (15 kB)\nUsing cached pycparser-3.12-py3-none-any.whl (62 kB)\nUsing cached requests-2.34.2-py3-none-any.whl (73 kB)\nUsing cached idna-3.22-py3-none-any.whl (70 kB)\nUsing cached urllib3-2.8.0-py3-none-any.whl (135 kB)\nInstalling collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, pypdfium2, pycparser, protobuf, Pillow, numpy, lxml, idna, defusedxml, cobble, click, charset-normalizer, certifi, requests, onnxruntime, mammoth, cffi, beautifulsoup4, markdownify, magika, cryptography, pdfminer-six, markitdown, pdfplumber\n\nSuccessfully installed Pillow-13.0.0 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pypdfium2-5.15.2 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-conda-bash-bare",
+  "os": "linux",
+  "route": "conda",
+  "shell": "bash",
+  "extras_id": "bare",
+  "extras": "",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 8.2,
+  "steps": [
+   {
+    "id": "create",
+    "command": "conda create -n markitdown python=3.12 pip -y",
+    "exit": 0,
+    "output": "libffi             conda-forge/linux-64::libffi-3.7.0-h81df57d_1 \n  libgcc             conda-forge/linux-64::libgcc-16.2.0-ha9f2e26_8 \n  libgomp            conda-forge/linux-64::libgomp-16.2.0-he0feb66_8 \n  liblzma            conda-forge/linux-64::liblzma-5.8.5-h7cc23a3_0 \n  libnsl             conda-forge/linux-64::libnsl-2.0.1-hb9d3cd8_1 \n  libpython          conda-forge/linux-64::libpython-3.12.16-ha57cdbe_0_cpython \n  libsqlite          conda-forge/linux-64::libsqlite-3.55.0-h0737f62_100 \n  libuuid            conda-forge/linux-64::libuuid-2.42.4-hcfc3c73_1 \n  libxcrypt          conda-forge/linux-64::libxcrypt-4.4.38-h280c20c_0 \n  libzlib            conda-forge/linux-64::libzlib-1.3.2-hc0fcb76_4 \n  ncurses            conda-forge/linux-64::ncurses-6.6-hdb14827_1 \n  openssl            conda-forge/linux-64::openssl-3.6.5-h781a0a9_0 \n  packaging          conda-forge/noarch::packaging-26.4-pyhc364b38_0 \n  pip                conda-forge/noarch::pip-26.3.1-pyh8b19718_0 \n  python             conda-forge/linux-64::python-3.12.16-h5f976f7_0_cpython \n  readline           conda-forge/linux-64::readline-8.3-h45f7bd0_2 \n  setuptools         conda-forge/noarch::setuptools-84.2.1-pyhe730653_0 \n  tk                 conda-forge/linux-64::tk-8.6.13-noxft_h1df4ec4_4 \n  tzdata             conda-forge/noarch::tzdata-2026e-h5d301ff_0 \n  wheel              conda-forge/noarch::wheel-0.48.0-pyhd8ed1ab_0 \n  zstd               conda-forge/linux-64::zstd-1.5.7-hb78ec9c_7 \n\n\n\nDownloading and Extracting Packages: ...working... done\nPreparing transaction: ...working... done\nVerifying transaction: ...working... done\nExecuting transaction: ...working... done\n#\n# To activate this environment, use\n#\n#     $ conda activate markitdown\n#\n# To deactivate an active environment, use\n#\n#     $ conda deactivate"
+   },
+   {
+    "id": "activate",
+    "command": "conda activate markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "install",
+    "command": "pip install \"markitdown\"",
+    "exit": 0,
+    "output": "whl.metadata (7.2 kB)\nCollecting urllib3<3,>=1.26 (from requests->markitdown)\n  Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)\nUsing cached markitdown-0.1.10-py3-none-any.whl (102 kB)\nUsing cached magika-1.0.3-py3-none-manylinux_2_28_x86_64.whl (16.2 MB)\nUsing cached certifi-2026.11.20-py3-none-any.whl (127 kB)\nUsing cached click-8.5.1-py3-none-any.whl (126 kB)\nUsing cached onnxruntime-1.32.0-cp312-cp312-manylinux_2_28_x86_64.whl (27.8 MB)\nUsing cached numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)\nUsing cached protobuf-7.37.0-cp310-abi3-manylinux2014_x86_64.whl (360 kB)\nUsing cached beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)\nUsing cached soupsieve-4.1.5-py3-none-any.whl (62 kB)\nUsing cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)\nUsing cached charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)\nUsing cached defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)\nUsing cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)\nUsing cached markdownify-1.2.4-py3-none-any.whl (15 kB)\nUsing cached requests-2.34.2-py3-none-any.whl (73 kB)\nUsing cached idna-3.22-py3-none-any.whl (70 kB)\nUsing cached urllib3-2.8.0-py3-none-any.whl (135 kB)\nInstalling collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, protobuf, numpy, idna, defusedxml, click, charset-normalizer, certifi, requests, onnxruntime, beautifulsoup4, markdownify, magika, markitdown\n\nSuccessfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 magika-1.0.3 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 protobuf-7.37.0 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0"
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown data.csv",
+    "exit": 0,
+    "output": "| station | rainfall_mm | notes |\n| --- | --- | --- |\n| Alpha | 412.5 | Battery, low |\n| Bravo | 388.0 | OK \\| stable |\n| Charlie | 451.3 | café |"
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ }
+]

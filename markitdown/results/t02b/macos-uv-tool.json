@@ -1,0 +1,448 @@
+[
+ {
+  "id": "macos-uv-tool-zsh-all",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "zsh",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 7.0,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)"
+   },
+   {
+    "id": "install",
+    "command": "uv tool install --python 3.13 \"markitdown[all]\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "uvpath",
+    "command": "uv tool update-shell",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": {
+   "command": "zsh -ic 'markitdown --version'",
+   "exit": 0,
+   "output": "markitdown 0.1.10"
+  },
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "macos-uv-tool-zsh-multi",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "zsh",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 2.2,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)"
+   },
+   {
+    "id": "install",
+    "command": "uv tool install --python 3.13 \"markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "uvpath",
+    "command": "uv tool update-shell",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": {
+   "command": "zsh -ic 'markitdown --version'",
+   "exit": 0,
+   "output": "markitdown 0.1.10"
+  },
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "macos-uv-tool-bash-all",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "bash",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 5.5,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)"
+   },
+   {
+    "id": "install",
+    "command": "uv tool install --python 3.13 \"markitdown[all]\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "uvpath",
+    "command": "uv tool update-shell",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": {
+   "command": "bash -ic 'markitdown --version'",
+   "exit": 0,
+   "output": "markitdown 0.1.10\nbash: no job control in this shell"
+  },
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "macos-uv-tool-bash-multi",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "bash",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 1.7,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)"
+   },
+   {
+    "id": "install",
+    "command": "uv tool install --python 3.13 \"markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "uvpath",
+    "command": "uv tool update-shell",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": {
+   "command": "bash -ic 'markitdown --version'",
+   "exit": 0,
+   "output": "markitdown 0.1.10\nbash: no job control in this shell"
+  },
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "macos-uv-tool-fish-all",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "fish",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 4.6,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)"
+   },
+   {
+    "id": "install",
+    "command": "uv tool install --python 3.13 \"markitdown[all]\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "uvpath",
+    "command": "uv tool update-shell",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": {
+   "command": "fish -ic 'markitdown --version'",
+   "exit": 0,
+   "output": "markitdown 0.1.10"
+  },
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "macos-uv-tool-fish-multi",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "fish",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 1.6,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)"
+   },
+   {
+    "id": "install",
+    "command": "uv tool install --python 3.13 \"markitdown[pdf,docx]\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "uvpath",
+    "command": "uv tool update-shell",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": {
+   "command": "fish -ic 'markitdown --version'",
+   "exit": 0,
+   "output": "markitdown 0.1.10"
+  },
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "macos-uv-tool-zsh-bare",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "zsh",
+  "extras_id": "bare",
+  "extras": "",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 1.1,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)"
+   },
+   {
+    "id": "install",
+    "command": "uv tool install --python 3.13 \"markitdown\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "uvpath",
+    "command": "uv tool update-shell",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "markitdown data.csv",
+    "exit": 0,
+    "output": "| station | rainfall_mm | notes |\n| --- | --- | --- |\n| Alpha | 412.5 | Battery, low |\n| Bravo | 388.0 | OK \\| stable |\n| Charlie | 451.3 | café |"
+   }
+  ],
+  "fresh_terminal": {
+   "command": "zsh -ic 'markitdown --version'",
+   "exit": 0,
+   "output": "markitdown 0.1.10"
+  },
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "macos-uv-tool-zsh-lifecycle",
+  "os": "macos",
+  "route": "uv-tool",
+  "shell": "zsh",
+  "extras_id": "lifecycle",
+  "extras": "",
+  "status": "recorded",
+  "version": "lifecycle",
+  "seconds": 3.1,
+  "steps": [
+   {
+    "id": "i0",
+    "command": "uv tool install --python 3.13 markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "v0",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "pin",
+    "command": "uv tool install --python 3.13 --force \"markitdown==0.1.8\"",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "v1",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.8"
+   },
+   {
+    "id": "up",
+    "command": "uv tool upgrade markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "v2",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.8"
+   },
+   {
+    "id": "back",
+    "command": "uv tool install --python 3.13 --force markitdown@latest",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "v3",
+    "command": "markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "rm",
+    "command": "uv tool uninstall markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "gone",
+    "command": "markitdown --version",
+    "exit": 127,
+    "output": ""
+   }
+  ],
+  "fresh_terminal": {
+   "command": "zsh -ic 'markitdown --version'",
+   "exit": 127,
+   "output": "zsh:1: command not found: markitdown"
+  },
+  "extra_info": null,
+  "failed_step": "gone",
+  "python": "Python 3.13.17",
+  "date": "2026-12-14"
+ }
+]

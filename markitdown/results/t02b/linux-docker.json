@@ -1,0 +1,90 @@
+[
+ {
+  "id": "linux-docker-bash-all",
+  "os": "linux",
+  "route": "docker",
+  "shell": "bash",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 74.0,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "build",
+    "command": "docker build -t markitdown:latest markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "docker run --rm markitdown:latest --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "docker run --rm -i markitdown:latest < report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": {
+   "docker_image_size": "1.58GB"
+  },
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-docker-bash-multi",
+  "os": "linux",
+  "route": "docker",
+  "shell": "bash",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 12.2,
+  "steps": [
+   {
+    "id": "clone",
+    "command": "git clone https://github.com/microsoft/markitdown.git",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "build",
+    "command": "docker build -t markitdown:latest markitdown",
+    "exit": 0,
+    "output": ""
+   },
+   {
+    "id": "verify",
+    "command": "docker run --rm markitdown:latest --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "docker run --rm -i markitdown:latest < report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": {
+   "docker_image_size": "1.58GB"
+  },
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ }
+]

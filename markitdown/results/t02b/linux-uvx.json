@@ -1,0 +1,278 @@
+[
+ {
+  "id": "linux-uvx-bash-all",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "bash",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 4.7,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+   },
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 --from \"markitdown[all]\" markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "uvx --python 3.13 --from \"markitdown[all]\" markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-uvx-bash-multi",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "bash",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 1.4,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+   },
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 --from \"markitdown[pdf,docx]\" markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "uvx --python 3.13 --from \"markitdown[pdf,docx]\" markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-uvx-zsh-all",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "zsh",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 1.7,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+   },
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 --from \"markitdown[all]\" markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "uvx --python 3.13 --from \"markitdown[all]\" markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-uvx-zsh-multi",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "zsh",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 0.8,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+   },
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 --from \"markitdown[pdf,docx]\" markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "uvx --python 3.13 --from \"markitdown[pdf,docx]\" markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-uvx-fish-all",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "fish",
+  "extras_id": "all",
+  "extras": "[all]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 1.7,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+   },
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 --from \"markitdown[all]\" markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "uvx --python 3.13 --from \"markitdown[all]\" markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-uvx-fish-multi",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "fish",
+  "extras_id": "multi",
+  "extras": "[pdf,docx]",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 0.8,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+   },
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 --from \"markitdown[pdf,docx]\" markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "uvx --python 3.13 --from \"markitdown[pdf,docx]\" markitdown report.docx",
+    "exit": 0,
+    "output": "Pilot Report: Field Station Alpha\n\n# 1. Summary\n\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~\n\n## 1.1 Key findings\n\n* Rainfall rose 12% year on year\n* Sensor uptime reached 99.2%\n* Two stations need new batteries\n* Nested item under batteries\n\n## 1.2 Next steps\n\n1. Order batteries\n2. Recalibrate sensors\n3. Publish dataset\n\n# 2. Measurements\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| Station | Rainfall (mm) | Uptime | Notes |\n| Alpha | 412.5 | 99.2% | Battery low |\n| Bravo | 388.0 | 97.8% | OK | stable |\n| Charlie | 451.3 | 99.9% | New sensor |\n\n## 2.1 Chart\n\n![](data:image/png;base64...)\n\nFigure 1: Quarterly revenue chart.\n\n### 3. Deep heading level three\n\nContact: hello@example.org — see https://example.org/data for the dataset. Unicode check: café, naïve, 東京, Ω, emoji 🙂."
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-uvx-bash-bare",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "bash",
+  "extras_id": "bare",
+  "extras": "",
+  "status": "pass",
+  "version": "0.1.10",
+  "seconds": 1.0,
+  "steps": [
+   {
+    "id": "uvcheck",
+    "command": "uv --version",
+    "exit": 0,
+    "output": "uv 0.13.15 (x86_64-unknown-linux-gnu)"
+   },
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 --from \"markitdown\" markitdown --version",
+    "exit": 0,
+    "output": "markitdown 0.1.10"
+   },
+   {
+    "id": "convert",
+    "command": "uvx --python 3.13 --from \"markitdown\" markitdown data.csv",
+    "exit": 0,
+    "output": "| station | rainfall_mm | notes |\n| --- | --- | --- |\n| Alpha | 412.5 | Battery, low |\n| Bravo | 388.0 | OK \\| stable |\n| Charlie | 451.3 | café |"
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ },
+ {
+  "id": "linux-uvx-bash-addon-mcp",
+  "os": "linux",
+  "route": "uvx",
+  "shell": "bash",
+  "extras_id": "addon-mcp",
+  "extras": "",
+  "status": "pass",
+  "version": "addon",
+  "seconds": 4.3,
+  "steps": [
+   {
+    "id": "verify",
+    "command": "uvx --python 3.13 markitdown-mcp --help",
+    "exit": 0,
+    "output": "usage: markitdown-mcp [-h] [--http] [--sse] [--host HOST] [--port PORT]\n\nRun a MarkItDown MCP server\n\noptions:\n  -h, --help   show this help message and exit\n  --http       Run the server with Streamable HTTP and SSE transport rather\n               than STDIO (default: False)\n  --sse        (Deprecated) An alias for --http (default: False)\n  --host HOST  Host to bind to (default: 127.0.0.1)\n  --port PORT  Port to listen on (default: 3001)"
+   }
+  ],
+  "fresh_terminal": null,
+  "extra_info": null,
+  "failed_step": null,
+  "python": "Python 3.13.18",
+  "date": "2026-12-14"
+ }
+]
