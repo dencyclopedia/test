@@ -1,0 +1,34 @@
+name: markitdown-t23-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t14.yml", "markitdown/ci/t23_n8n_npm.sh"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  n8n:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      MD_VERSION: "0.1.10"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Start without checked-in results
+        run: rm -rf results
+      - name: T23 n8n
+        run: bash ci/t23_n8n_npm.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: t23
+          path: markitdown/results
