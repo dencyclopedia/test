@@ -1,0 +1,113 @@
+date: 2026-12-14
+label: ubuntu-latest
+user: runner uid=1001
+
+### python [bash]
+$ python3 --version; command -v python3; echo "$PATH" | tr ":" "\n" | head -8
+Python 3.13.18
+/opt/hostedtoolcache/Python/3.13.18/x64/bin/python3
+/opt/hostedtoolcache/Python/3.13.18/x64/bin
+/usr/bin
+/bin
+/usr/sbin
+/sbin
+[exit 0]
+
+### user-install [bash]
+$ python3 -m pip install --user markitdown 2>&1 | grep -i "warning\|Successfully installed" | cut -c1-300
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script idna is installed in '/home/runner/.local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script normalizer is installed in '/home/runner/.local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script onnxruntime_test is installed in '/home/runner/.local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markdownify is installed in '/home/runner/.local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markitdown is installed in '/home/runner/.local/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 magika-1.0.3 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 protobuf-7.37.0 requests-2.34.2 soupsieve-4.1.5 typing-e
+[exit 0]
+
+### where-installed [bash]
+$ python3 -m pip show -f markitdown | grep -i "^Version\|^Location\|bin/markitdown\|Scripts/markitdown"; python3 -c "import sysconfig;print(sysconfig.get_path(\"scripts\",\"posix_user\"))"
+Version: 0.1.10
+Location: /home/runner/.local/lib/python3.13/site-packages
+  ../../../bin/markitdown
+/home/runner/.local/bin
+[exit 0]
+
+### not-found-bash [bash]
+$ markitdown --version; echo; type markitdown
+bash: line 1: markitdown: command not found
+
+bash: line 1: type: markitdown: not found
+[exit 1]
+
+### not-found-zsh [zsh]
+$ markitdown --version
+zsh:1: command not found: markitdown
+[exit 127]
+
+### not-found-fish [fish]
+$ markitdown --version
+fish: Unknown command: markitdown
+fish: 
+markitdown --version
+^~~~~~~~~^
+[exit 127]
+
+### python-m [bash]
+$ python3 -m markitdown --version
+[0;93m2026-12-14 12:18:03.856286862 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+[exit 0]
+
+### python-m-convert [bash]
+$ python3 -m markitdown corpus/synthetic/csv-semicolon.csv | head -4
+[0;93m2026-12-14 12:18:04.398257208 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+| id;name;city |
+| --- |
+| 1;Zoë;Zürich |
+| 2;Łukasz;Kraków |
+[exit 0]
+
+### fix-path [bash]
+$ python3 -m site --user-base; export PATH="$(python3 -m site --user-base)/bin:$PATH"; markitdown --version; command -v markitdown; markitdown corpus/synthetic/csv-semicolon.csv | head -4
+/home/runner/.local
+[0;93m2026-12-14 12:18:04.857283744 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+/home/runner/.local/bin/markitdown
+[0;93m2026-12-14 12:18:05.229302701 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+| id;name;city |
+| --- |
+| 1;Zoë;Zürich |
+| 2;Łukasz;Kraków |
+[exit 0]
+
+### venv-not-active [bash]
+$ python3 -m venv v >/dev/null && v/bin/pip install -q markitdown 2>&1 | tail -1; markitdown --version; echo "--- by path:"; v/bin/markitdown --version; echo "--- active:"; . v/bin/activate; markitdown --version; command -v markitdown
+[notice] To update, run: /home/runner/work/test/test/markitdown/v/bin/python3 -m pip install --upgrade pip
+bash: line 1: markitdown: command not found
+--- by path:
+[0;93m2026-12-14 12:18:13.321840696 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+--- active:
+[0;93m2026-12-14 12:18:13.691462688 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+/home/runner/work/test/test/markitdown/v/bin/markitdown
+[exit 0]
+
+### pip-python-mismatch [bash]
+$ v/bin/pip --version; python3 -m pip --version; command -v pip pip3
+pip 26.2.2 from /home/runner/work/test/test/markitdown/v/lib/python3.13/site-packages/pip (python 3.13)
+pip 26.3 from /opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/pip (python 3.13)
+/opt/hostedtoolcache/Python/3.13.18/x64/bin/pip
+/opt/hostedtoolcache/Python/3.13.18/x64/bin/pip3
+[exit 0]
+
+### python39 [bash]
+$ true
+
+[exit 0]
+

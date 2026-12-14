@@ -1,0 +1,131 @@
+date: 2026-12-14
+user scripts folder: C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts
+
+### python [pwsh]
+$ python --version; (Get-Command python).Source; py -0p
+Python 3.13.17
+C:\hostedtoolcache\windows\Python\3.13.17\x64\python.exe
+ -V:3.15 *        C:\hostedtoolcache\windows\Python\3.15.2\x64\python.exe
+ -V:3.14          C:\hostedtoolcache\windows\Python\3.14.10\x64\python.exe
+ -V:3.13          C:\hostedtoolcache\windows\Python\3.13.17\x64\python.exe
+ -V:3.12          C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+ -V:3.11          C:\hostedtoolcache\windows\Python\3.11.9\x64\python.exe
+[exit 0]
+
+### user-install [pwsh]
+$ python -m pip install --user markitdown 2>&1 | Select-String -Pattern "WARNING|Successfully installed" | ForEach-Object { $_.Line.Substring(0, [Math]::Min(330, $_.Line.Length)) }
+  WARNING: The scripts f2py.exe and numpy-config.exe are installed in 'C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script idna.exe is installed in 'C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script normalizer.exe is installed in 'C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script onnxruntime_test.exe is installed in 'C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markdownify.exe is installed in 'C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markitdown.exe is installed in 'C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 magika-1.0.3 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 protobuf-7.37.0 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0
+[exit 0]
+
+### where-installed [pwsh]
+$ python -m pip show -f markitdown | Select-String -Pattern "^Version|^Location|Scripts.markitdown"
+
+[7mVersion[0m: 0.1.10
+[7mLocation[0m: C:\Users\runneradmin\AppData\Roaming\Python\Python313\site-packages
+  ..\[7mScripts\markitdown[0m.exe
+[exit 0]
+
+### not-recognized-pwsh7 [pwsh]
+$ markitdown --version
+markitdown: D:\a\test\test\markitdown\results\windows\_c_not_recognized_pwsh7.ps1:1
+Line |
+   1 |  markitdown --version
+     |  ~~~~~~~~~~
+     | The term 'markitdown' is not recognized as a name of a cmdlet, function, script file, or executable program.
+     | Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[exit 0]
+
+### not-recognized-ps5 [ps5]
+$ markitdown --version
+markitdown : The term 'markitdown' is not recognized as the name of a cmdlet, function, script file, or operable 
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At D:\a\test\test\markitdown\results\windows\_c_not_recognized_ps5.ps1:1 char:1
++ markitdown --version
++ ~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (markitdown:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+[exit 0]
+
+### not-recognized-cmd [cmd]
+$ markitdown --version
+'markitdown' is not recognized as an internal or external command,
+operable program or batch file.
+[exit 1]
+
+### get-command-pwsh [pwsh]
+$ Get-Command markitdown
+Get-Command: D:\a\test\test\markitdown\results\windows\_c_get_command_pwsh.ps1:1
+Line |
+   1 |  Get-Command markitdown
+     |  ~~~~~~~~~~~~~~~~~~~~~~
+     | The term 'markitdown' is not recognized as a name of a cmdlet, function, script file, or executable program.
+     | Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[exit 0]
+
+### where-cmd [cmd]
+$ where markitdown
+INFO: Could not find files for the given pattern(s).
+[exit 1]
+
+### python-m [pwsh]
+$ python -m markitdown --version; py -m markitdown --version
+markitdown 0.1.10
+C:\hostedtoolcache\windows\Python\3.15.2\x64\python.exe: No module named markitdown
+[exit 0]
+
+### python-m-convert [pwsh]
+$ python -m markitdown "$env:GITHUB_WORKSPACE\markitdown\corpus\synthetic\csv-semicolon.csv" | Select-Object -First 4
+| id;name;city |
+| --- |
+| 1;Zo�;Z�rich |
+| 2;?ukasz;Krak�w |
+[exit 0]
+
+### fix-path [pwsh]
+$ $env:PATH = "C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts;$env:PATH"; markitdown --version; (Get-Command markitdown).Source; markitdown "D:\a\test\test\markitdown\corpus\synthetic\csv-semicolon.csv" | Select-Object -First 4
+markitdown 0.1.10
+C:\Users\runneradmin\AppData\Roaming\Python\Python313\Scripts\markitdown.exe
+| id;name;city |
+| --- |
+| 1;Zo�;Z�rich |
+| 2;?ukasz;Krak�w |
+[exit 0]
+
+### venv-not-active-pwsh [pwsh]
+$ python -m venv v | Out-Null; .\v\Scripts\pip.exe install -q markitdown 2>&1 | Select-Object -Last 1; markitdown --version 2>&1 | Select-Object -First 3
+[31;1m[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip[0m
+markitdown: D:\a\test\test\markitdown\results\windows\_c_venv_not_active_pwsh.ps1:1
+Line |
+   1 |  … nstall -q markitdown 2>&1 | Select-Object -Last 1; markitdown --versi …
+     |                                                       ~~~~~~~~~~
+     | The term 'markitdown' is not recognized as a name of a cmdlet, function, script file, or executable program.
+     | Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+[exit 0]
+
+### venv-by-path [pwsh]
+$ .\v\Scripts\markitdown.exe --version; "--- active:"; .\v\Scripts\Activate.ps1; markitdown --version; (Get-Command markitdown).Source
+markitdown 0.1.10
+--- active:
+markitdown 0.1.10
+D:\a\test\test\markitdown\v\Scripts\markitdown.exe
+[exit 0]
+
+### pip-python-mismatch [pwsh]
+$ .\v\Scripts\pip.exe --version; python -m pip --version
+pip 26.2.2 from D:\a\test\test\markitdown\v\Lib\site-packages\pip (python 3.13)
+
+pip 26.3 from C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\pip (python 3.13)
+[exit 0]
+

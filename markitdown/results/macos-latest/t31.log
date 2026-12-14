@@ -1,0 +1,104 @@
+date: 2026-12-14
+label: macos-latest
+user: runner uid=501
+
+### python [bash]
+$ python3 --version; command -v python3; echo "$PATH" | tr ":" "\n" | head -8
+Python 3.13.17
+/Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/python3
+/Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin
+/usr/bin
+/bin
+/usr/sbin
+/sbin
+[exit 0]
+
+### user-install [bash]
+$ python3 -m pip install --user markitdown 2>&1 | grep -i "warning\|Successfully installed" | cut -c1-300
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script idna is installed in '/Users/runner/Library/Python/3.13/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script normalizer is installed in '/Users/runner/Library/Python/3.13/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script onnxruntime_test is installed in '/Users/runner/Library/Python/3.13/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markdownify is installed in '/Users/runner/Library/Python/3.13/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markitdown is installed in '/Users/runner/Library/Python/3.13/bin' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+Successfully installed beautifulsoup4-4.15.0 charset-normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 magika-1.0.3 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 protobuf-7.37.0 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 ur
+[exit 0]
+
+### where-installed [bash]
+$ python3 -m pip show -f markitdown | grep -i "^Version\|^Location\|bin/markitdown\|Scripts/markitdown"; python3 -c "import sysconfig;print(sysconfig.get_path(\"scripts\",\"posix_user\"))"
+Version: 0.1.10
+Location: /Users/runner/Library/Python/3.13/lib/python/site-packages
+  ../../../bin/markitdown
+/Users/runner/Library/Python/3.13/bin
+[exit 0]
+
+### not-found-bash [bash]
+$ markitdown --version; echo; type markitdown
+bash: markitdown: command not found
+
+bash: line 0: type: markitdown: not found
+[exit 1]
+
+### not-found-zsh [zsh]
+$ markitdown --version
+zsh:1: command not found: markitdown
+[exit 127]
+
+### not-found-fish [fish]
+$ markitdown --version
+env: fish: No such file or directory
+[exit 127]
+
+### python-m [bash]
+$ python3 -m markitdown --version
+markitdown 0.1.10
+[exit 0]
+
+### python-m-convert [bash]
+$ python3 -m markitdown corpus/synthetic/csv-semicolon.csv | head -4
+| id;name;city |
+| --- |
+| 1;Zoë;Zürich |
+| 2;Łukasz;Kraków |
+[exit 0]
+
+### fix-path [bash]
+$ python3 -m site --user-base; export PATH="$(python3 -m site --user-base)/bin:$PATH"; markitdown --version; command -v markitdown; markitdown corpus/synthetic/csv-semicolon.csv | head -4
+/Users/runner/Library/Python/3.13
+markitdown 0.1.10
+/Users/runner/Library/Python/3.13/bin/markitdown
+| id;name;city |
+| --- |
+| 1;Zoë;Zürich |
+| 2;Łukasz;Kraków |
+[exit 0]
+
+### venv-not-active [bash]
+$ python3 -m venv v >/dev/null && v/bin/pip install -q markitdown 2>&1 | tail -1; markitdown --version; echo "--- by path:"; v/bin/markitdown --version; echo "--- active:"; . v/bin/activate; markitdown --version; command -v markitdown
+[notice] To update, run: /Users/runner/work/test/test/markitdown/v/bin/python3.13 -m pip install --upgrade pip
+bash: markitdown: command not found
+--- by path:
+markitdown 0.1.10
+--- active:
+markitdown 0.1.10
+/Users/runner/work/test/test/markitdown/v/bin/markitdown
+[exit 0]
+
+### pip-python-mismatch [bash]
+$ v/bin/pip --version; python3 -m pip --version; command -v pip pip3
+pip 26.2.2 from /Users/runner/work/test/test/markitdown/v/lib/python3.13/site-packages/pip (python 3.13)
+pip 26.3 from /Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/pip (python 3.13)
+/Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/pip
+/Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/pip3
+[exit 0]
+
+### python39 [bash]
+$ true
+
+[exit 0]
+
