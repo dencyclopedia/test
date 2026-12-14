@@ -1,0 +1,58 @@
+name: markitdown-t02r-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t02r.yml", "markitdown/ci/routes.sh", "markitdown/ci/cmd_quoting.bat"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  routes:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    env:
+      LABEL: t02-${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: astral-sh/setup-uv@v6
+      - name: Start without checked-in results
+        shell: bash
+        run: rm -rf results
+      - name: Shell quoting and PATH behaviour (bash, zsh, fish, PowerShell, cmd)
+        shell: bash
+        run: bash ci/routes.sh
+      - name: Windows PowerShell 7 quoting and execution policy
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          $L = "results/$env:LABEL/pwsh7.log"; New-Item -ItemType Directory -Force "results/$env:LABEL" | Out-Null
+          function Run($c) { "`$ $c" | Out-File -Append -Encoding utf8 $L; try { $o = Invoke-Expression $c 2>&1 | Out-String } catch { $o = $_ | Out-String }; $o | Out-File -Append -Encoding utf8 $L; "[exit $LASTEXITCODE]`n" | Out-File -Append -Encoding utf8 $L }
+          Run '$PSVersionTable.PSVersion.ToString()'
+          Run 'Get-ExecutionPolicy -List | Format-Table | Out-String'
+          Run 'python -m venv v'
+          Run '& .\v\Scripts\Activate.ps1; python -c "import sys;print(sys.prefix)"'
+          Run 'python -m pip install --dry-run markitdown[all] 2>&1 | Select-Object -Last 4'
+          Run 'python -m pip install --dry-run markitdown[pdf,docx] 2>&1 | Select-Object -Last 4'
+          Run 'python -m pip install --dry-run "markitdown[pdf,docx]" 2>&1 | Select-Object -Last 4'
+          Run 'python -m pip install --user markitdown 2>&1 | Select-String -Pattern "WARNING|Successfully|ERROR"'
+          Run 'Get-Command markitdown -ErrorAction SilentlyContinue | Format-List Source | Out-String'
+          Get-Content $L
+      - name: Windows PowerShell 5.1 and cmd quoting
+        if: runner.os == 'Windows'
+        continue-on-error: true
+        shell: cmd
+        run: ci\cmd_quoting.bat
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-routes-${{ matrix.os }}
+          path: markitdown/results/
