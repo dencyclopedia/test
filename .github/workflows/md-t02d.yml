@@ -1,0 +1,29 @@
+name: markitdown-t02d-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t14.yml", "markitdown/ci/t02_distros.sh"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  distros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Start without checked-in results
+        run: rm -rf results
+      - name: T02 distributions
+        run: bash ci/t02_distros.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: t02d
+          path: markitdown/results

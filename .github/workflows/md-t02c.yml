@@ -1,0 +1,38 @@
+name: markitdown-t02c-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t02c.yml", "markitdown/ci/pkgmgr.sh"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  pkgmgr:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: conda-incubator/setup-miniconda@v3
+        with:
+          miniforge-version: latest
+          auto-activate-base: false
+      - name: Start without checked-in results
+        shell: bash
+        run: rm -rf results
+      - name: Package managers
+        shell: bash -el {0}
+        run: bash ci/pkgmgr.sh "${{ matrix.os == 'ubuntu-latest' && 'linux' || matrix.os == 'windows-latest' && 'windows' || 'macos' }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pkgmgr-${{ matrix.os }}
+          path: markitdown/results
