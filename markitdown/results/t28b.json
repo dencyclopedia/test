@@ -2,61 +2,61 @@
   {
     "spec": "markitdown",
     "exit": 0,
-    "seconds": 6.5,
+    "seconds": 9.0,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[docx]",
     "exit": 0,
-    "seconds": 5.6,
+    "seconds": 7.2,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[pptx]",
     "exit": 0,
-    "seconds": 5.6,
+    "seconds": 7.9,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[xlsx]",
     "exit": 0,
-    "seconds": 9.0,
+    "seconds": 15.0,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[xls]",
     "exit": 0,
-    "seconds": 8.5,
+    "seconds": 12.1,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[outlook]",
     "exit": 0,
-    "seconds": 4.1,
+    "seconds": 5.9,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[pdf]",
     "exit": 0,
-    "seconds": 6.3,
+    "seconds": 8.1,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[audio-transcription]",
     "exit": 0,
-    "seconds": 5.2,
+    "seconds": 7.4,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[youtube-transcription]",
     "exit": 0,
-    "seconds": 4.1,
+    "seconds": 6.3,
     "version": "markitdown 0.1.10"
   },
   {
     "spec": "markitdown[all]",
     "exit": 0,
-    "seconds": 12.1,
+    "seconds": 17.5,
     "version": "markitdown 0.1.10"
   }
 ]
