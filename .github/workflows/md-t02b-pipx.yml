@@ -20,9 +20,9 @@ jobs:
     timeout-minutes: 120
     env:
       EXPECT_VERSION: "0.1.10"
-      # pipx 1.21 on the runner image refuses the shared /opt/pipx (writable by another account); use the user's own folders
+      # pipx 1.21 on the runner image refuses the shared /opt/pipx (writable by another account); keep the venvs in the user's own folder; /opt/pipx_bin is already on PATH
       PIPX_HOME: /home/runner/.local/share/pipx
-      PIPX_BIN_DIR: /home/runner/.local/bin
+      PIPX_BIN_DIR: /opt/pipx_bin
     steps:
       - uses: actions/checkout@v4
       - name: Start without checked-in results
