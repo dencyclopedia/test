@@ -356,8 +356,8 @@ No package found matching input criteria.
 
 ### winget-install-python [pwsh]
 $ winget install --id Python.Python.3.12 --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 4; $u=[Environment]::GetEnvironmentVariable("Path","User"); $m=[Environment]::GetEnvironmentVariable("Path","Machine"); "user path python entries: " + (($u -split ";") | Where-Object { $_ -match "Python3" }); "machine path python entries: " + (($m -split ";") | Where-Object { $_ -match "Python3" }); py -0p
-   / 
-   - 
+   \ 
+   | 
                                                                                                                         
 Successfully installed
 user path python entries: C:\Users\runneradmin\AppData\Local\Programs\Python\Python312\Scripts\ C:\Users\runneradmin\AppData\Local\Programs\Python\Python312\
@@ -367,5 +367,23 @@ machine path python entries:
  -V:3.13          C:\hostedtoolcache\windows\Python\3.13.17\x64\python.exe
  -V:3.12          C:\Users\runneradmin\AppData\Local\Programs\Python\Python312\python.exe
  -V:3.11          C:\hostedtoolcache\windows\Python\3.11.9\x64\python.exe
+[exit 0]
+
+### winget-ffmpeg-exiftool [pwsh]
+$ winget install --id Gyan.FFmpeg --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; winget install --id OliverBetz.ExifTool --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; $env:PATH = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User"); (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source; (Get-Command exiftool -ErrorAction SilentlyContinue).Source; ffmpeg -version | Select-Object -First 1; exiftool -ver
+Path environment variable modified; restart your shell to use the new value.
+Successfully installed
+                                                                                                                        
+Successfully installed
+C:\Users\runneradmin\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe
+C:\Users\runneradmin\AppData\Local\Programs\ExifTool\ExifTool.exe
+ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+13.68
+[exit 0]
+
+### markitdown-sees-ffmpeg [pwsh]
+$ $env:PATH = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User"); Copy-Item "$env:GITHUB_WORKSPACE\markitdown\corpus\synthetic\*.mp3" . -ErrorAction SilentlyContinue; Get-ChildItem *.mp3 | Select-Object -First 1 | ForEach-Object { .\v\Scripts\markitdown.exe $_.Name 2>&1 | Select-Object -First 5 }
+### Audio Transcript:
+12345
 [exit 0]
 

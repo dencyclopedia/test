@@ -21,34 +21,6 @@
     "output": "Include\r\nLib\r\nScripts\r\n.gitignore\r\npyvenv.cfg"
   },
   {
-    "name": "quote-pwsh-double",
-    "shell": "pwsh",
-    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
-    "exit": 0,
-    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
-  },
-  {
-    "name": "quote-ps5-double",
-    "shell": "ps5",
-    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
-    "exit": 0,
-    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
-  },
-  {
-    "name": "quote-cmd-double",
-    "shell": "cmd",
-    "command": "v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
-    "exit": 0,
-    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
-  },
-  {
-    "name": "quote-bash-double",
-    "shell": "bash",
-    "command": "./v/Scripts/pip.exe install --dry-run -q \"markitdown[pdf]\"",
-    "exit": 0,
-    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
-  },
-  {
     "name": "quote-pwsh-none",
     "shell": "pwsh",
     "command": ".\\v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
@@ -73,6 +45,34 @@
     "name": "quote-bash-none",
     "shell": "bash",
     "command": "./v/Scripts/pip.exe install --dry-run -q markitdown[pdf]",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-pwsh-double",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-ps5-double",
+    "shell": "ps5",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-cmd-double",
+    "shell": "cmd",
+    "command": "v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-bash-double",
+    "shell": "bash",
+    "command": "./v/Scripts/pip.exe install --dry-run -q \"markitdown[pdf]\"",
     "exit": 0,
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
