@@ -1,0 +1,147 @@
+date: 2026-12-14
+label: windows-latest
+
+### os
+$ uname -sm; python3 --version; which -a python3 | head -5
+MINGW64_NT-10.0-26100 x86_64
+Python 3.12.10
+/c/hostedtoolcache/windows/Python/3.12.10/x64/python3
+/c/Users/runneradmin/AppData/Local/Microsoft/WindowsApps/python3
+[exit 0]
+
+### uv-version
+$ uv --version
+uv 0.13.15 (4beab0863 2026-12-12 x86_64-pc-windows-msvc)
+[exit 0]
+
+### uv-pythons
+$ uv python list --only-installed 2>&1 | head -8
+cpython-3.15.2-windows-x86_64-none     C:\hostedtoolcache\windows\Python\3.15.2\x64\python.exe
+cpython-3.14.10-windows-x86_64-none    C:\hostedtoolcache\windows\Python\3.14.10\x64\python.exe
+cpython-3.13.17-windows-x86_64-none    C:\hostedtoolcache\windows\Python\3.13.17\x64\python.exe
+cpython-3.12.10-windows-x86_64-none    C:\hostedtoolcache\windows\Python\3.12.10\x64\python3.exe -> C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+cpython-3.12.10-windows-x86_64-none    C:\hostedtoolcache\windows\Python\3.12.10\x64\python.exe
+cpython-3.11.9-windows-x86_64-none     C:\hostedtoolcache\windows\Python\3.11.9\x64\python.exe
+[exit 0]
+
+### uv-default
+$ uv tool install "markitdown[all]" 2>&1 | tail -4; markitdown --version; ls $(uv tool dir)/markitdown/bin/python* | head -1; $(uv tool dir)/markitdown/bin/python --version; uv tool uninstall markitdown
+ + xlrd==2.0.2
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+Installed 1 executable: markitdown
+markitdown 0.1.10
+ls: cannot access 'D:\a\_temp\uv-tool-dir/markitdown/bin/python*': No such file or directory
+bash: line 1: D:\a\_temp\uv-tool-dir/markitdown/bin/python: No such file or directory
+Uninstalled 1 executable: markitdown
+[exit 0]
+
+### uv-python313
+$ uv tool install --python 3.13 "markitdown[all]" 2>&1 | tail -3; markitdown --version; $(uv tool dir)/markitdown/bin/python --version; uv tool uninstall markitdown
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+Installed 1 executable: markitdown
+markitdown 0.1.10
+bash: line 1: D:\a\_temp\uv-tool-dir/markitdown/bin/python: No such file or directory
+Uninstalled 1 executable: markitdown
+[exit 0]
+
+### uvx-default
+$ uvx --from "markitdown[all]" markitdown --version 2>&1 | tail -3
+Installed 48 packages in 515ms
+markitdown 0.1.10
+[exit 0]
+
+### uvx-python313
+$ uvx --python 3.13 --from "markitdown[all]" markitdown --version 2>&1 | tail -3
+Installed 51 packages in 428ms
+markitdown 0.1.10
+[exit 0]
+
+### uvx-python313-convert
+$ uvx --python 3.13 --from "markitdown[all]" markitdown corpus/synthetic/report.docx 2>&1 | head -3
+Pilot Report: Field Station Alpha
+
+# 1. Summary
+[exit 0]
+
+### pip-default-python
+$ python3 -m venv dv && (dv/bin/pip install "markitdown[all]" || dv/Scripts/pip install "markitdown[all]") 2>&1 | tail -2; (dv/bin/markitdown --version || dv/Scripts/markitdown --version) 2>&1 | tail -1
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: D:\a\test\test\markitdown\dv\Scripts\python3.exe -m pip install --upgrade pip
+markitdown 0.1.10
+[exit 0]
+
+### pip-why-0.0.2
+$ python3 -m venv wv && (wv/bin/pip install --dry-run "markitdown[all]==0.1.10" || wv/Scripts/pip install --dry-run "markitdown[all]==0.1.10") 2>&1 | tail -12
+Using cached et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Using cached cffi-2.1.1-cp312-cp312-win_amd64.whl (185 kB)
+Using cached protobuf-7.37.0-cp310-abi3-win_amd64.whl (473 kB)
+Using cached pyjwt-2.15.1-py3-none-any.whl (33 kB)
+Using cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Would install PyJWT-2.15.1 SpeechRecognition-3.18.0 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: D:\a\test\test\markitdown\wv\Scripts\python3.exe -m pip install --upgrade pip
+[exit 0]
+
+### pip-why-0.0.2-bare
+$ (wv/bin/pip install --dry-run "markitdown==0.1.10" || wv/Scripts/pip install --dry-run "markitdown==0.1.10") 2>&1 | tail -10
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+Using cached numpy-2.5.5-cp312-cp312-win_amd64.whl (12.6 MB)
+Using cached protobuf-7.37.0-cp310-abi3-win_amd64.whl (473 kB)
+Using cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Would install beautifulsoup4-4.15.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 magika-1.0.3 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 protobuf-7.37.0 requests-2.34.2 soupsieve-4.1.5 typing_extensions-4.16.0 urllib3-2.8.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3.1
+[notice] To update, run: D:\a\test\test\markitdown\wv\Scripts\python3.exe -m pip install --upgrade pip
+[exit 0]
+
+### pipx-install
+$ pipx --version; which pipx; pipx run --version 2>&1 | head -1
+1.19.3
+/c/hostedtoolcache/windows/Python/3.12.10/x64/Scripts/pipx
+usage: pipx [-h] [--version]
+[exit 0]
+
+### pipx-default
+$ pipx install "markitdown[all]" 2>&1 | tail -4; markitdown --version; pipx uninstall markitdown 2>&1 | tail -1
+done! 
+  installed package markitdown 0.1.10, installed using Python 3.12.10
+  These apps are now available
+    - markitdown.exe
+markitdown 0.1.10
+uninstalled markitdown! 
+[exit 0]
+
+### pipx-fetch-python313
+$ pipx install --fetch-missing-python --python 3.13 "markitdown[all]" 2>&1 | tail -5; markitdown --version; pipx uninstall markitdown 2>&1 | tail -1
+installing markitdown from spec 'markitdown[all]'...
+done! 
+  installed package markitdown 0.1.10, installed using Python 3.13.17
+  These apps are now available
+    - markitdown.exe
+markitdown 0.1.10
+uninstalled markitdown! 
+[exit 0]
+
+### pipx-python-path
+$ for p in python3.13 python3.12; do command -v $p && pipx install --python $p "markitdown[all]" 2>&1 | tail -3 && markitdown --version && break; done; pipx uninstall markitdown 2>&1 | tail -1
+Nothing to uninstall for markitdown 
+[exit 0]
+
+### pip-resolver-detail
+$ wv/bin/pip install --dry-run -v "markitdown[all]" 2>&1 | grep -i "skipping\|incompatible\|no matching\|looking at\|Ignored\|ERROR" | head -14 || true
+
+[exit 0]
+
+### pip-pyver
+$ wv/bin/python --version; wv/bin/pip debug 2>/dev/null | grep -i "compatible tags" -A3 | head -6
+bash: line 1: wv/bin/python: No such file or directory
+[exit 0]
+

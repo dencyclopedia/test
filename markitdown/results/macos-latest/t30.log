@@ -1,0 +1,152 @@
+date: 2026-12-14
+label: macos-latest
+
+### os
+$ uname -sm; python3 --version; which -a python3 | head -5
+Darwin arm64
+Python 3.15.2
+/opt/homebrew/bin/python3
+/usr/local/bin/python3
+/Library/Frameworks/Python.framework/Versions/Current/bin/python3
+/usr/bin/python3
+[exit 0]
+
+### uv-version
+$ uv --version
+uv 0.13.15 (4beab0863 2026-12-12 aarch64-apple-darwin)
+[exit 0]
+
+### uv-pythons
+$ uv python list --only-installed 2>&1 | head -8
+cpython-3.15.2-macos-aarch64-none                 /usr/local/bin/python3.15 -> ../../../Library/Frameworks/Python.framework/Versions/3.15/bin/python3.15
+cpython-3.15.2-macos-aarch64-none                 /usr/local/bin/python3 -> ../../../Library/Frameworks/Python.framework/Versions/3.15/bin/python3
+cpython-3.15.2-macos-aarch64-none                 /opt/homebrew/bin/python3.15 -> ../Cellar/python@3.15/3.15.2/bin/python3.15
+cpython-3.15.2-macos-aarch64-none                 /opt/homebrew/bin/python3 -> ../Cellar/python@3.15/3.15.2/bin/python3
+cpython-3.15.2-macos-aarch64-none                 /Library/Frameworks/Python.framework/Versions/Current/bin/python3.15
+cpython-3.15.2-macos-aarch64-none                 /Library/Frameworks/Python.framework/Versions/Current/bin/python3 -> python3.15
+cpython-3.15.2-macos-aarch64-none                 /Library/Frameworks/Python.framework/Versions/Current/bin/python -> python3.15
+cpython-3.15.2+freethreaded-macos-aarch64-none    /usr/local/bin/python3.15t -> ../../../Library/Frameworks/PythonT.framework/Versions/3.15/bin/python3.15t
+[exit 0]
+
+### uv-default
+$ uv tool install "markitdown[all]" 2>&1 | tail -4; markitdown --version; ls $(uv tool dir)/markitdown/bin/python* | head -1; $(uv tool dir)/markitdown/bin/python --version; uv tool uninstall markitdown
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+warning: The package `markitdown==0.0.2` does not have an extra named `all`
+Installed 1 executable: markitdown
+markitdown 0.0.2
+/Users/runner/.local/share/uv/tools/markitdown/bin/python
+Python 3.15.2
+Uninstalled 1 executable: markitdown
+[exit 0]
+
+### uv-python313
+$ uv tool install --python 3.13 "markitdown[all]" 2>&1 | tail -3; markitdown --version; $(uv tool dir)/markitdown/bin/python --version; uv tool uninstall markitdown
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+Installed 1 executable: markitdown
+markitdown 0.1.10
+Python 3.13.18
+Uninstalled 1 executable: markitdown
+[exit 0]
+
+### uvx-default
+$ uvx --from "markitdown[all]" markitdown --version 2>&1 | tail -3
+markitdown 0.0.2
+[exit 0]
+
+### uvx-python313
+$ uvx --python 3.13 --from "markitdown[all]" markitdown --version 2>&1 | tail -3
+Installed 51 packages in 106ms
+markitdown 0.1.10
+[exit 0]
+
+### uvx-python313-convert
+$ uvx --python 3.13 --from "markitdown[all]" markitdown corpus/synthetic/report.docx 2>&1 | head -3
+Pilot Report: Field Station Alpha
+
+# 1. Summary
+[exit 0]
+
+### pip-default-python
+$ python3 -m venv dv && (dv/bin/pip install "markitdown[all]" || dv/Scripts/pip install "markitdown[all]") 2>&1 | tail -2; (dv/bin/markitdown --version || dv/Scripts/markitdown --version) 2>&1 | tail -1
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /Users/runner/work/test/test/markitdown/dv/bin/python3.15 -m pip install --upgrade pip
+markitdown 0.0.2
+[exit 0]
+
+### pip-why-0.0.2
+$ python3 -m venv wv && (wv/bin/pip install --dry-run "markitdown[all]==0.1.10" || wv/Scripts/pip install --dry-run "markitdown[all]==0.1.10") 2>&1 | tail -12
+ERROR: Ignored the following versions that require a different python version: 0.1.10 Requires-Python >=3.10,<3.15; 0.1.8 Requires-Python >=3.10,<3.15; 0.1.9 Requires-Python >=3.10,<3.15
+ERROR: Could not find a version that satisfies the requirement markitdown==0.1.10 (from versions: 0.0.1a1, 0.0.1a2, 0.0.1a3, 0.0.1a4, 0.0.1a5, 0.0.1, 0.0.2, 0.1.0a1, 0.1.0a2, 0.1.0a3, 0.1.0a4, 0.1.0a5, 0.1.0a6, 0.1.0, 0.1.1, 0.1.2a1, 0.1.2, 0.1.3, 0.1.4, 0.1.5b1, 0.1.5, 0.1.6, 0.1.7, 0.1.8b1, 0.1.8b2)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /Users/runner/work/test/test/markitdown/wv/bin/python3.15 -m pip install --upgrade pip
+ERROR: No matching distribution found for markitdown==0.1.10
+bash: wv/Scripts/pip: No such file or directory
+[exit 0]
+
+### pip-why-0.0.2-bare
+$ (wv/bin/pip install --dry-run "markitdown==0.1.10" || wv/Scripts/pip install --dry-run "markitdown==0.1.10") 2>&1 | tail -10
+ERROR: Ignored the following versions that require a different python version: 0.1.10 Requires-Python >=3.10,<3.15; 0.1.8 Requires-Python >=3.10,<3.15; 0.1.9 Requires-Python >=3.10,<3.15
+ERROR: Could not find a version that satisfies the requirement markitdown==0.1.10 (from versions: 0.0.1a1, 0.0.1a2, 0.0.1a3, 0.0.1a4, 0.0.1a5, 0.0.1, 0.0.2, 0.1.0a1, 0.1.0a2, 0.1.0a3, 0.1.0a4, 0.1.0a5, 0.1.0a6, 0.1.0, 0.1.1, 0.1.2a1, 0.1.2, 0.1.3, 0.1.4, 0.1.5b1, 0.1.5, 0.1.6, 0.1.7, 0.1.8b1, 0.1.8b2)
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: /Users/runner/work/test/test/markitdown/wv/bin/python3.15 -m pip install --upgrade pip
+ERROR: No matching distribution found for markitdown==0.1.10
+bash: wv/Scripts/pip: No such file or directory
+[exit 0]
+
+### pipx-install
+$ pipx --version; which pipx; pipx run --version 2>&1 | head -1
+1.19.2
+/opt/homebrew/bin/pipx
+usage: pipx [-h] [--version]
+[exit 0]
+
+### pipx-default
+$ pipx install "markitdown[all]" 2>&1 | tail -4; markitdown --version; pipx uninstall markitdown 2>&1 | tail -1
+done! ✨ 🌟 ✨
+  installed package markitdown 0.0.2, installed using Python 3.15.2
+  These apps are now available
+    - markitdown
+markitdown 0.0.2
+uninstalled markitdown! ✨ 🌟 ✨
+[exit 0]
+
+### pipx-fetch-python313
+$ pipx install --fetch-missing-python --python 3.13 "markitdown[all]" 2>&1 | tail -5; markitdown --version; pipx uninstall markitdown 2>&1 | tail -1
+installing markitdown from spec 'markitdown[all]'...
+done! ✨ 🌟 ✨
+  installed package markitdown 0.1.10, installed using Python 3.13.18
+  These apps are now available
+    - markitdown
+markitdown 0.1.10
+uninstalled markitdown! ✨ 🌟 ✨
+[exit 0]
+
+### pipx-python-path
+$ for p in python3.13 python3.12; do command -v $p && pipx install --python $p "markitdown[all]" 2>&1 | tail -3 && markitdown --version && break; done; pipx uninstall markitdown 2>&1 | tail -1
+/opt/homebrew/bin/python3.13
+  installed package markitdown 0.1.10, installed using Python 3.13.18
+  These apps are now available
+    - markitdown
+markitdown 0.1.10
+uninstalled markitdown! ✨ 🌟 ✨
+[exit 0]
+
+### pip-resolver-detail
+$ wv/bin/pip install --dry-run -v "markitdown[all]" 2>&1 | grep -i "skipping\|incompatible\|no matching\|looking at\|Ignored\|ERROR" | head -14 || true
+INFO: pip is looking at multiple versions of markitdown[all] to determine which version is compatible with other requirements. This could take a while.
+INFO: pip is still looking at multiple versions of markitdown[all] to determine which version is compatible with other requirements. This could take a while.
+[exit 0]
+
+### pip-pyver
+$ wv/bin/python --version; wv/bin/pip debug 2>/dev/null | grep -i "compatible tags" -A3 | head -6
+Python 3.15.2
+Compatible tags: 1503
+  cp315-cp315-macosx_26_0_arm64
+  cp315-cp315-macosx_26_0_universal2
+  cp315-cp315-macosx_25_0_arm64
+[exit 0]
+

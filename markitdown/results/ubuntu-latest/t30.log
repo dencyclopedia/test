@@ -1,0 +1,152 @@
+date: 2026-12-14
+label: ubuntu-latest
+
+### os
+$ uname -sm; python3 --version; which -a python3 | head -5
+Linux x86_64
+Python 3.14.4
+/usr/bin/python3
+/bin/python3
+[exit 0]
+
+### uv-version
+$ uv --version
+uv 0.13.15 (x86_64-unknown-linux-gnu)
+[exit 0]
+
+### uv-pythons
+$ uv python list --only-installed 2>&1 | head -8
+cpython-3.14.4-linux-x86_64-gnu    /usr/bin/python3.14
+cpython-3.14.4-linux-x86_64-gnu    /usr/bin/python3 -> python3.14
+cpython-3.14.4-linux-x86_64-gnu    /usr/bin/python -> python3
+[exit 0]
+
+### uv-default
+$ uv tool install "markitdown[all]" 2>&1 | tail -4; markitdown --version; ls $(uv tool dir)/markitdown/bin/python* | head -1; $(uv tool dir)/markitdown/bin/python --version; uv tool uninstall markitdown
+ + xlrd==2.0.2
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+Installed 1 executable: markitdown
+[0;93m2026-12-14 12:17:46.578088673 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+/home/runner/.local/share/uv/tools/markitdown/bin/python
+Python 3.14.4
+Uninstalled 1 executable: markitdown
+[exit 0]
+
+### uv-python313
+$ uv tool install --python 3.13 "markitdown[all]" 2>&1 | tail -3; markitdown --version; $(uv tool dir)/markitdown/bin/python --version; uv tool uninstall markitdown
+ + xlsxwriter==3.3.6
+ + youtube-transcript-api==1.2.6
+Installed 1 executable: markitdown
+[0;93m2026-12-14 12:17:50.022285918 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+Python 3.13.18
+Uninstalled 1 executable: markitdown
+[exit 0]
+
+### uvx-default
+$ uvx --from "markitdown[all]" markitdown --version 2>&1 | tail -3
+Installed 51 packages in 37ms
+[0;93m2026-12-14 12:17:52.365448443 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+[exit 0]
+
+### uvx-python313
+$ uvx --python 3.13 --from "markitdown[all]" markitdown --version 2>&1 | tail -3
+[0;93m2026-12-14 12:17:54.377497808 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+[exit 0]
+
+### uvx-python313-convert
+$ uvx --python 3.13 --from "markitdown[all]" markitdown corpus/synthetic/report.docx 2>&1 | head -3
+[0;93m2026-12-14 12:17:55.103636186 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Pilot Report: Field Station Alpha
+[exit 0]
+
+### pip-default-python
+$ python3 -m venv dv && (dv/bin/pip install "markitdown[all]" || dv/Scripts/pip install "markitdown[all]") 2>&1 | tail -2; (dv/bin/markitdown --version || dv/Scripts/markitdown --version) 2>&1 | tail -1
+
+Successfully installed Pillow-13.0.0 PyJWT-2.15.1 XlsxWriter-3.3.6 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et-xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer-six-20260107 pdfplumber-0.11.11 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 speechrecognition-3.18.0 standard-aifc-3.13.0 standard-chunk-3.13.0 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 youtube-transcript-api-1.2.6
+markitdown 0.1.10
+[exit 0]
+
+### pip-why-0.0.2
+$ python3 -m venv wv && (wv/bin/pip install --dry-run "markitdown[all]==0.1.10" || wv/Scripts/pip install --dry-run "markitdown[all]==0.1.10") 2>&1 | tail -12
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pandas-3.1.2-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached pycparser-3.12-py3-none-any.whl (62 kB)
+Using cached pydub-0.25.1-py2.py3-none-any.whl (32 kB)
+Using cached python_pptx-1.0.2-py3-none-any.whl (472 kB)
+Using cached xlsxwriter-3.3.6-py3-none-any.whl (194 kB)
+Using cached standard_aifc-3.13.0-py3-none-any.whl (10 kB)
+Using cached standard_chunk-3.13.0-py3-none-any.whl (4.9 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Using cached xlrd-2.0.2-py2.py3-none-any.whl (96 kB)
+Would install PyJWT-2.15.1 SpeechRecognition-3.18.0 audioop-lts-0.2.2 azure-ai-contentunderstanding-1.2.0b3 azure-ai-documentintelligence-1.0.2 azure-core-1.41.0 azure-identity-1.27.1 beautifulsoup4-4.15.0 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.3 click-8.5.1 cobble-0.1.4 cryptography-51.0.1 defusedxml-0.7.1 et_xmlfile-2.0.0 flatbuffers-26.12.11 idna-3.22 isodate-0.7.2 lxml-6.2.1 magika-1.0.3 mammoth-1.13.1 markdownify-1.2.4 markitdown-0.1.10 msal-1.40.0 msal-extensions-1.3.1 numpy-2.5.5 olefile-0.47 onnxruntime-1.32.0 openpyxl-3.1.5 packaging-26.4 pandas-3.1.2 pdfminer.six-20260107 pdfplumber-0.11.11 pillow-13.0.0 protobuf-7.37.0 pycparser-3.12 pydub-0.25.1 pypdfium2-5.15.2 python-dateutil-4.0.0 python-pptx-1.0.2 requests-2.34.2 soupsieve-4.1.5 standard-aifc-3.13.0 standard-chunk-3.13.0 typing_extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 xlrd-2.0.2 xlsxwriter-3.3.6 youtube-transcript-api-1.2.6
+[exit 0]
+
+### pip-why-0.0.2-bare
+$ (wv/bin/pip install --dry-run "markitdown==0.1.10" || wv/Scripts/pip install --dry-run "markitdown==0.1.10") 2>&1 | tail -10
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached charset_normalizer-3.5.3-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Using cached defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Using cached flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Using cached markdownify-1.2.4-py3-none-any.whl (15 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached idna-3.22-py3-none-any.whl (70 kB)
+Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+Would install beautifulsoup4-4.15.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 magika-1.0.3 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 protobuf-7.37.0 requests-2.34.2 soupsieve-4.1.5 typing_extensions-4.16.0 urllib3-2.8.0
+[exit 0]
+
+### pipx-install
+$ pipx --version; which pipx; pipx run --version 2>&1 | head -1
+1.17.10
+/usr/local/bin/pipx
+usage: pipx [-h] [--version]
+[exit 0]
+
+### pipx-default
+$ pipx install "markitdown[all]" 2>&1 | tail -4; markitdown --version; pipx uninstall markitdown 2>&1 | tail -1
+done! ✨ 🌟 ✨
+  installed package markitdown 0.1.10, installed using Python 3.14.4
+  These apps are now available
+    - markitdown
+[0;93m2026-12-14 12:18:19.060896568 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+uninstalled markitdown! ✨ 🌟 ✨
+[exit 0]
+
+### pipx-fetch-python313
+$ pipx install --fetch-missing-python --python 3.13 "markitdown[all]" 2>&1 | tail -5; markitdown --version; pipx uninstall markitdown 2>&1 | tail -1
+installing markitdown from spec 'markitdown[all]'...
+done! ✨ 🌟 ✨
+  installed package markitdown 0.1.10, installed using Python 3.13.18 (standalone)
+  These apps are now available
+    - markitdown
+[0;93m2026-12-14 12:18:24.834173450 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+markitdown 0.1.10
+uninstalled markitdown! ✨ 🌟 ✨
+[exit 0]
+
+### pipx-python-path
+$ for p in python3.13 python3.12; do command -v $p && pipx install --python $p "markitdown[all]" 2>&1 | tail -3 && markitdown --version && break; done; pipx uninstall markitdown 2>&1 | tail -1
+Nothing to uninstall for markitdown 😴
+[exit 0]
+
+### pip-resolver-detail
+$ wv/bin/pip install --dry-run -v "markitdown[all]" 2>&1 | grep -i "skipping\|incompatible\|no matching\|looking at\|Ignored\|ERROR" | head -14 || true
+
+[exit 0]
+
+### pip-pyver
+$ wv/bin/python --version; wv/bin/pip debug 2>/dev/null | grep -i "compatible tags" -A3 | head -6
+Python 3.14.4
+Compatible tags: 1350
+  cp314-cp314-manylinux_2_43_x86_64
+  cp314-cp314-manylinux_2_42_x86_64
+  cp314-cp314-manylinux_2_41_x86_64
+[exit 0]
+
