@@ -1,0 +1,42 @@
+plain MarkItDown | scan-en-300dpi.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | scan-es-300dpi.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | scan-de-300dpi.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | scan-ru-300dpi.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | scan-zh-300dpi.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | scan-en-100dpi.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | photo-en.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | scan-table-300dpi.pdf | CER 1.0 | 0.0 s | ''
+plain MarkItDown | mixed.pdf | CER 0.853 | 0.0 s | 'Page one has real text that needs no OCR.'
+OCRmyPDF + Tesseract, then MarkItDown | scan-en-300dpi.pdf | CER 0.058 | 2.8 s | 'Pilot ReportField Station Alpha reported steady rainfall across the th'
+OCRmyPDF + Tesseract, then MarkItDown | scan-es-300dpi.pdf | CER 0.056 | 2.6 s | 'Pilot ReportLa estación Alfa registró lluvias constantes en los tres s'
+OCRmyPDF + Tesseract, then MarkItDown | scan-de-300dpi.pdf | CER 0.058 | 2.6 s | 'Pilot ReportDie Station Alpha meldete im Frühling gleichmäßigen Regena'
+OCRmyPDF + Tesseract, then MarkItDown | scan-ru-300dpi.pdf | CER 0.08 | 2.6 s | 'Пилотный отчетСтанция Альфа сообщила о ровных дождях на трехучастках в'
+OCRmyPDF + Tesseract, then MarkItDown | scan-zh-300dpi.pdf | CER 0.085 | 2.6 s | '证点报告 | 阿尔  | 法 观测 站 报告 | 春季 三   | 个 站 点 降雨 | 稳定。传感器 | 每 十  | 分钟记录 一 次 '
+OCRmyPDF + Tesseract, then MarkItDown | scan-en-100dpi.pdf | CER 0.058 | 1.2 s | 'Pilot ReportField Station Alpha reported steady rainfall across the th'
+OCRmyPDF + Tesseract, then MarkItDown | photo-en.pdf | CER 0.461 | 3.4 s | 'Pilot Report — ported steady rainfall across the three | Field Station'
+OCRmyPDF + Tesseract, then MarkItDown | scan-table-300dpi.pdf | CER 0.169 | 2.4 s | 'Pilot Report | Station | Rainfall | Uptime | | ------- | -------- | --'
+OCRmyPDF + Tesseract, then MarkItDown | mixed.pdf | CER 0.049 | 0.7 s | 'Page one has real text that needs no OCR.\x0cPilot ReportField Station Al'
+markitdown-ocr plugin + moondream | scan-en-300dpi.pdf | CER 2.068 | 28.6 s | '## Page 1  *[Image OCR] The image shows a white piece of paper with bl'
+markitdown-ocr plugin + moondream | scan-es-300dpi.pdf | CER 1.194 | 22.6 s | '## Page 1  *[Image OCR] The image shows a white piece of paper with bl'
+markitdown-ocr plugin + moondream | scan-de-300dpi.pdf | CER 1.174 | 26.2 s | '## Page 1  *[Image OCR] The image shows a white piece of paper with bl'
+markitdown-ocr plugin + moondream | scan-zh-300dpi.pdf | CER 4.932 | 22.6 s | '## Page 1  *[Image OCR] The image shows a white piece of paper with Ch'
+markitdown-ocr plugin + moondream | scan-en-100dpi.pdf | CER 1.173 | 23.0 s | '## Page 1  *[Image OCR] The image shows a white piece of paper with bl'
+markitdown-ocr plugin + moondream | photo-en.pdf | CER 1.492 | 23.8 s | '## Page 1  *[Image OCR] The text on the paper is about a pilot report,'
+markitdown-ocr plugin + moondream | scan-table-300dpi.pdf | CER 5.646 | 23.9 s | '## Page 1  *[Image OCR] The image shows a white piece of paper with bl'
+markitdown-ocr plugin + moondream | mixed.pdf | CER 0.871 | 11.4 s | '## Page 1  Page one has real text that needs no OCR.  ## Page 2  *[Ima'
+markitdown-ocr plugin + qwen2.5vl:3b | scan-en-300dpi.pdf | CER 0.147 | 177.0 s | '## Page 1  *[Image OCR] Pilot Report  Field Station Alpha reported ste'
+markitdown-ocr plugin + qwen2.5vl:3b | scan-es-300dpi.pdf | CER 0.143 | 173.2 s | '## Page 1  *[Image OCR] Pilot Report  La estación Alfa registró lluvia'
+markitdown-ocr plugin + qwen2.5vl:3b | scan-de-300dpi.pdf | CER 0.147 | 173.1 s | '## Page 1  *[Image OCR] Pilot Report  Die Station Alpha meldete im Frü'
+markitdown-ocr plugin + qwen2.5vl:3b | scan-zh-300dpi.pdf | CER 0.356 | 170.7 s | '## Page 1  *[Image OCR] 试点报告  阿尔法观测站报告春季三个站点降雨稳定。传感器每十分钟记录一次读数，数据按天平均。'
+markitdown-ocr plugin + qwen2.5vl:3b | scan-en-100dpi.pdf | CER 0.147 | 97.7 s | '## Page 1  *[Image OCR] Pilot Report  Field Station Alpha reported ste'
+markitdown-ocr plugin + qwen2.5vl:3b | photo-en.pdf | CER 0.147 | 170.6 s | '## Page 1  *[Image OCR] Pilot Report  Field Station Alpha reported ste'
+markitdown-ocr plugin + qwen2.5vl:3b | scan-table-300dpi.pdf | CER 0.431 | 172.2 s | '## Page 1  *[Image OCR] Pilot Report  Station    Rainfall    Uptime Al'
+markitdown-ocr plugin + qwen2.5vl:3b | mixed.pdf | CER 0.147 | 85.1 s | '## Page 1  Page one has real text that needs no OCR.  ## Page 2  *[Ima'
+markitdown-ocr plugin without an LLM client | scan-en-300dpi.pdf | CER 0.979 | 0.0 s | '## Page 1'
+list-plugins: Installed MarkItDown 3rd-party Plugins:
+
+  * ocr             	(package: markitdown_ocr)
+
+Use the -p (or --use-plugins) option to enable 3rd-party plugins.
+
+[0;93m2026-12-14 12:33:29.884175233 [W:onnx

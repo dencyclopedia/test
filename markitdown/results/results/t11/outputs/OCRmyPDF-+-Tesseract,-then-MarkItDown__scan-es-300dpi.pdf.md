@@ -1,0 +1,1 @@
+Pilot ReportLa estación Alfa registró lluvias constantes en los tres sitiosdurante la primavera. Los sensores midieron cada diezminutos y los datos se promediaron por día. Dos estacionesnecesitan baterías nuevas antes del estudio de verano.

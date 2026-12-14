@@ -1,0 +1,1 @@
+Pilot ReportDie Station Alpha meldete im Frühling gleichmäßigen Regenan allen drei Standorten. Die Sensoren zeichneten alle zehnMinuten Messwerte auf, und die Daten wurden täglichgemittelt. Zwei Stationen brauchen neue Batterien.

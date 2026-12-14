@@ -1,0 +1,1 @@
+Pilot ReportField Station Alpha reported steady rainfall across the threesites during spring. Sensors logged readings every tenminutes and the data were averaged per day. Two stationsneed new batteries before the summer survey begins.
