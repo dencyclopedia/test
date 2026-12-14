@@ -1,0 +1,20 @@
+{
+ "label": "macos-latest-py3.13",
+ "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+ "python": "3.13.17",
+ "cpus": 3,
+ "date": "2026-12-14",
+ "python_start": 0.02,
+ "import_markitdown": 1.0,
+ "construct_markitdown": 0.84,
+ "cli_small_docx": 1.05,
+ "convert_report.docx": 0.16,
+ "convert_workbook.xlsx": 0.03,
+ "convert_pptx-150-slides.pptx": 0.33,
+ "convert_pdf-10-pages.pdf": 0.08,
+ "convert_pdf-100-pages.pdf": 0.72,
+ "convert_pdf-200-pages.pdf": 9.08,
+ "one_process_100_files": 7.1,
+ "files": 100,
+ "cli_per_file_20_files_scaled_to_100": 103.8
+}
