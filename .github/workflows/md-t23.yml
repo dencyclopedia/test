@@ -22,7 +22,7 @@ jobs:
           python-version: "3.13"
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24"
       - name: Start without checked-in results
         run: rm -rf results
       - name: T23 n8n
