@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown -x .CSV
-[exit 0] 0.97s  stdin=pipe
+[exit 0] 0.81s  stdin=pipe
 --- stdout (148 bytes, first 2000)
 | station | rainfall_mm | notes |
 | --- | --- | --- |

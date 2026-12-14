@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown edge-zero-bytes.docx
-[exit 1] 0.96s  stdin=none
+[exit 1] 0.70s  stdin=none
 --- stdout (0 bytes, first 2000)
 
 --- stderr

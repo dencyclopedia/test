@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown -x .txt
-[exit 0] 0.99s  stdin=pipe
+[exit 0] 0.81s  stdin=pipe
 --- stdout (16 bytes, first 2000)
 just some text
 

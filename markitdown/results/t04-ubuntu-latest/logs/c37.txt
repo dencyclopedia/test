@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown data-cp1252.csv -c cp1252
-[exit 0] 1.02s  stdin=none
+[exit 0] 0.69s  stdin=none
 --- stdout (86 bytes, first 2000)
 | station | notes |
 | --- | --- |

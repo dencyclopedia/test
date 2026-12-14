@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown -d -e http://127.0.0.1:9 pdf-text.pdf
-[exit 0] 1.02s  stdin=none
+[exit 0] 0.80s  stdin=none
 --- stdout (927 bytes, first 2000)
 Pilot Report: Field Station Alpha
 

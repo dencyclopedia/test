@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown unsupported.gif
-[exit 1] 0.97s  stdin=none
+[exit 1] 0.69s  stdin=none
 --- stdout (0 bytes, first 2000)
 
 --- stderr

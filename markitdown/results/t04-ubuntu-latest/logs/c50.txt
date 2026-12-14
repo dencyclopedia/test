@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown --use-cu --cu-endpoint http://127.0.0.1:9 --cu-file-types bogus report.docx
-[exit 1] 0.92s  stdin=none
+[exit 1] 0.67s  stdin=none
 --- stdout (25 bytes, first 2000)
 Unknown file type: bogus
 

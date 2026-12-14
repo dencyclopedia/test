@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown pdf-encrypted.pdf
-[exit 1] 1.00s  stdin=none
+[exit 1] 0.72s  stdin=none
 --- stdout (0 bytes, first 2000)
 
 --- stderr

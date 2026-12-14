@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown -d report.docx
-[exit 0] 1.23s  stdin=none
+[exit 0] 0.87s  stdin=none
 --- stdout (851 bytes, first 2000)
 Pilot Report: Field Station Alpha
 

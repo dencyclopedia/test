@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown docx-images-no-alt.docx
-[exit 0] 1.20s  stdin=none
+[exit 0] 0.90s  stdin=none
 --- stdout (104 bytes, first 2000)
 # Images
 

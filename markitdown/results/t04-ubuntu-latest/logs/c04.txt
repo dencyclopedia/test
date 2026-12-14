@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown --help
-[exit 0] 0.92s  stdin=none
+[exit 0] 0.68s  stdin=none
 --- stdout (3656 bytes, first 2000)
 usage: SYNTAX:
 

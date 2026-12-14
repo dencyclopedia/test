@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown
-[exit 0] 1.21s  stdin=pipe
+[exit 0] 0.89s  stdin=pipe
 --- stdout (851 bytes, first 2000)
 Pilot Report: Field Station Alpha
 

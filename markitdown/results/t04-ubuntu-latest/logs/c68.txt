@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown -
-[exit 1] 0.97s  stdin=pipe
+[exit 1] 0.67s  stdin=pipe
 --- stdout (0 bytes, first 2000)
 
 --- stderr

@@ -1,5 +1,5 @@
 $ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown report.docx data.csv
-[exit 2] 0.94s  stdin=none
+[exit 2] 0.65s  stdin=none
 --- stdout (0 bytes, first 2000)
 
 --- stderr
