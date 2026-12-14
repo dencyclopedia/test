@@ -1,0 +1,48 @@
+name: markitdown-t15x-0.1.10
+on:
+  workflow_dispatch:
+  push:
+    branches: [markitdown-0110]
+    paths: [".github/workflows/md-t15x.yml", "markitdown/ci/t15_cross.py"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  perf:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest, macos-latest]
+        python: ["3.13"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -q "markitdown[all]==0.1.10"
+      - run: python ci/t15_cross.py ${{ matrix.os }}-py${{ matrix.python }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: t15x-${{ matrix.os }}
+          path: markitdown/results/t15
+  collect:
+    needs: [perf]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: markitdown/results/t15, merge-multiple: true }
+      - name: Commit results back to the branch
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add markitdown/results
+          git commit -qm "MarkItDown 0.1.10 T15x results from run ${{ github.run_id }}" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q && break; sleep $((i*7)); done
