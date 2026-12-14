@@ -1,0 +1,289 @@
+[
+  {
+    "name": "os",
+    "shell": "pwsh",
+    "command": "[System.Environment]::OSVersion.VersionString; (Get-CimInstance Win32_OperatingSystem).Caption; $env:PROCESSOR_ARCHITECTURE; python --version; python -c \"import platform;print(platform.machine(), platform.platform())\"; (Get-ExecutionPolicy -List | Out-String)",
+    "exit": 0,
+    "output": "Microsoft Windows NT 10.0.20348.0\r\nMicrosoft Windows Server 2022 Datacenter\r\nAMD64\r\nPython 3.13.17\r\nAMD64 Windows-2022Server-10.0.20348-SP0\r\n\r\n        Scope ExecutionPolicy\r\n        ----- ---------------\r\nMachinePolicy       Undefined\r\n   UserPolicy       Undefined\r\n      Process       Undefined\r\n  CurrentUser       Undefined\r\n LocalMachine    RemoteSigned"
+  },
+  {
+    "name": "versions",
+    "shell": "cmd",
+    "command": "ver",
+    "exit": 0,
+    "output": "\r\nMicrosoft Windows [Version 10.0.20348.5870]"
+  },
+  {
+    "name": "venv",
+    "shell": "pwsh",
+    "command": "python -m venv v; Get-ChildItem v | Select-Object -ExpandProperty Name",
+    "exit": 0,
+    "output": "Include\r\nLib\r\nScripts\r\n.gitignore\r\npyvenv.cfg"
+  },
+  {
+    "name": "quote-pwsh-none",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-ps5-none",
+    "shell": "ps5",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-cmd-none",
+    "shell": "cmd",
+    "command": "v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-bash-none",
+    "shell": "bash",
+    "command": "./v/Scripts/pip.exe install --dry-run -q markitdown[pdf]",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-pwsh-single",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-ps5-single",
+    "shell": "ps5",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-cmd-single",
+    "shell": "cmd",
+    "command": "v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "exit": 1,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip\r\nERROR: Invalid requirement: \"'markitdown[pdf]'\": Expected package name at the start of dependency specifier\r\n    'markitdown[pdf]'\r\n    ^"
+  },
+  {
+    "name": "quote-bash-single",
+    "shell": "bash",
+    "command": "./v/Scripts/pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-pwsh-double",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-ps5-double",
+    "shell": "ps5",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-cmd-double",
+    "shell": "cmd",
+    "command": "v\\Scripts\\pip.exe install --dry-run -q \"markitdown[pdf]\"",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "quote-bash-double",
+    "shell": "bash",
+    "command": "./v/Scripts/pip.exe install --dry-run -q \"markitdown[pdf]\"",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+  },
+  {
+    "name": "activate-restricted",
+    "shell": "ps5restricted",
+    "command": ".\\v\\Scripts\\Activate.ps1",
+    "exit": 1,
+    "output": "& : File D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_activate_restricted.ps1 cannot be loaded because running \r\nscripts is disabled on this system. For more information, see about_Execution_Policies at \r\nhttps:/go.microsoft.com/fwlink/?LinkID=135170.\r\nAt line:1 char:74\r\n+ ... d -Force; & 'D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_activa ...\r\n+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : SecurityError: (:) [], PSSecurityException\r\n    + FullyQualifiedErrorId : UnauthorizedAccess"
+  },
+  {
+    "name": "activate-process-fix",
+    "shell": "ps5",
+    "command": "Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned -Force; .\\v\\Scripts\\Activate.ps1; Get-Command python | Select-Object -ExpandProperty Source",
+    "exit": 0,
+    "output": "D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe"
+  },
+  {
+    "name": "activate-bash-style-pwsh",
+    "shell": "pwsh",
+    "command": "source v/bin/activate",
+    "exit": 0,
+    "output": "source: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_activate_bash_style_pwsh.ps1:1\r\nLine |\r\n   1 |  source v/bin/activate\r\n     |  ~~~~~~\r\n     | The term 'source' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "activate-bash-style-cmd",
+    "shell": "cmd",
+    "command": "source v/bin/activate",
+    "exit": 1,
+    "output": "'source' is not recognized as an internal or external command,\r\noperable program or batch file."
+  },
+  {
+    "name": "activate-cmd",
+    "shell": "cmd",
+    "command": "call v\\Scripts\\activate.bat && where python",
+    "exit": 0,
+    "output": "D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe\r\nC:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\python.exe\r\nC:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe"
+  },
+  {
+    "name": "install-all",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\pip.exe install \"markitdown[all]\" 2>&1 | Select-Object -Last 3; .\\v\\Scripts\\markitdown.exe --version",
+    "exit": 0,
+    "output": "\u001b[31;1m\u001b[0m\r\n\u001b[31;1m[notice] A new release of pip is available: 26.2.2 -> 26.3.1\u001b[0m\r\n\u001b[31;1m[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip\u001b[0m\r\nmarkitdown 0.1.10"
+  },
+  {
+    "name": "venv-script-path",
+    "shell": "pwsh",
+    "command": "(Get-Command .\\v\\Scripts\\markitdown.exe).Source; .\\v\\Scripts\\python.exe -m markitdown --version",
+    "exit": 0,
+    "output": "D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\r\nmarkitdown 0.1.10"
+  },
+  {
+    "name": "user-install",
+    "shell": "pwsh",
+    "command": "python -m pip install --user \"markitdown\" 2>&1 | Select-String -Pattern \"WARNING|Successfully\" ; markitdown --version",
+    "exit": 0,
+    "output": "\r\n\u001b[7mSuccessfully \u001b[0m\u001b[7m\u001b[0minstalled \u001b[0m\u001b[7m\u001b[0mbeautifulsoup4-4.15.0 \u001b[0m\u001b[7m\u001b[0mcertifi-2026.11.20 \u001b[0m\u001b[7m\u001b[0mcharset-normalizer-3.5.3 \u001b[0m\u001b[7m\u001b[0mclick-8.5.1 \u001b[0m\u001b[7m\u001b[0mdefusedxml-0.7.1 \u001b[0m\r\n\u001b[7m\u001b[0mflatbuffers-26.12.11 \u001b[0m\u001b[7m\u001b[0midna-3.22 \u001b[0m\u001b[7m\u001b[0mmagika-1.0.3 \u001b[0m\u001b[7m\u001b[0mmarkdownify-1.2.4 \u001b[0m\u001b[7m\u001b[0mmarkitdown-0.1.10 \u001b[0m\u001b[7m\u001b[0mnumpy-2.5.5 \u001b[0m\u001b[7m\u001b[0monnxruntime-1.32.0 \u001b[0m\r\n\u001b[7m\u001b[0mpackaging-26.4 \u001b[0m\u001b[7m\u001b[0mprotobuf-7.37.0 \u001b[0m\u001b[7m\u001b[0mrequests-2.34.2 \u001b[0m\u001b[7m\u001b[0msoupsieve-4.1.5 \u001b[0m\u001b[7m\u001b[0mtyping-extensions-4.16.0 \u001b[0m\u001b[7m\u001b[0murllib3-2.8.0\u001b[0m\r\nmarkitdown 0.1.10"
+  },
+  {
+    "name": "user-scripts-dir",
+    "shell": "pwsh",
+    "command": "python -c \"import site,sysconfig;print(sysconfig.get_path('scripts','nt_user'))\"; $env:PATH -split \";\" | Select-String -SimpleMatch \"Scripts\" | Select-Object -First 5",
+    "exit": 0,
+    "output": "C:\\Users\\runneradmin\\AppData\\Roaming\\Python\\Python313\\Scripts\r\n\r\nC:\\Users\\runneradmin\\AppData\\Roaming\\Python\\Python313\\\u001b[7mScripts\u001b[0m\r\nC:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\\u001b[7mScripts\u001b[0m\r\nC:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\\u001b[7mScripts\u001b[0m"
+  },
+  {
+    "name": "path-spaces-nonascii",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\markitdown.exe \"p a t h\\my report 東京.docx\" -o \"p a t h\\out 東京.md\"; $b=[IO.File]::ReadAllBytes(\"p a t h\\out 東京.md\"); \"bytes=$($b.Length) crlf=\" + (([regex]::Matches([Text.Encoding]::UTF8.GetString($b), \"`r`n\")).Count) + \" bom=\" + ($b[0] -eq 0xEF)",
+    "exit": 0,
+    "output": "Traceback (most recent call last):\r\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\r\n    sys.exit(main())\r\n             ~~~~^^\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\__main__.py\", line 317, in main\r\n    result = markitdown.convert(\r\n        args.filename, stream_info=stream_info, keep_data_uris=args.keep_data_uris\r\n    )\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 378, in convert\r\n    return self.convert_local(source, stream_info=stream_info, **kwargs)\r\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 428, in convert_local\r\n    with open(path, \"rb\") as fh:\r\n         ~~~~^^^^^^^^^^^^\r\nFileNotFoundError: [Errno 2] No such file or directory: 'p a t h\\\\my report \\u6771\\u4eac.docx'\r\nMethodInvocationException: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_path_spaces_nonascii.ps1:1\r\nLine |\r\n   1 |  … h\\out 東京.md\"; $b=[IO.File]::ReadAllBytes(\"p a t h\\out 東京.md\"); \"bytes …\r\n     |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | Exception calling \"ReadAllBytes\" with \"1\" argument(s): \"Could not find file 'D:\\a\\test\\test\\markitdown\\p a t\r\n     | h\\out 東京.md'.\"\r\nMethodInvocationException: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_path_spaces_nonascii.ps1:1\r\nLine |\r\n   1 |  … .File]::ReadAllBytes(\"p a t h\\out 東京.md\"); \"bytes=$($b.Length) crlf=\" …\r\n     |                                                        ~~~~~~~~~\r\n     | Exception calling \"GetString\" with \"1\" argument(s): \"Value cannot be null. (Parameter 'bytes')\""
+  },
+  {
+    "name": "unc-path",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\markitdown.exe \"\" 2>&1 | Select-Object -First 6",
+    "exit": 0,
+    "output": "\u001b[31;1mTraceback (most recent call last):\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 203, in _run_module_as_main\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 88, in _run_code\u001b[0m\r\n\u001b[31;1m  File \"D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\u001b[0m\r\n\u001b[31;1m    sys.exit(main())\u001b[0m\r\n\u001b[31;1m             ~~~~^^\u001b[0m"
+  },
+  {
+    "name": "device-path",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\markitdown.exe \"\\\\?\\\" 2>&1 | Select-Object -First 6",
+    "exit": 0,
+    "output": "\u001b[31;1mTraceback (most recent call last):\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 203, in _run_module_as_main\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 88, in _run_code\u001b[0m\r\n\u001b[31;1m  File \"D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\u001b[0m\r\n\u001b[31;1m    sys.exit(main())\u001b[0m\r\n\u001b[31;1m             ~~~~^^\u001b[0m"
+  },
+  {
+    "name": "mapped-drive",
+    "shell": "cmd",
+    "command": "net use Z: \"\\\\localhost\\$\" >nul && v\\Scripts\\markitdown.exe \"Z:\" 2>&1 | more +0",
+    "exit": 2,
+    "output": "System error 67 has occurred.\r\n\r\nThe network name cannot be found."
+  },
+  {
+    "name": "unc-pythonapi",
+    "shell": "pwsh",
+    "command": ".\\v\\Scripts\\python.exe -c \"from markitdown import MarkItDown; print(MarkItDown().convert(r'').markdown[:60])\" 2>&1 | Select-Object -Last 4",
+    "exit": 0,
+    "output": "\u001b[31;1m  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 428, in convert_local\u001b[0m\r\n\u001b[31;1m    with open(path, \"rb\") as fh:\u001b[0m\r\n\u001b[31;1m         ~~~~^^^^^^^^^^^^\u001b[0m\r\n\u001b[31;1mFileNotFoundError: [Errno 2] No such file or directory: ''\u001b[0m"
+  },
+  {
+    "name": "unc-0.1.7",
+    "shell": "pwsh",
+    "command": "python -m venv v7; .\\v7\\Scripts\\pip.exe install -q \"markitdown[docx]==0.1.7\"; .\\v7\\Scripts\\markitdown.exe \"\" 2>&1 | Select-Object -First 4",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v7\\Scripts\\python.exe -m pip install --upgrade pip\r\n\u001b[31;1mD:\\a\\test\\test\\markitdown\\v7\\Lib\\site-packages\\onnxruntime\\capi\\onnxruntime_validation.py:26: UserWarning: Unsupported Windows version (2022server). ONNX Runtime supports Windows 10 and above, only.\u001b[0m\r\n\u001b[31;1m  warnings.warn(\u001b[0m\r\n\u001b[31;1mTraceback (most recent call last):\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 203, in _run_module_as_main\u001b[0m"
+  },
+  {
+    "name": "winget-version",
+    "shell": "pwsh",
+    "command": "winget --version",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_version.ps1:1\r\nLine |\r\n   1 |  winget --version\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-show-Python.Python.3.13",
+    "shell": "pwsh",
+    "command": "winget show --id Python.Python.3.13 --exact --accept-source-agreements 2>&1 | Select-Object -First 12",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_show_Python_Python_3_13.ps1:1\r\nLine |\r\n   1 |  winget show --id Python.Python.3.13 --exact --accept-source-agreement …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-show-Gyan.FFmpeg",
+    "shell": "pwsh",
+    "command": "winget show --id Gyan.FFmpeg --exact --accept-source-agreements 2>&1 | Select-Object -First 12",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_show_Gyan_FFmpeg.ps1:1\r\nLine |\r\n   1 |  winget show --id Gyan.FFmpeg --exact --accept-source-agreements 2>&1  …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-show-OliverBetz.ExifTool",
+    "shell": "pwsh",
+    "command": "winget show --id OliverBetz.ExifTool --exact --accept-source-agreements 2>&1 | Select-Object -First 12",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_show_OliverBetz_ExifTool.ps1:1\r\nLine |\r\n   1 |  winget show --id OliverBetz.ExifTool --exact --accept-source-agreemen …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-show-astral-sh.uv",
+    "shell": "pwsh",
+    "command": "winget show --id astral-sh.uv --exact --accept-source-agreements 2>&1 | Select-Object -First 12",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_show_astral_sh_uv.ps1:1\r\nLine |\r\n   1 |  winget show --id astral-sh.uv --exact --accept-source-agreements 2>&1 …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-show-Microsoft.WindowsTerminal",
+    "shell": "pwsh",
+    "command": "winget show --id Microsoft.WindowsTerminal --exact --accept-source-agreements 2>&1 | Select-Object -First 12",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_show_Microsoft_WindowsTerminal.ps1:1\r\nLine |\r\n   1 |  winget show --id Microsoft.WindowsTerminal --exact --accept-source-ag …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-search-markitdown",
+    "shell": "pwsh",
+    "command": "winget search markitdown --accept-source-agreements 2>&1 | Select-Object -Last 3",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_search_markitdown.ps1:1\r\nLine |\r\n   1 |  winget search markitdown --accept-source-agreements 2>&1 | Select-Obj …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-search-microsoft-markitdown",
+    "shell": "pwsh",
+    "command": "winget search \"microsoft markitdown\" --source msstore --accept-source-agreements 2>&1 | Select-Object -Last 3",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_search_microsoft_markitdown.ps1:1\r\nLine |\r\n   1 |  winget search \"microsoft markitdown\" --source msstore --accept-source …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "winget-install-python",
+    "shell": "pwsh",
+    "command": "winget install --id Python.Python.3.12 --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 4; $u=[Environment]::GetEnvironmentVariable(\"Path\",\"User\"); $m=[Environment]::GetEnvironmentVariable(\"Path\",\"Machine\"); \"user path python entries: \" + (($u -split \";\") | Where-Object { $_ -match \"Python3\" }); \"machine path python entries: \" + (($m -split \";\") | Where-Object { $_ -match \"Python3\" }); py -0p",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_install_python.ps1:1\r\nLine |\r\n   1 |  winget install --id Python.Python.3.12 --exact --silent --accept-pack …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\nuser path python entries: \r\nmachine path python entries: \r\n -V:3.15 *        C:\\hostedtoolcache\\windows\\Python\\3.15.2\\x64\\python.exe\r\n -V:3.15-32       C:\\hostedtoolcache\\windows\\Python\\3.15.2\\x86\\python.exe\r\n -V:3.14          C:\\hostedtoolcache\\windows\\Python\\3.14.10\\x64\\python.exe\r\n -V:3.14-32       C:\\hostedtoolcache\\windows\\Python\\3.14.10\\x86\\python.exe\r\n -V:3.13          C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\python.exe\r\n -V:3.13-32       C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x86\\python.exe\r\n -V:3.12          C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x64\\python.exe\r\n -V:3.12-32       C:\\hostedtoolcache\\windows\\Python\\3.12.10\\x86\\python.exe\r\n -V:3.11          C:\\hostedtoolcache\\windows\\Python\\3.11.9\\x64\\python.exe\r\n -V:3.11-32       C:\\hostedtoolcache\\windows\\Python\\3.11.9\\x86\\python.exe"
+  },
+  {
+    "name": "winget-ffmpeg-exiftool",
+    "shell": "pwsh",
+    "command": "winget install --id Gyan.FFmpeg --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; winget install --id OliverBetz.ExifTool --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; $env:PATH = [Environment]::GetEnvironmentVariable(\"Path\",\"Machine\") + \";\" + [Environment]::GetEnvironmentVariable(\"Path\",\"User\"); (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source; (Get-Command exiftool -ErrorAction SilentlyContinue).Source; ffmpeg -version | Select-Object -First 1; exiftool -ver",
+    "exit": 0,
+    "output": "winget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_ffmpeg_exiftool.ps1:1\r\nLine |\r\n   1 |  winget install --id Gyan.FFmpeg --exact --silent --accept-package-agr …\r\n     |  ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\nwinget: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_ffmpeg_exiftool.ps1:1\r\nLine |\r\n   1 |  … accept-source-agreements 2>&1 | Select-Object -Last 2; winget install …\r\n     |                                                           ~~~~~~\r\n     | The term 'winget' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\nffmpeg: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_ffmpeg_exiftool.ps1:1\r\nLine |\r\n   1 |  … ommand exiftool -ErrorAction SilentlyContinue).Source; ffmpeg -versio …\r\n     |                                                           ~~~~~~\r\n     | The term 'ffmpeg' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again.\r\nexiftool: D:\\a\\test\\test\\markitdown\\results\\windows-2022\\_c_winget_ffmpeg_exiftool.ps1:1\r\nLine |\r\n   1 |  … inue).Source; ffmpeg -version | Select-Object -First 1; exiftool -ver\r\n     |                                                            ~~~~~~~~\r\n     | The term 'exiftool' is not recognized as a name of a cmdlet, function, script file, or executable program. Check\r\n     | the spelling of the name, or if a path was included, verify that the path is correct and try again."
+  },
+  {
+    "name": "markitdown-sees-ffmpeg",
+    "shell": "pwsh",
+    "command": "$env:PATH = [Environment]::GetEnvironmentVariable(\"Path\",\"Machine\") + \";\" + [Environment]::GetEnvironmentVariable(\"Path\",\"User\"); Copy-Item \"$env:GITHUB_WORKSPACE\\corpus\\synthetic\\*.mp3\" . -ErrorAction SilentlyContinue; Get-ChildItem *.mp3 | Select-Object -First 1 | ForEach-Object { .\\v\\Scripts\\markitdown.exe $_.Name 2>&1 | Select-Object -First 5 }",
+    "exit": 0,
+    "output": ""
+  }
+]
