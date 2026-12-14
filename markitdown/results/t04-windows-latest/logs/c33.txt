@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE -m foo
+[exit 1] 1.32s  stdin=pipe
+--- stdout (24 bytes, first 2000)
+Invalid MIME type: foo
+
+--- stderr
+

@@ -1,0 +1,7 @@
+$ /Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown -c nonsense
+[exit 1] 1.31s  stdin=pipe
+--- stdout (26 bytes, first 2000)
+Invalid charset: nonsense
+
+--- stderr
+

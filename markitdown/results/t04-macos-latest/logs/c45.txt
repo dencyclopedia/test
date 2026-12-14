@@ -1,0 +1,7 @@
+$ /Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown -d report.docx
+[exit 1] 1.13s  stdin=none
+--- stdout (133 bytes, first 2000)
+Document Intelligence Endpoint is required when using Document Intelligence. Pass -e/--endpoint or set MARKITDOWN_DOCINTEL_ENDPOINT.
+
+--- stderr
+

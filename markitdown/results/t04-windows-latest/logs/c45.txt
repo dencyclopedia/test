@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE -d report.docx
+[exit 1] 1.35s  stdin=none
+--- stdout (134 bytes, first 2000)
+Document Intelligence Endpoint is required when using Document Intelligence. Pass -e/--endpoint or set MARKITDOWN_DOCINTEL_ENDPOINT.
+
+--- stderr
+

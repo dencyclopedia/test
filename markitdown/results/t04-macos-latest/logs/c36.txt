@@ -1,0 +1,10 @@
+$ /Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown data-cp1252.csv
+[exit 0] 1.41s  stdin=none
+--- stdout (86 bytes, first 2000)
+| station | notes |
+| --- | --- |
+| Alpha | cafķ dķjÓ vu |
+| Bravo | na’ve Ć5 |
+
+--- stderr
+

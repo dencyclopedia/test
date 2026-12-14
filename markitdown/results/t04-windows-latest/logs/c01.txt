@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE --version
+[exit 0] 1.98s  stdin=none
+--- stdout (19 bytes, first 2000)
+markitdown 0.1.10
+
+--- stderr
+

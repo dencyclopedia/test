@@ -1,0 +1,30 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE report.docx -o
+[exit 2] 1.33s  stdin=none
+--- stdout (0 bytes, first 2000)
+
+--- stderr
+usage: SYNTAX:
+
+    markitdown <OPTIONAL: FILENAME>
+    If FILENAME is empty, markitdown reads from stdin.
+
+EXAMPLE:
+
+    markitdown example.pdf
+
+    OR
+
+    cat example.pdf | markitdown
+
+    OR
+
+    markitdown < example.pdf
+
+    OR to save to a file use
+
+    markitdown example.pdf -o example.md
+
+    OR
+
+    markitdown example.pdf > example.md
+markitdown: error: argument -o/--output: expected one argument

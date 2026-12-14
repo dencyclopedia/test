@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE -d -e http://127.0.0.1:9
+[exit 1] 1.35s  stdin=none
+--- stdout (56 bytes, first 2000)
+Filename is required when using Document Intelligence.
+
+--- stderr
+

@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE --use-cu --cu-endpoint http://127.0.0.1:9 --cu-file-types bogus report.docx
+[exit 1] 1.35s  stdin=none
+--- stdout (26 bytes, first 2000)
+Unknown file type: bogus
+
+--- stderr
+

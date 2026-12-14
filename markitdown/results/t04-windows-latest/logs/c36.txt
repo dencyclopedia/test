@@ -1,0 +1,10 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE data-cp1252.csv
+[exit 0] 1.71s  stdin=none
+--- stdout (84 bytes, first 2000)
+| station | notes |
+| --- | --- |
+| Alpha | caf? d?j� vu |
+| Bravo | na�ve ?5 |
+
+--- stderr
+

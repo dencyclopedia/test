@@ -1,0 +1,12 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE --list-plugins
+[exit 0] 1.33s  stdin=none
+--- stdout (157 bytes, first 2000)
+Installed MarkItDown 3rd-party Plugins:
+
+  * No 3rd-party plugins installed.
+
+Find plugins by searching for the hashtag #markitdown-plugin on GitHub.
+
+
+--- stderr
+

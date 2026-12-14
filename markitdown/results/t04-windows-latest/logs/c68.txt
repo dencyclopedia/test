@@ -1,0 +1,22 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE -
+[exit 1] 1.40s  stdin=pipe
+--- stdout (0 bytes, first 2000)
+
+--- stderr
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE\__main__.py", line 5, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\markitdown\__main__.py", line 317, in main
+    result = markitdown.convert(
+        args.filename, stream_info=stream_info, keep_data_uris=args.keep_data_uris
+    )
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\markitdown\_markitdown.py", line 378, in convert
+    return self.convert_local(source, stream_info=stream_info, **kwargs)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\hostedtoolcache\windows\Python\3.13.17\x64\Lib\site-packages\markitdown\_markitdown.py", line 428, in convert_local
+    with open(path, "rb") as fh:
+         ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '-'

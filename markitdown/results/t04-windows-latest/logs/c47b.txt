@@ -1,0 +1,32 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE -d -e http://127.0.0.1:9 pdf-text.pdf
+[exit 0] 1.44s  stdin=none
+--- stdout (953 bytes, first 2000)
+Pilot Report: Field Station Alpha
+
+1. Summary
+Rainfall across the three stations rose steadily through the spring. Sensors reported every ten
+minutes and the readings were averaged per day. Rainfall across the three stations rose steadily
+through the spring. Sensors reported every ten minutes and the readings were averaged per day.
+Rainfall across the three stations rose steadily through the spring. Sensors reported every ten
+minutes and the readings were averaged per day.
+
+1.1 Key findings
+
+Rainfall rose 12% year on year
+
+Sensor uptime reached 99.2%
+
+Two stations need new batteries
+
+2. Measurements
+Rainfall across the three stations rose steadily through the spring. Sensors reported every ten
+minutes and the readings were averaged per day. Rainfall across the three stations rose steadily
+through the spring. Sensors reported every ten minutes and the readings were averaged per day.
+
+(cid:127)
+(cid:127)
+(cid:127)
+
+
+--- stderr
+

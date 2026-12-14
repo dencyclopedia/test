@@ -1,0 +1,35 @@
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown pdf-encrypted.pdf
+[exit 1] 1.00s  stdin=none
+--- stdout (0 bytes, first 2000)
+
+--- stderr
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/__main__.py", line 317, in main
+    result = markitdown.convert(
+        args.filename, stream_info=stream_info, keep_data_uris=args.keep_data_uris
+    )
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py", line 378, in convert
+    return self.convert_local(source, stream_info=stream_info, **kwargs)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py", line 432, in convert_local
+    return self._convert(file_stream=fh, stream_info_guesses=guesses, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py", line 662, in _convert
+    return self._convert_with_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        file_stream=file_stream,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        stream_info_guesses=stream_info_guesses,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py", line 758, in _convert_with_context
+    raise FileConversionException(attempts=failed_attempts)
+markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:
+ - PdfConverter threw PDFPasswordIncorrect with message: 
+

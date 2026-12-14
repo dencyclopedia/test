@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE https://example.com
+[exit 0] 1.49s  stdin=none
+--- stdout (158 bytes, first 2000)
+This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.
+
+--- stderr
+

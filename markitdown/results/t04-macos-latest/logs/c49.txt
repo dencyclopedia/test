@@ -1,0 +1,7 @@
+$ /Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown --use-cu report.docx
+[exit 1] 1.24s  stdin=none
+--- stdout (130 bytes, first 2000)
+Content Understanding Endpoint (--cu-endpoint) is required when using --use-cu. Pass --cu-endpoint or set MARKITDOWN_CU_ENDPOINT.
+
+--- stderr
+

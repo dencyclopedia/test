@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE data:text/plain;base64,SGVsbG8gd29ybGQ=
+[exit 0] 1.38s  stdin=none
+--- stdout (13 bytes, first 2000)
+Hello world
+
+--- stderr
+

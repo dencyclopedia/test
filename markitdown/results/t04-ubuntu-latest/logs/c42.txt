@@ -1,0 +1,12 @@
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown --list-plugins
+[exit 0] 0.94s  stdin=none
+--- stdout (151 bytes, first 2000)
+Installed MarkItDown 3rd-party Plugins:
+
+  * No 3rd-party plugins installed.
+
+Find plugins by searching for the hashtag #markitdown-plugin on GitHub.
+
+
+--- stderr
+

@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE -m a/b/c
+[exit 1] 1.31s  stdin=pipe
+--- stdout (26 bytes, first 2000)
+Invalid MIME type: a/b/c
+
+--- stderr
+

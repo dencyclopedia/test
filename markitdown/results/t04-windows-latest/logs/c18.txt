@@ -1,0 +1,6 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE report.docx -o out.md
+[exit 0] 1.65s  stdin=none
+--- stdout (0 bytes, first 2000)
+
+--- stderr
+

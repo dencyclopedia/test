@@ -1,0 +1,20 @@
+$ /Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown missing.docx
+[exit 1] 1.13s  stdin=none
+--- stdout (0 bytes, first 2000)
+
+--- stderr
+Traceback (most recent call last):
+  File "/Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown", line 6, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/markitdown/__main__.py", line 317, in main
+    result = markitdown.convert(
+        args.filename, stream_info=stream_info, keep_data_uris=args.keep_data_uris
+    )
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/markitdown/_markitdown.py", line 378, in convert
+    return self.convert_local(source, stream_info=stream_info, **kwargs)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/markitdown/_markitdown.py", line 428, in convert_local
+    with open(path, "rb") as fh:
+         ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'missing.docx'

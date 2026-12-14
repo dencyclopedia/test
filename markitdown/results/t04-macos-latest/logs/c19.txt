@@ -1,0 +1,6 @@
+$ "/Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown" report.docx > redirect.md
+[exit 0] 1.62s  stdin=none
+--- stdout (0 bytes, first 2000)
+
+--- stderr
+

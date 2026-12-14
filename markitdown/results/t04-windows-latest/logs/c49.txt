@@ -1,0 +1,7 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE --use-cu report.docx
+[exit 1] 1.37s  stdin=none
+--- stdout (131 bytes, first 2000)
+Content Understanding Endpoint (--cu-endpoint) is required when using --use-cu. Pass --cu-endpoint or set MARKITDOWN_CU_ENDPOINT.
+
+--- stderr
+

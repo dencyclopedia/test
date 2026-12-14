@@ -1,0 +1,8 @@
+$ /Users/runner/hostedtoolcache/Python/3.13.17/arm64/bin/markitdown
+[exit 0] 1.27s  stdin=pipe
+--- stdout (16 bytes, first 2000)
+just some text
+
+
+--- stderr
+

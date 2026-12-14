@@ -1,0 +1,7 @@
+$ /opt/hostedtoolcache/Python/3.13.18/x64/bin/markitdown -m foo
+[exit 1] 0.93s  stdin=pipe
+--- stdout (23 bytes, first 2000)
+Invalid MIME type: foo
+
+--- stderr
+

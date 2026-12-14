@@ -1,0 +1,13 @@
+$ C:\hostedtoolcache\windows\Python\3.13.17\x64\Scripts\markitdown.EXE docx-images-no-alt.docx
+[exit 0] 1.63s  stdin=none
+--- stdout (111 bytes, first 2000)
+# Images
+
+![](data:image/png;base64...)
+
+Picture above has no alt text.
+
+![](data:image/jpeg;base64...)
+
+--- stderr
+
