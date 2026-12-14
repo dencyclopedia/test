@@ -1,0 +1,4 @@
+phase base no_ffmpeg=False ffmpeg_on_path=/opt/homebrew/bin/ffmpeg
+test.wav: exit 0 ok=True []
+test.mp3: exit 0 ok=True []
+test.m4a: exit 0 ok=True []

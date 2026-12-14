@@ -1,0 +1,4 @@
+phase base no_ffmpeg=True ffmpeg_on_path=None
+test.wav: exit 0 ok=True ['\x1b[0;93m2026-12-14 12:17:59.911430981 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\x1b[m']
+test.mp3: exit 1 ok=False [" - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"]
+test.m4a: exit 1 ok=False [" - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"]

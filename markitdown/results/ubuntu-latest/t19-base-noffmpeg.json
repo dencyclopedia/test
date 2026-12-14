@@ -1,0 +1,60 @@
+{
+ "label": "ubuntu-latest",
+ "phase": "base",
+ "no_ffmpeg": true,
+ "date": "2026-12-14",
+ "python": "3.13.18",
+ "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+ "ffmpeg": null,
+ "rows": [
+  {
+   "file": "test.wav",
+   "exit": 0,
+   "seconds": 2.2,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:17:59.911430981 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "transcript_ok": true
+  },
+  {
+   "file": "test.mp3",
+   "exit": 1,
+   "seconds": 0.8,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    )",
+    "    ^",
+    "  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:",
+    " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"
+   ],
+   "transcript_ok": false
+  },
+  {
+   "file": "test.m4a",
+   "exit": 1,
+   "seconds": 0.8,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    ^",
+    "  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 2 attempts:",
+    " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'",
+    " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"
+   ],
+   "transcript_ok": false
+  }
+ ]
+}

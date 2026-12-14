@@ -1,0 +1,58 @@
+{
+ "label": "macos-latest",
+ "phase": "base",
+ "no_ffmpeg": true,
+ "date": "2026-12-14",
+ "python": "3.13.17",
+ "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+ "ffmpeg": null,
+ "rows": [
+  {
+   "file": "test.wav",
+   "exit": 0,
+   "seconds": 3.7,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  },
+  {
+   "file": "test.mp3",
+   "exit": 1,
+   "seconds": 1.2,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    )",
+    "    ^",
+    "  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/markitdown/_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:",
+    " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"
+   ],
+   "transcript_ok": false
+  },
+  {
+   "file": "test.m4a",
+   "exit": 1,
+   "seconds": 1.2,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    ^",
+    "  File \"/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/markitdown/_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 2 attempts:",
+    " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'",
+    " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"
+   ],
+   "transcript_ok": false
+  }
+ ]
+}

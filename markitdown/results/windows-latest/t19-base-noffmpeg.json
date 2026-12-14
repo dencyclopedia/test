@@ -1,0 +1,58 @@
+{
+ "label": "windows-latest",
+ "phase": "base",
+ "no_ffmpeg": true,
+ "date": "2026-12-14",
+ "python": "3.13.17",
+ "platform": "Windows-2025Server-10.0.26100-SP0",
+ "ffmpeg": null,
+ "rows": [
+  {
+   "file": "test.wav",
+   "exit": 0,
+   "seconds": 2.7,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  },
+  {
+   "file": "test.mp3",
+   "exit": 1,
+   "seconds": 1.0,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    )",
+    "    ^",
+    "  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:",
+    " - AudioConverter threw FileNotFoundError with message: [WinError 2] The system cannot find the file specified"
+   ],
+   "transcript_ok": false
+  },
+  {
+   "file": "test.m4a",
+   "exit": 1,
+   "seconds": 1.1,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    ^",
+    "  File \"C:\\hostedtoolcache\\windows\\Python\\3.13.17\\x64\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 2 attempts:",
+    " - AudioConverter threw FileNotFoundError with message: [WinError 2] The system cannot find the file specified",
+    " - AudioConverter threw FileNotFoundError with message: [WinError 2] The system cannot find the file specified"
+   ],
+   "transcript_ok": false
+  }
+ ]
+}

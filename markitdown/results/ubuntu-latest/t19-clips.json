@@ -1,0 +1,161 @@
+{
+ "label": "ubuntu-latest",
+ "phase": "clips",
+ "no_ffmpeg": false,
+ "date": "2026-12-14",
+ "python": "3.13.18",
+ "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+ "ffmpeg": "/usr/bin/ffmpeg",
+ "rows": [
+  {
+   "file": "en-short.wav",
+   "exit": 0,
+   "seconds": 2.0,
+   "chars": 114,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\nplayground fox jumps over the lazy dog this is a test on speech transcription for the guide",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:18:24.892704016 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "clip": "en-short",
+   "language": "en-US",
+   "format": "wav",
+   "duration_s": 6.9,
+   "reference": "The quick brown fox jumps over the lazy dog. This is a test of speech transcription for the guide.",
+   "wer": 0.211
+  },
+  {
+   "file": "en-short.mp3",
+   "exit": 0,
+   "seconds": 2.1,
+   "chars": 114,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\nlake trout fox jumps over the lazy dog this is a test on speech transcription for the guide",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:18:26.918507348 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "clip": "en-short",
+   "language": "en-US",
+   "format": "mp3",
+   "duration_s": 6.9,
+   "reference": "The quick brown fox jumps over the lazy dog. This is a test of speech transcription for the guide.",
+   "wer": 0.263
+  },
+  {
+   "file": "es-short.wav",
+   "exit": 0,
+   "seconds": 1.8,
+   "chars": 90,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\nBuenos días Esto es una prueba de transcripción de voz para la guía",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:18:29.045776200 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "clip": "es-short",
+   "language": "es-ES",
+   "format": "wav",
+   "duration_s": 4.7,
+   "reference": "Buenos días, esto es una prueba de transcripción de voz para la guía.",
+   "wer": 0.154
+  },
+  {
+   "file": "es-short.mp3",
+   "exit": 0,
+   "seconds": 2.0,
+   "chars": 90,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\nBuenos días Esto es una prueba de transcripción de voz para la guía",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:18:30.920471889 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "clip": "es-short",
+   "language": "es-ES",
+   "format": "mp3",
+   "duration_s": 4.7,
+   "reference": "Buenos días, esto es una prueba de transcripción de voz para la guía.",
+   "wer": 0.154
+  },
+  {
+   "file": "en-long.wav",
+   "exit": 0,
+   "seconds": 9.1,
+   "chars": 289,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\nplay Marcel is a lightweight Market language that is easy to read and easy to write it is widely used for documentation not send messages on the web Mark Alexander language that is easy to read and easy to write it is widely used for documentation note send messages",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:18:32.979123784 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "clip": "en-long",
+   "language": "en-US",
+   "format": "wav",
+   "duration_s": 79.0,
+   "reference": "Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. ",
+   "wer": 0.815
+  },
+  {
+   "file": "en-long.mp3",
+   "exit": 0,
+   "seconds": 14.0,
+   "chars": 847,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\nMark how is a lightweight Market language that is easy to read and easy to write it is widely used for documentation not send messages on the web Mark is a lightweight markup language that is easy to read and easy to write it is widely used for documentation note send messages on the web markdown is a lightweight Market language that is easy to read and easy to write it is widely used for documentation not send messages on the web market capitalization note send messages on the web Markham it is widely used for documentation not send messages on the web Markham used for d",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:18:42.320107370 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "clip": "en-long",
+   "language": "en-US",
+   "format": "mp3",
+   "duration_s": 79.0,
+   "reference": "Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. Markdown is a lightweight markup language that is easy to read and easy to write. It is widely used for documentation, notes and messages on the web. ",
+   "wer": 0.597
+  },
+  {
+   "file": "silence-5s.wav",
+   "exit": 1,
+   "seconds": 1.1,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    )",
+    "    ^",
+    "  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:",
+    " - AudioConverter threw UnknownValueError with message:"
+   ],
+   "clip": "silence-5s",
+   "format": "wav",
+   "duration_s": 5,
+   "reference": ""
+  },
+  {
+   "file": "tone-5s.wav",
+   "exit": 1,
+   "seconds": 1.1,
+   "chars": 0,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "",
+   "stderr": [
+    "    )",
+    "    ^",
+    "  File \"/opt/hostedtoolcache/Python/3.13.18/x64/lib/python3.13/site-packages/markitdown/_markitdown.py\", line 758, in _convert_with_context",
+    "    raise FileConversionException(attempts=failed_attempts)",
+    "markitdown._exceptions.FileConversionException: File conversion failed after 1 attempts:",
+    " - AudioConverter threw UnknownValueError with message:"
+   ],
+   "clip": "tone-5s",
+   "format": "wav",
+   "duration_s": 5,
+   "reference": ""
+  }
+ ]
+}

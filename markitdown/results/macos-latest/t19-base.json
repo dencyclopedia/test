@@ -1,0 +1,44 @@
+{
+ "label": "macos-latest",
+ "phase": "base",
+ "no_ffmpeg": false,
+ "date": "2026-12-14",
+ "python": "3.13.17",
+ "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+ "ffmpeg": "/opt/homebrew/bin/ffmpeg",
+ "rows": [
+  {
+   "file": "test.wav",
+   "exit": 0,
+   "seconds": 2.3,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  },
+  {
+   "file": "test.mp3",
+   "exit": 0,
+   "seconds": 1.5,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  },
+  {
+   "file": "test.m4a",
+   "exit": 0,
+   "seconds": 2.0,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+phase base no_ffmpeg=True ffmpeg_on_path=None
+test.wav: exit 0 ok=True []
+test.mp3: exit 1 ok=False [" - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"]
+test.m4a: exit 1 ok=False [" - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"]

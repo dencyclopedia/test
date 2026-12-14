@@ -1,0 +1,102 @@
+{
+ "label": "ubuntu-latest",
+ "phase": "youtube",
+ "no_ffmpeg": false,
+ "date": "2026-12-14",
+ "python": "3.13.18",
+ "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+ "ffmpeg": "/usr/bin/ffmpeg",
+ "rows": [
+  {
+   "file": "short-video-with-captions",
+   "exit": 0,
+   "seconds": 2.2,
+   "chars": 754,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "[About](https://www.youtube.com/about/)[Press](https://www.youtube.com/about/press/)[Copyright](https://www.youtube.com/about/copyright/)[Contact us](/t/contact_us/)[Creators](https://www.youtube.com/creators/)[Advertise](https://www.youtube.com/ads/)[Developers](https://developers.google.com/youtube)[Terms](/t/terms)[Privacy](/t/privacy)[Policy & Safety](https://www.youtube.com/about/policies/)[How YouTube works](https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:19:17.303646520 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+  },
+  {
+   "file": "popular-music-video",
+   "exit": 0,
+   "seconds": 2.8,
+   "chars": 5084,
+   "has_transcript": true,
+   "first_heading": "# YouTube",
+   "stdout": "# YouTube\n\n## Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)\n\n### Video Metadata\n- **Keywords:** rick astley,Never Gonna Give You Up,nggyu,never gonna give you up lyrics,rick rolled,Rick Roll,rick astley official,rickrolled,Fortnite song,Fortnite event,Fortnite dance,fortnite never gonna give you up,rick roll,rickrolling,rick rolling,never gonna give you up,80s music,rick astley new,animated video,rickroll,meme songs,never gonna give u up lyrics,Rick Astley 2022,never gonna let you down,animated,rick rolls 2022,never gonna give you up karaoke\n- **Runtime:** PT3M34S\n\n### D",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:19:19.515115032 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+  },
+  {
+   "file": "short-url",
+   "exit": 0,
+   "seconds": 2.1,
+   "chars": 754,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "[About](https://www.youtube.com/about/)[Press](https://www.youtube.com/about/press/)[Copyright](https://www.youtube.com/about/copyright/)[Contact us](/t/contact_us/)[Creators](https://www.youtube.com/creators/)[Advertise](https://www.youtube.com/ads/)[Developers](https://developers.google.com/youtube)[Terms](/t/terms)[Privacy](/t/privacy)[Policy & Safety](https://www.youtube.com/about/policies/)[How YouTube works](https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:19:22.334640444 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "url": "https://youtu.be/jNQXAC9IVRw"
+  },
+  {
+   "file": "nonexistent-id",
+   "exit": 0,
+   "seconds": 1.1,
+   "chars": 754,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "[About](https://www.youtube.com/about/)[Press](https://www.youtube.com/about/press/)[Copyright](https://www.youtube.com/about/copyright/)[Contact us](/t/contact_us/)[Creators](https://www.youtube.com/creators/)[Advertise](https://www.youtube.com/ads/)[Developers](https://developers.google.com/youtube)[Terms](/t/terms)[Privacy](/t/privacy)[Policy & Safety](https://www.youtube.com/about/policies/)[How YouTube works](https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:19:24.432967806 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "url": "https://www.youtube.com/watch?v=aaaaaaaaaaa"
+  },
+  {
+   "file": "playlist-url",
+   "exit": 0,
+   "seconds": 1.3,
+   "chars": 786,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "[About](https://www.youtube.com/about/)[Press](https://www.youtube.com/about/press/)[Copyright](https://www.youtube.com/about/copyright/)[Contact us](/t/contact_us/)[Creators](https://www.youtube.com/creators/)[Advertise](https://www.youtube.com/ads/)[Developers](https://developers.google.com/youtube)[Terms](/t/terms)[Privacy](/t/privacy)[Policy & Safety](https://www.youtube.com/about/policies/)[How YouTube works](https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:19:25.566292486 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "url": "https://www.youtube.com/playlist?list=PLFgquLnL59alCl_2TQvOiD5Vgm1hCaGSI"
+  },
+  {
+   "file": "shorts-url",
+   "exit": 0,
+   "seconds": 1.5,
+   "chars": 754,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "[About](https://www.youtube.com/about/)[Press](https://www.youtube.com/about/press/)[Copyright](https://www.youtube.com/about/copyright/)[Contact us](/t/contact_us/)[Creators](https://www.youtube.com/creators/)[Advertise](https://www.youtube.com/ads/)[Developers](https://developers.google.com/youtube)[Terms](/t/terms)[Privacy](/t/privacy)[Policy & Safety](https://www.youtube.com/about/policies/)[How YouTube works](https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:19:26.823391374 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "url": "https://www.youtube.com/shorts/jNQXAC9IVRw"
+  },
+  {
+   "file": "language-es",
+   "exit": 0,
+   "seconds": 2.1,
+   "chars": 754,
+   "has_transcript": false,
+   "first_heading": "",
+   "stdout": "[About](https://www.youtube.com/about/)[Press](https://www.youtube.com/about/press/)[Copyright](https://www.youtube.com/about/copyright/)[Contact us](/t/contact_us/)[Creators](https://www.youtube.com/creators/)[Advertise](https://www.youtube.com/ads/)[Developers](https://developers.google.com/youtube)[Terms](/t/terms)[Privacy](/t/privacy)[Policy & Safety](https://www.youtube.com/about/policies/)[How YouTube works](https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26",
+   "stderr": [
+    "\u001b[0;93m2026-12-14 12:19:28.334576467 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   ],
+   "url": "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+  }
+ ]
+}

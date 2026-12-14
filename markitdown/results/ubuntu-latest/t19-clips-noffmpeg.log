@@ -1,0 +1,9 @@
+phase clips no_ffmpeg=True ffmpeg_on_path=None
+en-short.wav (7s): exit 0 wer=0.211 '### Audio Transcript:\nplayground fox jumps over the lazy dog this is a'
+en-short.mp3 (7s): exit 1 wer=None ''
+es-short.wav (5s): exit 0 wer=0.154 '### Audio Transcript:\nBuenos días Esto es una prueba de transcripción '
+es-short.mp3 (5s): exit 1 wer=None ''
+en-long.wav (79s): exit 0 wer=0.815 '### Audio Transcript:\nplay Marcel is a lightweight Market language tha'
+en-long.mp3 (79s): exit 1 wer=None ''
+silence-5s: exit 1 stdout='' stderr=[' - AudioConverter threw UnknownValueError with message:']
+tone-5s: exit 1 stdout='' stderr=[' - AudioConverter threw UnknownValueError with message:']

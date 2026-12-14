@@ -1,0 +1,44 @@
+{
+ "label": "windows-latest",
+ "phase": "base",
+ "no_ffmpeg": false,
+ "date": "2026-12-14",
+ "python": "3.13.17",
+ "platform": "Windows-2025Server-10.0.26100-SP0",
+ "ffmpeg": "C:\\ProgramData\\Chocolatey\\bin\\ffmpeg.EXE",
+ "rows": [
+  {
+   "file": "test.wav",
+   "exit": 0,
+   "seconds": 1.7,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  },
+  {
+   "file": "test.mp3",
+   "exit": 0,
+   "seconds": 2.0,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  },
+  {
+   "file": "test.m4a",
+   "exit": 0,
+   "seconds": 2.0,
+   "chars": 28,
+   "has_transcript": false,
+   "first_heading": "### Audio Transcript:",
+   "stdout": "### Audio Transcript:\n12345",
+   "stderr": [],
+   "transcript_ok": true
+  }
+ ]
+}
