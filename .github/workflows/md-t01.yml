@@ -1,0 +1,32 @@
+name: markitdown-t01-0.1.10
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: markitdown
+jobs:
+  footprint:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    env:
+      LABEL: t01-${{ matrix.os }}-py${{ matrix.python }}
+      OSLABEL: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "${{ matrix.python }}" }
+      - name: Install footprint (bare, pdf, all)
+        shell: bash
+        run: python lab_scripts/t01_install_footprint.py "$(python -c 'import sys;print(sys.executable)')" "results/$LABEL" --quick
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ env.LABEL }}
+          path: markitdown/results/${{ env.LABEL }}

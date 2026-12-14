@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """T01 install footprint (testing guide §4).
 
-For each spec: fresh venv -> pip install --no-cache-dir (cold) -> measure; pip download for the wheel download size;
+For each spec: fresh venv -> pip install --compile --no-cache-dir (cold; --compile so a pip config with compile=false cannot drop the bytecode) -> measure; pip download for the wheel download size;
 second install from a private cache (warm). Per-distribution sizes come from each package's own RECORD files.
 
 Usage: t01_install_footprint.py <python-exe> <out-dir> [--quick]   (--quick = bare, pdf, [all] only)
@@ -53,7 +53,7 @@ with open(out / "footprint.jsonl", "w", encoding="utf-8") as jl:
         venv = work / "venv"; shutil.rmtree(venv, ignore_errors=True)
         subprocess.run([py, "-m", "venv", str(venv)], check=True)
         vpy = str(venv / BIN / PYX)
-        p, cold = run([vpy, "-m", "pip", "install", "--no-cache-dir", "--disable-pip-version-check", spec], f"{tag}-install.log")
+        p, cold = run([vpy, "-m", "pip", "install", "--compile", "--no-cache-dir", "--disable-pip-version-check", spec], f"{tag}-install.log")
         row = {"spec": spec, "os": OSLABEL, "python": pyver, "pip": pipver, "exit_code": p.returncode, "seconds_cold": round(cold, 1)}
         if p.returncode == 0:
             pk = json.loads(subprocess.run([vpy, "-c", PROBE], capture_output=True, text=True, encoding="utf-8").stdout)
@@ -68,9 +68,9 @@ with open(out / "footprint.jsonl", "w", encoding="utf-8") as jl:
             row["download_mb"] = round(du(w) / 1e6, 1) if dp.returncode == 0 else None
             cache = work / "cache"; shutil.rmtree(cache, ignore_errors=True)
             venv2 = work / "venv2"; shutil.rmtree(venv2, ignore_errors=True); subprocess.run([py, "-m", "venv", str(venv2)], check=True)
-            run([str(venv2 / BIN / PYX), "-m", "pip", "install", "--cache-dir", str(cache), "--disable-pip-version-check", "-q", spec], f"{tag}-prime.log")
+            run([str(venv2 / BIN / PYX), "-m", "pip", "install", "--compile", "--cache-dir", str(cache), "--disable-pip-version-check", "-q", spec], f"{tag}-prime.log")
             shutil.rmtree(venv2); subprocess.run([py, "-m", "venv", str(venv2)], check=True)
-            _, warm = run([str(venv2 / BIN / PYX), "-m", "pip", "install", "--cache-dir", str(cache), "--disable-pip-version-check", "-q", spec], f"{tag}-warm.log")
+            _, warm = run([str(venv2 / BIN / PYX), "-m", "pip", "install", "--compile", "--cache-dir", str(cache), "--disable-pip-version-check", "-q", spec], f"{tag}-warm.log")
             row["seconds_warm"] = round(warm, 1); shutil.rmtree(venv2)
         else:
             row["error_tail"] = p.stderr.strip().splitlines()[-3:]
