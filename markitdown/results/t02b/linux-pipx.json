@@ -8,7 +8,7 @@
   "extras": "[all]",
   "status": "pass",
   "version": "0.1.10",
-  "seconds": 23.5,
+  "seconds": 17.4,
   "steps": [
    {
     "id": "install",
@@ -20,7 +20,7 @@
     "id": "ensurepath",
     "command": "pipx ensurepath",
     "exit": 0,
-    "output": "/opt/pipx_bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
+    "output": "/home/runner/.local/bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
    },
    {
     "id": "verify",
@@ -38,7 +38,7 @@
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
    "exit": 0,
-   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 12:36:44.500727340 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 17:16:45.163716086 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
   "failed_step": null,
@@ -54,7 +54,7 @@
   "extras": "[pdf,docx]",
   "status": "pass",
   "version": "0.1.10",
-  "seconds": 9.6,
+  "seconds": 6.6,
   "steps": [
    {
     "id": "install",
@@ -66,7 +66,7 @@
     "id": "ensurepath",
     "command": "pipx ensurepath",
     "exit": 0,
-    "output": "/opt/pipx_bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
+    "output": "/home/runner/.local/bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
    },
    {
     "id": "verify",
@@ -84,7 +84,7 @@
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
    "exit": 0,
-   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 12:36:55.050528352 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 17:16:52.459840892 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
   "failed_step": null,
@@ -100,7 +100,7 @@
   "extras": "[all]",
   "status": "pass",
   "version": "0.1.10",
-  "seconds": 18.9,
+  "seconds": 13.1,
   "steps": [
    {
     "id": "install",
@@ -112,7 +112,7 @@
     "id": "ensurepath",
     "command": "pipx ensurepath",
     "exit": 0,
-    "output": "/opt/pipx_bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
+    "output": "/home/runner/.local/bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
    },
    {
     "id": "verify",
@@ -130,7 +130,7 @@
   "fresh_terminal": {
    "command": "zsh -ic 'markitdown --version'",
    "exit": 0,
-   "output": "compinit: initialization aborted\n\u001b[0;93m2026-12-14 12:37:13.751888255 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   "output": "compinit: initialization aborted\n\u001b[0;93m2026-12-14 17:17:05.400254497 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
   "failed_step": null,
@@ -146,7 +146,7 @@
   "extras": "[pdf,docx]",
   "status": "pass",
   "version": "0.1.10",
-  "seconds": 9.6,
+  "seconds": 6.8,
   "steps": [
    {
     "id": "install",
@@ -158,7 +158,7 @@
     "id": "ensurepath",
     "command": "pipx ensurepath",
     "exit": 0,
-    "output": "/opt/pipx_bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
+    "output": "/home/runner/.local/bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
    },
    {
     "id": "verify",
@@ -176,7 +176,7 @@
   "fresh_terminal": {
    "command": "zsh -ic 'markitdown --version'",
    "exit": 0,
-   "output": "compinit: initialization aborted\n\u001b[0;93m2026-12-14 12:37:24.307129178 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   "output": "compinit: initialization aborted\n\u001b[0;93m2026-12-14 17:17:12.854725079 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
   "failed_step": null,
@@ -192,7 +192,7 @@
   "extras": "[all]",
   "status": "pass",
   "version": "0.1.10",
-  "seconds": 18.9,
+  "seconds": 13.0,
   "steps": [
    {
     "id": "install",
@@ -204,7 +204,7 @@
     "id": "ensurepath",
     "command": "pipx ensurepath",
     "exit": 0,
-    "output": "/opt/pipx_bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
+    "output": "/home/runner/.local/bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
    },
    {
     "id": "verify",
@@ -222,7 +222,7 @@
   "fresh_terminal": {
    "command": "fish -ic 'markitdown --version'",
    "exit": 0,
-   "output": "markitdown 0.1.10\n\u001b[0;93m2026-12-14 12:37:42.958382921 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   "output": "markitdown 0.1.10\n\u001b[0;93m2026-12-14 17:17:25.681748893 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
   "failed_step": null,
@@ -238,7 +238,7 @@
   "extras": "[pdf,docx]",
   "status": "pass",
   "version": "0.1.10",
-  "seconds": 9.6,
+  "seconds": 6.6,
   "steps": [
    {
     "id": "install",
@@ -250,7 +250,7 @@
     "id": "ensurepath",
     "command": "pipx ensurepath",
     "exit": 0,
-    "output": "/opt/pipx_bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
+    "output": "/home/runner/.local/bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
    },
    {
     "id": "verify",
@@ -268,7 +268,7 @@
   "fresh_terminal": {
    "command": "fish -ic 'markitdown --version'",
    "exit": 0,
-   "output": "markitdown 0.1.10\n\u001b[0;93m2026-12-14 12:37:53.515709044 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   "output": "markitdown 0.1.10\n\u001b[0;93m2026-12-14 17:17:32.962553959 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
   "failed_step": null,
@@ -284,7 +284,7 @@
   "extras": "",
   "status": "pass",
   "version": "0.1.10",
-  "seconds": 7.0,
+  "seconds": 4.8,
   "steps": [
    {
     "id": "install",
@@ -296,7 +296,7 @@
     "id": "ensurepath",
     "command": "pipx ensurepath",
     "exit": 0,
-    "output": "/opt/pipx_bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
+    "output": "/home/runner/.local/bin is already in PATH.\n\nOtherwise pipx is ready to go! ✨ 🌟 ✨"
    },
    {
     "id": "verify",
@@ -314,7 +314,7 @@
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
    "exit": 0,
-   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 12:38:00.870547772 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
+   "output": "sh: no job control in this shell\n\u001b[0;93m2026-12-14 17:17:38.000037645 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at \"/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171\" because filename \"5620e0c7-8062-4dce-aeb7-520c7ef76171\" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+\u001b[m"
   },
   "extra_info": null,
   "failed_step": null,
@@ -330,7 +330,7 @@
   "extras": "",
   "status": "recorded",
   "version": "lifecycle",
-  "seconds": 9.4,
+  "seconds": 6.3,
   "steps": [
    {
     "id": "i0",
@@ -396,7 +396,7 @@
   "fresh_terminal": {
    "command": "bash -ic 'markitdown --version'",
    "exit": 127,
-   "output": "Please ask your administrator.\nbash: cannot set terminal process group (2154): Inappropriate ioctl for device\nbash: no job control in this shell\nCommand 'markitdown' not found, but can be installed with:\nsnap install markitdown"
+   "output": "Please ask your administrator.\nbash: cannot set terminal process group (1964): Inappropriate ioctl for device\nbash: no job control in this shell\nCommand 'markitdown' not found, but can be installed with:\nsnap install markitdown"
   },
   "extra_info": null,
   "failed_step": "pin",
