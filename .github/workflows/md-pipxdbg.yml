@@ -7,24 +7,30 @@ on:
 permissions:
   contents: read
 jobs:
-  dbg:
-    runs-on: ubuntu-latest
+  mac:
+    runs-on: macos-latest
     steps:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - run: python -m pip install -q pipx
-      - name: pipx pin lifecycle, verbose
+      - name: folder modes and the lifecycle with the runner's Python, then Homebrew's
         shell: bash
         run: |
           set +e
-          echo "PIPX_HOME=$HOME/.local/share/pipx" >> "$GITHUB_ENV"
+          ls -ld /Users/runner/hostedtoolcache /Users/runner/hostedtoolcache/Python /Users/runner/hostedtoolcache/Python/3.13.17 2>&1
+          python -m pip install -q pipx; pipx --version
           export PIPX_HOME=$HOME/.local/share/pipx PIPX_BIN_DIR=$HOME/.local/bin PATH=$HOME/.local/bin:$PATH
-          pipx --version
-          pipx install --fetch-missing-python --python 3.13 markitdown 2>&1 | tail -5; echo "exit ${PIPESTATUS[0]}"
-          echo "=== pin verbose"; pipx install --verbose --fetch-missing-python --python 3.13 --force "markitdown==0.1.8" 2>&1 | tail -40; echo "exit ${PIPESTATUS[0]}"
-          markitdown --version
-          echo "=== upgrade verbose"; pipx upgrade --verbose markitdown 2>&1 | tail -40; echo "exit ${PIPESTATUS[0]}"
-          echo "=== pin without --python"; pipx install --force "markitdown==0.1.8" 2>&1 | tail -8; echo "exit ${PIPESTATUS[0]}"; markitdown --version
-          echo "=== upgrade"; pipx upgrade markitdown 2>&1 | tail -8; echo "exit ${PIPESTATUS[0]}"; markitdown --version
-          echo "=== logs"; ls -t $PIPX_HOME/logs | head -3; tail -40 "$PIPX_HOME/logs/$(ls -t $PIPX_HOME/logs | head -1)"
+          pipx install --python 3.13 markitdown >/dev/null 2>&1; echo "=== runner python, pin"; pipx install --force "markitdown==0.1.8" 2>&1 | tail -3; echo "exit ${PIPESTATUS[0]}"
+          pipx uninstall markitdown >/dev/null 2>&1
+          brew install -q python@3.13 >/dev/null 2>&1; BP="$(brew --prefix python@3.13)/bin/python3.13"; ls -ld "$(brew --prefix)" "$(brew --prefix)/opt" 2>&1; $BP --version
+          run() { echo; echo "### $1"; echo "\$ $2"; bash -c "$2" 2>&1 | grep -v onnxruntime | tail -6; echo "[exit ${PIPESTATUS[0]}]"; }
+          run i0 "pipx install --python $BP markitdown"
+          run v0 "markitdown --version"
+          run pin "pipx install --python $BP --force \"markitdown==0.1.8\""
+          run v1 "markitdown --version"
+          run up "pipx upgrade markitdown"
+          run v2 "markitdown --version"
+          run back "pipx install --python $BP --force markitdown"
+          run v3 "markitdown --version"
+          run rm "pipx uninstall markitdown"
+          run gone "markitdown --version"
