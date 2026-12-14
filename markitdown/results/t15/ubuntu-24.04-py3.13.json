@@ -1,0 +1,20 @@
+{
+ "label": "ubuntu-24.04-py3.13",
+ "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "cpus": 4,
+ "date": "2026-12-14",
+ "python_start": 0.01,
+ "import_markitdown": 0.66,
+ "construct_markitdown": 0.67,
+ "cli_small_docx": 0.84,
+ "convert_report.docx": 0.15,
+ "convert_workbook.xlsx": 0.02,
+ "convert_pptx-150-slides.pptx": 0.29,
+ "convert_pdf-10-pages.pdf": 0.08,
+ "convert_pdf-100-pages.pdf": 0.74,
+ "convert_pdf-200-pages.pdf": 9.59,
+ "one_process_100_files": 6.2,
+ "files": 100,
+ "cli_per_file_20_files_scaled_to_100": 78.7
+}
