@@ -1,0 +1,6 @@
+$ /tmp/t01-miic9so0/venv2/bin/python -m pip install --cache-dir /tmp/t01-miic9so0/cache --disable-pip-version-check -q markitdown
+exit=0 seconds=5.1
+--- stdout
+
+--- stderr
+

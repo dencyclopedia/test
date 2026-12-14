@@ -1,0 +1,221 @@
+$ /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/venv/bin/python -m pip download --no-cache-dir --disable-pip-version-check -d /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels markitdown[all]
+exit=0 seconds=3.3
+--- stdout
+Collecting markitdown[all]
+  Downloading markitdown-0.1.10-py3-none-any.whl.metadata (5.0 kB)
+Collecting beautifulsoup4 (from markitdown[all])
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting certifi>=2026.10.19 (from markitdown[all])
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting charset-normalizer (from markitdown[all])
+  Downloading charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl.metadata (43 kB)
+Collecting defusedxml (from markitdown[all])
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Collecting magika<2,>=0.6.1 (from markitdown[all])
+  Downloading magika-1.0.3-py3-none-macosx_11_0_arm64.whl.metadata (10 kB)
+Collecting markdownify (from markitdown[all])
+  Downloading markdownify-1.2.4-py3-none-any.whl.metadata (10 kB)
+Collecting requests (from markitdown[all])
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting azure-ai-contentunderstanding>=1.2.0b3 (from markitdown[all])
+  Downloading azure_ai_contentunderstanding-1.2.0b3-py3-none-any.whl.metadata (43 kB)
+Collecting azure-ai-documentintelligence (from markitdown[all])
+  Downloading azure_ai_documentintelligence-1.0.2-py3-none-any.whl.metadata (53 kB)
+Collecting azure-identity (from markitdown[all])
+  Downloading azure_identity-1.27.1-py3-none-any.whl.metadata (97 kB)
+Collecting lxml (from markitdown[all])
+  Downloading lxml-6.2.1-cp313-cp313-macosx_10_13_universal2.whl.metadata (4.6 kB)
+Collecting mammoth<2,>=1.12.2 (from markitdown[all])
+  Downloading mammoth-1.13.1-py2.py3-none-any.whl.metadata (26 kB)
+Collecting olefile (from markitdown[all])
+  Downloading olefile-0.47-py2.py3-none-any.whl.metadata (9.7 kB)
+Collecting openpyxl (from markitdown[all])
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas (from markitdown[all])
+  Downloading pandas-3.1.2-cp313-cp313-macosx_11_0_arm64.whl.metadata (16 kB)
+Collecting pdfminer-six>=20251230 (from markitdown[all])
+  Downloading pdfminer_six-20260107-py3-none-any.whl.metadata (4.3 kB)
+Collecting pdfplumber>=0.11.9 (from markitdown[all])
+  Downloading pdfplumber-0.11.11-py3-none-any.whl.metadata (43 kB)
+Collecting pydub (from markitdown[all])
+  Downloading pydub-0.25.1-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting python-pptx (from markitdown[all])
+  Downloading python_pptx-1.0.2-py3-none-any.whl.metadata (2.5 kB)
+Collecting speechrecognition>=3.10.4 (from markitdown[all])
+  Downloading speechrecognition-3.18.0-py3-none-any.whl.metadata (29 kB)
+Collecting xlrd (from markitdown[all])
+  Downloading xlrd-2.0.2-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting youtube-transcript-api~=1.2.3 (from markitdown[all])
+  Downloading youtube_transcript_api-1.2.6-py3-none-any.whl.metadata (26 kB)
+Collecting click>=8.1.7 (from magika<2,>=0.6.1->markitdown[all])
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting onnxruntime>=1.21.0 (from magika<2,>=0.6.1->markitdown[all])
+  Downloading onnxruntime-1.32.0-cp313-cp313-macosx_14_0_arm64.whl.metadata (5.8 kB)
+Collecting cobble<0.2,>=0.1.3 (from mammoth<2,>=1.12.2->markitdown[all])
+  Downloading cobble-0.1.4-py3-none-any.whl.metadata (2.7 kB)
+Collecting isodate>=0.6.1 (from azure-ai-contentunderstanding>=1.2.0b3->markitdown[all])
+  Downloading isodate-0.7.2-py3-none-any.whl.metadata (11 kB)
+Collecting azure-core>=1.37.0 (from azure-ai-contentunderstanding>=1.2.0b3->markitdown[all])
+  Downloading azure_core-1.41.0-py3-none-any.whl.metadata (49 kB)
+Collecting typing-extensions>=4.6.0 (from azure-ai-contentunderstanding>=1.2.0b3->markitdown[all])
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting flatbuffers (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown[all])
+  Downloading flatbuffers-26.12.11-py3-none-any.whl.metadata (937 bytes)
+Collecting numpy>=1.21.6 (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown[all])
+  Downloading numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting packaging (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown[all])
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting protobuf>=4.25.8 (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown[all])
+  Downloading protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl.metadata (587 bytes)
+Collecting cryptography>=36.0.0 (from pdfminer-six>=20251230->markitdown[all])
+  Downloading cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl.metadata (4.5 kB)
+Collecting cffi>=2.0.0 (from cryptography>=36.0.0->pdfminer-six>=20251230->markitdown[all])
+  Downloading cffi-2.1.1-cp313-cp313-macosx_11_0_arm64.whl.metadata (2.5 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=36.0.0->pdfminer-six>=20251230->markitdown[all])
+  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+Collecting Pillow>=13.0.0 (from pdfplumber>=0.11.9->markitdown[all])
+  Downloading pillow-13.0.0-cp313-cp313-macosx_11_0_arm64.whl.metadata (9.1 kB)
+Collecting pypdfium2>=5.15.2 (from pdfplumber>=0.11.9->markitdown[all])
+  Downloading pypdfium2-5.15.2-py3-none-macosx_13_0_arm64.whl.metadata (64 kB)
+Collecting idna<4,>=2.5 (from requests->markitdown[all])
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->markitdown[all])
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting standard-aifc (from speechrecognition>=3.10.4->markitdown[all])
+  Downloading standard_aifc-3.13.0-py3-none-any.whl.metadata (969 bytes)
+Collecting audioop-lts (from speechrecognition>=3.10.4->markitdown[all])
+  Downloading audioop_lts-0.2.2-cp313-abi3-macosx_11_0_arm64.whl.metadata (2.0 kB)
+Collecting msal>=1.39.0 (from azure-identity->markitdown[all])
+  Downloading msal-1.40.0-py3-none-any.whl.metadata (11 kB)
+Collecting msal-extensions>=1.2.0 (from azure-identity->markitdown[all])
+  Downloading msal_extensions-1.3.1-py3-none-any.whl.metadata (7.8 kB)
+Collecting PyJWT<3,>=1.7.1 (from PyJWT[crypto]<3,>=1.7.1->msal>=1.39.0->azure-identity->markitdown[all])
+  Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown[all])
+  Downloading soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)
+Collecting et-xmlfile (from openpyxl->markitdown[all])
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting python-dateutil>=2.9.0 (from pandas->markitdown[all])
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.9.0->pandas->markitdown[all])
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting XlsxWriter>=0.5.7 (from python-pptx->markitdown[all])
+  Downloading xlsxwriter-3.3.6-py3-none-any.whl.metadata (3.2 kB)
+Collecting standard-chunk (from standard-aifc->speechrecognition>=3.10.4->markitdown[all])
+  Downloading standard_chunk-3.13.0-py3-none-any.whl.metadata (860 bytes)
+Downloading markitdown-0.1.10-py3-none-any.whl (102 kB)
+Downloading magika-1.0.3-py3-none-macosx_11_0_arm64.whl (13.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.9/13.9 MB 127.3 MB/s  0:00:00
+Downloading mammoth-1.13.1-py2.py3-none-any.whl (55 kB)
+Downloading cobble-0.1.4-py3-none-any.whl (4.0 kB)
+Downloading youtube_transcript_api-1.2.6-py3-none-any.whl (486 kB)
+Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Downloading azure_ai_contentunderstanding-1.2.0b3-py3-none-any.whl (127 kB)
+Downloading azure_core-1.41.0-py3-none-any.whl (220 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading isodate-0.7.2-py3-none-any.whl (22 kB)
+Downloading onnxruntime-1.32.0-cp313-cp313-macosx_14_0_arm64.whl (22.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 22.5/22.5 MB 100.0 MB/s  0:00:00
+Downloading numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 180.1 MB/s  0:00:00
+Downloading pdfminer_six-20260107-py3-none-any.whl (6.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.6/6.6 MB 376.1 MB/s  0:00:00
+Downloading charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl (386 kB)
+Downloading cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl (4.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 220.3 MB/s  0:00:00
+Downloading cffi-2.1.1-cp313-cp313-macosx_11_0_arm64.whl (184 kB)
+Downloading pdfplumber-0.11.11-py3-none-any.whl (60 kB)
+Downloading pillow-13.0.0-cp313-cp313-macosx_11_0_arm64.whl (4.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 239.8 MB/s  0:00:00
+Downloading protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl (486 kB)
+Downloading pypdfium2-5.15.2-py3-none-macosx_13_0_arm64.whl (3.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.7/3.7 MB 329.3 MB/s  0:00:00
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Downloading speechrecognition-3.18.0-py3-none-any.whl (32.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 32.9/32.9 MB 148.1 MB/s  0:00:00
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading audioop_lts-0.2.2-cp313-abi3-macosx_11_0_arm64.whl (26 kB)
+Downloading azure_ai_documentintelligence-1.0.2-py3-none-any.whl (106 kB)
+Downloading azure_identity-1.27.1-py3-none-any.whl (204 kB)
+Downloading msal-1.40.0-py3-none-any.whl (137 kB)
+Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+Downloading msal_extensions-1.3.1-py3-none-any.whl (20 kB)
+Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+Downloading soupsieve-4.1.5-py3-none-any.whl (62 kB)
+Downloading flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Downloading lxml-6.2.1-cp313-cp313-macosx_10_13_universal2.whl (8.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.8/8.8 MB 102.1 MB/s  0:00:00
+Downloading markdownify-1.2.4-py3-none-any.whl (15 kB)
+Downloading olefile-0.47-py2.py3-none-any.whl (114 kB)
+Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading pandas-3.1.2-cp313-cp313-macosx_11_0_arm64.whl (11.2 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.2/11.2 MB 34.4 MB/s  0:00:00
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Downloading pydub-0.25.1-py2.py3-none-any.whl (32 kB)
+Downloading python_pptx-1.0.2-py3-none-any.whl (472 kB)
+Downloading xlsxwriter-3.3.6-py3-none-any.whl (194 kB)
+Downloading standard_aifc-3.13.0-py3-none-any.whl (10 kB)
+Downloading standard_chunk-3.13.0-py3-none-any.whl (4.9 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading xlrd-2.0.2-py2.py3-none-any.whl (96 kB)
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/markitdown-0.1.10-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/magika-1.0.3-py3-none-macosx_11_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/mammoth-1.13.1-py2.py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/cobble-0.1.4-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/youtube_transcript_api-1.2.6-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/defusedxml-0.7.1-py2.py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/azure_ai_contentunderstanding-1.2.0b3-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/azure_core-1.41.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/certifi-2026.11.20-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/click-8.5.1-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/isodate-0.7.2-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/onnxruntime-1.32.0-cp313-cp313-macosx_14_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pdfminer_six-20260107-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/cryptography-51.0.1-cp311-abi3-macosx_11_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/cffi-2.1.1-cp313-cp313-macosx_11_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pdfplumber-0.11.11-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pillow-13.0.0-cp313-cp313-macosx_11_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pypdfium2-5.15.2-py3-none-macosx_13_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/requests-2.34.2-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/idna-3.22-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/urllib3-2.8.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/speechrecognition-3.18.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/typing_extensions-4.16.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/audioop_lts-0.2.2-cp313-abi3-macosx_11_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/azure_ai_documentintelligence-1.0.2-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/azure_identity-1.27.1-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/msal-1.40.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pyjwt-2.15.1-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/msal_extensions-1.3.1-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/beautifulsoup4-4.15.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/soupsieve-4.1.5-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/flatbuffers-26.12.11-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/lxml-6.2.1-cp313-cp313-macosx_10_13_universal2.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/markdownify-1.2.4-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/olefile-0.47-py2.py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/openpyxl-3.1.5-py2.py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/et_xmlfile-2.0.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/packaging-26.4-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pandas-3.1.2-cp313-cp313-macosx_11_0_arm64.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/python_dateutil-4.0.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pycparser-3.12-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/pydub-0.25.1-py2.py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/python_pptx-1.0.2-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/xlsxwriter-3.3.6-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/standard_aifc-3.13.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/standard_chunk-3.13.0-py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/tzdata-2026.6-py2.py3-none-any.whl
+Saved /private/var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/wheels/xlrd-2.0.2-py2.py3-none-any.whl
+Successfully downloaded markitdown magika mammoth cobble youtube-transcript-api defusedxml azure-ai-contentunderstanding azure-core certifi click isodate onnxruntime numpy pdfminer-six charset-normalizer cryptography cffi pdfplumber Pillow protobuf pypdfium2 requests idna urllib3 speechrecognition typing-extensions audioop-lts azure-ai-documentintelligence azure-identity msal PyJWT msal-extensions beautifulsoup4 soupsieve flatbuffers lxml markdownify olefile openpyxl et-xmlfile packaging pandas python-dateutil pycparser pydub python-pptx XlsxWriter standard-aifc standard-chunk tzdata xlrd
+
+--- stderr
+

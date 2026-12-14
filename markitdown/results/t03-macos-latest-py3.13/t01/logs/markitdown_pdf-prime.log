@@ -1,0 +1,6 @@
+$ /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/venv2/bin/python -m pip install --cache-dir /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/cache --disable-pip-version-check -q markitdown[pdf]
+exit=0 seconds=6.4
+--- stdout
+
+--- stderr
+

@@ -1,0 +1,484 @@
+{
+"markitdown": {
+"3.13.17": {
+"beautifulsoup4": {
+"bytes": 780089,
+"compiled": false,
+"version": "4.15.0"
+},
+"certifi": {
+"bytes": 237614,
+"compiled": false,
+"version": "2026.11.20"
+},
+"charset-normalizer": {
+"bytes": 872700,
+"compiled": true,
+"version": "3.5.3"
+},
+"click": {
+"bytes": 958408,
+"compiled": false,
+"version": "8.5.1"
+},
+"defusedxml": {
+"bytes": 110337,
+"compiled": false,
+"version": "0.7.1"
+},
+"flatbuffers": {
+"bytes": 234651,
+"compiled": false,
+"version": "26.12.11"
+},
+"idna": {
+"bytes": 635864,
+"compiled": false,
+"version": "3.22"
+},
+"magika": {
+"bytes": 27873207,
+"compiled": false,
+"version": "1.0.3"
+},
+"markdownify": {
+"bytes": 197034,
+"compiled": false,
+"version": "1.2.4"
+},
+"markitdown": {
+"bytes": 787248,
+"compiled": false,
+"version": "0.1.10"
+},
+"numpy": {
+"bytes": 54033677,
+"compiled": true,
+"version": "2.5.5"
+},
+"onnxruntime": {
+"bytes": 54889849,
+"compiled": true,
+"version": "1.32.0"
+},
+"packaging": {
+"bytes": 1069334,
+"compiled": false,
+"version": "26.4"
+},
+"protobuf": {
+"bytes": 2794022,
+"compiled": true,
+"version": "7.37.0"
+},
+"requests": {
+"bytes": 478585,
+"compiled": false,
+"version": "2.34.2"
+},
+"soupsieve": {
+"bytes": 469684,
+"compiled": false,
+"version": "4.1.5"
+},
+"typing_extensions": {
+"bytes": 348681,
+"compiled": false,
+"version": "4.16.0"
+},
+"urllib3": {
+"bytes": 930902,
+"compiled": false,
+"version": "2.8.0"
+}
+}
+},
+"markitdown[all]": {
+"3.13.17": {
+"PyJWT": {
+"bytes": 251522,
+"compiled": false,
+"version": "2.15.1"
+},
+"SpeechRecognition": {
+"bytes": 45013028,
+"compiled": false,
+"version": "3.18.0"
+},
+"audioop-lts": {
+"bytes": 70113,
+"compiled": true,
+"version": "0.2.2"
+},
+"azure-ai-contentunderstanding": {
+"bytes": 1479258,
+"compiled": false,
+"version": "1.2.0b3"
+},
+"azure-ai-documentintelligence": {
+"bytes": 1546562,
+"compiled": false,
+"version": "1.0.2"
+},
+"azure-core": {
+"bytes": 1410002,
+"compiled": false,
+"version": "1.41.0"
+},
+"azure-identity": {
+"bytes": 1286253,
+"compiled": false,
+"version": "1.27.1"
+},
+"beautifulsoup4": {
+"bytes": 780089,
+"compiled": false,
+"version": "4.15.0"
+},
+"certifi": {
+"bytes": 237614,
+"compiled": false,
+"version": "2026.11.20"
+},
+"cffi": {
+"bytes": 1106241,
+"compiled": true,
+"version": "2.1.1"
+},
+"charset-normalizer": {
+"bytes": 872700,
+"compiled": true,
+"version": "3.5.3"
+},
+"click": {
+"bytes": 958408,
+"compiled": false,
+"version": "8.5.1"
+},
+"cobble": {
+"bytes": 20208,
+"compiled": false,
+"version": "0.1.4"
+},
+"cryptography": {
+"bytes": 11434328,
+"compiled": true,
+"version": "51.0.1"
+},
+"defusedxml": {
+"bytes": 110337,
+"compiled": false,
+"version": "0.7.1"
+},
+"et_xmlfile": {
+"bytes": 90394,
+"compiled": false,
+"version": "2.0.0"
+},
+"flatbuffers": {
+"bytes": 234651,
+"compiled": false,
+"version": "26.12.11"
+},
+"idna": {
+"bytes": 635864,
+"compiled": false,
+"version": "3.22"
+},
+"isodate": {
+"bytes": 118491,
+"compiled": false,
+"version": "0.7.2"
+},
+"lxml": {
+"bytes": 9445008,
+"compiled": true,
+"version": "6.2.1"
+},
+"magika": {
+"bytes": 27873207,
+"compiled": false,
+"version": "1.0.3"
+},
+"mammoth": {
+"bytes": 551182,
+"compiled": false,
+"version": "1.13.1"
+},
+"markdownify": {
+"bytes": 197034,
+"compiled": false,
+"version": "1.2.4"
+},
+"markitdown": {
+"bytes": 787248,
+"compiled": false,
+"version": "0.1.10"
+},
+"msal": {
+"bytes": 890384,
+"compiled": false,
+"version": "1.40.0"
+},
+"msal-extensions": {
+"bytes": 108549,
+"compiled": false,
+"version": "1.3.1"
+},
+"numpy": {
+"bytes": 54033677,
+"compiled": true,
+"version": "2.5.5"
+},
+"olefile": {
+"bytes": 472163,
+"compiled": false,
+"version": "0.47"
+},
+"onnxruntime": {
+"bytes": 54889849,
+"compiled": true,
+"version": "1.32.0"
+},
+"openpyxl": {
+"bytes": 1966286,
+"compiled": false,
+"version": "3.1.5"
+},
+"packaging": {
+"bytes": 1069334,
+"compiled": false,
+"version": "26.4"
+},
+"pandas": {
+"bytes": 72046346,
+"compiled": true,
+"version": "3.1.2"
+},
+"pdfminer.six": {
+"bytes": 9412344,
+"compiled": false,
+"version": "20260107"
+},
+"pdfplumber": {
+"bytes": 505800,
+"compiled": false,
+"version": "0.11.11"
+},
+"pillow": {
+"bytes": 16299286,
+"compiled": true,
+"version": "13.0.0"
+},
+"protobuf": {
+"bytes": 2794022,
+"compiled": true,
+"version": "7.37.0"
+},
+"pycparser": {
+"bytes": 556024,
+"compiled": false,
+"version": "3.12"
+},
+"pydub": {
+"bytes": 244680,
+"compiled": false,
+"version": "0.25.1"
+},
+"pypdfium2": {
+"bytes": 9007277,
+"compiled": false,
+"version": "5.15.2"
+},
+"python-dateutil": {
+"bytes": 659789,
+"compiled": false,
+"version": "4.0.0"
+},
+"python-pptx": {
+"bytes": 2502773,
+"compiled": false,
+"version": "1.0.2"
+},
+"requests": {
+"bytes": 478585,
+"compiled": false,
+"version": "2.34.2"
+},
+"soupsieve": {
+"bytes": 469684,
+"compiled": false,
+"version": "4.1.5"
+},
+"standard-aifc": {
+"bytes": 82821,
+"compiled": false,
+"version": "3.13.0"
+},
+"standard-chunk": {
+"bytes": 17696,
+"compiled": false,
+"version": "3.13.0"
+},
+"typing_extensions": {
+"bytes": 348681,
+"compiled": false,
+"version": "4.16.0"
+},
+"tzdata": {
+"bytes": 589142,
+"compiled": false,
+"version": "2026.6"
+},
+"urllib3": {
+"bytes": 930902,
+"compiled": false,
+"version": "2.8.0"
+},
+"xlrd": {
+"bytes": 736879,
+"compiled": false,
+"version": "2.0.2"
+},
+"xlsxwriter": {
+"bytes": 1845503,
+"compiled": false,
+"version": "3.3.6"
+},
+"youtube-transcript-api": {
+"bytes": 2459714,
+"compiled": false,
+"version": "1.2.6"
+}
+}
+},
+"markitdown[pdf]": {
+"3.13.17": {
+"beautifulsoup4": {
+"bytes": 780089,
+"compiled": false,
+"version": "4.15.0"
+},
+"certifi": {
+"bytes": 237614,
+"compiled": false,
+"version": "2026.11.20"
+},
+"cffi": {
+"bytes": 1106241,
+"compiled": true,
+"version": "2.1.1"
+},
+"charset-normalizer": {
+"bytes": 872700,
+"compiled": true,
+"version": "3.5.3"
+},
+"click": {
+"bytes": 958408,
+"compiled": false,
+"version": "8.5.1"
+},
+"cryptography": {
+"bytes": 11434328,
+"compiled": true,
+"version": "51.0.1"
+},
+"defusedxml": {
+"bytes": 110337,
+"compiled": false,
+"version": "0.7.1"
+},
+"flatbuffers": {
+"bytes": 234651,
+"compiled": false,
+"version": "26.12.11"
+},
+"idna": {
+"bytes": 635864,
+"compiled": false,
+"version": "3.22"
+},
+"magika": {
+"bytes": 27873207,
+"compiled": false,
+"version": "1.0.3"
+},
+"markdownify": {
+"bytes": 197034,
+"compiled": false,
+"version": "1.2.4"
+},
+"markitdown": {
+"bytes": 787248,
+"compiled": false,
+"version": "0.1.10"
+},
+"numpy": {
+"bytes": 54033677,
+"compiled": true,
+"version": "2.5.5"
+},
+"onnxruntime": {
+"bytes": 54889849,
+"compiled": true,
+"version": "1.32.0"
+},
+"packaging": {
+"bytes": 1069334,
+"compiled": false,
+"version": "26.4"
+},
+"pdfminer.six": {
+"bytes": 9412344,
+"compiled": false,
+"version": "20260107"
+},
+"pdfplumber": {
+"bytes": 505800,
+"compiled": false,
+"version": "0.11.11"
+},
+"pillow": {
+"bytes": 16299286,
+"compiled": true,
+"version": "13.0.0"
+},
+"protobuf": {
+"bytes": 2794022,
+"compiled": true,
+"version": "7.37.0"
+},
+"pycparser": {
+"bytes": 556024,
+"compiled": false,
+"version": "3.12"
+},
+"pypdfium2": {
+"bytes": 9007277,
+"compiled": false,
+"version": "5.15.2"
+},
+"requests": {
+"bytes": 478585,
+"compiled": false,
+"version": "2.34.2"
+},
+"soupsieve": {
+"bytes": 469684,
+"compiled": false,
+"version": "4.1.5"
+},
+"typing_extensions": {
+"bytes": 348681,
+"compiled": false,
+"version": "4.16.0"
+},
+"urllib3": {
+"bytes": 930902,
+"compiled": false,
+"version": "2.8.0"
+}
+}
+}
+}

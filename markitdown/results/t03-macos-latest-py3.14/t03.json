@@ -1,0 +1,1899 @@
+{
+ "label": "t03-macos-latest-py3.14",
+ "test_id": "T03",
+ "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+ "machine": "arm64",
+ "python": "3.14.10",
+ "cpu_count": 3,
+ "runner_os": "macOS",
+ "image": "macos26",
+ "image_version": "20261207.0551.1",
+ "stdout_encoding": "utf-8",
+ "fs_encoding": "utf-8",
+ "preferred_encoding": "UTF-8",
+ "install": {
+  "spec": "markitdown[all]==0.1.10",
+  "exit_code": 0,
+  "seconds": 18.38,
+  "tail": []
+ },
+ "packages": {
+  "audioop-lts": "0.2.2",
+  "azure-ai-contentunderstanding": "1.2.0b3",
+  "azure-ai-documentintelligence": "1.0.2",
+  "azure-core": "1.41.0",
+  "azure-identity": "1.27.1",
+  "beautifulsoup4": "4.15.0",
+  "certifi": "2026.11.20",
+  "cffi": "2.1.1",
+  "charset-normalizer": "3.5.3",
+  "click": "8.5.1",
+  "cobble": "0.1.4",
+  "cryptography": "51.0.1",
+  "defusedxml": "0.7.1",
+  "et_xmlfile": "2.0.0",
+  "flatbuffers": "26.12.11",
+  "idna": "3.22",
+  "isodate": "0.7.2",
+  "lxml": "6.2.1",
+  "magika": "1.0.3",
+  "mammoth": "1.13.1",
+  "markdownify": "1.2.4",
+  "markitdown": "0.1.10",
+  "msal": "1.40.0",
+  "msal-extensions": "1.3.1",
+  "numpy": "2.5.5",
+  "olefile": "0.47",
+  "onnxruntime": "1.32.0",
+  "openpyxl": "3.1.5",
+  "packaging": "26.4",
+  "pandas": "3.1.2",
+  "pdfminer.six": "20260107",
+  "pdfplumber": "0.11.11",
+  "pillow": "13.0.0",
+  "pip": "26.3",
+  "protobuf": "7.37.0",
+  "pycparser": "3.12",
+  "pydub": "0.25.1",
+  "PyJWT": "2.15.1",
+  "pypdfium2": "5.15.2",
+  "python-dateutil": "4.0.0",
+  "python-pptx": "1.0.2",
+  "requests": "2.34.2",
+  "soupsieve": "4.1.5",
+  "SpeechRecognition": "3.18.0",
+  "standard-aifc": "3.13.0",
+  "standard-chunk": "3.13.0",
+  "typing_extensions": "4.16.0",
+  "tzdata": "2026.6",
+  "urllib3": "2.8.0",
+  "xlrd": "2.0.2",
+  "xlsxwriter": "3.3.6",
+  "youtube-transcript-api": "1.2.6"
+ },
+ "site_packages_mb": 365.3,
+ "markitdown_on_path": "/Users/runner/hostedtoolcache/Python/3.14.10/arm64/bin/markitdown",
+ "tools_on_path": {
+  "ffmpeg": false,
+  "exiftool": false,
+  "soffice": false,
+  "pandoc": false
+ },
+ "version_output": "markitdown 0.1.10",
+ "startup_seconds_runs": [
+  1.37,
+  1.07,
+  1.2
+ ],
+ "startup_seconds": 1.2,
+ "import_total_us_runs": [
+  772137,
+  655300,
+  621928
+ ],
+ "import_total_us": 655300,
+ "conversions": [
+  {
+   "file": "real/real-docx-upstream-comment.docx",
+   "input_bytes": 12971,
+   "input_sha256": "296fdb38ac2869f1",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.06,
+    0.91,
+    0.84
+   ],
+   "seconds": 0.91,
+   "bytes": 4573,
+   "sha256_lf": "9ce96ac329967467",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-docx-upstream-equations.docx",
+   "input_bytes": 15235,
+   "input_sha256": "339b064492530598",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.95,
+    0.91,
+    0.88
+   ],
+   "seconds": 0.91,
+   "bytes": 259,
+   "sha256_lf": "8c5894022d77fe38",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-docx-upstream-test.docx",
+   "input_bytes": 135824,
+   "input_sha256": "ee1974633f3b1e8b",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.99,
+    0.87,
+    0.94
+   ],
+   "seconds": 0.94,
+   "bytes": 4703,
+   "sha256_lf": "dd23168c57aaff38",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-epub-pride-and-prejudice.epub",
+   "input_bytes": 609138,
+   "input_sha256": "2172db6a64d45b02",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.04,
+    1.07,
+    1.25
+   ],
+   "seconds": 1.07,
+   "bytes": 756492,
+   "sha256_lf": "b4d1e72df00b74f0",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-html-frankenstein.html",
+   "input_bytes": 468371,
+   "input_sha256": "5f68caa6b8065fb1",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.88,
+    0.99,
+    1.06
+   ],
+   "seconds": 0.99,
+   "bytes": 441439,
+   "sha256_lf": "a3cea433f1e585ab",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-html-wikipedia-markdown.html",
+   "input_bytes": 327675,
+   "input_sha256": "5739ef0a8dd89eed",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.19,
+    1.15,
+    1.11
+   ],
+   "seconds": 1.15,
+   "bytes": 66643,
+   "sha256_lf": "8b85f5f5638daa0b",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-pdf-budget-fy2024.pdf",
+   "input_bytes": 2417116,
+   "input_sha256": "cfb0751f9ef9f60e",
+   "exit_code": 0,
+   "seconds_runs": [
+    12.48
+   ],
+   "seconds": 12.48,
+   "bytes": 586686,
+   "sha256_lf": "a5eb01bbe60d29d7",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-pdf-census-income-report-p60-279.pdf",
+   "input_bytes": 2499195,
+   "input_sha256": "ce921ae1c54b000b",
+   "exit_code": 0,
+   "seconds_runs": [
+    8.94
+   ],
+   "seconds": 8.94,
+   "bytes": 294310,
+   "sha256_lf": "9a7207b77b7ee6ac",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-pdf-cfr-21-sec-1-1.pdf",
+   "input_bytes": 184028,
+   "input_sha256": "959d339d885d579d",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.59,
+    1.27,
+    1.34
+   ],
+   "seconds": 1.34,
+   "bytes": 4740,
+   "sha256_lf": "b31dc78c3cb7f6c2",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-pdf-fomc-minutes-2023-12.pdf",
+   "input_bytes": 397088,
+   "input_sha256": "9ac7fe89eb9037b8",
+   "exit_code": 0,
+   "seconds_runs": [
+    2.7,
+    2.53,
+    2.55
+   ],
+   "seconds": 2.55,
+   "bytes": 49808,
+   "sha256_lf": "168919f52082a582",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-pdf-irs-form-w9.pdf",
+   "input_bytes": 140815,
+   "input_sha256": "2d420cbb4123dcf1",
+   "exit_code": 0,
+   "seconds_runs": [
+    2.94,
+    2.32,
+    1.76
+   ],
+   "seconds": 2.32,
+   "bytes": 38297,
+   "sha256_lf": "f1afc7e3893d8910",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-pdf-plos-one-0185396.pdf",
+   "input_bytes": 1408870,
+   "input_sha256": "1e3cc72cec24fd73",
+   "exit_code": 0,
+   "seconds_runs": [
+    2.04,
+    2.24,
+    2.01
+   ],
+   "seconds": 2.04,
+   "bytes": 48635,
+   "sha256_lf": "54b38246be41b8aa",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-pptx-upstream-test.pptx",
+   "input_bytes": 277515,
+   "input_sha256": "f0b9e5252aec3730",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.96,
+    0.72,
+    0.7
+   ],
+   "seconds": 0.72,
+   "bytes": 2048,
+   "sha256_lf": "c56bfb7203a996f6",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-xls-irs-soi-23in14ar.xls",
+   "input_bytes": 115712,
+   "input_sha256": "b6c1f87fbb553341",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.05,
+    1.0,
+    1.11
+   ],
+   "seconds": 1.05,
+   "bytes": 69305,
+   "sha256_lf": "e6d95992b0e6f898",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-xlsx-census-california-counties.xlsx",
+   "input_bytes": 14470,
+   "input_sha256": "122c9117a35338fc",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.76,
+    0.85,
+    0.86
+   ],
+   "seconds": 0.85,
+   "bytes": 6485,
+   "sha256_lf": "214a92ae1182c71e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "real/real-xlsx-census-state-population.xlsx",
+   "input_bytes": 14964,
+   "input_sha256": "aec49456a006a06b",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.86,
+    0.98,
+    1.11
+   ],
+   "seconds": 0.98,
+   "bytes": 6069,
+   "sha256_lf": "284fe6ce2ae69ac1",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/book.epub",
+   "input_bytes": 5509,
+   "input_sha256": "a9606162c560325f",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.98,
+    0.97,
+    0.97
+   ],
+   "seconds": 0.97,
+   "bytes": 319,
+   "sha256_lf": "80125bf17a17fd50",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/bundle.zip",
+   "input_bytes": 53809,
+   "input_sha256": "da02aa00cb63d9fc",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.28,
+    1.3,
+    1.24
+   ],
+   "seconds": 1.28,
+   "bytes": 1343,
+   "sha256_lf": "e591e03f4b1d5696",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/chart.png",
+   "input_bytes": 8402,
+   "input_sha256": "bdda19bc7de98000",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.97,
+    1.12,
+    1.05
+   ],
+   "seconds": 1.05,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/config.toml",
+   "input_bytes": 35,
+   "input_sha256": "02a6b632b24608d5",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.95,
+    0.97,
+    1.1
+   ],
+   "seconds": 0.97,
+   "bytes": 35,
+   "sha256_lf": "02a6b632b24608d5",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/config.yaml",
+   "input_bytes": 35,
+   "input_sha256": "e4a809ebadc1d5da",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.11,
+    1.06,
+    0.99
+   ],
+   "seconds": 1.06,
+   "bytes": 35,
+   "sha256_lf": "e4a809ebadc1d5da",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/corrupt.docx",
+   "input_bytes": 4096,
+   "input_sha256": "5ecaa305a21d2cec",
+   "exit_code": 1,
+   "seconds_runs": [
+    0.92,
+    1.03,
+    0.97
+   ],
+   "seconds": 0.97,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": " - DocxConverter threw BadZipFile with message: File is not a zip file"
+  },
+  {
+   "file": "synthetic/csv-gbk.csv",
+   "input_bytes": 24,
+   "input_sha256": "6e8521030004155e",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.16,
+    1.06,
+    0.93
+   ],
+   "seconds": 1.06,
+   "bytes": 48,
+   "sha256_lf": "b02c1bcec143a737",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/csv-quoted-newlines.csv",
+   "input_bytes": 57,
+   "input_sha256": "3679591e0d37cef5",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.98,
+    1.06,
+    0.89
+   ],
+   "seconds": 0.98,
+   "bytes": 82,
+   "sha256_lf": "48b907470572730d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/csv-semicolon.csv",
+   "input_bytes": 62,
+   "input_sha256": "9bec5094a28f730b",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.16,
+    1.0,
+    0.86
+   ],
+   "seconds": 1.0,
+   "bytes": 85,
+   "sha256_lf": "47436cbee0ce608e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/csv-tab.tsv",
+   "input_bytes": 62,
+   "input_sha256": "fe81bb4f11e23537",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.02,
+    1.0,
+    0.96
+   ],
+   "seconds": 1.0,
+   "bytes": 62,
+   "sha256_lf": "fe81bb4f11e23537",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/csv-utf16.csv",
+   "input_bytes": 102,
+   "input_sha256": "2d6272ec1a292769",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.26,
+    1.29,
+    1.29
+   ],
+   "seconds": 1.29,
+   "bytes": 113,
+   "sha256_lf": "fe4528936fcc7f87",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/csv-utf8-bom.csv",
+   "input_bytes": 65,
+   "input_sha256": "d0007ae7ae22f817",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.04,
+    1.04,
+    1.03
+   ],
+   "seconds": 1.04,
+   "bytes": 113,
+   "sha256_lf": "fe4528936fcc7f87",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/data-cp1252.csv",
+   "input_bytes": 48,
+   "input_sha256": "33a8c62530dd4e6c",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.38,
+    1.14,
+    1.2
+   ],
+   "seconds": 1.2,
+   "bytes": 85,
+   "sha256_lf": "942270af99ee6a5f",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/data-shiftjis.csv",
+   "input_bytes": 36,
+   "input_sha256": "24c4e376e0d83526",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.14,
+    1.03,
+    1.01
+   ],
+   "seconds": 1.03,
+   "bytes": 82,
+   "sha256_lf": "e2bb14fd68621a87",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/data.csv",
+   "input_bytes": 97,
+   "input_sha256": "af1c2034961a85a4",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.1,
+    1.26,
+    1.12
+   ],
+   "seconds": 1.12,
+   "bytes": 147,
+   "sha256_lf": "82ac7e1e87456318",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/data.json",
+   "input_bytes": 117,
+   "input_sha256": "30ecc228131174cf",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.04,
+    0.99,
+    1.05
+   ],
+   "seconds": 1.04,
+   "bytes": 117,
+   "sha256_lf": "30ecc228131174cf",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/data.jsonl",
+   "input_bytes": 16,
+   "input_sha256": "e91bd3062f38c3f1",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.89,
+    0.95,
+    1.04
+   ],
+   "seconds": 0.95,
+   "bytes": 16,
+   "sha256_lf": "e91bd3062f38c3f1",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/data.xml",
+   "input_bytes": 102,
+   "input_sha256": "0f2bf185191fe112",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.09,
+    0.9,
+    1.03
+   ],
+   "seconds": 1.03,
+   "bytes": 102,
+   "sha256_lf": "0f2bf185191fe112",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/deck.odp",
+   "input_bytes": 38928,
+   "input_sha256": "982cb7a1e471d69f",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.23,
+    1.27,
+    1.12
+   ],
+   "seconds": 1.23,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/deck.ppt",
+   "input_bytes": 677888,
+   "input_sha256": "fd660237fd599e7e",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.05,
+    0.99,
+    1.17
+   ],
+   "seconds": 1.05,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/deck.pptx",
+   "input_bytes": 50047,
+   "input_sha256": "b016ec1c1749a56a",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.05,
+    0.98,
+    0.9
+   ],
+   "seconds": 0.98,
+   "bytes": 624,
+   "sha256_lf": "e5e9a1c409381ca7",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/docx-images-no-alt.docx",
+   "input_bytes": 55919,
+   "input_sha256": "0936ad5d79ea5ccc",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.01,
+    1.15,
+    1.24
+   ],
+   "seconds": 1.15,
+   "bytes": 103,
+   "sha256_lf": "a1331d856695c38a",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/docx-merged-cells.docx",
+   "input_bytes": 36826,
+   "input_sha256": "a8101730e08d228e",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.17,
+    1.1,
+    1.23
+   ],
+   "seconds": 1.17,
+   "bytes": 121,
+   "sha256_lf": "75bad071a289182d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/docx-nested-lists.docx",
+   "input_bytes": 36674,
+   "input_sha256": "f54315344e4df9be",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.33,
+    1.46,
+    1.51
+   ],
+   "seconds": 1.46,
+   "bytes": 112,
+   "sha256_lf": "6b14ae58c0f7f12b",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/docx-pipe-newline-table.docx",
+   "input_bytes": 36797,
+   "input_sha256": "79d03b95782bb441",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.33,
+    1.05,
+    1.09
+   ],
+   "seconds": 1.09,
+   "bytes": 106,
+   "sha256_lf": "58c9d2b9f56083c9",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/docx-rtl-scripts.docx",
+   "input_bytes": 36814,
+   "input_sha256": "657e866c689ab308",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.98,
+    1.06,
+    1.03
+   ],
+   "seconds": 1.03,
+   "bytes": 206,
+   "sha256_lf": "67dda084c2c87538",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/docx-title-and-heading-levels.docx",
+   "input_bytes": 36708,
+   "input_sha256": "0e65ceaff53142d1",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.08,
+    1.06,
+    1.09
+   ],
+   "seconds": 1.08,
+   "bytes": 177,
+   "sha256_lf": "8ef31100337e655d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/docx-written-by-libreoffice.docx",
+   "input_bytes": 16706,
+   "input_sha256": "87ba53cc99c46b78",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.99,
+    0.96,
+    0.99
+   ],
+   "seconds": 0.99,
+   "bytes": 850,
+   "sha256_lf": "40e52739b758008e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/edge-read-only.txt",
+   "input_bytes": 15,
+   "input_sha256": "d124a4068694862b",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.05,
+    1.04,
+    1.04
+   ],
+   "seconds": 1.04,
+   "bytes": 15,
+   "sha256_lf": "d124a4068694862b",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/edge-wrong-extension.pdf",
+   "input_bytes": 44627,
+   "input_sha256": "4ef88a75f152ba74",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.09,
+    1.04,
+    1.06
+   ],
+   "seconds": 1.06,
+   "bytes": 850,
+   "sha256_lf": "40e52739b758008e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/edge-zero-bytes.docx",
+   "input_bytes": 0,
+   "input_sha256": "e3b0c44298fc1c14",
+   "exit_code": 1,
+   "seconds_runs": [
+    0.75,
+    0.86,
+    1.07
+   ],
+   "seconds": 0.86,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": " - DocxConverter threw BadZipFile with message: File is not a zip file"
+  },
+  {
+   "file": "synthetic/edge-zero-bytes.txt",
+   "input_bytes": 0,
+   "input_sha256": "e3b0c44298fc1c14",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.87,
+    0.9,
+    0.9
+   ],
+   "seconds": 0.9,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/empty.pdf",
+   "input_bytes": 0,
+   "input_sha256": "e3b0c44298fc1c14",
+   "exit_code": 1,
+   "seconds_runs": [
+    0.78,
+    1.0,
+    0.99
+   ],
+   "seconds": 0.99,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": " - PdfConverter threw PDFSyntaxError with message: No /Root object! - Is this really a PDF?"
+  },
+  {
+   "file": "synthetic/feed-atom.xml",
+   "input_bytes": 199,
+   "input_sha256": "1ab40bb89e2d1897",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.82,
+    0.96,
+    1.06
+   ],
+   "seconds": 0.96,
+   "bytes": 37,
+   "sha256_lf": "cc1f64b47553d488",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/feed.xml",
+   "input_bytes": 367,
+   "input_sha256": "14baba515d2b3709",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.16,
+    1.33,
+    1.36
+   ],
+   "seconds": 1.33,
+   "bytes": 108,
+   "sha256_lf": "76ddee680be0e5f6",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/file with spaces.docx",
+   "input_bytes": 44627,
+   "input_sha256": "4ef88a75f152ba74",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.16,
+    1.4,
+    1.51
+   ],
+   "seconds": 1.4,
+   "bytes": 850,
+   "sha256_lf": "40e52739b758008e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/html-article-with-nav.html",
+   "input_bytes": 736,
+   "input_sha256": "e567c3de9453a730",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.24,
+    1.34,
+    1.68
+   ],
+   "seconds": 1.34,
+   "bytes": 335,
+   "sha256_lf": "c7cd0a82e6dacd3f",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/html-js-only.html",
+   "input_bytes": 188,
+   "input_sha256": "8ce48b0ccef75180",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.65,
+    1.83,
+    1.54
+   ],
+   "seconds": 1.65,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/long-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/notes.txt",
+   "input_bytes": 58,
+   "input_sha256": "41552c4c7bc1b191",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.67,
+    1.63,
+    1.88
+   ],
+   "seconds": 1.67,
+   "bytes": 58,
+   "sha256_lf": "41552c4c7bc1b191",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/mail.eml",
+   "input_bytes": 113,
+   "input_sha256": "ccedabc604b10f75",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.67,
+    1.66,
+    1.97
+   ],
+   "seconds": 1.67,
+   "bytes": 113,
+   "sha256_lf": "ccedabc604b10f75",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/no-extension-pdf",
+   "input_bytes": 1978,
+   "input_sha256": "85b1818dfe71f063",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.83,
+    2.13,
+    1.96
+   ],
+   "seconds": 1.96,
+   "bytes": 926,
+   "sha256_lf": "5bd195826d96fd4d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/notebook.ipynb",
+   "input_bytes": 406,
+   "input_sha256": "1de4b171627b5c69",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.56,
+    1.46,
+    1.41
+   ],
+   "seconds": 1.46,
+   "bytes": 59,
+   "sha256_lf": "42d03b16b9919b7a",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/notes.txt",
+   "input_bytes": 58,
+   "input_sha256": "41552c4c7bc1b191",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.4,
+    1.58,
+    1.59
+   ],
+   "seconds": 1.58,
+   "bytes": 58,
+   "sha256_lf": "41552c4c7bc1b191",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/page.html",
+   "input_bytes": 906,
+   "input_sha256": "bb49bb1c3e1a0b7c",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.67,
+    1.45,
+    1.62
+   ],
+   "seconds": 1.62,
+   "bytes": 358,
+   "sha256_lf": "9aa732970601ff5f",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-1-page.pdf",
+   "input_bytes": 1689,
+   "input_sha256": "7fb9bbf78717a5b0",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.72,
+    1.33,
+    1.35
+   ],
+   "seconds": 1.35,
+   "bytes": 272,
+   "sha256_lf": "3729565ddc3ca61d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-10-pages.pdf",
+   "input_bytes": 7302,
+   "input_sha256": "e4a38a3670879045",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.44,
+    1.33,
+    1.6
+   ],
+   "seconds": 1.44,
+   "bytes": 2730,
+   "sha256_lf": "ac573cd96efc9e49",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-100-pages.pdf",
+   "input_bytes": 63857,
+   "input_sha256": "2fb5b4e79f65c48c",
+   "exit_code": 0,
+   "seconds_runs": [
+    2.45,
+    2.03,
+    2.04
+   ],
+   "seconds": 2.04,
+   "bytes": 27391,
+   "sha256_lf": "becf8fd613474332",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-200-pages.pdf",
+   "input_bytes": 205321,
+   "input_sha256": "4b60abe8d1b26b3e",
+   "exit_code": 0,
+   "seconds_runs": [
+    9.65
+   ],
+   "seconds": 9.65,
+   "bytes": 375091,
+   "sha256_lf": "659e2bd9cb8ff45b",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-bullets-numbered.pdf",
+   "input_bytes": 1706,
+   "input_sha256": "7d588c65db18fe81",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.5,
+    1.08,
+    1.05
+   ],
+   "seconds": 1.08,
+   "bytes": 111,
+   "sha256_lf": "610b5603dc0c1662",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-cjk.pdf",
+   "input_bytes": 4089,
+   "input_sha256": "0068721f59a05eff",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.37,
+    1.42,
+    1.21
+   ],
+   "seconds": 1.37,
+   "bytes": 186,
+   "sha256_lf": "777d033078d1bf02",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-corrupt.pdf",
+   "input_bytes": 1978,
+   "input_sha256": "85b1818dfe71f063",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.41,
+    1.36,
+    1.62
+   ],
+   "seconds": 1.41,
+   "bytes": 926,
+   "sha256_lf": "5bd195826d96fd4d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-cyrillic-greek-ligatures.pdf",
+   "input_bytes": 24884,
+   "input_sha256": "7669215a004478d3",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.51,
+    1.24,
+    1.39
+   ],
+   "seconds": 1.39,
+   "bytes": 148,
+   "sha256_lf": "3292233cb1422fc1",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-encrypted.pdf",
+   "input_bytes": 2276,
+   "input_sha256": "76d6462c5beafdce",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.52,
+    1.46,
+    1.72
+   ],
+   "seconds": 1.52,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": " - PdfConverter threw PDFPasswordIncorrect with message:"
+  },
+  {
+   "file": "synthetic/pdf-from-docx.pdf",
+   "input_bytes": 72164,
+   "input_sha256": "6c554c10963a8d8f",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.66,
+    1.51,
+    1.46
+   ],
+   "seconds": 1.51,
+   "bytes": 834,
+   "sha256_lf": "7cc65c8a50da08e1",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-header-footer.pdf",
+   "input_bytes": 3151,
+   "input_sha256": "1db2b9703a5edae7",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.21,
+    1.24,
+    1.2
+   ],
+   "seconds": 1.21,
+   "bytes": 959,
+   "sha256_lf": "044f9b0e2da24ec5",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-mixed-text-and-scan.pdf",
+   "input_bytes": 35978,
+   "input_sha256": "a640dc13a1ce1ada",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.11,
+    1.1,
+    1.17
+   ],
+   "seconds": 1.11,
+   "bytes": 25,
+   "sha256_lf": "637101747bd73d63",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-owner-password-only.pdf",
+   "input_bytes": 2267,
+   "input_sha256": "1b34c875ceda6f9d",
+   "exit_code": 1,
+   "seconds_runs": [
+    0.98,
+    0.91,
+    0.97
+   ],
+   "seconds": 0.97,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": " - PdfConverter threw error with message: 'L' format requires 0 <= number <= 4294967295"
+  },
+  {
+   "file": "synthetic/pdf-renamed-as.txt",
+   "input_bytes": 1978,
+   "input_sha256": "85b1818dfe71f063",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.0,
+    0.94,
+    1.01
+   ],
+   "seconds": 1.0,
+   "bytes": 1972,
+   "sha256_lf": "56b9d61fc3867624",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-rotated-page.pdf",
+   "input_bytes": 1844,
+   "input_sha256": "49fe1641d701f67f",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.03,
+    0.85,
+    0.89
+   ],
+   "seconds": 0.89,
+   "bytes": 92,
+   "sha256_lf": "9211aa72bdf1e53d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-scanned-150dpi.pdf",
+   "input_bytes": 62050,
+   "input_sha256": "872d05f0b66da265",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.99,
+    0.97,
+    0.88
+   ],
+   "seconds": 0.97,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-scanned-300dpi.pdf",
+   "input_bytes": 193350,
+   "input_sha256": "f11f06bfafd650a8",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.78,
+    0.81,
+    0.87
+   ],
+   "seconds": 0.81,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-scanned.pdf",
+   "input_bytes": 35518,
+   "input_sha256": "1799c908f89f3d97",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.83,
+    0.98,
+    1.09
+   ],
+   "seconds": 0.98,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-table-bordered.pdf",
+   "input_bytes": 2131,
+   "input_sha256": "646d0ef37241e8a6",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.96,
+    0.93,
+    0.9
+   ],
+   "seconds": 0.93,
+   "bytes": 332,
+   "sha256_lf": "347d26a4a77052cf",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-table-borderless.pdf",
+   "input_bytes": 1984,
+   "input_sha256": "e444646b289a3abc",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.03,
+    1.01,
+    0.85
+   ],
+   "seconds": 1.01,
+   "bytes": 452,
+   "sha256_lf": "ba3e7777c6b17003",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-table-merged-cells.pdf",
+   "input_bytes": 1564,
+   "input_sha256": "77984a14124b7b39",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.82,
+    0.78,
+    0.77
+   ],
+   "seconds": 0.78,
+   "bytes": 33,
+   "sha256_lf": "7d5169e71505ab04",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-table-spanning-pages.pdf",
+   "input_bytes": 4522,
+   "input_sha256": "a21cc00d3ff1de77",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.88,
+    1.04,
+    1.06
+   ],
+   "seconds": 1.04,
+   "bytes": 1806,
+   "sha256_lf": "1bdfeac5369ba914",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-text.pdf",
+   "input_bytes": 1978,
+   "input_sha256": "85b1818dfe71f063",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.9,
+    0.85,
+    0.91
+   ],
+   "seconds": 0.9,
+   "bytes": 926,
+   "sha256_lf": "5bd195826d96fd4d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-two-column.pdf",
+   "input_bytes": 1756,
+   "input_sha256": "8cf5092f064b5e6c",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.04,
+    1.34,
+    0.96
+   ],
+   "seconds": 1.04,
+   "bytes": 3529,
+   "sha256_lf": "0003fea066bbe38f",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pdf-wide-12-column-table.pdf",
+   "input_bytes": 2122,
+   "input_sha256": "c68af578753d04c2",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.83,
+    0.8,
+    0.98
+   ],
+   "seconds": 0.83,
+   "bytes": 770,
+   "sha256_lf": "a1e7a45c362cb08e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/photo-exif.jpg",
+   "input_bytes": 17401,
+   "input_sha256": "6618ddd559240d4d",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.9,
+    0.85,
+    0.91
+   ],
+   "seconds": 0.9,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pptx-150-slides.pptx",
+   "input_bytes": 154550,
+   "input_sha256": "415f9c0e0c84d368",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.21,
+    1.2,
+    1.19
+   ],
+   "seconds": 1.2,
+   "bytes": 9274,
+   "sha256_lf": "00b7ab02b3786f25",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/pptx-nested-hidden-picture.pptx",
+   "input_bytes": 37057,
+   "input_sha256": "c65fcf5610c87a32",
+   "exit_code": 0,
+   "seconds_runs": [
+    0.97,
+    1.04,
+    2.36
+   ],
+   "seconds": 1.04,
+   "bytes": 195,
+   "sha256_lf": "6c0960d6460cd922",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/readme.md",
+   "input_bytes": 58,
+   "input_sha256": "ad46f106dbd12edd",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.42,
+    1.46,
+    1.36
+   ],
+   "seconds": 1.42,
+   "bytes": 58,
+   "sha256_lf": "ad46f106dbd12edd",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/report.doc",
+   "input_bytes": 31744,
+   "input_sha256": "f91c844c19f191b9",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.67,
+    3.0,
+    1.33
+   ],
+   "seconds": 1.67,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/report.docx",
+   "input_bytes": 44627,
+   "input_sha256": "4ef88a75f152ba74",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.42,
+    1.6,
+    2.01
+   ],
+   "seconds": 1.6,
+   "bytes": 850,
+   "sha256_lf": "40e52739b758008e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/report.odt",
+   "input_bytes": 37378,
+   "input_sha256": "13e0b2b0552325c3",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.31,
+    1.35,
+    1.42
+   ],
+   "seconds": 1.35,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/report.rtf",
+   "input_bytes": 47312,
+   "input_sha256": "67bf66a3ce08a4d7",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.52,
+    1.5,
+    1.34
+   ],
+   "seconds": 1.5,
+   "bytes": 47312,
+   "sha256_lf": "67bf66a3ce08a4d7",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/scan-page.png",
+   "input_bytes": 40929,
+   "input_sha256": "bd181a5cce2df706",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.24,
+    1.17,
+    1.08
+   ],
+   "seconds": 1.17,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/script.py",
+   "input_bytes": 15,
+   "input_sha256": "03e693d9f2f687e0",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.04,
+    1.2,
+    1.47
+   ],
+   "seconds": 1.2,
+   "bytes": 15,
+   "sha256_lf": "03e693d9f2f687e0",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/test.m4a",
+   "input_bytes": 165924,
+   "input_sha256": "d23e43efd1ecd3c9",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.23,
+    1.13,
+    1.22
+   ],
+   "seconds": 1.22,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"
+  },
+  {
+   "file": "synthetic/test.mp3",
+   "input_bytes": 156258,
+   "input_sha256": "6f2126927c6d1eb6",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.2,
+    1.19,
+    1.23
+   ],
+   "seconds": 1.2,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": " - AudioConverter threw FileNotFoundError with message: [Errno 2] No such file or directory: 'ffprobe'"
+  },
+  {
+   "file": "synthetic/test.wav",
+   "input_bytes": 1237070,
+   "input_sha256": "58d29406d80f4012",
+   "exit_code": 0,
+   "seconds_runs": [
+    4.85,
+    2.8,
+    1.88
+   ],
+   "seconds": 2.8,
+   "bytes": 27,
+   "sha256_lf": "c3431058d77b0833",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/test_outlook_msg.msg",
+   "input_bytes": 13312,
+   "input_sha256": "028d84ffe67e1865",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.08,
+    1.1,
+    1.08
+   ],
+   "seconds": 1.08,
+   "bytes": 173,
+   "sha256_lf": "1fdb3db829ce3de0",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/unsupported.bmp",
+   "input_bytes": 691254,
+   "input_sha256": "eb6a88203e982509",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.28,
+    1.5,
+    1.28
+   ],
+   "seconds": 1.28,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/unsupported.gif",
+   "input_bytes": 7041,
+   "input_sha256": "0e6cbc269f25f3f4",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.25,
+    1.21,
+    1.38
+   ],
+   "seconds": 1.25,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/unsupported.svg",
+   "input_bytes": 112,
+   "input_sha256": "ce27938b35f33181",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.31,
+    1.28,
+    1.27
+   ],
+   "seconds": 1.28,
+   "bytes": 112,
+   "sha256_lf": "ce27938b35f33181",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/unsupported.tiff",
+   "input_bytes": 691340,
+   "input_sha256": "c78e7f3587c3ff07",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.21,
+    1.51,
+    1.09
+   ],
+   "seconds": 1.21,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/unsupported.webp",
+   "input_bytes": 4606,
+   "input_sha256": "c749e67386ea4c6e",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.16,
+    1.15,
+    1.41
+   ],
+   "seconds": 1.16,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/workbook-formulas-uncached.xlsx",
+   "input_bytes": 6184,
+   "input_sha256": "38af4f80d309c263",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.41,
+    1.29,
+    1.33
+   ],
+   "seconds": 1.33,
+   "bytes": 519,
+   "sha256_lf": "36144fb00aa786f2",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/workbook.ods",
+   "input_bytes": 15432,
+   "input_sha256": "04ec4227876671e1",
+   "exit_code": 1,
+   "seconds_runs": [
+    1.37,
+    1.2,
+    1.01
+   ],
+   "seconds": 1.2,
+   "bytes": 0,
+   "sha256_lf": "e3b0c44298fc1c14",
+   "crlf_count": 0,
+   "last_message": "markitdown._exceptions.UnsupportedFormatException: Could not convert stream to Markdown. No converter attempted a conversion, suggesting that the filetype is simply not supported."
+  },
+  {
+   "file": "synthetic/workbook.xls",
+   "input_bytes": 7680,
+   "input_sha256": "c79d0b3ea21ded27",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.22,
+    1.2,
+    1.27
+   ],
+   "seconds": 1.22,
+   "bytes": 526,
+   "sha256_lf": "7ba20f35ae02bbc2",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/workbook.xlsx",
+   "input_bytes": 8536,
+   "input_sha256": "39b9c07a9a7bf64a",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.13,
+    1.05,
+    1.03
+   ],
+   "seconds": 1.05,
+   "bytes": 526,
+   "sha256_lf": "7ba20f35ae02bbc2",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/xlsx-dates-currency-pipes.xlsx",
+   "input_bytes": 5017,
+   "input_sha256": "c62eb11a169a8af9",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.07,
+    1.29,
+    1.12
+   ],
+   "seconds": 1.12,
+   "bytes": 147,
+   "sha256_lf": "203e68080e2c419d",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/xlsx-header-row3-merged-hidden.xlsx",
+   "input_bytes": 5536,
+   "input_sha256": "345b5b0cfef2b386",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.06,
+    0.98,
+    0.99
+   ],
+   "seconds": 0.99,
+   "bytes": 357,
+   "sha256_lf": "d9548b63f0399183",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/xlsx-wide-60-columns.xlsx",
+   "input_bytes": 5477,
+   "input_sha256": "5e26b85f1ad36fab",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.02,
+    1.05,
+    1.14
+   ],
+   "seconds": 1.05,
+   "bytes": 1134,
+   "sha256_lf": "33b0a243fe2b2daf",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/zip-nested-mixed.zip",
+   "input_bytes": 106020,
+   "input_sha256": "2254ce6ac831b335",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.71,
+    1.58,
+    1.59
+   ],
+   "seconds": 1.59,
+   "bytes": 2468,
+   "sha256_lf": "01c16a6446a44d1e",
+   "crlf_count": 0,
+   "last_message": ""
+  },
+  {
+   "file": "synthetic/ünïcödé-名前.docx",
+   "input_bytes": 44627,
+   "input_sha256": "4ef88a75f152ba74",
+   "exit_code": 0,
+   "seconds_runs": [
+    1.15,
+    1.2,
+    1.48
+   ],
+   "seconds": 1.2,
+   "bytes": 850,
+   "sha256_lf": "40e52739b758008e",
+   "crlf_count": 0,
+   "last_message": ""
+  }
+ ]
+}

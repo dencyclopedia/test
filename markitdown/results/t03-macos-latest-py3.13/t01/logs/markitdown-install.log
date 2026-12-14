@@ -1,0 +1,66 @@
+$ /var/folders/jn/h2s6tv791h76hrvb66f711gm0000gn/T/t01-osevi9qt/venv/bin/python -m pip install --no-cache-dir --disable-pip-version-check markitdown
+exit=0 seconds=4.1
+--- stdout
+Collecting markitdown
+  Downloading markitdown-0.1.10-py3-none-any.whl.metadata (5.0 kB)
+Collecting beautifulsoup4 (from markitdown)
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting certifi>=2026.10.19 (from markitdown)
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting charset-normalizer (from markitdown)
+  Downloading charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl.metadata (43 kB)
+Collecting defusedxml (from markitdown)
+  Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+Collecting magika<2,>=0.6.1 (from markitdown)
+  Downloading magika-1.0.3-py3-none-macosx_11_0_arm64.whl.metadata (10 kB)
+Collecting markdownify (from markitdown)
+  Downloading markdownify-1.2.4-py3-none-any.whl.metadata (10 kB)
+Collecting requests (from markitdown)
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting click>=8.1.7 (from magika<2,>=0.6.1->markitdown)
+  Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting onnxruntime>=1.21.0 (from magika<2,>=0.6.1->markitdown)
+  Downloading onnxruntime-1.32.0-cp313-cp313-macosx_14_0_arm64.whl.metadata (5.8 kB)
+Collecting flatbuffers (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown)
+  Downloading flatbuffers-26.12.11-py3-none-any.whl.metadata (937 bytes)
+Collecting numpy>=1.21.6 (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown)
+  Downloading numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting packaging (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown)
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting protobuf>=4.25.8 (from onnxruntime>=1.21.0->magika<2,>=0.6.1->markitdown)
+  Downloading protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl.metadata (587 bytes)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->markitdown)
+  Downloading soupsieve-4.1.5-py3-none-any.whl.metadata (4.4 kB)
+Collecting typing-extensions>=4.0.0 (from beautifulsoup4->markitdown)
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting idna<4,>=2.5 (from requests->markitdown)
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->markitdown)
+  Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Downloading markitdown-0.1.10-py3-none-any.whl (102 kB)
+Downloading magika-1.0.3-py3-none-macosx_11_0_arm64.whl (13.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.9/13.9 MB 219.0 MB/s  0:00:00
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Downloading onnxruntime-1.32.0-cp313-cp313-macosx_14_0_arm64.whl (22.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 22.5/22.5 MB 262.8 MB/s  0:00:00
+Downloading numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 230.4 MB/s  0:00:00
+Downloading protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl (486 kB)
+Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+Downloading soupsieve-4.1.5-py3-none-any.whl (62 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl (386 kB)
+Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+Downloading flatbuffers-26.12.11-py3-none-any.whl (30 kB)
+Downloading markdownify-1.2.4-py3-none-any.whl (15 kB)
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Installing collected packages: flatbuffers, urllib3, typing-extensions, soupsieve, protobuf, packaging, numpy, idna, defusedxml, click, charset-normalizer, certifi, requests, onnxruntime, beautifulsoup4, markdownify, magika, markitdown
+
+Successfully installed beautifulsoup4-4.15.0 certifi-2026.11.20 charset-normalizer-3.5.3 click-8.5.1 defusedxml-0.7.1 flatbuffers-26.12.11 idna-3.22 magika-1.0.3 markdownify-1.2.4 markitdown-0.1.10 numpy-2.5.5 onnxruntime-1.32.0 packaging-26.4 protobuf-7.37.0 requests-2.34.2 soupsieve-4.1.5 typing-extensions-4.16.0 urllib3-2.8.0
+
+--- stderr
+
