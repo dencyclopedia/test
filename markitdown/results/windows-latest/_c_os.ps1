@@ -1,0 +1,1 @@
+[System.Environment]::OSVersion.VersionString; (Get-CimInstance Win32_OperatingSystem).Caption; $env:PROCESSOR_ARCHITECTURE; python --version; python -c "import platform;print(platform.machine(), platform.platform())"; (Get-ExecutionPolicy -List | Out-String)

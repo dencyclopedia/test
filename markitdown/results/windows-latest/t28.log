@@ -33,6 +33,37 @@ Scripts
 pyvenv.cfg
 [exit 0]
 
+### quote-pwsh-single [pwsh]
+$ .\v\Scripts\pip.exe install --dry-run -q 'markitdown[pdf]'
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
+[exit 0]
+
+### quote-ps5-single [ps5]
+$ .\v\Scripts\pip.exe install --dry-run -q 'markitdown[pdf]'
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
+[exit 0]
+
+### quote-cmd-single [cmd]
+$ v\Scripts\pip.exe install --dry-run -q 'markitdown[pdf]'
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
+ERROR: Invalid requirement: "'markitdown[pdf]'": Expected package name at the start of dependency specifier
+    'markitdown[pdf]'
+    ^
+[exit 1]
+
+### quote-bash-single [bash]
+$ ./v/Scripts/pip.exe install --dry-run -q 'markitdown[pdf]'
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
+[exit 0]
+
 ### quote-pwsh-double [pwsh]
 $ .\v\Scripts\pip.exe install --dry-run -q "markitdown[pdf]"
 
@@ -84,37 +115,6 @@ $ v\Scripts\pip.exe install --dry-run -q markitdown[pdf]
 
 ### quote-bash-none [bash]
 $ ./v/Scripts/pip.exe install --dry-run -q markitdown[pdf]
-
-[notice] A new release of pip is available: 26.2.2 -> 26.3.1
-[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
-[exit 0]
-
-### quote-pwsh-single [pwsh]
-$ .\v\Scripts\pip.exe install --dry-run -q 'markitdown[pdf]'
-
-[notice] A new release of pip is available: 26.2.2 -> 26.3.1
-[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
-[exit 0]
-
-### quote-ps5-single [ps5]
-$ .\v\Scripts\pip.exe install --dry-run -q 'markitdown[pdf]'
-
-[notice] A new release of pip is available: 26.2.2 -> 26.3.1
-[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
-[exit 0]
-
-### quote-cmd-single [cmd]
-$ v\Scripts\pip.exe install --dry-run -q 'markitdown[pdf]'
-
-[notice] A new release of pip is available: 26.2.2 -> 26.3.1
-[notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
-ERROR: Invalid requirement: "'markitdown[pdf]'": Expected package name at the start of dependency specifier
-    'markitdown[pdf]'
-    ^
-[exit 1]
-
-### quote-bash-single [bash]
-$ ./v/Scripts/pip.exe install --dry-run -q 'markitdown[pdf]'
 
 [notice] A new release of pip is available: 26.2.2 -> 26.3.1
 [notice] To update, run: D:\a\test\test\markitdown\v\Scripts\python.exe -m pip install --upgrade pip
@@ -195,6 +195,29 @@ C:\hostedtoolcache\windows\Python\3.12.10\x64\[7mScripts[0m
 
 ### path-spaces-nonascii [pwsh]
 $ .\v\Scripts\markitdown.exe "p a t h\my report 東京.docx" -o "p a t h\out 東京.md"; $b=[IO.File]::ReadAllBytes("p a t h\out 東京.md"); "bytes=$($b.Length) crlf=" + (([regex]::Matches([Text.Encoding]::UTF8.GetString($b), "`r`n")).Count) + " bom=" + ($b[0] -eq 0xEF)
+bytes=886 crlf=36 bom=False
+[exit 0]
+
+### unc-path [pwsh]
+$ .\v\Scripts\markitdown.exe "\\localhost\D$\a\test\test\markitdown\p a t h\my report 東京.docx" 2>&1 | Select-Object -First 6
+Pilot Report: Field Station Alpha
+
+# 1. Summary
+
+This report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~
+[exit 0]
+
+### device-path [pwsh]
+$ .\v\Scripts\markitdown.exe "\\?\D:\a\test\test\markitdown\p a t h\my report 東京.docx" 2>&1 | Select-Object -First 6
+Pilot Report: Field Station Alpha
+
+# 1. Summary
+
+This report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~
+[exit 0]
+
+### mapped-drive [cmd]
+$ net use Z: "\\localhost\D$" >nul && v\Scripts\markitdown.exe "Z:\a\test\test\markitdown\p a t h\my report 東京.docx" 2>&1 | more +0
 Traceback (most recent call last):
   File "<frozen runpy>", line 203, in _run_module_as_main
   File "<frozen runpy>", line 88, in _run_code
@@ -211,64 +234,25 @@ Traceback (most recent call last):
   File "D:\a\test\test\markitdown\v\Lib\site-packages\markitdown\_markitdown.py", line 428, in convert_local
     with open(path, "rb") as fh:
          ~~~~^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: 'p a t h\\my report \u6771\u4eac.docx'
-MethodInvocationException: D:\a\test\test\markitdown\results\windows-latest\_c_path_spaces_nonascii.ps1:1
-Line |
-   1 |  … h\out 東京.md"; $b=[IO.File]::ReadAllBytes("p a t h\out 東京.md"); "bytes …
-     |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     | Exception calling "ReadAllBytes" with "1" argument(s): "Could not find file 'D:\a\test\test\markitdown\p a t
-     | h\out 東京.md'."
-MethodInvocationException: D:\a\test\test\markitdown\results\windows-latest\_c_path_spaces_nonascii.ps1:1
-Line |
-   1 |  … .File]::ReadAllBytes("p a t h\out 東京.md"); "bytes=$($b.Length) crlf=" …
-     |                                                        ~~~~~~~~~
-     | Exception calling "GetString" with "1" argument(s): "Value cannot be null. (Parameter 'bytes')"
+OSError: [Errno 22] Invalid argument: 'Z:\\a\\test\\test\\markitdown\\p a t h\\my report ??.docx'
 [exit 0]
-
-### unc-path [pwsh]
-$ .\v\Scripts\markitdown.exe "" 2>&1 | Select-Object -First 6
-[31;1mTraceback (most recent call last):[0m
-[31;1m  File "<frozen runpy>", line 203, in _run_module_as_main[0m
-[31;1m  File "<frozen runpy>", line 88, in _run_code[0m
-[31;1m  File "D:\a\test\test\markitdown\v\Scripts\markitdown.exe\__main__.py", line 5, in <module>[0m
-[31;1m    sys.exit(main())[0m
-[31;1m             ~~~~^^[0m
-[exit 0]
-
-### device-path [pwsh]
-$ .\v\Scripts\markitdown.exe "\\?\" 2>&1 | Select-Object -First 6
-[31;1mTraceback (most recent call last):[0m
-[31;1m  File "<frozen runpy>", line 203, in _run_module_as_main[0m
-[31;1m  File "<frozen runpy>", line 88, in _run_code[0m
-[31;1m  File "D:\a\test\test\markitdown\v\Scripts\markitdown.exe\__main__.py", line 5, in <module>[0m
-[31;1m    sys.exit(main())[0m
-[31;1m             ~~~~^^[0m
-[exit 0]
-
-### mapped-drive [cmd]
-$ net use Z: "\\localhost\$" >nul && v\Scripts\markitdown.exe "Z:" 2>&1 | more +0
-System error 67 has occurred.
-
-The network name cannot be found.
-[exit 2]
 
 ### unc-pythonapi [pwsh]
-$ .\v\Scripts\python.exe -c "from markitdown import MarkItDown; print(MarkItDown().convert(r'').markdown[:60])" 2>&1 | Select-Object -Last 4
-[31;1m  File "D:\a\test\test\markitdown\v\Lib\site-packages\markitdown\_markitdown.py", line 428, in convert_local[0m
-[31;1m    with open(path, "rb") as fh:[0m
-[31;1m         ~~~~^^^^^^^^^^^^[0m
-[31;1mFileNotFoundError: [Errno 2] No such file or directory: ''[0m
+$ .\v\Scripts\python.exe -c "from markitdown import MarkItDown; print(MarkItDown().convert(r'\\localhost\D$\a\test\test\markitdown\p a t h\my report 東京.docx').markdown[:60])" 2>&1 | Select-Object -Last 4
+
+# 1. Summary
+
+This report
 [exit 0]
 
 ### unc-0.1.7 [pwsh]
-$ python -m venv v7; .\v7\Scripts\pip.exe install -q "markitdown[docx]==0.1.7"; .\v7\Scripts\markitdown.exe "" 2>&1 | Select-Object -First 4
+$ python -m venv v7; .\v7\Scripts\pip.exe install -q "markitdown[docx]==0.1.7"; .\v7\Scripts\markitdown.exe "\\localhost\D$\a\test\test\markitdown\p a t h\my report 東京.docx" 2>&1 | Select-Object -First 4
 
 [notice] A new release of pip is available: 26.2.2 -> 26.3.1
 [notice] To update, run: D:\a\test\test\markitdown\v7\Scripts\python.exe -m pip install --upgrade pip
 [31;1mD:\a\test\test\markitdown\v7\Lib\site-packages\onnxruntime\capi\onnxruntime_validation.py:26: UserWarning: Unsupported Windows version (2025server). ONNX Runtime supports Windows 10 and above, only.[0m
 [31;1m  warnings.warn([0m
-[31;1mTraceback (most recent call last):[0m
-[31;1m  File "<frozen runpy>", line 203, in _run_module_as_main[0m
+Pilot Report: Field Station Alpha
 [exit 0]
 
 ### winget-version [pwsh]
@@ -312,7 +296,6 @@ Description:
 $ winget show --id OliverBetz.ExifTool --exact --accept-source-agreements 2>&1 | Select-Object -First 12
 
    - 
-   \ 
                                                                                                                         
 Found ExifTool [OliverBetz.ExifTool]
 Version: 13.68
@@ -322,6 +305,7 @@ Author: Oliver Betz
 Moniker: exif
 Description: A convenient installer and a robust portable package of Phil Harvey's ExifTool for Windows
 Homepage: https://oliverbetz.de/pages/Artikel/ExifTool-for-Windows
+License: CC0-1.0
 [exit 0]
 
 ### winget-show-astral-sh.uv [pwsh]
@@ -372,8 +356,8 @@ No package found matching input criteria.
 
 ### winget-install-python [pwsh]
 $ winget install --id Python.Python.3.12 --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 4; $u=[Environment]::GetEnvironmentVariable("Path","User"); $m=[Environment]::GetEnvironmentVariable("Path","Machine"); "user path python entries: " + (($u -split ";") | Where-Object { $_ -match "Python3" }); "machine path python entries: " + (($m -split ";") | Where-Object { $_ -match "Python3" }); py -0p
+   / 
    - 
-   \ 
                                                                                                                         
 Successfully installed
 user path python entries: C:\Users\runneradmin\AppData\Local\Programs\Python\Python312\Scripts\ C:\Users\runneradmin\AppData\Local\Programs\Python\Python312\
@@ -383,22 +367,5 @@ machine path python entries:
  -V:3.13          C:\hostedtoolcache\windows\Python\3.13.17\x64\python.exe
  -V:3.12          C:\Users\runneradmin\AppData\Local\Programs\Python\Python312\python.exe
  -V:3.11          C:\hostedtoolcache\windows\Python\3.11.9\x64\python.exe
-[exit 0]
-
-### winget-ffmpeg-exiftool [pwsh]
-$ winget install --id Gyan.FFmpeg --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; winget install --id OliverBetz.ExifTool --exact --silent --accept-package-agreements --accept-source-agreements 2>&1 | Select-Object -Last 2; $env:PATH = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User"); (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source; (Get-Command exiftool -ErrorAction SilentlyContinue).Source; ffmpeg -version | Select-Object -First 1; exiftool -ver
-Path environment variable modified; restart your shell to use the new value.
-Successfully installed
-                                                                                                                        
-Successfully installed
-C:\Users\runneradmin\AppData\Local\Microsoft\WinGet\Links\ffmpeg.exe
-C:\Users\runneradmin\AppData\Local\Programs\ExifTool\ExifTool.exe
-ffmpeg version 9.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
-13.68
-[exit 0]
-
-### markitdown-sees-ffmpeg [pwsh]
-$ $env:PATH = [Environment]::GetEnvironmentVariable("Path","Machine") + ";" + [Environment]::GetEnvironmentVariable("Path","User"); Copy-Item "$env:GITHUB_WORKSPACE\corpus\synthetic\*.mp3" . -ErrorAction SilentlyContinue; Get-ChildItem *.mp3 | Select-Object -First 1 | ForEach-Object { .\v\Scripts\markitdown.exe $_.Name 2>&1 | Select-Object -First 5 }
-
 [exit 0]
 

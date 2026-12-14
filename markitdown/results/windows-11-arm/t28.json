@@ -21,30 +21,30 @@
     "output": "Include\r\nLib\r\nScripts\r\n.gitignore\r\npyvenv.cfg"
   },
   {
-    "name": "quote-pwsh-none",
+    "name": "quote-pwsh-single",
     "shell": "pwsh",
-    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
     "exit": 0,
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
   {
-    "name": "quote-ps5-none",
+    "name": "quote-ps5-single",
     "shell": "ps5",
-    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
     "exit": 0,
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
   {
-    "name": "quote-cmd-none",
+    "name": "quote-cmd-single",
     "shell": "cmd",
-    "command": "v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
-    "exit": 0,
-    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
+    "command": "v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "exit": 1,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip\r\nERROR: Invalid requirement: \"'markitdown[pdf]'\": Expected package name at the start of dependency specifier\r\n    'markitdown[pdf]'\r\n    ^"
   },
   {
-    "name": "quote-bash-none",
+    "name": "quote-bash-single",
     "shell": "bash",
-    "command": "./v/Scripts/pip.exe install --dry-run -q markitdown[pdf]",
+    "command": "./v/Scripts/pip.exe install --dry-run -q 'markitdown[pdf]'",
     "exit": 0,
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
@@ -77,30 +77,30 @@
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
   {
-    "name": "quote-pwsh-single",
+    "name": "quote-pwsh-none",
     "shell": "pwsh",
-    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
     "exit": 0,
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
   {
-    "name": "quote-ps5-single",
+    "name": "quote-ps5-none",
     "shell": "ps5",
-    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "command": ".\\v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
     "exit": 0,
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
   {
-    "name": "quote-cmd-single",
+    "name": "quote-cmd-none",
     "shell": "cmd",
-    "command": "v\\Scripts\\pip.exe install --dry-run -q 'markitdown[pdf]'",
-    "exit": 1,
-    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip\r\nERROR: Invalid requirement: \"'markitdown[pdf]'\": Expected package name at the start of dependency specifier\r\n    'markitdown[pdf]'\r\n    ^"
+    "command": "v\\Scripts\\pip.exe install --dry-run -q markitdown[pdf]",
+    "exit": 0,
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
   {
-    "name": "quote-bash-single",
+    "name": "quote-bash-none",
     "shell": "bash",
-    "command": "./v/Scripts/pip.exe install --dry-run -q 'markitdown[pdf]'",
+    "command": "./v/Scripts/pip.exe install --dry-run -q markitdown[pdf]",
     "exit": 0,
     "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v\\Scripts\\python.exe -m pip install --upgrade pip"
   },
@@ -172,42 +172,42 @@
     "shell": "pwsh",
     "command": ".\\v\\Scripts\\markitdown.exe \"p a t h\\my report 東京.docx\" -o \"p a t h\\out 東京.md\"; $b=[IO.File]::ReadAllBytes(\"p a t h\\out 東京.md\"); \"bytes=$($b.Length) crlf=\" + (([regex]::Matches([Text.Encoding]::UTF8.GetString($b), \"`r`n\")).Count) + \" bom=\" + ($b[0] -eq 0xEF)",
     "exit": 0,
-    "output": "Traceback (most recent call last):\r\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\r\n    sys.exit(main())\r\n             ~~~~^^\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\__main__.py\", line 317, in main\r\n    result = markitdown.convert(\r\n        args.filename, stream_info=stream_info, keep_data_uris=args.keep_data_uris\r\n    )\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 378, in convert\r\n    return self.convert_local(source, stream_info=stream_info, **kwargs)\r\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 428, in convert_local\r\n    with open(path, \"rb\") as fh:\r\n         ~~~~^^^^^^^^^^^^\r\nFileNotFoundError: [Errno 2] No such file or directory: 'p a t h\\\\my report \\u6771\\u4eac.docx'\r\nMethodInvocationException: D:\\a\\test\\test\\markitdown\\results\\windows-11-arm\\_c_path_spaces_nonascii.ps1:1\r\nLine |\r\n   1 |  … h\\out 東京.md\"; $b=[IO.File]::ReadAllBytes(\"p a t h\\out 東京.md\"); \"bytes …\r\n     |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | Exception calling \"ReadAllBytes\" with \"1\" argument(s): \"Could not find file 'D:\\a\\test\\test\\markitdown\\p a t\r\n     | h\\out 東京.md'.\"\r\nMethodInvocationException: D:\\a\\test\\test\\markitdown\\results\\windows-11-arm\\_c_path_spaces_nonascii.ps1:1\r\nLine |\r\n   1 |  … .File]::ReadAllBytes(\"p a t h\\out 東京.md\"); \"bytes=$($b.Length) crlf=\" …\r\n     |                                                        ~~~~~~~~~\r\n     | Exception calling \"GetString\" with \"1\" argument(s): \"Value cannot be null. (Parameter 'bytes')\""
+    "output": "bytes=886 crlf=36 bom=False"
   },
   {
     "name": "unc-path",
     "shell": "pwsh",
-    "command": ".\\v\\Scripts\\markitdown.exe \"\" 2>&1 | Select-Object -First 6",
+    "command": ".\\v\\Scripts\\markitdown.exe \"\\\\localhost\\D$\\a\\test\\test\\markitdown\\p a t h\\my report 東京.docx\" 2>&1 | Select-Object -First 6",
     "exit": 0,
-    "output": "\u001b[31;1mTraceback (most recent call last):\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 203, in _run_module_as_main\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 88, in _run_code\u001b[0m\r\n\u001b[31;1m  File \"D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\u001b[0m\r\n\u001b[31;1m    sys.exit(main())\u001b[0m\r\n\u001b[31;1m             ~~~~^^\u001b[0m"
+    "output": "Pilot Report: Field Station Alpha\r\n\r\n# 1. Summary\r\n\r\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~"
   },
   {
     "name": "device-path",
     "shell": "pwsh",
-    "command": ".\\v\\Scripts\\markitdown.exe \"\\\\?\\\" 2>&1 | Select-Object -First 6",
+    "command": ".\\v\\Scripts\\markitdown.exe \"\\\\?\\D:\\a\\test\\test\\markitdown\\p a t h\\my report 東京.docx\" 2>&1 | Select-Object -First 6",
     "exit": 0,
-    "output": "\u001b[31;1mTraceback (most recent call last):\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 203, in _run_module_as_main\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 88, in _run_code\u001b[0m\r\n\u001b[31;1m  File \"D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\u001b[0m\r\n\u001b[31;1m    sys.exit(main())\u001b[0m\r\n\u001b[31;1m             ~~~~^^\u001b[0m"
+    "output": "Pilot Report: Field Station Alpha\r\n\r\n# 1. Summary\r\n\r\nThis report covers **three sites** during *spring 2026* <u>with underlined</u> ~~and struck text.~~"
   },
   {
     "name": "mapped-drive",
     "shell": "cmd",
-    "command": "net use Z: \"\\\\localhost\\$\" >nul && v\\Scripts\\markitdown.exe \"Z:\" 2>&1 | more +0",
-    "exit": 2,
-    "output": "System error 67 has occurred.\r\n\r\nThe network name cannot be found."
+    "command": "net use Z: \"\\\\localhost\\D$\" >nul && v\\Scripts\\markitdown.exe \"Z:\\a\\test\\test\\markitdown\\p a t h\\my report 東京.docx\" 2>&1 | more +0",
+    "exit": 0,
+    "output": "Traceback (most recent call last):\r\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\r\n  File \"<frozen runpy>\", line 88, in _run_code\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\r\n    sys.exit(main())\r\n             ~~~~^^\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\__main__.py\", line 317, in main\r\n    result = markitdown.convert(\r\n        args.filename, stream_info=stream_info, keep_data_uris=args.keep_data_uris\r\n    )\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 378, in convert\r\n    return self.convert_local(source, stream_info=stream_info, **kwargs)\r\n           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 428, in convert_local\r\n    with open(path, \"rb\") as fh:\r\n         ~~~~^^^^^^^^^^^^\r\nOSError: [Errno 22] Invalid argument: 'Z:\\\\a\\\\test\\\\test\\\\markitdown\\\\p a t h\\\\my report ??.docx'"
   },
   {
     "name": "unc-pythonapi",
     "shell": "pwsh",
-    "command": ".\\v\\Scripts\\python.exe -c \"from markitdown import MarkItDown; print(MarkItDown().convert(r'').markdown[:60])\" 2>&1 | Select-Object -Last 4",
+    "command": ".\\v\\Scripts\\python.exe -c \"from markitdown import MarkItDown; print(MarkItDown().convert(r'\\\\localhost\\D$\\a\\test\\test\\markitdown\\p a t h\\my report 東京.docx').markdown[:60])\" 2>&1 | Select-Object -Last 4",
     "exit": 0,
-    "output": "\u001b[31;1m  File \"D:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\markitdown\\_markitdown.py\", line 428, in convert_local\u001b[0m\r\n\u001b[31;1m    with open(path, \"rb\") as fh:\u001b[0m\r\n\u001b[31;1m         ~~~~^^^^^^^^^^^^\u001b[0m\r\n\u001b[31;1mFileNotFoundError: [Errno 2] No such file or directory: ''\u001b[0m"
+    "output": "\r\n# 1. Summary\r\n\r\nThis report"
   },
   {
     "name": "unc-0.1.7",
     "shell": "pwsh",
-    "command": "python -m venv v7; .\\v7\\Scripts\\pip.exe install -q \"markitdown[docx]==0.1.7\"; .\\v7\\Scripts\\markitdown.exe \"\" 2>&1 | Select-Object -First 4",
+    "command": "python -m venv v7; .\\v7\\Scripts\\pip.exe install -q \"markitdown[docx]==0.1.7\"; .\\v7\\Scripts\\markitdown.exe \"\\\\localhost\\D$\\a\\test\\test\\markitdown\\p a t h\\my report 東京.docx\" 2>&1 | Select-Object -First 4",
     "exit": 0,
-    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v7\\Scripts\\python.exe -m pip install --upgrade pip\r\n\u001b[31;1mTraceback (most recent call last):\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 203, in _run_module_as_main\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 88, in _run_code\u001b[0m\r\n\u001b[31;1m  File \"D:\\a\\test\\test\\markitdown\\v7\\Scripts\\markitdown.exe\\__main__.py\", line 5, in <module>\u001b[0m"
+    "output": "\r\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\r\n[notice] To update, run: D:\\a\\test\\test\\markitdown\\v7\\Scripts\\python.exe -m pip install --upgrade pip\r\nPilot Report: Field Station Alpha\r\n\r\n# 1. Summary"
   },
   {
     "name": "winget-version",
@@ -282,8 +282,8 @@
   {
     "name": "markitdown-sees-ffmpeg",
     "shell": "pwsh",
-    "command": "$env:PATH = [Environment]::GetEnvironmentVariable(\"Path\",\"Machine\") + \";\" + [Environment]::GetEnvironmentVariable(\"Path\",\"User\"); Copy-Item \"$env:GITHUB_WORKSPACE\\corpus\\synthetic\\*.mp3\" . -ErrorAction SilentlyContinue; Get-ChildItem *.mp3 | Select-Object -First 1 | ForEach-Object { .\\v\\Scripts\\markitdown.exe $_.Name 2>&1 | Select-Object -First 5 }",
+    "command": "$env:PATH = [Environment]::GetEnvironmentVariable(\"Path\",\"Machine\") + \";\" + [Environment]::GetEnvironmentVariable(\"Path\",\"User\"); Copy-Item \"$env:GITHUB_WORKSPACE\\markitdown\\corpus\\synthetic\\*.mp3\" . -ErrorAction SilentlyContinue; Get-ChildItem *.mp3 | Select-Object -First 1 | ForEach-Object { .\\v\\Scripts\\markitdown.exe $_.Name 2>&1 | Select-Object -First 5 }",
     "exit": 0,
-    "output": ""
+    "output": "\u001b[31;1mD:\\a\\test\\test\\markitdown\\v\\Lib\\site-packages\\pydub\\utils.py:198: RuntimeWarning: Couldn't find ffprobe or avprobe - defaulting to ffprobe, but may not work\u001b[0m\r\n\u001b[31;1m  warn(\"Couldn't find ffprobe or avprobe - defaulting to ffprobe, but may not work\", RuntimeWarning)\u001b[0m\r\n\u001b[31;1mTraceback (most recent call last):\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 203, in _run_module_as_main\u001b[0m\r\n\u001b[31;1m  File \"<frozen runpy>\", line 88, in _run_code\u001b[0m"
   }
 ]
