@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-14",
+ "machine": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+ "markitdown": "0.1.10",
+ "openai": "3.68.0",
+ "ollama": "ollama version is 0.40.22",
+ "models": [
+  "moondream",
+  "qwen2.5vl:3b"
+ ],
+ "rows": [
+  {
+   "model": "moondream",
+   "case": "default prompt",
+   "file": "chart.png",
+   "prompt": "(default)",
+   "seconds": 15.8,
+   "worked": true,
+   "output": "# Description:\nThe image features a bar graph that displays quarterly revenue for a company. The graph is divided into four bars, each representing a quarter of the year. The bars are colored in red, with the first bar being the tallest and the fourth bar being the shortest. The graph is set against a white background, making the colors of the bars stand out. The text \"Quarterly revenue (sample chart)\" is written above the graph, indicating that the graph is a sample chart used to represent the company's quarterly revenue.",
+   "error": ""
+  },
+  {
+   "model": "moondream",
+   "case": "default prompt",
+   "file": "photo-exif.jpg",
+   "prompt": "(default)",
+   "seconds": 14.4,
+   "worked": true,
+   "output": "# Description:\nThe image features a bar graph that displays quarterly revenue for a company. The graph is divided into four bars, each representing a quarter of the year. The bars are colored in red, with the first bar being the tallest and the fourth bar being the shortest. The graph is set against a white background, making the colors of the bars stand out. The text \"Quarterly revenue (sample chart)\" is written above the graph, indicating that the graph is a sample chart representing the company's quarterly revenue.",
+   "error": ""
+  },
+  {
+   "model": "moondream",
+   "case": "default prompt",
+   "file": "scan-page.png",
+   "prompt": "(default)",
+   "seconds": 12.7,
+   "worked": true,
+   "output": "# Description:\nThe image shows a page of a document that has been marked as \"scanned\" and \"field station Alpha\". The page is white and has a gray border. The text on the page is in black, and it appears to be a list of information about a field station. The text is organized in a way that it is easy to read and understand.",
+   "error": ""
+  },
+  {
+   "model": "moondream",
+   "case": "custom prompt",
+   "file": "chart.png",
+   "prompt": "Describe the image in one short sentence for a screen reader.",
+   "seconds": 14.5,
+   "worked": true,
+   "output": "# Description:\nThe image features a bar graph that displays quarterly revenue for a company. The graph is divided into four bars, each representing a quarter of the year. The bars are colored in red, with the first bar being the tallest and the fourth bar being the shortest. The graph is set against a white background, making the colors of the bars stand out. The text \"Quarterly revenue (sample chart)\" is written above the graph, indicating that the graph is a sample chart used to represent the company's quarterly revenue.",
+   "error": ""
+  },
+  {
+   "model": "moondream",
+   "case": "Spanish prompt",
+   "file": "chart.png",
+   "prompt": "Describe esta imagen en español en una frase.",
+   "seconds": 16.1,
+   "worked": true,
+   "output": "# Description:\nThe image features a bar graph that displays the quarterly revenue of a company. The graph is divided into four bars, each representing a quarter of the year. The height of each bar indicates the revenue generated during that quarter. The graph is set against a white background, making it easy to read and understand the financial data. The text \"Quarterly revenue (sample chart)\" is written above the graph, indicating that the graph is a sample chart used to represent the company's quarterly revenue.\n\nThe graph is positioned in the top left corner of the image, and the bars are evenly spaced, creating a clear and organized representation of the company's financial performance.",
+   "error": ""
+  },
+  {
+   "model": "moondream",
+   "case": "pptx with a picture",
+   "file": "pptx-nested-hidden-picture.pptx",
+   "prompt": "(default)",
+   "seconds": 5.6,
+   "worked": true,
+   "output": "<!-- Slide number: 1 -->\n# Nested bullets\nLevel 0\nLevel 1\nLevel 2\nLevel 3\n\n<!-- Slide number: 2 -->\n# Hidden slide\n\n<!-- Slide number: 3 -->\n# Picture without alt text\n\n![The image features a bar graph that displays the quarterly revenue of a company. The graph is divided into four bars, each representing a quarter of the year. The bars are colored in red, with the first bar being the tallest and the fourth bar being the shortest. The graph is set against a white background, making the colors of the bars stand out. The text \"Quarterly revenue (sample chart)\" is written above the graph, indicating that the graph is a sample chart representing the company's quarterly revenue. chart.png](Picture2.jpg)",
+   "error": ""
+  },
+  {
+   "model": "qwen2.5vl:3b",
+   "case": "default prompt",
+   "file": "chart.png",
+   "prompt": "(default)",
+   "seconds": 44.8,
+   "worked": true,
+   "output": "# Description:\n\"Quarterly revenue growth: A significant increase in Q4, followed by a moderate rise in Q2 and a slight decline in Q3, indicating a balanced but upward trajectory throughout the year.\"",
+   "error": ""
+  },
+  {
+   "model": "qwen2.5vl:3b",
+   "case": "default prompt",
+   "file": "photo-exif.jpg",
+   "prompt": "(default)",
+   "seconds": 40.3,
+   "worked": true,
+   "output": "# Description:\n\"Quarterly Revenue Growth: A Sample Chart Showing a Steady Increase from Q1 to Q4\"",
+   "error": ""
+  },
+  {
+   "model": "qwen2.5vl:3b",
+   "case": "default prompt",
+   "file": "scan-page.png",
+   "prompt": "(default)",
+   "seconds": 99.2,
+   "worked": true,
+   "output": "# Description:\n**Caption:**\n\n\"Field Station Alpha: A Milestone in Environmental Monitoring. The rainfall at this station has shown a significant increase of 12% year-over-year, reflecting a more favorable climate condition. Additionally, the sensor's uptime has reached an impressive 99.2%, demonstrating the reliability and efficiency of the monitoring system. This data is crucial for understanding and predicting weather patterns, supporting agricultural and environmental management efforts.\"",
+   "error": ""
+  },
+  {
+   "model": "qwen2.5vl:3b",
+   "case": "custom prompt",
+   "file": "chart.png",
+   "prompt": "Describe the image in one short sentence for a screen reader.",
+   "seconds": 41.5,
+   "worked": true,
+   "output": "# Description:\nThe image is a bar chart titled \"Quarterly revenue (sample chart)\" with four bars representing Q1, Q2, Q3, and Q4.",
+   "error": ""
+  },
+  {
+   "model": "qwen2.5vl:3b",
+   "case": "Spanish prompt",
+   "file": "chart.png",
+   "prompt": "Describe esta imagen en español en una frase.",
+   "seconds": 41.1,
+   "worked": true,
+   "output": "# Description:\nEsta imagen muestra un gráfico de barras que representa los ingresos trimestrales, con Q4 mostrando el mayor ingreso.",
+   "error": ""
+  },
+  {
+   "model": "qwen2.5vl:3b",
+   "case": "pptx with a picture",
+   "file": "pptx-nested-hidden-picture.pptx",
+   "prompt": "(default)",
+   "seconds": 4.3,
+   "worked": true,
+   "output": "<!-- Slide number: 1 -->\n# Nested bullets\nLevel 0\nLevel 1\nLevel 2\nLevel 3\n\n<!-- Slide number: 2 -->\n# Hidden slide\n\n<!-- Slide number: 3 -->\n# Picture without alt text\n\n![\"Quarterly revenue chart showing a significant increase from Q1 to Q4, with Q4 being the highest quarter. This indicates a strong performance in the latter part of the year.\" chart.png](Picture2.jpg)",
+   "error": ""
+  },
+  {
+   "model": "no-such-model",
+   "case": "wrong model name",
+   "file": "chart.png",
+   "prompt": "(default)",
+   "seconds": 0.0,
+   "worked": false,
+   "output": "",
+   "error": "NotFoundError: Error code: 404 - model 'no-such-model' not found"
+  },
+  {
+   "model": "moondream",
+   "case": "nothing listening",
+   "file": "chart.png",
+   "prompt": "(default)",
+   "seconds": 0.0,
+   "worked": false,
+   "output": "",
+   "error": "APIConnectionError: Connection error."
+  },
+  {
+   "model": "moondream",
+   "case": "timeout of 1 ms",
+   "file": "chart.png",
+   "prompt": "(default)",
+   "seconds": 0.0,
+   "worked": false,
+   "output": "",
+   "error": "APITimeoutError: Request timed out."
+  }
+ ]
+}
