@@ -59,13 +59,11 @@ markitdown --version
 
 ### python-m [bash]
 $ python3 -m markitdown --version
-[0;93m2026-12-14 12:18:03.856286862 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 markitdown 0.1.10
 [exit 0]
 
 ### python-m-convert [bash]
 $ python3 -m markitdown corpus/synthetic/csv-semicolon.csv | head -4
-[0;93m2026-12-14 12:18:04.398257208 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 | id;name;city |
 | --- |
 | 1;Zoë;Zürich |
@@ -75,10 +73,8 @@ $ python3 -m markitdown corpus/synthetic/csv-semicolon.csv | head -4
 ### fix-path [bash]
 $ python3 -m site --user-base; export PATH="$(python3 -m site --user-base)/bin:$PATH"; markitdown --version; command -v markitdown; markitdown corpus/synthetic/csv-semicolon.csv | head -4
 /home/runner/.local
-[0;93m2026-12-14 12:18:04.857283744 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 markitdown 0.1.10
 /home/runner/.local/bin/markitdown
-[0;93m2026-12-14 12:18:05.229302701 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 | id;name;city |
 | --- |
 | 1;Zoë;Zürich |
@@ -90,10 +86,8 @@ $ python3 -m venv v >/dev/null && v/bin/pip install -q markitdown 2>&1 | tail -1
 [notice] To update, run: /home/runner/work/test/test/markitdown/v/bin/python3 -m pip install --upgrade pip
 bash: line 1: markitdown: command not found
 --- by path:
-[0;93m2026-12-14 12:18:13.321840696 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 markitdown 0.1.10
 --- active:
-[0;93m2026-12-14 12:18:13.691462688 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 markitdown 0.1.10
 /home/runner/work/test/test/markitdown/v/bin/markitdown
 [exit 0]
