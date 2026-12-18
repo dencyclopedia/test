@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <link rel="preconnect" href="https://www.ezojs.com">
+    <link rel="preconnect" href="https://ezoicanalytics.com">
+    <link rel="preconnect" href="https://cmp.gatekeeperconsent.com">
+    <link rel="preconnect" href="https://the.gatekeeperconsent.com">
+    <link rel="dns-prefetch" href="https://g.ezoic.net">
+    <link rel="dns-prefetch" href="https://go.ezoic.net">
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script async src="https://www.ezojs.com/ezoic/sa.min.js"></script>
+    <script async src="https://ezoicanalytics.com/analytics.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CEH3DE1YK"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8CEH3DE1YK');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesseract OCR in Python (pytesseract) — Complete Guide</title>
+    <meta name="description" content="Use Tesseract OCR in Python with pytesseract: install, image_to_string, OpenCV/Pillow preprocessing, PDFs, confidence filtering, PSM/OEM tuning and common error fixes.">
+    <meta name="author" content="TesseractOCR.org">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://tesseractocr.org/python/" />
+    <link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Tesseract OCR guides — TesseractOCR.org" href="https://tesseractocr.org/feed.xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://tesseractocr.org/python/">
+    <meta property="og:title" content="Tesseract OCR in Python (pytesseract) — Complete Guide">
+    <meta property="og:description" content="Use Tesseract OCR in Python with pytesseract: install, image_to_string, OpenCV/Pillow preprocessing, PDFs, confidence filtering, PSM/OEM tuning and common error fixes.">
+    <meta property="og:image" content="https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Three lines of Python with pytesseract.image_to_string and the text it read from a scanned book page">
+    <meta property="og:site_name" content="Tesseract OCR">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tesseract OCR in Python (pytesseract) — Complete Guide">
+    <meta name="twitter:description" content="Use Tesseract OCR in Python with pytesseract: install, image_to_string, OpenCV/Pillow preprocessing, PDFs, confidence filtering, PSM/OEM tuning and common error fixes.">
+    <meta name="twitter:image" content="https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg">
+    <meta name="twitter:image:alt" content="Three lines of Python with pytesseract.image_to_string and the text it read from a scanned book page">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://tesseractocr.org/python/#article",
+          "headline": "Tesseract OCR in Python (pytesseract) — Complete Guide",
+          "description": "Complete guide to using Tesseract OCR in Python with pytesseract, covering installation, the core API, image preprocessing, PDFs, confidence scores, configuration, performance and troubleshooting.",
+          "inLanguage": "en",
+          "datePublished": "2026-10-03",
+          "dateModified": "2026-10-16",
+          "proficiencyLevel": "Intermediate",
+          "about": {
+            "@type": "SoftwareApplication",
+            "name": "Tesseract OCR",
+            "url": "https://tesseractocr.org/"
+          },
+          "author": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://tesseractocr.org/python/"
+          },
+          "image": [
+            "https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg",
+            "https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-4x3.jpg",
+            "https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-1x1.jpg"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://tesseractocr.org/python/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://tesseractocr.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Python",
+              "item": "https://tesseractocr.org/python/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://tesseractocr.org/python/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I use Tesseract OCR in Python?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Install the Tesseract engine first, then run `pip install pytesseract pillow`. Open an image with Pillow and call `pytesseract.image_to_string(image)`. pytesseract is a wrapper that calls the tesseract binary, so the engine must be installed and on your PATH."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why do I get TesseractNotFoundError?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "pytesseract cannot find the tesseract binary. Install the engine, make sure it is on the PATH, or set `pytesseract.pytesseract.tesseract_cmd` to the full path of the executable."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I improve OCR accuracy in Python?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Upscale to ~300 DPI, convert to grayscale, threshold (Otsu or adaptive), remove noise, deskew, and choose the correct `--psm` mode. Selecting the right language with `lang=` also matters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I OCR a PDF in Python?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use pdf2image (which needs poppler) to convert pages to images, then run pytesseract on each page. To produce a searchable PDF, use `pytesseract.image_to_pdf_or_hocr(page, extension='pdf')` and merge the pages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I get word positions and confidence scores?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use `pytesseract.image_to_data(image, output_type=Output.DICT)`. It returns parallel lists with bounding boxes (`left`, `top`, `width`, `height`) and a 0–100 `conf` score per word, which you can filter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is pytesseract slow?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each `image_to_string` call spawns a new tesseract process, so tight loops are slow. Batch images into larger calls, process pages in parallel with multiprocessing, or use an in-process binding such as tesserocr for high throughput."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://tesseractocr.org/#organization",
+          "name": "TesseractOCR.org",
+          "url": "https://tesseractocr.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tesseractocr.org/assets/logo-512.png",
+            "width": 512,
+            "height": 512
+          }
+        }
+      ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=4">
+    <script>(function(){const s=localStorage.getItem('theme');document.documentElement.setAttribute('data-theme',s||'light');})();</script>
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <div class="bg-glow"></div>
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/" class="logo" aria-label="Tesseract OCR"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract</span></a>
+            <ul class="nav-links" id="nav-links" role="list">
+                <li><a href="/ocr-online/" class="nav-pill-badge">Online OCR ★</a></li>
+                <li><a href="/install/">Install</a></li>
+                <li><a href="/python/" class="active">Python</a></li>
+                <li><a href="/libraries/">Libraries</a></li>
+                <li><a href="/pdf/">PDF</a></li>
+                <li><a href="/train/">Train</a></li>
+                <li><a href="/api/">API</a></li>
+                <li><a href="/doc/">Docs</a></li>
+                <li><a href="/about/">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-dropdown" aria-label="Select language">
+                    <button class="lang-dropdown-btn" aria-haspopup="true" aria-expanded="false" aria-label="Change language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>EN</span></button>
+                    <div class="lang-dropdown-menu" role="menu">
+                        <a href="/python/" class="lang-dropdown-item active" role="menuitem"><span class="lang-flag">🇺🇸</span> English</a>
+                        <a href="/es/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇪🇸</span> Español</a>
+                        <a href="/pt/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇧🇷</span> Português</a>
+                        <a href="/de/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇩🇪</span> Deutsch</a>
+                        <a href="/fr/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇫🇷</span> Français</a>
+                        <a href="/it/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇹</span> Italiano</a>
+                        <a href="/ja/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇯🇵</span> 日本語</a>
+                        <a href="/zh/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇨🇳</span> 简体中文</a>
+                        <a href="/tr/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇹🇷</span> Türkçe</a>
+                        <a href="/id/python/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇩</span> Bahasa Indonesia</a>
+                    </div>
+                </div>
+                <a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+                <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="subpage">
+        <div class="page-layout">
+        <article class="page-article">
+        <header class="hero">
+            <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Python</li></ol><p class="page-updated">Last updated: <time datetime="2026-10-16">October 16, 2026</time></p></nav>
+            <div class="badge">Developer Guide</div>
+            <h1 class="hero-title">Tesseract OCR in Python<br><span>with pytesseract.</span></h1>
+            <p class="hero-subtitle">A complete, tested guide to <strong>pytesseract</strong> — installation, the core API, image preprocessing, PDFs, confidence scores, PSM/OEM configuration, performance and the errors people actually hit.</p>
+        </header>
+
+        <details class="toc-inline"><summary>On this page</summary><ol data-toc-list></ol></details>
+
+        <!-- Ezoic Ad Slot 101 (top_of_page) -->
+        <div class="ezoic-ad-wrapper ad-top">
+            <div id="ezoic-pub-ad-placeholder-101"></div>
+        </div>
+
+        <section class="section reveal" id="quickstart" aria-labelledby="quick-heading">
+            <div class="section-header"><h2 id="quick-heading">Quickstart (three lines)</h2><p>Install the engine first, then run this. The full setup follows below.</p></div>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">ocr.py</div><div class="terminal-actions"><button class="copy-btn" data-target="quick-py">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="quick-py" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>import pytesseract
+from PIL import Image
+
+text = pytesseract.image_to_string(Image.open("image.png"))
+print(text)</code></pre></div>
+            </div>
+        </section>
+
+        <!-- Explainer video (Humix / open.video) -->
+        <section class="section video-section" id="video" aria-labelledby="video-heading">
+            <div class="section-header"><h2 id="video-heading">Video: Tesseract OCR in Python</h2><p>Three lines of code, confidence scores, OpenCV preprocessing and the common errors, in about 3 minutes.</p></div>
+            <figure class="video-embed">
+                <div class="video-frame"><script data-ezscrex="false" data-cfasync="false">(window.openVideoPlayers = window.openVideoPlayers || []).push({target: document.currentScript, videoID: 'JDMji1-zGXu'});</script></div>
+                <figcaption>3:08 · English narration with on-screen captions</figcaption>
+            </figure>
+            <script async data-ezscrex="false" data-cfasync="false" src="https://open.video/video.js"></script>
+            <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Tesseract OCR in Python: pytesseract + OpenCV Tutorial", "description": "Turn any image into text with three lines of Python. Real code, real output: pytesseract setup, image_to_string, word boxes and confidence with image_to_data, PSM and whitelist config, OpenCV preprocessing that rescues a noisy scan, OCR for PDFs with pdf2image, multiprocessing for speed, and fixes for the most common errors.", "thumbnailUrl": ["https://video-meta.open.video/poster/B5i0Vnmkx7Rt/t1792132123_poster.005.jpg"], "uploadDate": "2026-10-16T06:27:34+00:00", "duration": "PT3M8S", "embedUrl": "https://open.video/embed?contentId=JDMji1-zGXu", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://tesseractocr.org/#organization", "name": "TesseractOCR.org", "url": "https://tesseractocr.org/"}}</script>
+        </section>
+
+
+        <section class="section reveal" id="install" aria-labelledby="pyinstall-heading">
+            <div class="section-header"><h2 id="pyinstall-heading">Install pytesseract</h2><p><code>pytesseract</code> is only a wrapper — it calls the Tesseract binary, so the engine must be installed first.</p></div>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">bash</div><div class="terminal-actions"><button class="copy-btn" data-target="pip-cmd">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="pip-cmd" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>pip install pytesseract pillow
+# optional, for preprocessing:
+pip install opencv-python numpy
+# optional, for PDF input:
+pip install pdf2image</code></pre></div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">If the engine is not on your PATH (common on Windows), point pytesseract at it explicitly:</p>
+            <div class="terminal-container small">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">python</div><div class="terminal-actions"><button class="copy-btn" data-target="cmd-path">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1rem;"><pre id="cmd-path" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>import pytesseract
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"</code></pre></div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">New to the engine? See the <a href="/install/">installation guide</a> for Windows, macOS, Linux, Docker and WSL.</p>
+        </section>
+
+        <!-- Ezoic Ad Slot 109 (under_first_paragraph) -->
+        <div class="ezoic-ad-wrapper ad-reserve">
+            <div id="ezoic-pub-ad-placeholder-109"></div>
+        </div>
+
+
+        <section class="section reveal" id="api" aria-labelledby="api-heading">
+            <div class="section-header"><h2 id="api-heading">Core API</h2><p>pytesseract exposes one function per output type. Pick the one that matches what you need.</p></div>
+            <div class="table-wrapper">
+                <table class="comparison-table" aria-label="pytesseract core functions">
+                    <thead><tr><th>Function</th><th>Returns</th><th>Use when</th></tr></thead>
+                    <tbody>
+                        <tr><td><code>image_to_string</code></td><td>Plain text</td><td>You only need the recognised text</td></tr>
+                        <tr><td><code>image_to_data</code></td><td>Word boxes + confidence</td><td>Highlighting text, filtering low-confidence words</td></tr>
+                        <tr><td><code>image_to_boxes</code></td><td>Per-character boxes</td><td>Character-level geometry</td></tr>
+                        <tr><td><code>image_to_pdf_or_hocr</code></td><td>Searchable PDF or hOCR</td><td>Building searchable PDFs or web overlays</td></tr>
+                        <tr><td><code>image_to_osd</code></td><td>Orientation and script detection</td><td>Detecting rotation or script before OCR</td></tr>
+                        <tr><td><code>image_to_alto_xml</code></td><td>ALTO XML</td><td>Archival / library pipelines</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="terminal-container" style="margin-top:1.5rem;">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">api.py</div><div class="terminal-actions"><button class="copy-btn" data-target="api-code">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="api-code" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>import pytesseract
+from PIL import Image
+from pytesseract import Output
+
+img = Image.open("image.png")
+
+text = pytesseract.image_to_string(img)                 # plain text
+data = pytesseract.image_to_data(img, output_type=Output.DICT)  # boxes + conf
+osd  = pytesseract.image_to_osd(img)                    # orientation / script
+pdf  = pytesseract.image_to_pdf_or_hocr(img, extension="pdf")   # searchable PDF</code></pre></div>
+            </div>
+        </section>
+
+        <!-- Ezoic Ad Slot 111 (mid_content) -->
+        <div class="ezoic-ad-wrapper">
+            <div id="ezoic-pub-ad-placeholder-111"></div>
+        </div>
+
+        <section class="section reveal" id="config" aria-labelledby="config-heading">
+            <div class="section-header"><h2 id="config-heading">Configuration: PSM, OEM, languages and whitelisting</h2><p>Pass options as a space-separated string to <code>config=</code>.</p></div>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">config.py</div><div class="terminal-actions"><button class="copy-btn" data-target="config-code">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="config-code" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code># Single block of text, LSTM engine, English
+text = pytesseract.image_to_string(img, lang="eng", config="--oem 3 --psm 6")
+
+# Digits only (receipt totals, meter readings)
+text = pytesseract.image_to_string(img, config="--psm 7 -c tessedit_char_whitelist=0123456789.")
+
+# Mixed languages
+text = pytesseract.image_to_string(img, lang="eng+fra")</code></pre></div>
+            </div>
+            <div class="table-wrapper" style="margin-top:1.5rem;">
+                <table class="comparison-table" aria-label="Tesseract PSM modes">
+                    <thead><tr><th>PSM</th><th>Mode</th><th>Best for</th></tr></thead>
+                    <tbody>
+                        <tr><td>3</td><td>Fully automatic (default)</td><td>Standard documents</td></tr>
+                        <tr><td>4</td><td>Single column of variable sizes</td><td>Articles, single-column pages</td></tr>
+                        <tr><td>6</td><td>Single uniform block of text</td><td>Paragraphs, labels</td></tr>
+                        <tr><td>7</td><td>Single text line</td><td>One-line captions, single fields</td></tr>
+                        <tr><td>8</td><td>Single word</td><td>Individual words</td></tr>
+                        <tr><td>11</td><td>Sparse text</td><td>Receipts, scattered UI text</td></tr>
+                        <tr><td>13</td><td>Raw line</td><td>Single line without Tesseract hacks</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">OEM modes: <code>--oem 3</code> (default: uses LSTM when available), <code>--oem 1</code> (LSTM only), <code>--oem 0</code> (legacy; needs models with legacy data). Full reference in the <a href="/doc/#oem">documentation</a>.</p>
+        </section>
+
+        <section class="section reveal" id="preprocessing" aria-labelledby="pre-heading">
+            <div class="section-header"><h2 id="pre-heading">Image preprocessing</h2><p>Clean input is the single biggest factor in accuracy. These are the steps that matter most.</p></div>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">preprocess.py</div><div class="terminal-actions"><button class="copy-btn" data-target="pre-code">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="pre-code" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>import cv2, numpy as np, pytesseract
+from PIL import Image
+
+image = cv2.imread("receipt.jpg")
+gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+
+# Upscale small text to ~300 DPI equivalent
+gray = cv2.resize(gray, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)
+
+# Denoise, then Otsu threshold to pure black/white
+blur = cv2.GaussianBlur(gray, (5, 5), 0)
+_, binary = cv2.threshold(blur, 0, 255, cv2.THRESH_BINARY + cv2.THRESH_OTSU)
+
+text = pytesseract.image_to_string(Image.fromarray(binary))</code></pre></div>
+            </div>
+            <ul style="margin-top:1.5rem; padding-left:1.5rem; color:var(--text-secondary); line-height:1.7; display:flex; flex-direction:column; gap:0.6rem;">
+                <li><strong>Grayscale</strong> — remove colour channels before thresholding.</li>
+                <li><strong>Upscale</strong> — small text below ~20 px tall recognises badly; scale it up.</li>
+                <li><strong>Threshold</strong> — Otsu for even lighting, adaptive for uneven lighting.</li>
+                <li><strong>Denoise</strong> — a light median/Gaussian blur removes speckle that reads as punctuation.</li>
+                <li><strong>Deskew</strong> — correct rotation with <code>cv2.minAreaRect</code> before OCR.</li>
+                <li><strong>Remove borders</strong> — crop dark scan edges that confuse layout analysis.</li>
+            </ul>
+        </section>
+
+
+        <section class="section reveal" id="confidence" aria-labelledby="conf-heading">
+            <div class="section-header"><h2 id="conf-heading">Word positions and confidence scores</h2><p>Use <code>image_to_data</code> to get per-word boxes and a 0–100 confidence score, then filter noise.</p></div>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">confidence.py</div><div class="terminal-actions"><button class="copy-btn" data-target="conf-code">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="conf-code" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>from pytesseract import Output
+
+data = pytesseract.image_to_data(img, output_type=Output.DICT)
+for text, conf in zip(data["text"], data["conf"]):
+    if text.strip() and float(conf) &gt; 60:   # drop low-confidence noise
+        print(round(float(conf)), text)</code></pre></div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="pdf" aria-labelledby="pdf-heading">
+            <div class="section-header"><h2 id="pdf-heading">OCR a PDF in Python</h2><p>Tesseract takes images, so rasterise PDF pages first with <code>pdf2image</code> (which needs the poppler tools).</p></div>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">pdf.py</div><div class="terminal-actions"><button class="copy-btn" data-target="pdf-code">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="pdf-code" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>import io, pytesseract
+from pdf2image import convert_from_path
+from pypdf import PdfWriter, PdfReader
+
+pages = convert_from_path("scan.pdf", dpi=300)   # needs poppler
+writer = PdfWriter()
+for page in pages:
+    pdf_bytes = pytesseract.image_to_pdf_or_hocr(page, extension="pdf")
+    writer.add_page(PdfReader(io.BytesIO(pdf_bytes)).pages[0])
+with open("scan_searchable.pdf", "wb") as f:
+    writer.write(f)</code></pre></div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">On Windows, pass the poppler <code>bin</code> folder via <code>poppler_path=</code>. For a deeper workflow (OCRmyPDF, layout fidelity, large files), see the documentation on <a href="/doc/#output-formats">output formats</a>.</p>
+        </section>
+
+        <section class="section reveal" id="performance" aria-labelledby="perf-heading">
+            <div class="section-header"><h2 id="perf-heading">Performance</h2><p>pytesseract shells out to the CLI for every call, so throughput depends on how you structure it.</p></div>
+            <div class="table-wrapper">
+                <table class="comparison-table" aria-label="Performance options for Tesseract in Python">
+                    <thead><tr><th>Approach</th><th>When</th><th>Trade-off</th></tr></thead>
+                    <tbody>
+                        <tr><td><code>pytesseract</code> per call</td><td>Scripts and one-off jobs</td><td>Spawns a process each call — slow in loops</td></tr>
+                        <tr><td>Batch into multi-page TIFF</td><td>Many pages, same settings</td><td>One process for many pages</td></tr>
+                        <tr><td><code>multiprocessing</code></td><td>Many independent images</td><td>Uses all CPU cores; more memory</td></tr>
+                        <tr><td><code>tesserocr</code></td><td>High-volume, in-process</td><td>Native binding, more setup</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section reveal" id="errors" aria-labelledby="err-heading">
+            <div class="section-header"><h2 id="err-heading">Error catalog</h2><p>The errors below account for most pytesseract problems.</p></div>
+            <div class="table-wrapper">
+                <table class="comparison-table" aria-label="pytesseract errors and fixes">
+                    <thead><tr><th>Error</th><th>Cause</th><th>Fix</th></tr></thead>
+                    <tbody>
+                        <tr><td><code>TesseractNotFoundError</code></td><td>Binary not installed or not on PATH</td><td>Install the engine or set <code>pytesseract.pytesseract.tesseract_cmd</code>.</td></tr>
+                        <tr><td><code>(-215:Assertion failed) src.type() == CV_8UC1</code></td><td>Thresholding a 3-channel image</td><td>Convert with <code>cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)</code> first.</td></tr>
+                        <tr><td><code>Error opening data file ...fra.traineddata</code></td><td>Language pack missing</td><td>Install the language package or set <code>TESSDATA_PREFIX</code>.</td></tr>
+                        <tr><td>Empty output</td><td>Low DPI, wrong PSM, or no text</td><td>Upscale, try <code>--psm 6/7/11</code>, preprocess.</td></tr>
+                        <tr><td>Very slow in a loop</td><td>One process per call</td><td>Batch, use multiprocessing, or <code>tesserocr</code>.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section reveal" id="testing" aria-labelledby="test-heading">
+            <div class="section-header"><h2 id="test-heading">Test and measure accuracy</h2><p>Measure character and word error rates instead of eyeballing output.</p></div>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">eval.py</div><div class="terminal-actions"><button class="copy-btn" data-target="eval-code">Copy</button></div></div>
+                <div class="terminal-body" style="padding:1.25rem;"><pre id="eval-code" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>import pytesseract, jiwer
+from PIL import Image
+
+hypothesis = pytesseract.image_to_string(Image.open("sample.png"))
+reference  = open("sample.gt.txt").read()
+
+print("CER:", jiwer.cer(reference, hypothesis))
+print("WER:", jiwer.wer(reference, hypothesis))</code></pre></div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">Keep a small set of representative images with ground-truth text as regression fixtures, and re-run when you change preprocessing or config.</p>
+        </section>
+
+        <section class="section reveal" id="faq" aria-labelledby="faq-heading">
+            <div class="section-header"><h2 id="faq-heading">Python FAQ</h2></div>
+            <div class="faq-accordion">
+                <details class="faq-item"><summary>How do I use Tesseract OCR in Python?</summary><div class="faq-content"><p>Install the Tesseract engine first, then <code>pip install pytesseract pillow</code>. Open the image with Pillow and call <code>pytesseract.image_to_string(img)</code>.</p></div></details>
+                <details class="faq-item"><summary>Why do I get TesseractNotFoundError?</summary><div class="faq-content"><p>pytesseract cannot find the tesseract binary. Install the engine, put it on the PATH, or set <code>pytesseract.pytesseract.tesseract_cmd</code> to the full path.</p></div></details>
+                <details class="faq-item"><summary>How do I improve accuracy?</summary><div class="faq-content"><p>Upscale to ~300 DPI, grayscale, threshold, denoise, deskew, and set the right <code>--psm</code>. Use the correct <code>lang=</code> and, for fixed fields, a character whitelist.</p></div></details>
+                <details class="faq-item"><summary>How do I OCR a PDF?</summary><div class="faq-content"><p>Use <code>pdf2image</code> (with poppler) to convert pages to images, run pytesseract on each, and merge with <code>image_to_pdf_or_hocr(..., extension="pdf")</code>.</p></div></details>
+                <details class="faq-item"><summary>How do I get confidence scores?</summary><div class="faq-content"><p>Use <code>image_to_data(..., output_type=Output.DICT)</code> and filter on the <code>conf</code> list.</p></div></details>
+                <details class="faq-item"><summary>Is pytesseract slow?</summary><div class="faq-content"><p>Each call spawns a process. Batch, use multiprocessing, or switch to the in-process <code>tesserocr</code> binding for high throughput.</p></div></details>
+            </div>
+        </section>
+
+        <section class="section reveal" aria-labelledby="related-heading">
+            <div class="section-header"><h2 id="related-heading">Next steps</h2><p>Go deeper on the engine and the ecosystem.</p></div>
+            <nav class="related-guides" aria-label="Related guides"><a class="related-card" href="/install/"><strong>Install Tesseract on Windows, macOS &amp; Linux</strong><span>Packages, PATH setup, language data and verification.</span></a><a class="related-card" href="/pdf/"><strong>OCR PDFs and create searchable PDFs</strong><span>CLI, OCRmyPDF and Python pipelines for scanned PDFs.</span></a><a class="related-card" href="/train/"><strong>Train Tesseract on custom fonts</strong><span>Fine-tune models with tesstrain and measure CER.</span></a><a class="related-card" href="/api/"><strong>Run Tesseract as a REST API</strong><span>FastAPI service, Docker image, scaling and security.</span></a><a class="related-card" href="/csharp/"><strong>Tesseract OCR in C# and .NET</strong><span>NuGet packages, the Linux fix, ASP.NET Core and measured benchmarks.</span></a></nav>
+        </section>
+    
+
+
+        </article>
+        <aside class="page-rail">
+            <nav class="rail-toc" aria-labelledby="rail-toc-title"><p class="rail-toc-title" id="rail-toc-title">On this page</p><ol data-toc-list></ol></nav>
+            <!-- Ezoic Ad Slot 107: Side rail, floats via Ezoic (sidebar_floating_1) -->
+            <div class="ezoic-ad-wrapper rail-ad" data-ad-min-vw="1200">
+                <div id="ezoic-pub-ad-placeholder-107"></div>
+            </div>
+        </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract OCR</span></div>
+                <p>Independent, tested guides to the open-source Tesseract OCR engine — plus a free online OCR tool.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group"><h4>Developer resources</h4><a href="/install/">Install guide</a><a href="/python/">Python guide</a><a href="/csharp/">C# / .NET guide</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF guide</a><a href="/train/">Train guide</a><a href="/api/">API guide</a></div>
+                <div class="link-group"><h4>Community</h4><a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener">GitHub</a><a href="https://groups.google.com/g/tesseract-ocr" target="_blank" rel="noopener">Forum</a><a href="https://github.com/tesseract-ocr/tesseract/releases" target="_blank" rel="noopener">Releases</a></div>
+            </div>
+        </div>
+        <nav class="footer-pages" aria-label="Site pages">
+            <a href="/">Home</a><a href="/install/">Install</a><a href="/python/">Python</a><a href="/csharp/">C#</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF</a><a href="/train/">Train</a><a href="/api/">API</a><a href="/doc/">Docs</a><a href="/ocr-online/">Online OCR</a><a href="/about/">About</a><a href="/privacy/">Privacy policy</a>
+        </nav>
+        <div class="footer-bottom">
+            <p>Released under the Apache 2.0 License. Maintained by the open source community.</p>
+            <p class="disclaimer" style="margin-top:1rem; font-size:0.75rem; color:var(--text-secondary); opacity:0.8; line-height:1.5;"><strong>Disclaimer:</strong> TesseractOCR.org is an independent, community-driven documentation project and is not affiliated with, endorsed by, or connected to the official Tesseract OCR project or its maintainers.</p>
+        </div>
+    </footer>
+    <script src="/script.js?v=3" defer></script>
+</body>
+</html>

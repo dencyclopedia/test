@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://www.ezojs.com">
+    <link rel="preconnect" href="https://ezoicanalytics.com">
+    <link rel="preconnect" href="https://cmp.gatekeeperconsent.com">
+    <link rel="preconnect" href="https://the.gatekeeperconsent.com">
+    <link rel="dns-prefetch" href="https://g.ezoic.net">
+    <link rel="dns-prefetch" href="https://go.ezoic.net">
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script async src="https://www.ezojs.com/ezoic/sa.min.js"></script>
+    <script async src="https://ezoicanalytics.com/analytics.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CEH3DE1YK"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8CEH3DE1YK');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Install Tesseract OCR — Windows, macOS, Linux &amp; Docker Guide</title>
+    <meta name="description" content="Step-by-step guide to install Tesseract OCR on Windows, macOS, Ubuntu, Fedora, Docker and WSL, with PATH setup, language packs, verification and troubleshooting.">
+    <meta name="author" content="TesseractOCR.org">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://tesseractocr.org/install/" />
+    <link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Tesseract OCR guides — TesseractOCR.org" href="https://tesseractocr.org/feed.xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://tesseractocr.org/install/">
+    <meta property="og:title" content="Install Tesseract OCR — Windows, macOS, Linux &amp; Docker Guide">
+    <meta property="og:description" content="Step-by-step guide to install Tesseract OCR on Windows, macOS, Ubuntu, Fedora, Docker and WSL, with PATH setup, language packs, verification and troubleshooting.">
+    <meta property="og:image" content="https://tesseractocr.org/assets/og/install-tesseract-ocr-windows-path-fix-16x9.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Windows cmd after adding Tesseract to the user Path: where tesseract finds tesseract.exe and --version prints v5.5.3.20260724">
+    <meta property="og:site_name" content="Tesseract OCR">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-10-03">
+    <meta property="article:modified_time" content="2026-11-28">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Install Tesseract OCR — Windows, macOS, Linux &amp; Docker Guide">
+    <meta name="twitter:description" content="Step-by-step guide to install Tesseract OCR on Windows, macOS, Ubuntu, Fedora, Docker and WSL, with PATH setup, language packs, verification and troubleshooting.">
+    <meta name="twitter:image" content="https://tesseractocr.org/assets/og/install-tesseract-ocr-windows-path-fix-16x9.jpg">
+    <meta name="twitter:image:alt" content="Windows cmd after adding Tesseract to the user Path: where tesseract finds tesseract.exe and --version prints v5.5.3.20260724">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://tesseractocr.org/install/#article",
+          "headline": "Install Tesseract OCR — Windows, macOS, Linux & Docker Guide",
+          "description": "A tested installation guide for Tesseract OCR: the UB Mannheim 5.5.3.20260724 Windows installer step by step, winget, Chocolatey and Scoop, the PATH fix, Homebrew on Apple Silicon and Intel, MacPorts, ten Linux distributions, WSL2, Docker and conda, with real versions, sizes, times and error messages.",
+          "inLanguage": "en",
+          "datePublished": "2026-10-03",
+          "dateModified": "2026-11-28",
+          "proficiencyLevel": "Beginner",
+          "about": {
+            "@type": "SoftwareApplication",
+            "name": "Tesseract OCR",
+            "url": "https://tesseractocr.org/"
+          },
+          "author": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://tesseractocr.org/install/"
+          },
+          "image": [
+            "https://tesseractocr.org/assets/og/install-tesseract-ocr-windows-path-fix-16x9.jpg",
+            "https://tesseractocr.org/assets/og/install-tesseract-ocr-windows-path-fix-4x3.jpg",
+            "https://tesseractocr.org/assets/og/install-tesseract-ocr-windows-path-fix-1x1.jpg"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://tesseractocr.org/install/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://tesseractocr.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Install",
+              "item": "https://tesseractocr.org/install/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://tesseractocr.org/install/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I install Tesseract OCR on Windows?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Download tesseract-ocr-w64-setup-5.5.3.20260724.exe (64-bit) from the UB Mannheim wiki, run it, then add C:\\Program Files\\Tesseract-OCR to your user Path and open a new terminal: the installer does not change PATH. Check with tesseract --version. winget install --id tesseract-ocr.tesseract -e installs the same 5.5.3 build (also without PATH); choco install tesseract and scoop install tesseract set PATH for you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I install Tesseract OCR on Ubuntu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Run sudo apt update && sudo apt install tesseract-ocr (add libtesseract-dev only to compile against the API). Ubuntu 24.04 installs 5.3.4 with English and OSD; Ubuntu 22.04 still installs 4.1.1. The package is in the universe component. Install tesseract-ocr-all for every language (686 MB). For 5.5.x, the alex-p/tesseract-ocr5 PPA gave 5.5.1 in our test."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I check the Tesseract version?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Run tesseract --version in a terminal. It prints the engine version and the linked Leptonica version, for example tesseract v5.5.3.20260724 and leptonica-1.87.0 on Windows, or tesseract 5.3.4 on Ubuntu 24.04."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where does Tesseract get installed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Windows installer, winget and Chocolatey: C:\\Program Files\\Tesseract-OCR; Scoop: ~\\scoop\\apps\\tesseract. Homebrew: /opt/homebrew/bin/tesseract on Apple Silicon (data in /opt/homebrew/share/tessdata), /usr/local on Intel. MacPorts: /opt/local. Linux: /usr/bin/tesseract, with language data in /usr/share/tesseract-ocr/5/tessdata on Ubuntu 24.04 (/usr/share/tessdata on Alpine). tesseract --list-langs prints the data folder."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I install additional Tesseract languages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use your package manager (for example sudo apt install tesseract-ocr-fra, brew install tesseract-lang or apk add tesseract-ocr-data-fra), tick Additional language data in the Windows installer, or download the .traineddata file from the tessdata_fast or tessdata_best repository into the folder that tesseract --list-langs prints. Set TESSDATA_PREFIX if the data is stored elsewhere."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need to install anything for Python?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The Python wrapper pytesseract calls the Tesseract binary, so install the engine first, then pip install pytesseract pillow. pip does not install Tesseract itself. If the binary is not on PATH, pytesseract raises TesseractNotFoundError. The Python guide shows a minimal example."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I install Tesseract without administrator rights?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Scoop installs into your user profile and conda (conda install -c conda-forge tesseract) into its own environment, so both should work without admin rights; we could not prove it because our Windows test machine always runs as an administrator. The UB Mannheim installer installs into Program Files, and its wiki lists installers only, no portable build."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Tesseract free to install and use commercially?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Tesseract is released under the Apache 2.0 licence and is free for personal, academic and commercial use."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/tesseract-ocr-windows-installer-components-default-vs-all-languages.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/tesseract-ocr-windows-installer-components-default-vs-all-languages.jpg",
+          "width": 820,
+          "height": 357,
+          "caption": "The Choose Components page: the defaults install English and OSD only (Space required: 96.9 MB); ticking the additional script and language data raises it to 728.7 MB.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/tesseract-ocr-windows-installer-downloading-language-data.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/tesseract-ocr-windows-installer-downloading-language-data.jpg",
+          "width": 500,
+          "height": 422,
+          "caption": "With the additional languages ticked, the installer downloads each traineddata file during the Installing step (79.4 s on our runner, 4.0 s without them).",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/tesseract-ocr-windows-installer-install-location-program-files.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/tesseract-ocr-windows-installer-install-location-program-files.jpg",
+          "width": 500,
+          "height": 422,
+          "caption": "The default destination is C:\\Program Files\\Tesseract-OCR. This is the folder you add to PATH later.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/tesseract-not-recognized-cmd-windows-after-install.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/tesseract-not-recognized-cmd-windows-after-install.jpg",
+          "width": 639,
+          "height": 230,
+          "caption": "A new cmd window right after the UB Mannheim install: the installer does not add Tesseract to PATH, so Windows cannot find it.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/windows-system-path-too-large-2047-characters-tesseract.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/windows-system-path-too-large-2047-characters-tesseract.jpg",
+          "width": 820,
+          "height": 481,
+          "caption": "Adding the folder to the system Path failed on our runner because that Path was already 2,516 characters long, over the dialog's 2,047 limit.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/windows-user-path-add-tesseract-ocr-folder.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/windows-user-path-add-tesseract-ocr-folder.jpg",
+          "width": 528,
+          "height": 531,
+          "caption": "The fix that worked: add C:\\Program Files\\Tesseract-OCR to the user Path instead, click OK in every dialog and open a new terminal.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/tesseract-version-cmd-windows-after-adding-path.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/tesseract-version-cmd-windows-after-adding-path.jpg",
+          "width": 819,
+          "height": 387,
+          "caption": "After the PATH change a new cmd window finds tesseract.exe, prints v5.5.3.20260724 with Leptonica 1.87.0 and lists eng and osd.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/homebrew-install-tesseract-apple-silicon-terminal.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/homebrew-install-tesseract-apple-silicon-terminal.jpg",
+          "width": 806,
+          "height": 594,
+          "caption": "On Apple Silicon, brew install tesseract pours ready-made bottles: Tesseract 5.5.5 with English and OSD in 37.3 seconds.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/homebrew-tesseract-intel-mac-compiling-from-source.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/homebrew-tesseract-intel-mac-compiling-from-source.jpg",
+          "width": 794,
+          "height": 547,
+          "caption": "On an Intel Mac, Homebrew has no bottles any more and compiles the dependency chain; after 30 minutes this window was still building.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/install/wsl2-ubuntu-tesseract-version-windows.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/install/wsl2-ubuntu-tesseract-version-windows.jpg",
+          "width": 819,
+          "height": 402,
+          "caption": "Inside WSL2, Ubuntu 24.04's apt package gives Tesseract 5.3.4. It is a Linux program: Windows' own where tesseract still finds nothing.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://tesseractocr.org/#organization",
+          "name": "TesseractOCR.org",
+          "url": "https://tesseractocr.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tesseractocr.org/assets/logo-512.png",
+            "width": 512,
+            "height": 512
+          }
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="/assets/lab/lab.min.css?v=20261119">
+    <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}d.setAttribute('data-theme',t);d.classList.add('js');if(/[?&]zones=1/.test(location.search))d.classList.add('zones');})();</script>
+    </head>
+<body>
+<a href="#main-content" class="skip">Skip to main content</a>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-in">
+    <a href="/" class="brand" aria-label="Tesseract OCR home"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="var(--accent, #C8F542)"/></svg><span>Tesseract<b>OCR</b></span></a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="/ocr-online/" class="nav-tool">Online OCR</a></li>
+      <li><a href="/install/" aria-current="page">Install</a></li>
+      <li><a href="/python/">Python</a></li>
+      <li><a href="/libraries/">Libraries</a></li>
+      <li><a href="/pdf/">PDF</a></li>
+      <li><a href="/train/">Train</a></li>
+      <li><a href="/api/">API</a></li>
+      <li><a href="/doc/">Docs</a></li>
+      <li><a href="/about/">About</a></li>
+    </ul>
+    <div class="nav-act">
+      <div class="lang-pick" data-lang>
+        <button class="icon-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Change language">EN</button>
+        <ul class="lang-menu" id="lang-menu" role="list" hidden>
+          <li><a href="/install/" hreflang="en" aria-current="page">English <span>en</span></a></li>
+          <li><a href="/es/install/" hreflang="es" lang="es">Español <span>es</span></a></li>
+          <li><a href="/pt/install/" hreflang="pt" lang="pt">Português <span>pt</span></a></li>
+          <li><a href="/de/install/" hreflang="de" lang="de">Deutsch <span>de</span></a></li>
+          <li><a href="/fr/install/" hreflang="fr" lang="fr">Français <span>fr</span></a></li>
+          <li><a href="/it/install/" hreflang="it" lang="it">Italiano <span>it</span></a></li>
+          <li><a href="/ja/install/" hreflang="ja" lang="ja">日本語 <span>ja</span></a></li>
+          <li><a href="/zh/install/" hreflang="zh" lang="zh">简体中文 <span>zh</span></a></li>
+          <li><a href="/tr/install/" hreflang="tr" lang="tr">Türkçe <span>tr</span></a></li>
+          <li><a href="/id/install/" hreflang="id" lang="id">Bahasa Indonesia <span>id</span></a></li>
+        </ul>
+      </div>
+      <a class="icon-btn gh" href="https://github.com/tesseract-ocr/tesseract" rel="noopener noreferrer">GitHub</a>
+      <button id="theme-toggle" class="icon-btn theme-toggle" aria-label="Toggle light or dark theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
+      <button class="icon-btn nav-menu" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <span class="nav-progress" aria-hidden="true"></span>
+</nav>
+
+<main id="main-content">
+<div class="g-layout">
+<article class="g-article">
+  <header class="g-hero">
+    <div class="meta">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Install</li></ol></nav>
+      <span class="label page-updated">Last updated: <time datetime="2026-11-28">November 28, 2026</time></span>
+    </div>
+    <div class="badge"><i aria-hidden="true"></i>Developer Guide</div>
+    <h1 data-conf="conf 94.7">Install Tesseract OCR<br> <span class="rec">in minutes.</span></h1>
+    <p class="hero-sub">A complete, tested installation guide for <strong>Windows, macOS, Linux, WSL2, Docker and Conda</strong> — including PATH setup, language data, verification and the fixes for the errors people actually hit.</p>
+
+    <!-- Tested-on box: values from install/*/meta.json and RUN.txt in the test repo -->
+    <aside class="tested" aria-label="Tested on">
+      <div class="tested-h"><span class="label">Tested on · 2026-11-28</span><a href="/lab/install/">test kit + raw logs →</a></div>
+      <ul>
+        <li><b>Windows Server 2025 Datacenter build 26100</b><span>GitHub windows-latest · AMD EPYC 7763 · 4 vCPU · admin</span><span>run 46111322857</span></li>
+        <li><b>macOS 26.7.2 arm64 · macOS 15.7.9 x86_64</b><span>Apple M1 (Virtual), 3 cores · Intel Core i7-8700B, 4 cores</span><span>runs 46111320475 (Terminal captures), 46111325148 (MacPorts); source build to completion: 44262564368 (2026-11-18)</span></li>
+        <li><b>10 Linux containers + WSL2</b><span>ubuntu-24.04 runner · Intel Xeon 6975P-C · 4 cores</span><span>run 46111318072</span></li>
+      </ul>
+    </aside>
+
+    <details class="toc-inline"><summary class="label">On this page</summary>
+      <ol class="toc" data-toc>
+        <li><a href="#quickstart-heading">Quick install (one command)</a></li><li><a href="#method-heading">Which installation method should I use?</a></li><li><a href="#video-heading">Video: install Tesseract and fix “not recognized”</a></li><li><a href="#win-heading">Install on Windows</a></li><li><a href="#mac-heading">Install on macOS</a></li><li><a href="#linux-heading">Install on Linux</a></li><li><a href="#wsl-heading">Install on Windows with WSL2</a></li><li><a href="#docker-heading">Install with Docker</a></li><li><a href="#conda-heading">Install with Conda</a></li><li><a href="#lang-heading">Install language data (tessdata)</a></li><li><a href="#verify-heading">Verify the installation</a></li><li><a href="#upgrade-heading">Upgrade, manage and uninstall</a></li><li><a href="#trouble-heading">Troubleshooting</a></li><li><a href="#faq-heading">Installation FAQ</a></li><li><a href="#related-heading">Next steps</a></li>
+      </ol>
+    </details>
+  </header>
+
+  <!-- Ezoic slot 101 (top_of_page) — position unchanged -->
+  <div class="ezoic-ad-wrapper ad-frame ad-top"><div id="ezoic-pub-ad-placeholder-101"></div></div>
+
+  <section class="g-sec" aria-labelledby="quickstart-heading">
+    <span class="sec-ix">Step 1</span>
+    <h2 id="quickstart-heading">Quick install (one command)</h2>
+    <p>Copy the command for your platform. Language data and PATH notes follow below.</p>
+    <div class="os-pick">
+      <div class="seg" role="group" aria-label="Your operating system" data-os-pick>
+        <button type="button" aria-pressed="false" data-os="windows">Windows</button><button type="button" aria-pressed="false" data-os="macos">macOS</button><button type="button" aria-pressed="false" data-os="linux">Linux</button>
+      </div>
+      <span class="detected" data-os-detected hidden>auto-detected: <b data-os-name="windows" hidden>Windows</b><b data-os-name="macos" hidden>macOS</b><b data-os-name="linux" hidden>Linux</b></span>
+    </div>
+    <div class="qs">
+      <div class="qs-card" data-os="windows">
+        <div><div class="qs-t"><h3 id="qs-windows">Windows</h3><span class="you">your OS</span></div><p>winget gives the UB Mannheim 5.5.3 build. Then add it to PATH (below).</p></div>
+        <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">powershell</div><button class="copy" data-copy="qs-win">Copy</button></div><pre class="term-b" id="qs-win"><span class="p">&gt; </span>winget install --id tesseract-ocr.tesseract -e</pre></div>
+      </div>
+      <div class="qs-card" data-os="macos">
+        <div><div class="qs-t"><h3 id="qs-macos">macOS</h3><span class="you">your OS</span></div><p>Homebrew on Apple Silicon: 5.5.5 in 37 s. Intel Macs: see MacPorts.</p></div>
+        <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">zsh</div><button class="copy" data-copy="qs-mac">Copy</button></div><pre class="term-b" id="qs-mac"><span class="p">$ </span>brew install tesseract</pre></div>
+      </div>
+      <div class="qs-card" data-os="linux">
+        <div><div class="qs-t"><h3 id="qs-ubuntu">Ubuntu / Debian</h3><span class="you">your OS</span></div><p>Available in the standard repositories (5.3.4 on Ubuntu 24.04).</p></div>
+        <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="qs-linux">Copy</button></div><pre class="term-b" id="qs-linux"><span class="p">$ </span>sudo apt install tesseract-ocr</pre></div>
+      </div>
+    </div>
+    <p class="small">Searching for <code>winget install UB-Mannheim.TesseractOCR</code>? That id still works, but on 2026-11-28 it installed <strong>5.4.0.20240606</strong>; the newer UB Mannheim build 5.5.3.20260724 is published under the id <code>tesseract-ocr.tesseract</code>. Neither winget package sets PATH.</p>
+    <span class="src">Source: <a href="/lab/install/windows/">install/windows</a> (winget/log.txt, winget-tesseract-ocr/log.txt) · <a href="/lab/install/macos/">install/macos</a> · <a href="/lab/install/linux/">install/linux</a> · 2026-11-28</span>
+  </section>
+
+  <!-- Ezoic slot 109 (under_first_paragraph) — position unchanged -->
+  <div class="ezoic-ad-wrapper ad-frame ad-reserve"><div id="ezoic-pub-ad-placeholder-109"></div></div>
+
+  <section class="g-sec" aria-labelledby="method-heading">
+    <h2 id="method-heading">Which installation method should I use?</h2>
+    <p>Pick the row that matches your environment. The rest of this guide covers each in detail.</p>
+    <ul class="list">
+      <li><strong>Windows desktop:</strong> the UB Mannheim installer (<code>tesseract-ocr-w64-setup-5.5.3.20260724.exe</code>) or <code>winget install --id tesseract-ocr.tesseract -e</code>, then add <code>C:\Program Files\Tesseract-OCR</code> to your Path. If you already use Chocolatey or Scoop, they are the only methods that set PATH for you.</li>
+      <li><strong>Mac with Apple Silicon:</strong> <code>brew install tesseract</code> (Tesseract 5.5.5 in our test). <strong>Intel Mac:</strong> MacPorts, because Homebrew now compiles everything from source there (about 84 minutes in our test).</li>
+      <li><strong>Linux:</strong> your distribution's package. It decides the version: 4.1.1 on Ubuntu 22.04, 5.3.4 on Ubuntu 24.04, 5.5.5 on Arch, 5.5.4 on Fedora and openSUSE Tumbleweed.</li>
+      <li><strong>Python projects and no admin rights:</strong> conda-forge (5.5.4, 125 languages included).</li>
+    </ul>
+    <ul class="kpis" aria-label="Key results of the install tests">
+      <li><b class="bad">2 of 5</b><span>Windows installers that set PATH (only Chocolatey and Scoop)</span></li>
+      <li><b class="bad">3</b><span>installs that ship no language at all (Alpine, Scoop, MacPorts)</span></li>
+      <li><b class="good">37 s</b><span>brew install tesseract on Apple Silicon</span></li>
+      <li><b class="bad">~84 min</b><span>the same command on an Intel Mac</span></li>
+    </ul>
+    <h3 id="method-compare">Every method we tested, side by side</h3>
+    <p>One fresh machine or container per row. <em>Time</em> is the install steps you must run before OCR works (package index refresh, install, the extra language package where needed); for the Windows wizard it is only the Installing page. Single runs on data-centre networks, so expect longer downloads at home.</p>
+    <div class="table-wrap"><table aria-label="Tesseract install methods compared">
+      <thead><tr><th>Method · tested on</th><th>Tesseract</th><th>Time (s)</th><th>Download / installed</th><th>PATH set?</th><th>Languages</th></tr></thead>
+      <tbody>
+        <tr><td>UB Mannheim installer, default<span class="t-sub">Windows Server 2025 Datacenter build 26100</span></td><td>5.5.3.20260724</td><td>4.0</td><td>26.6 MB / 116.4 MB</td><td>no</td><td>eng, osd</td></tr>
+        <tr><td>UB Mannheim installer, all script + language data<span class="t-sub">Windows Server 2025 Datacenter build 26100</span></td><td>5.5.3.20260724</td><td>79.4</td><td>26.6 MB + downloads / 800.9 MB</td><td>no</td><td>124 traineddata</td></tr>
+        <tr><td><code>winget</code> <code>UB-Mannheim.TesseractOCR</code><span class="t-sub">Windows Server 2025 Datacenter build 26100</span></td><td><strong>5.4.0.20240606</strong></td><td>10.4</td><td>50.2 MB / 249.4 MB</td><td>no</td><td>eng, osd</td></tr>
+        <tr><td><code>winget</code> <code>tesseract-ocr.tesseract</code><span class="t-sub">Windows Server 2025 Datacenter build 26100</span></td><td>5.5.3.20260724</td><td>9.8</td><td>26.6 MB / 116.4 MB</td><td>no</td><td>eng, osd</td></tr>
+        <tr><td>Chocolatey <code>tesseract</code><span class="t-sub">Windows Server 2025 Datacenter build 26100</span></td><td>5.5.3.20260724</td><td>15.8</td><td>n/c / 116.4 MB</td><td><strong>yes</strong></td><td>eng, osd</td></tr>
+        <tr><td>Scoop <code>tesseract</code> + <code>tesseract-languages</code><span class="t-sub">Windows Server 2025 Datacenter build 26100</span></td><td>5.5.3.20260724</td><td>8.1 + 52.8</td><td>n/c / 101.3 MB + 700.4 MB</td><td><strong>yes</strong></td><td><strong>none</strong>, then 162</td></tr>
+        <tr><td>WSL2 Ubuntu 24.04 + apt<span class="t-sub">Windows Server 2025 Datacenter build 26100, WSL 3.0.5.0</span></td><td>5.3.4</td><td>10.1 + 6.8</td><td>9,144 kB / 23.7 MB</td><td>Linux side only</td><td>eng, osd</td></tr>
+        <tr><td>Homebrew <code>tesseract</code><span class="t-sub">macOS 26.7.2 arm64</span></td><td>5.5.5</td><td>37.3</td><td>n/c / 25 MB</td><td>yes (already)</td><td>eng, osd</td></tr>
+        <tr><td>Homebrew <code>tesseract-lang</code><span class="t-sub">macOS 26.7.2 arm64</span></td><td>(languages)</td><td>13.3</td><td>n/c / 654 MB</td><td>–</td><td>162</td></tr>
+        <tr><td>Homebrew <code>tesseract</code><span class="t-sub">macOS 15.7.9 x86_64 (Intel)</span></td><td>5.5.4, built from source (2026-11-18 run)</td><td>~5,019</td><td>n/c / 25.9 MB</td><td>not checked</td><td>eng, osd</td></tr>
+        <tr><td>MacPorts <code>tesseract</code> + <code>tesseract-eng</code><span class="t-sub">macOS 26.7.2 arm64</span></td><td>5.5.3</td><td>22 + 7</td><td>n/c / 420 MB (all of /opt/local)</td><td>not tested</td><td><strong>none</strong>, then eng</td></tr>
+        <tr><td>apt, <code>ubuntu:22.04</code><span class="t-sub">Ubuntu 22.04.5 LTS</span></td><td><strong>4.1.1</strong></td><td>9.63</td><td>27.2 MB / 85.9 MB</td><td>yes</td><td>eng, osd</td></tr>
+        <tr><td>apt, <code>ubuntu:24.04</code><span class="t-sub">Ubuntu 24.04.5 LTS</span></td><td>5.3.4</td><td>14.14</td><td>32.3 MB / 96.3 MB</td><td>yes</td><td>eng, osd</td></tr>
+        <tr><td>apt + PPA <code>alex-p/tesseract-ocr5</code><span class="t-sub">Ubuntu 24.04.5 LTS</span></td><td>5.5.1</td><td>27.96</td><td>15.4 MB / 41.9 MB</td><td>yes</td><td>eng, osd</td></tr>
+        <tr><td>apt, <code>debian:12</code><span class="t-sub">Debian 12 (bookworm)</span></td><td>5.3.0</td><td>9.27</td><td>36.9 MB / 120 MB</td><td>yes</td><td>eng, osd</td></tr>
+        <tr><td>apt, <code>debian:13</code><span class="t-sub">Debian 13 (trixie)</span></td><td>5.5.0</td><td>11.63</td><td>37.4 MB / 126 MB</td><td>yes</td><td>eng, osd</td></tr>
+        <tr><td>dnf, <code>fedora:latest</code><span class="t-sub">Fedora Linux 45</span></td><td>5.5.4</td><td>5.73</td><td>6 MiB / 14 MiB</td><td>yes</td><td>eng</td></tr>
+        <tr><td>pacman, <code>archlinux</code><span class="t-sub">Arch Linux</span></td><td>5.5.5</td><td>1.70</td><td>18.57 MiB / 61.30 MiB</td><td>yes</td><td>eng, osd</td></tr>
+        <tr><td>zypper, <code>opensuse/tumbleweed</code><span class="t-sub">openSUSE Tumbleweed</span></td><td>5.5.4</td><td>16.53</td><td>24.1 MiB / 72.9 MiB</td><td>yes</td><td>eng</td></tr>
+        <tr><td>apk, <code>alpine</code><span class="t-sub">Alpine Linux v3.24</span></td><td>5.5.2</td><td>1.24</td><td>n/c / 63.5 MiB (rootfs)</td><td>yes</td><td><strong>none</strong>, then eng</td></tr>
+        <tr><td>conda-forge, <code>miniforge3</code><span class="t-sub">Ubuntu 24.04.5 LTS (image base)</span></td><td>5.5.4</td><td>9.50</td><td>178.2 MB / 387.0 MiB</td><td>yes (env)</td><td>125</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/install/SUMMARY.md">install/SUMMARY.md</a> (generated from each run's result.json, log.txt and session.cast); Linux rows: <a href="/lab/install/linux/results/">install/linux/results/&lt;distro&gt;/steps.tsv</a> and session.log of run 46111318072 · n/c = the tool did not print it · Installed = what the package manager reports, or the size of the install folder · 2026-11-28 (Windows, macOS, Linux); UB Mannheim wiki check 2026-11-18</span>
+    <div class="check"><span class="label">We checked · what this page said before</span>
+      <p>This guide used to say UB Mannheim builds come "in both 64-bit and 32-bit", that you could use a "portable build" without admin rights, and that <code>winget install UB-Mannheim.TesseractOCR</code> was the way to get the current version. None of that holds today. The UB Mannheim wiki says "32 bit installer is no longer provided" (since 2023-04-01) and lists only the 64-bit <code>tesseract-ocr-w64-setup</code> installers, with no portable build. The winget id <code>UB-Mannheim.TesseractOCR</code> is stuck at 5.4.0.20240606.</p>
+      <span class="src">Source: <a href="/lab/install/windows/ub-mannheim/">install/windows/ub-mannheim</a> (wiki-Home.md, captured 2026-11-18) · <a href="/lab/install/windows/winget/">install/windows/winget</a> (log.txt)</span>
+    </div>
+  </section>
+
+  <!-- Explainer video (Humix / open.video) -->
+  <section class="g-sec" id="video" aria-labelledby="video-heading">
+    <h2 id="video-heading">Video: install Tesseract and fix “not recognized”</h2>
+    <p>A 4-minute walkthrough for Windows, macOS and Linux, including the PATH setup most guides skip.</p>
+    <figure class="video" style="margin:0">
+      <div class="video-frame"><script data-ezscrex="false" data-cfasync="false">(window.openVideoPlayers = window.openVideoPlayers || []).push({target: document.currentScript, videoID: 'd8hyjv_5aru'});</script></div>
+      <figcaption class="label">4:05 · English narration with on-screen captions</figcaption>
+    </figure>
+    <script async data-ezscrex="false" data-cfasync="false" src="https://open.video/video.js"></script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Install Tesseract OCR on Windows, Mac & Linux (Fix 'Not Recognized')", "description": "Typed tesseract and got “not recognized”? This step-by-step screen recording installs Tesseract OCR the right way on Windows (winget or the UB Mannheim installer), macOS (Homebrew) and Linux (apt, dnf, pacman), adds it to your PATH, installs extra languages, verifies the install and fixes the three most common errors.", "thumbnailUrl": ["https://video-meta.open.video/poster/Ahrm_D8cwZY4/t1792131558_poster.005.jpg"], "uploadDate": "2026-10-16T06:16:13+00:00", "duration": "PT4M5S", "embedUrl": "https://open.video/embed?contentId=d8hyjv_5aru", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://tesseractocr.org/#organization", "name": "TesseractOCR.org", "url": "https://tesseractocr.org/"}}</script>
+    <p class="small">The video was recorded before our November 2026 tests; where versions differ, the numbers on this page are the current ones.</p>
+  </section>
+
+  <section class="g-sec" id="windows" aria-labelledby="win-heading">
+    <span class="sec-ix">Windows</span>
+    <h2 id="win-heading">Install on Windows</h2>
+    <p>Tesseract is not trivially compiled on Windows. Use the community installer or a package manager, then add it to your PATH.</p>
+    <p>Everything in this section was captured on a GitHub Actions runner with <strong>Windows Server 2025 Datacenter build 26100</strong>, logged in as an administrator. It is a server edition, not Windows 11 or Windows 10: we could not test the desktop editions, a browser download or an account without admin rights.</p>
+
+    <h3 id="win-current">Which Windows installer is current?</h3>
+    <p>The newest Windows build is <strong>5.5.3.20260724</strong>, made by UB Mannheim. When we checked on 2026-11-18, Tesseract 5.5.4 (released 2026-10-28) had no Windows installer; Tesseract 5.5.5 (released 2026-11-26) came after that check, so we have not looked for a 5.5.5 installer. Where you look decides which version you find:</p>
+    <div class="table-wrap"><table aria-label="Where the UB Mannheim Windows installer is published">
+      <thead><tr><th>Place</th><th>Newest Windows installer there (2026-11-18)</th></tr></thead>
+      <tbody>
+        <tr><td><a class="text-link" href="https://github.com/UB-Mannheim/tesseract/wiki" rel="noopener noreferrer">UB Mannheim wiki</a></td><td><code>tesseract-ocr-w64-setup-5.5.3.20260724.exe</code> (64 bit). The link points to an asset of the upstream tesseract-ocr/tesseract 5.5.3 release.</td></tr>
+        <tr><td><a class="text-link" href="https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.3" rel="noopener noreferrer">tesseract-ocr/tesseract release 5.5.3</a></td><td><code>tesseract-ocr-w64-setup-5.5.3.20260724.exe</code>, 26,573,224 bytes</td></tr>
+        <tr><td>UB-Mannheim/tesseract GitHub releases</td><td><code>tesseract-ocr-w64-setup-5.4.0.20240606.exe</code> ("latest" there; nothing newer)</td></tr>
+        <tr><td>digi.bib.uni-mannheim.de/tesseract/</td><td><code>tesseract-ocr-w64-setup-5.4.0.20240606.exe</code></td></tr>
+        <tr><td>winget</td><td><code>tesseract-ocr.tesseract</code> = 5.5.3 · <code>UB-Mannheim.TesseractOCR</code> = 5.4.0.20240606</td></tr>
+        <tr><td>Chocolatey · Scoop</td><td><code>tesseract</code> 5.5.3.20260724 in both</td></tr>
+      </tbody></table></div>
+    <p class="small">SHA-256 of <code>tesseract-ocr-w64-setup-5.5.3.20260724.exe</code> (GitHub's digest and our download agree):</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">sha256</div></div><pre class="term-b">bee9e3434bd94fd65387d9be28cd467a41f61b1275383b55b0f59a1331270ae4</pre></div>
+    <span class="src">Source: <a href="/lab/install/windows/ub-mannheim/">install/windows/ub-mannheim</a> (wiki-Home.md, upstream-releases.json, releases.json, digi-listing.txt) · <a href="/lab/install/windows/gui-default/">gui-default/download.txt</a> · 2026-11-18</span>
+
+    <h3 id="win-installer">Option A — UB Mannheim installer (recommended)</h3>
+    <p>The <a class="text-link" href="https://github.com/UB-Mannheim/tesseract/wiki" rel="noopener noreferrer">UB Mannheim project</a> publishes the de facto standard Windows builds for Tesseract 5.x. Current builds are 64-bit only. The installer includes the training tools and lets you select additional language data during setup. After a setup-language dialog, the wizard has nine pages: Welcome, License Agreement, Choose Users, Choose Components, Choose Install Location, Choose Start Menu Folder, Installing, Installation Complete and Completing Tesseract-OCR Setup.</p>
+    <ol class="steps-list">
+      <li><span>Download <code>tesseract-ocr-w64-setup-5.5.3.20260724.exe</code> (26.6 MB) from the UB Mannheim wiki. Older guides call it <code>tesseract-ocr-w64-setup-5.x.exe</code>.</span></li>
+      <li><span>Run the installer. When prompted for components, tick the languages you need (or all of them). The default installs English and OSD only.</span></li>
+      <li><span>Install to the default location, <code>C:\Program Files\Tesseract-OCR</code>.</span></li>
+      <li><span>Add that folder to your <strong>PATH</strong> (see below), then restart your terminal. The installer does not do it.</span></li>
+    </ol>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/tesseract-ocr-windows-installer-components-default-vs-all-languages.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/tesseract-ocr-windows-installer-components-default-vs-all-languages.webp 1x">
+        <img src="/assets/img/install/tesseract-ocr-windows-installer-components-default-vs-all-languages.jpg" width="820" height="357" loading="lazy" decoding="async"
+             alt="UB Mannheim Tesseract 5.5.3 installer, Choose Components: default needs 96.9 MB; with all language data ticked, 728.7 MB">
+      </picture>
+      <figcaption><span class="label">Fig. 1</span><span>The Choose Components page: the defaults install English and OSD only (Space required: 96.9 MB); ticking the additional script and language data raises it to 728.7 MB.</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100 · Tesseract 5.5.3.20260724 · 2026-11 · <a href="/lab/install/windows/">install/windows</a></small></figcaption>
+    </figure>
+    <p>With every script and language ticked, the installer downloads the data while it runs: the Installing page took 79.4 s instead of 4.0 s on our runner, and the folder grew from 116.4 MB (2 traineddata files) to <strong>800.9 MB with 124 traineddata files</strong>.</p>
+    <figure class="fig" style="max-width:500px">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/tesseract-ocr-windows-installer-downloading-language-data.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/tesseract-ocr-windows-installer-downloading-language-data.webp 1x">
+        <img src="/assets/img/install/tesseract-ocr-windows-installer-downloading-language-data.jpg" width="500" height="422" loading="lazy" decoding="async"
+             alt="Tesseract-OCR 5.5.3.20260724 setup, Installing page: progress bar with the status Downloading fry language file">
+      </picture>
+      <figcaption><span class="label">Fig. 2</span><span>With the additional languages ticked, the installer downloads each traineddata file during the Installing step (79.4 s on our runner, 4.0 s without them).</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100 · Tesseract 5.5.3.20260724 · 2026-11 · <a href="/lab/install/windows/gui-all/">install/windows/gui-all</a></small></figcaption>
+    </figure>
+    <figure class="fig" style="max-width:500px">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/tesseract-ocr-windows-installer-install-location-program-files.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/tesseract-ocr-windows-installer-install-location-program-files.webp 1x">
+        <img src="/assets/img/install/tesseract-ocr-windows-installer-install-location-program-files.jpg" width="500" height="422" loading="lazy" decoding="async"
+             alt="Tesseract-OCR 5.5.3.20260724 setup, Choose Install Location page with the default folder C:\Program Files\Tesseract-OCR">
+      </picture>
+      <figcaption><span class="label">Fig. 3</span><span>The default destination is C:\Program Files\Tesseract-OCR. This is the folder you add to PATH later.</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100 · Tesseract 5.5.3.20260724 · 2026-11 · <a href="/lab/install/windows/gui-default/">install/windows/gui-default</a></small></figcaption>
+    </figure>
+
+    <h3 id="win-packages">Option B — package managers</h3>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">powershell</div><button class="copy" data-copy="win-pm">Copy</button></div><pre class="term-b" id="win-pm"><span class="p">&gt; </span>winget search tesseract
+<span class="p">&gt; </span>winget install --id tesseract-ocr.tesseract -e   <span class="c"># 5.5.3.20260724</span>
+<span class="p">&gt; </span>winget install UB-Mannheim.TesseractOCR          <span class="c"># still 5.4.0.20240606</span>
+<span class="p">&gt; </span>scoop install tesseract tesseract-languages      <span class="c"># sets PATH; no languages without the second package</span>
+<span class="p">&gt; </span>choco install tesseract                          <span class="c"># sets PATH</span></pre></div>
+    <p class="small">Package IDs change over time — run <code>winget search tesseract</code> or <code>scoop search tesseract</code> first if a command is not found. This is what <code>winget search tesseract</code> printed on our runner (two ids, two versions):</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">winget v1.11.510 · captured 2026-11-28</div></div><pre class="term-b" style="white-space:pre;overflow-x:auto" tabindex="0">Name                                   Id                            Version        Match              Source
+--------------------------------------------------------------------------------------------------------------
+Tesseract (Matrix)                     9NZ8V8TCNVJW                  Unknown                           msstore
+Tesseract VR                           9N2Q3RN2DWH7                  Unknown                           msstore
+Tesseract                              Tesseract.Tesseract.Stable    2014.05.12                        winget
+Tesseract-OCR - open source OCR engine tesseract-ocr.tesseract       5.5.3          Moniker: tesseract winget
+Tesseract-OCR - open source OCR engine UB-Mannheim.TesseractOCR      5.4.0.20240606 Moniker: tesseract winget
+NormCap                                dynobo.NormCap                0.6.0          Tag: tesseract     winget
+gImageReader                           SandroMani.gImageReader       3.4.5          Tag: tesseract     winget
+UWP → MM MIDI Adapter                  TesseractCat.UWP-MIDI-Adapter 0.1.0                             winget</pre></div>
+    <ul class="list">
+      <li><strong>Chocolatey</strong> printed <code>PATH environment variable does not have C:\Program Files\Tesseract-OCR in it. Adding...</code> and a new shell found <code>tesseract</code>.</li>
+      <li><strong>Scoop</strong> installs into your user profile (<code>~\scoop\apps\tesseract</code>), adds <code>~\scoop\shims</code> to the user Path and sets <code>TESSDATA_PREFIX</code>, but ships <strong>no language</strong>: OCR fails with <code>Error opening data file …\scoop\persist\tesseract\tessdata/eng.traineddata</code> until you run <code>scoop install tesseract-languages</code> (162 languages, 700.4 MB).</li>
+      <li><strong>Both winget ids</strong> install into <code>C:\Program Files\Tesseract-OCR</code> and leave PATH alone, exactly like the GUI installer.</li>
+    </ul>
+    <span class="src">Source: <a href="/lab/install/windows/">install/windows</a> (winget/, winget-tesseract-ocr/, choco/, scoop/: result.json, log.txt) · Windows Server 2025 Datacenter build 26100 · one fresh runner per package manager</span>
+
+    <h3 id="win-path">Add Tesseract to the PATH (the step everyone misses)</h3>
+    <p>If you installed with the UB Mannheim installer, <code>tesseract</code> will not be found until its folder is on the PATH. The same is true after either <code>winget</code> install. A new Command Prompt says:</p>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/tesseract-not-recognized-cmd-windows-after-install.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/tesseract-not-recognized-cmd-windows-after-install.webp 1x">
+        <img src="/assets/img/install/tesseract-not-recognized-cmd-windows-after-install.jpg" width="639" height="230" loading="lazy" decoding="async"
+             alt="cmd after installing Tesseract: where tesseract finds no files and tesseract --version is not recognized as a command">
+      </picture>
+      <figcaption><span class="label">Fig. 4</span><span>A new cmd window right after the UB Mannheim install: the installer does not add Tesseract to PATH, so Windows cannot find it.</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100 · Tesseract 5.5.3.20260724 · 2026-11 · <a href="/lab/install/windows/gui-default/">install/windows/gui-default</a></small></figcaption>
+    </figure>
+    <p>We first followed the usual advice and edited the <strong>system</strong> Path. On our runner Windows refused: the system Path was already 2,516 characters, and the editor only accepts 2,047. A typical desktop has a much shorter Path and will not hit this, but if you see the message, use your <strong>user</strong> Path instead (it worked at 103 characters):</p>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/windows-system-path-too-large-2047-characters-tesseract.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/windows-system-path-too-large-2047-characters-tesseract.webp 1x">
+        <img src="/assets/img/install/windows-system-path-too-large-2047-characters-tesseract.jpg" width="820" height="481" loading="lazy" decoding="async"
+             alt="System Path editor with C:\Program Files\Tesseract-OCR added, then the error: values up to 2047 characters only">
+      </picture>
+      <figcaption><span class="label">Fig. 5</span><span>Adding the folder to the system Path failed on our runner because that Path was already 2,516 characters long, over the dialog&#x27;s 2,047 limit.</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100 · Tesseract 5.5.3.20260724 · 2026-11 · <a href="/lab/install/windows/gui-default/">install/windows/gui-default</a></small></figcaption>
+    </figure>
+    <ol class="steps-list">
+      <li><span>Open the Start Menu, search for <strong>Environment Variables</strong> and choose <em>Edit environment variables for your account</em> (or <em>Edit the system environment variables</em> → <strong>Environment Variables…</strong>).</span></li>
+      <li><span>Under <strong>User variables</strong> select <strong>Path</strong> and click <strong>Edit</strong>. (System variables → Path works too, unless it is longer than 2,047 characters.)</span></li>
+      <li><span>Click <strong>New</strong> and add <code>C:\Program Files\Tesseract-OCR</code>.</span></li>
+      <li><span>Click OK everywhere and fully restart your terminal (and any IDE) so the new PATH is picked up.</span></li>
+    </ol>
+    <figure class="fig" style="max-width:528px">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/windows-user-path-add-tesseract-ocr-folder.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/windows-user-path-add-tesseract-ocr-folder.webp 1x">
+        <img src="/assets/img/install/windows-user-path-add-tesseract-ocr-folder.jpg" width="528" height="531" loading="lazy" decoding="async"
+             alt="Edit environment variable dialog for the user Path with C:\Program Files\Tesseract-OCR added as a new entry">
+      </picture>
+      <figcaption><span class="label">Fig. 6</span><span>The fix that worked: add C:\Program Files\Tesseract-OCR to the user Path instead, click OK in every dialog and open a new terminal.</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100 · Tesseract 5.5.3.20260724 · 2026-11 · <a href="/lab/install/windows/gui-default/">install/windows/gui-default</a></small></figcaption>
+    </figure>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">verify</div><button class="copy" data-copy="win-verify">Copy</button></div><pre class="term-b" id="win-verify"><span class="p">&gt; </span>tesseract --version</pre></div>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/tesseract-version-cmd-windows-after-adding-path.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/tesseract-version-cmd-windows-after-adding-path.webp 1x">
+        <img src="/assets/img/install/tesseract-version-cmd-windows-after-adding-path.jpg" width="819" height="387" loading="lazy" decoding="async"
+             alt="New cmd window: where tesseract finds C:\Program Files\Tesseract-OCR\tesseract.exe; v5.5.3.20260724; languages eng, osd">
+      </picture>
+      <figcaption><span class="label">Fig. 7</span><span>After the PATH change a new cmd window finds tesseract.exe, prints v5.5.3.20260724 with Leptonica 1.87.0 and lists eng and osd.</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100 · Tesseract 5.5.3.20260724 · 2026-11 · <a href="/lab/install/windows/gui-default/">install/windows/gui-default</a></small></figcaption>
+    </figure>
+    <p class="small">Windows PowerShell and Python's <code>pytesseract</code> found Tesseract in a new window after the same change. Their "not found" messages before it are in <a class="text-link" href="#troubleshooting">Troubleshooting</a>.</p>
+  </section>
+
+  <!-- Ezoic slot 111 (mid_content) — position unchanged -->
+  <div class="ezoic-ad-wrapper ad-frame ad-mid"><div id="ezoic-pub-ad-placeholder-111"></div></div>
+
+  <section class="g-sec" id="macos" aria-labelledby="mac-heading">
+    <span class="sec-ix">macOS</span>
+    <h2 id="mac-heading">Install on macOS</h2>
+    <p>Homebrew is the right choice on Apple Silicon. On an Intel Mac it now builds everything from source, so use MacPorts there.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">zsh</div><button class="copy" data-copy="mac-all">Copy</button></div><pre class="term-b" id="mac-all"><span class="p">$ </span>brew install tesseract
+<span class="p">$ </span>brew install tesseract-lang   <span class="c"># all language data</span></pre></div>
+    <p class="small">Homebrew installs binaries under <code>/opt/homebrew/bin</code> on Apple Silicon and <code>/usr/local/bin</code> on Intel. Language data lives in the <code>tessdata</code> directory: <code>/opt/homebrew/share/tessdata/</code> on Apple Silicon, as <code>tesseract --list-langs</code> shows.</p>
+
+    <h3 id="mac-arm">Apple Silicon: Homebrew in 37 seconds</h3>
+    <p>This is the real Terminal session on <strong>macOS 26.7.2 (25G332) arm64</strong>. Homebrew poured ready-made arm64 bottles for 8 dependencies and Tesseract 5.5.5, and upgraded 2 more (glib, zstd). 30 of the 38 dependencies were already on the runner image, so a clean Mac downloads more.</p>
+    <div class="term replay" data-replay>
+      <div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">zsh — macOS 26.7.2 (25G332) arm64 · captured 2026-11-28</div></div>
+      <pre class="term-b" tabindex="0" aria-label="Terminal transcript: brew install tesseract on macOS 26.7.2 arm64, then tesseract --version, --list-langs and OCR of a receipt"><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">% </span><span class="tl-t">export HOMEBREW_NO_AUTO_UPDATE=1</span></span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">% </span><span class="tl-t">time brew install tesseract</span></span><span class="tl-l tl-fast" data-k="fast">==&gt; Downloading bottle manifests</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest tesseract (5.5.5)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Would install 1 formula:</span><span class="tl-l tl-fast" data-k="fast">tesseract 5.5.5 (10.3MB)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Would install 8 dependencies for tesseract:</span><span class="tl-l tl-fast" data-k="fast">openjpeg    2.5.4_1</span><span class="tl-l tl-fast" data-k="fast">leptonica   1.87.0</span><span class="tl-l tl-fast" data-k="fast">libb2       0.98.1</span><span class="tl-l tl-fast" data-k="fast">libarchive  3.8.11</span><span class="tl-l tl-fast" data-k="fast">fribidi     1.0.18</span><span class="tl-l tl-fast" data-k="fast">libdatrie   0.2.14</span><span class="tl-l tl-fast" data-k="fast">libthai     0.1.30</span><span class="tl-l tl-fast" data-k="fast">pango       1.58.2</span><span class="tl-l tl-fast" data-k="fast">==&gt; Would upgrade 2 dependencies for tesseract:</span><span class="tl-l tl-fast" data-k="fast">glib  2.90.1  -&gt; 2.90.2</span><span class="tl-l tl-fast" data-k="fast">zstd  1.5.7_1 -&gt; 1.6.0</span><span class="tl-l tl-fast" data-k="fast">==&gt; Fetching downloads for: tesseract</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest zstd (1.6.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest glib (2.90.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest openjpeg (2.5.4_1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest leptonica (1.87.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libb2 (0.98.1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libarchive (3.8.11)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle leptonica (1.87.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest fribidi (1.0.18)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libb2 (0.98.1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libdatrie (0.2.14)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libthai (0.1.30)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle zstd (1.6.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle openjpeg (2.5.4_1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle tesseract (5.5.5)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest pango (1.58.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle glib (2.90.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle fribidi (1.0.18)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libdatrie (0.2.14)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libarchive (3.8.11)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle pango (1.58.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libthai (0.1.30)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing dependencies for tesseract: glib, zstd, openjpeg, leptonica, libb2, libarchive, fribidi, libdatrie, libthai and pango</span><span class="tl-l tl-fast" data-k="fast">==&gt; Upgrading tesseract dependency: glib (2.90.1 -&gt; 2.90.2)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring glib--2.90.2.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/glib/2.90.2: 502 files, 40.1MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Upgrading tesseract dependency: zstd (1.5.7_1 -&gt; 1.6.0)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring zstd--1.6.0.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/zstd/1.6.0: 35 files, 2.7MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: openjpeg (2.5.4_1)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring openjpeg--2.5.4_1.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/openjpeg/2.5.4_1: 518 files, 14.9MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: leptonica (1.87.0)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring leptonica--1.87.0.arm64_tahoe.bottle.1.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/leptonica/1.87.0: 55 files, 7.1MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libb2 (0.98.1)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libb2--0.98.1.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libb2/0.98.1: 9 files, 112.7KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libarchive (3.8.11)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libarchive--3.8.11.arm64_tahoe.bottle.1.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libarchive/3.8.11: 65 files, 4.1MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: fribidi (1.0.18)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring fribidi--1.0.18.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/fribidi/1.0.18: 69 files, 763.1KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libdatrie (0.2.14)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libdatrie--0.2.14.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libdatrie/0.2.14: 20 files, 276.1KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libthai (0.1.30)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libthai--0.1.30.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libthai/0.1.30: 30 files, 955KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: pango (1.58.2)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring pango--1.58.2.arm64_tahoe.bottle.1.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/pango/1.58.2: 69 files, 3.7MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring tesseract--5.5.5.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/tesseract/5.5.5: 74 files, 26.5MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Caveats</span><span class="tl-l tl-fast" data-k="fast">==&gt; tesseract</span><span class="tl-l tl-fast" data-k="fast">This formula contains only the &quot;eng&quot; and &quot;osd&quot; language data files.</span><span class="tl-l tl-fast" data-k="fast">If you need any other supported languages, run `brew install tesseract-lang`.</span><span class="tl-l tl-fast" data-k="fast">brew install tesseract  36.88s user 16.18s system 142% cpu 37.285 total</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">% </span><span class="tl-t">which tesseract</span></span><span class="tl-l tl-out" data-k="out">/opt/homebrew/bin/tesseract</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">% </span><span class="tl-t">tesseract --version</span></span><span class="tl-l tl-out" data-k="out">tesseract 5.5.5</span><span class="tl-l tl-out" data-k="out"> leptonica-1.87.0</span><span class="tl-l tl-out" data-k="out">  libgif 5.2.2 : libjpeg 8d (libjpeg-turbo 3.1.3) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.2.12 : libwebp 1.6.0 : libopenjp2 2.5.4</span><span class="tl-l tl-out" data-k="out"> Found NEON</span><span class="tl-l tl-out" data-k="out"> Found libarchive 3.8.11 zlib/1.2.12 liblzma/5.8.4 bz2lib/1.0.8 liblz4/1.11.1 libzstd/1.6.0 expat/expat_2.7.4 CommonCrypto/system libb2/system</span><span class="tl-l tl-out" data-k="out"> Found libcurl/8.7.1 SecureTransport (LibreSSL/3.3.6) zlib/1.2.12 nghttp2/1.68.1</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">% </span><span class="tl-t">tesseract --list-langs</span></span><span class="tl-l tl-out" data-k="out">List of available languages in &quot;/opt/homebrew/share/tessdata/&quot; (2):</span><span class="tl-l tl-out" data-k="out">eng</span><span class="tl-l tl-out" data-k="out">osd</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">% </span><span class="tl-t">tesseract samples/receipt.png -</span></span><span class="tl-l tl-out" data-k="out">Estimating resolution as 246</span><span class="tl-l tl-out" data-k="out">CORNER MARKET</span><span class="tl-l tl-out" data-k="out">12 Harbour Street</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">Oat milk 1L 2.49</span><span class="tl-l tl-out" data-k="out">Sourdough loaf 3.80</span><span class="tl-l tl-out" data-k="out">Free-range eggs x6 2.95</span><span class="tl-l tl-out" data-k="out">Bananas 1.2kg 1.38</span><span class="tl-l tl-out" data-k="out">Dark chocolate 85% 2.20</span><span class="tl-l tl-out" data-k="out">Coffee beans 250g 6.50</span><span class="tl-l tl-out" data-k="out">SUBTOTAL 19.32</span><span class="tl-l tl-out" data-k="out">VAT 5% 0.97</span><span class="tl-l tl-out" data-k="out">TOTAL 20.29</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">CARD ****4821 APPROVED</span><span class="tl-l tl-out" data-k="out">Thank you for shopping!</span></pre>
+      <div class="replay-f"><span>log: install/macos/brew-macos-latest · prompt shortened to %</span><span class="ctl"><button type="button" data-act="replay">Replay</button><button type="button" data-act="skip">Show all</button></span></div>
+    </div>
+    <ul class="kpis" aria-label="Homebrew on Apple Silicon">
+      <li><b class="good">37.3 s</b><span><code>brew install tesseract</code> (bottles)</span></li>
+      <li><b>25 MB</b><span>Cellar folder, eng + osd</span></li>
+      <li><b>13.3 s · 654 MB</b><span><code>brew install tesseract-lang</code>: 162 languages</span></li>
+    </ul>
+    <span class="src">Source: <a href="/lab/install/macos/brew-macos-latest/">install/macos/brew-macos-latest</a> (macos-terminal-01…06 .log, log.txt) · macOS 26.7.2 arm64, Apple M1 (Virtual) · Homebrew 7.0.15 · run 46111320475 · 2026-11-28</span>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/homebrew-install-tesseract-apple-silicon-terminal.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/homebrew-install-tesseract-apple-silicon-terminal.webp 1x">
+        <img src="/assets/img/install/homebrew-install-tesseract-apple-silicon-terminal.jpg" width="806" height="594" loading="lazy" decoding="async"
+             alt="macOS Terminal: brew install tesseract pours arm64 bottles for 8 dependencies and Tesseract 5.5.5 in 37.285 s total">
+      </picture>
+      <figcaption><span class="label">Fig. 8</span><span>On Apple Silicon, brew install tesseract pours ready-made bottles: Tesseract 5.5.5 with English and OSD in 37.3 seconds.</span><small>Tested on GitHub Actions macos-latest, macOS 26.7.2 (25G332) arm64, Apple M1 (Virtual) · Tesseract 5.5.5 · 2026-11 · <a href="/lab/install/macos/brew-macos-latest/">install/macos/brew-macos-latest</a></small></figcaption>
+    </figure>
+
+    <h3 id="mac-intel">Intel Macs: Homebrew compiles from source</h3>
+    <p>On <strong>macOS 15.7.9 x86_64</strong> (Intel Core i7-8700B) Homebrew warned: "Homebrew no longer builds bottles for this configuration. Consider MacPorts, which provides binary packages for this macOS version" and "This is a Tier 3 configuration". <code>brew install tesseract</code> then built 29 formulae from source and took about <strong>84 minutes</strong> (5,019 s) to produce Tesseract 5.5.4, and still exited with an error after post-install warnings ("The post-install step did not complete successfully"). That full build ran on 2026-11-18, when Homebrew's newest Tesseract was 5.5.4; we did not repeat it to completion. When we repeated the Terminal capture on 2026-11-28, Homebrew resolved to Tesseract 5.5.5 and was still compiling after 30 minutes.</p>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/homebrew-tesseract-intel-mac-compiling-from-source.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/homebrew-tesseract-intel-mac-compiling-from-source.webp 1x">
+        <img src="/assets/img/install/homebrew-tesseract-intel-mac-compiling-from-source.jpg" width="794" height="547" loading="lazy" decoding="async"
+             alt="macOS Terminal on an Intel Mac: brew install tesseract compiling libpng, freetype, readline and sqlite from source">
+      </picture>
+      <figcaption><span class="label">Fig. 9</span><span>On an Intel Mac, Homebrew has no bottles any more and compiles the dependency chain; after 30 minutes this window was still building.</span><small>Tested on GitHub Actions macos-15-intel, macOS 15.7.9 (24G830) x86_64, Intel Core i7-8700B · Tesseract 5.5.4 · 2026-11 · <a href="/lab/install/macos/brew-macos-15-intel/">install/macos/brew-macos-15-intel</a></small></figcaption>
+    </figure>
+
+    <h3 id="mac-macports">MacPorts alternative</h3>
+    <p>MacPorts installs binary packages: 22 s for <code>tesseract</code> 5.5.3 on macOS 26.7.2 arm64, after installing MacPorts itself. The <code>tesseract</code> port contains <strong>no language data</strong>: right after it, <code>--list-langs</code> printed <code>List of available languages in "/opt/local/share/tessdata/" (0):</code> and OCR failed with <code>Error opening data file /opt/local/share/tessdata/eng.traineddata</code>. Install a language port too (7 s for <code>tesseract-eng</code>):</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">zsh</div><button class="copy" data-copy="mac-ports">Copy</button></div><pre class="term-b" id="mac-ports"><span class="p">$ </span>sudo port install tesseract tesseract-eng
+<span class="p">$ </span>sudo port install tesseract-<em>langcode</em>   <span class="c"># e.g. tesseract-fra</span></pre></div>
+    <span class="src">Source: <a href="/lab/install/macos/">install/macos</a> (brew-macos-15-intel-full/brew-install.txt, actions-jobs.json; macports/macports.txt) · runs 46111325148 (MacPorts) and 46111320475 (Terminal capture), both 2026-11-28; source build to completion: run 44262564368, 2026-11-18</span>
+  </section>
+
+  <section class="g-sec" id="linux" aria-labelledby="linux-heading">
+    <span class="sec-ix">Linux</span>
+    <h2 id="linux-heading">Install on Linux</h2>
+    <p>Every major distribution ships Tesseract in its official repositories, but the version depends on the release. We installed it in a fresh official Docker container of each one:</p>
+    <div class="table-wrap"><table aria-label="Tesseract version by Linux distribution">
+      <thead><tr><th>Distribution · install command</th><th>Tesseract</th><th>Leptonica</th><th>Download / installed</th><th>Languages after install</th></tr></thead>
+      <tbody>
+        <tr><td>Ubuntu 22.04.5 LTS<span class="t-sub"><code>apt-get install -y tesseract-ocr</code></span></td><td><strong>4.1.1</strong></td><td>1.82.0</td><td>27.2 MB / 85.9 MB</td><td>eng, osd</td></tr>
+        <tr><td>Ubuntu 24.04.5 LTS<span class="t-sub"><code>apt-get install -y tesseract-ocr</code></span></td><td>5.3.4</td><td>1.82.0</td><td>32.3 MB / 96.3 MB</td><td>eng, osd</td></tr>
+        <tr><td>Ubuntu 24.04 + PPA alex-p/tesseract-ocr5<span class="t-sub"><code>apt-get install -y tesseract-ocr</code></span></td><td>5.5.1</td><td>1.82.0</td><td>15.4 MB / 41.9 MB</td><td>eng, osd</td></tr>
+        <tr><td>Debian 12 (bookworm)<span class="t-sub"><code>apt-get install -y tesseract-ocr</code></span></td><td>5.3.0</td><td>1.82.0</td><td>36.9 MB / 120 MB</td><td>eng, osd</td></tr>
+        <tr><td>Debian 13 (trixie)<span class="t-sub"><code>apt-get install -y tesseract-ocr</code></span></td><td>5.5.0</td><td>1.84.1</td><td>37.4 MB / 126 MB</td><td>eng, osd</td></tr>
+        <tr><td>Fedora Linux 45<span class="t-sub"><code>dnf install -y tesseract</code></span></td><td>5.5.4</td><td>1.87.0</td><td>6 MiB / 14 MiB</td><td>eng</td></tr>
+        <tr><td>Arch Linux<span class="t-sub"><code>pacman -S tesseract tesseract-data-eng</code></span></td><td>5.5.5</td><td>1.87.0</td><td>18.57 MiB / 61.30 MiB</td><td>eng, osd</td></tr>
+        <tr><td>openSUSE Tumbleweed<span class="t-sub"><code>zypper install tesseract-ocr</code></span></td><td>5.5.4</td><td>1.87.0</td><td>24.1 MiB / 72.9 MiB</td><td>eng</td></tr>
+        <tr><td>Alpine Linux v3.24<span class="t-sub"><code>apk add tesseract-ocr</code></span></td><td>5.5.2</td><td>1.87.0</td><td>44.7 MiB → 67.1 MiB (whole system)</td><td><strong>none</strong> until <code>tesseract-ocr-data-eng</code></td></tr>
+        <tr><td>conda-forge (miniforge3)<span class="t-sub"><code>conda install -c conda-forge tesseract</code></span></td><td>5.5.4</td><td>1.87.0</td><td>178.2 MB / 387.0 MiB</td><td>125</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/install/linux/">install/linux</a> (results/summary.tsv, results/&lt;distro&gt;/session.cast) · clean official images on a GitHub ubuntu-24.04 runner, Intel Xeon 6975P-C · run 46111318072 · 2026-11-28</span>
+
+    <h3 id="lin-debian">Debian / Ubuntu / Mint</h3>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="lin-deb">Copy</button></div><pre class="term-b" id="lin-deb"><span class="p">$ </span>sudo apt update
+<span class="p">$ </span>sudo apt install tesseract-ocr libtesseract-dev
+<span class="p">$ </span>sudo apt install tesseract-ocr-all   <span class="c"># optional: every language</span></pre></div>
+    <p class="small">The package is in Ubuntu's <code>universe</code> component; if <code>apt</code> cannot find it, enable <code>universe</code>. <code>libtesseract-dev</code> is only needed when compiling against the API (34.9 MB download, 117 MB on Ubuntu 24.04). <code>tesseract-ocr-all</code> pulls 160 packages, 686 MB.</p>
+    <p>The real session in a clean <code>ubuntu:24.04</code> container (long package lists cut, marked <code># …</code>):</p>
+    <div class="term replay" data-replay>
+      <div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">sh — ubuntu:24.04 container · captured 2026-11-28</div></div>
+      <pre class="term-b" tabindex="0" aria-label="Terminal transcript: apt-get install tesseract-ocr in an Ubuntu 24.04 container, then tesseract --version, --list-langs and OCR of a receipt"><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">cat /etc/os-release | head -4</span></span><span class="tl-l tl-out" data-k="out">PRETTY_NAME=&quot;Ubuntu 24.04.5 LTS&quot;</span><span class="tl-l tl-out" data-k="out">NAME=&quot;Ubuntu&quot;</span><span class="tl-l tl-out" data-k="out">VERSION_ID=&quot;24.04&quot;</span><span class="tl-l tl-out" data-k="out">VERSION=&quot;24.04.5 LTS (Noble Numbat)&quot;</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">command -v tesseract || echo &#x27;tesseract: not installed&#x27;</span></span><span class="tl-l tl-out" data-k="out">tesseract: not installed</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">tesseract --version</span></span><span class="tl-l tl-out" data-k="out">sh: 1: tesseract: not found</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">apt-get update</span></span><span class="tl-l tl-note" data-k="note"># … 21 lines omitted (full transcript in the test kit)</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">apt-cache policy tesseract-ocr</span></span><span class="tl-l tl-out" data-k="out">tesseract-ocr:</span><span class="tl-l tl-out" data-k="out">  Installed: (none)</span><span class="tl-l tl-out" data-k="out">  Candidate: 5.3.4-1build5</span><span class="tl-l tl-out" data-k="out">  Version table:</span><span class="tl-l tl-out" data-k="out">     5.3.4-1build5 500</span><span class="tl-l tl-out" data-k="out">        500 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">apt-get install -y tesseract-ocr</span></span><span class="tl-l tl-note" data-k="note"># … 26 lines omitted (full transcript in the test kit)</span><span class="tl-l tl-out" data-k="out">0 upgraded, 73 newly installed, 0 to remove and 4 not upgraded.</span><span class="tl-l tl-out" data-k="out">Need to get 32.3 MB of archives.</span><span class="tl-l tl-out" data-k="out">After this operation, 96.3 MB of additional disk space will be used.</span><span class="tl-l tl-note" data-k="note"># … 373 lines omitted (full transcript in the test kit)</span><span class="tl-l tl-out" data-k="out">Setting up tesseract-ocr (5.3.4-1build5) ...</span><span class="tl-l tl-out" data-k="out">Processing triggers for libc-bin (2.39-0ubuntu8.9) ...</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">tesseract --version</span></span><span class="tl-l tl-out" data-k="out">tesseract 5.3.4</span><span class="tl-l tl-out" data-k="out"> leptonica-1.82.0</span><span class="tl-l tl-out" data-k="out">  libgif 5.2.1 : libjpeg 8d (libjpeg-turbo 2.1.5) : libpng 1.6.43 : libtiff 4.5.1 : zlib 1.3 : libwebp 1.3.2 : libopenjp2 2.5.0</span><span class="tl-l tl-note" data-k="note"># … 10 lines omitted (full transcript in the test kit)</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">tesseract --list-langs</span></span><span class="tl-l tl-out" data-k="out">List of available languages in &quot;/usr/share/tesseract-ocr/5/tessdata/&quot; (2):</span><span class="tl-l tl-out" data-k="out">eng</span><span class="tl-l tl-out" data-k="out">osd</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@ubuntu-24.04:/# </span><span class="tl-t">tesseract /samples/receipt.png -</span></span><span class="tl-l tl-out" data-k="out">Estimating resolution as 246</span><span class="tl-l tl-out" data-k="out">CORNER MARKET</span><span class="tl-l tl-out" data-k="out">12 Harbour Street</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">Oat milk 1L 2.49</span><span class="tl-l tl-out" data-k="out">Sourdough loaf 3.80</span><span class="tl-l tl-out" data-k="out">Free-range eggs x6 2.95</span><span class="tl-l tl-out" data-k="out">Bananas 1.2kg 1.38</span><span class="tl-l tl-out" data-k="out">Dark chocolate 85% 2.20</span><span class="tl-l tl-out" data-k="out">Coffee beans 250g 6.50</span><span class="tl-l tl-out" data-k="out">SUBTOTAL 19.32</span><span class="tl-l tl-out" data-k="out">VAT 5% 0.97</span><span class="tl-l tl-out" data-k="out">TOTAL 20.29</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">CARD ****4821 APPROVED</span><span class="tl-l tl-out" data-k="out">Thank you for shopping!</span></pre>
+      <div class="replay-f"><span>cast: install/linux/results/ubuntu-24.04/session.cast</span><span class="ctl"><button type="button" data-act="replay">Replay</button><button type="button" data-act="skip">Show all</button></span></div>
+    </div>
+    <p>Ubuntu 22.04 still installs <strong>4.1.1</strong>, which also printed <code>Warning: Invalid resolution 0 dpi. Using 70 instead.</code> on our test receipt (the text was still read). For 5.5.x on Ubuntu 24.04, the <a class="text-link" href="https://launchpad.net/~alex-p/+archive/ubuntu/tesseract-ocr5" rel="noopener noreferrer">alex-p/tesseract-ocr5 PPA</a> gave 5.5.1 in our test: <code>sudo add-apt-repository ppa:alex-p/tesseract-ocr5</code>, then install as above. You can also compile from source following the <a class="text-link" href="https://tesseract-ocr.github.io/tessdoc/Compiling.html" rel="noopener noreferrer">official compilation guide</a>.</p>
+
+    <h3 id="lin-fedora">Fedora / RHEL</h3>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="lin-fed">Copy</button></div><pre class="term-b" id="lin-fed"><span class="p">$ </span>sudo dnf install tesseract tesseract-devel tesseract-langpack-eng</pre></div>
+    <p class="small">On Fedora 45, <code>dnf install tesseract</code> alone already pulls <code>tesseract-langpack-eng</code> (English only, no <code>osd</code>). <code>tesseract-devel</code> adds 7 MiB / 28 MiB.</p>
+
+    <h3 id="lin-arch-h">Arch / Manjaro</h3>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="lin-arch">Copy</button></div><pre class="term-b" id="lin-arch"><span class="p">$ </span>sudo pacman -S tesseract tesseract-data-eng</pre></div>
+    <p class="small">Name the language package. <code>pacman -S --noconfirm tesseract</code> on its own would pick <code>tesseract-data-afr</code> (Afrikaans) as the tessdata provider.</p>
+
+    <h3 id="lin-alpine">Alpine</h3>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">sh</div><button class="copy" data-copy="lin-alp">Copy</button></div><pre class="term-b" id="lin-alp"><span class="p">$ </span>apk add tesseract-ocr tesseract-ocr-data-eng</pre></div>
+    <p><code>apk add tesseract-ocr</code> alone installs the engine with no language at all. This replay shows the failure and the fix:</p>
+    <div class="term replay" data-replay>
+      <div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">sh — alpine:latest (3.24) container · captured 2026-11-28</div></div>
+      <pre class="term-b" tabindex="0" aria-label="Terminal transcript: apk add tesseract-ocr on Alpine lists 0 languages and fails with Error opening data file until tesseract-ocr-data-eng is installed"><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">cat /etc/os-release | head -4</span></span><span class="tl-l tl-out" data-k="out">NAME=&quot;Alpine Linux&quot;</span><span class="tl-l tl-out" data-k="out">ID=alpine</span><span class="tl-l tl-out" data-k="out">VERSION_ID=3.24.4</span><span class="tl-l tl-out" data-k="out">PRETTY_NAME=&quot;Alpine Linux v3.24&quot;</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">command -v tesseract || echo &#x27;tesseract: not installed&#x27;</span></span><span class="tl-l tl-out" data-k="out">tesseract: not installed</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">tesseract --version</span></span><span class="tl-l tl-out" data-k="out">sh: tesseract: not found</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">apk update</span></span><span class="tl-l tl-out" data-k="out">v3.24.4-218-g42ba8ec62e0 [https://dl-cdn.alpinelinux.org/alpine/v3.24/main]</span><span class="tl-l tl-out" data-k="out">v3.24.4-217-g6b6cfb31d4d [https://dl-cdn.alpinelinux.org/alpine/v3.24/community]</span><span class="tl-l tl-out" data-k="out">OK: 28677 distinct packages available</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">apk add tesseract-ocr</span></span><span class="tl-l tl-note" data-k="note"># … 47 lines omitted (full transcript in the test kit)</span><span class="tl-l tl-out" data-k="out">OK: 44.7 MiB in 58 packages</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">tesseract --list-langs</span></span><span class="tl-l tl-out" data-k="out">List of available languages in &quot;/usr/share/tessdata/&quot; (0):</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">tesseract /samples/receipt.png -</span></span><span class="tl-l tl-out" data-k="out">Error opening data file /usr/share/tessdata/eng.traineddata</span><span class="tl-l tl-out" data-k="out">Please make sure the TESSDATA_PREFIX environment variable is set to your &quot;tessdata&quot; directory.</span><span class="tl-l tl-out" data-k="out">Failed loading language &#x27;eng&#x27;</span><span class="tl-l tl-out" data-k="out">Tesseract couldn&#x27;t load any languages!</span><span class="tl-l tl-out" data-k="out">Could not initialize tesseract.</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">apk add tesseract-ocr-data-eng</span></span><span class="tl-l tl-out" data-k="out">(1/1) Installing tesseract-ocr-data-eng (5.5.2-r0)</span><span class="tl-l tl-out" data-k="out">OK: 67.1 MiB in 59 packages</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">tesseract --list-langs</span></span><span class="tl-l tl-out" data-k="out">List of available languages in &quot;/usr/share/tessdata/&quot; (1):</span><span class="tl-l tl-out" data-k="out">eng</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">root@alpine:/# </span><span class="tl-t">tesseract /samples/receipt.png -</span></span><span class="tl-l tl-out" data-k="out">Estimating resolution as 246</span><span class="tl-l tl-out" data-k="out">CORNER MARKET</span><span class="tl-l tl-out" data-k="out">12 Harbour Street</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">Oat milk 1L 2.49</span><span class="tl-l tl-out" data-k="out">Sourdough loaf 3.80</span><span class="tl-l tl-out" data-k="out">Free-range eggs x6 2.95</span><span class="tl-l tl-out" data-k="out">Bananas 1.2kg 1.38</span><span class="tl-l tl-out" data-k="out">Dark chocolate 85% 2.20</span><span class="tl-l tl-out" data-k="out">Coffee beans 2509 6.50</span><span class="tl-l tl-out" data-k="out">SUBTOTAL 19.32</span><span class="tl-l tl-out" data-k="out">VAT 5% 0.97</span><span class="tl-l tl-out" data-k="out">TOTAL 20.29</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">CARD ****4821 APPROVED</span><span class="tl-l tl-out" data-k="out">Thank you for shopping!</span></pre>
+      <div class="replay-f"><span>cast: install/linux/results/alpine/session.cast</span><span class="ctl"><button type="button" data-act="replay">Replay</button><button type="button" data-act="skip">Show all</button></span></div>
+    </div>
+    <p class="small">The OCR text is verbatim. Tesseract 5.5.2 on Alpine read "250g" as "2509"; Ubuntu 24.04 (5.3.4) and Homebrew (5.5.5) read "250g".</p>
+  </section>
+
+  <section class="g-sec" id="wsl" aria-labelledby="wsl-heading">
+    <h2 id="wsl-heading">Install on Windows with WSL2</h2>
+    <p>WSL2 gives you a full Linux environment inside Windows — the easiest path if you also want to train custom models.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">powershell → ubuntu</div><button class="copy" data-copy="wsl-cmds">Copy</button></div><pre class="term-b" id="wsl-cmds"><span class="p">&gt; </span>wsl --install -d Ubuntu-24.04
+<span class="p">$ </span>sudo apt update &amp;&amp; sudo apt install tesseract-ocr</pre></div>
+    <p>WSL2 worked on our Windows Server 2025 Datacenter build 26100 runner (WSL 3.0.5.0, kernel 6.18.58.1-1). Installing the Ubuntu-24.04 distribution took 23.8 s; inside it, <code>apt-get update</code> took 10.1 s and <code>apt-get install -y tesseract-ocr</code> 6.8 s (9,144 kB download, 23.7 MB on disk), giving Tesseract 5.3.4 with eng and osd. Files on Windows drives are under <code>/mnt/c</code>, <code>/mnt/d</code>…; our test receipt on D: was read correctly.</p>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/install/wsl2-ubuntu-tesseract-version-windows.avif 1x">
+        <source type="image/webp" srcset="/assets/img/install/wsl2-ubuntu-tesseract-version-windows.webp 1x">
+        <img src="/assets/img/install/wsl2-ubuntu-tesseract-version-windows.jpg" width="819" height="402" loading="lazy" decoding="async"
+             alt="Windows terminal running wsl -d Ubuntu-24.04: tesseract 5.3.4 with Leptonica 1.82.0, languages eng and osd">
+      </picture>
+      <figcaption><span class="label">Fig. 10</span><span>Inside WSL2, Ubuntu 24.04&#x27;s apt package gives Tesseract 5.3.4. It is a Linux program: Windows&#x27; own where tesseract still finds nothing.</span><small>Tested on GitHub Actions windows-latest, Windows Server 2025 Datacenter build 26100, WSL 3.0.5.0, Ubuntu 24.04 · Tesseract 5.3.4 · 2026-11 · <a href="/lab/install/windows/wsl/">install/windows/wsl</a></small></figcaption>
+    </figure>
+    <span class="src">Source: <a href="/lab/install/windows/wsl/">install/windows/wsl</a> (log.txt, result.json) · run 46111322857 · 2026-11-28</span>
+  </section>
+
+  <section class="g-sec" id="docker" aria-labelledby="docker-heading">
+    <h2 id="docker-heading">Install with Docker</h2>
+    <p>For reproducible services and CI, bake Tesseract into an image. This gives you a pinned engine and language set.</p>
+    <p>There is <strong>no Docker Official Image</strong> for Tesseract: no hit for "tesseract" on Docker Hub is marked official. The most-pulled images are old or large, so check the version inside before you rely on one:</p>
+    <div class="table-wrap"><table aria-label="Popular third-party Tesseract Docker images">
+      <thead><tr><th>Image</th><th>Hub pulls</th><th><code>latest</code> pushed</th><th>Compressed / uncompressed</th><th>Tesseract inside</th></tr></thead>
+      <tbody>
+        <tr><td><code>sleeck/tesseract</code></td><td>1,137,929</td><td>2021-07-06</td><td>642 MB / 1,360 MB</td><td>4.0.0</td></tr>
+        <tr><td><code>jitesoft/tesseract-ocr</code></td><td>247,971</td><td>2026-11-26</td><td>130 MB / 267 MB</td><td>5.5.4</td></tr>
+        <tr><td><code>minidocks/tesseract</code></td><td>221,569</td><td>2026-11-27</td><td>38 MB / 93.7 MB</td><td>5.5.2</td></tr>
+        <tr><td><code>tesseractshadow/tesseract4re</code></td><td>161,271</td><td>2020-01-06</td><td>442 MB / 913 MB</td><td>4.1.1-rc2-21-gf4ef</td></tr>
+        <tr><td><code>franky1/tesseract</code></td><td>98,354</td><td>2026-11-26</td><td>183 MB / 497 MB</td><td>5.5.4</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/install/linux/results/docker-images/">install/linux/results/docker-images</a> (hub-search.tsv, images.tsv, versions.txt) · Docker Hub numbers on 2026-11-28</span>
+    <p>Building your own image is the way to control version and languages. Create a <code>Dockerfile</code>:</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">Dockerfile</div><button class="copy" data-copy="docker-file">Copy</button></div><pre class="term-b" id="docker-file">FROM ubuntu:24.04
+RUN apt-get update \
+ &amp;&amp; apt-get install -y --no-install-recommends \
+      tesseract-ocr tesseract-ocr-eng tesseract-ocr-fra libtesseract-dev \
+ &amp;&amp; rm -rf /var/lib/apt/lists/*
+ENTRYPOINT ["tesseract"]</pre></div>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="docker-run">Copy</button></div><pre class="term-b" id="docker-run"><span class="p">$ </span>docker build -t tesseract .
+<span class="p">$ </span>docker run --rm -v "$PWD:/data" tesseract /data/image.png /data/out</pre></div>
+    <p class="small">Mount a volume so Tesseract can read your image and write <code>out.txt</code> back to the host. Add more <code>tesseract-ocr-&lt;lang&gt;</code> packages to the Dockerfile for extra languages. For reference, the plain <code>apt-get install -y tesseract-ocr</code> (with recommended packages) in a clean <code>ubuntu:24.04</code> container downloaded 32.3 MB and used 96.3 MB; we did not build this exact Dockerfile.</p>
+  </section>
+
+  <section class="g-sec" id="conda" aria-labelledby="conda-heading">
+    <h2 id="conda-heading">Install with Conda</h2>
+    <p>Ideal for data-science environments where you cannot use system package managers.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="conda-cmd">Copy</button></div><pre class="term-b" id="conda-cmd"><span class="p">$ </span>conda install -c conda-forge tesseract</pre></div>
+    <p>In the <code>condaforge/miniforge3</code> container this took 9.50 s, downloaded 178.2 MB and installed Tesseract 5.5.4. Unlike every distribution package, conda-forge's <code>tesseract</code> already includes <strong>125 languages</strong>, so the environment grew by 387.0 MiB.</p>
+    <span class="src">Source: <a href="/lab/install/linux/results/conda/">install/linux/results/conda</a> (session.cast, steps.tsv) · run 46111318072</span>
+  </section>
+
+  <section class="g-sec" id="languages" aria-labelledby="lang-heading">
+    <h2 id="lang-heading">Install language data (tessdata)</h2>
+    <p>Most packages ship English (and usually OSD) by default. Add more languages as package data or as <code>.traineddata</code> files.</p>
+<!-- chart:tesseract-install-size-default-vs-all-languages-chart -->
+<figure class="chart" id="tesseract-install-size-default-vs-all-languages-chart">
+<svg class="chart-svg" viewBox="0 0 820 448" width="820" height="448" role="img" aria-labelledby="tesseract-install-size-default-vs-all-languages-chart-t tesseract-install-size-default-vs-all-languages-chart-d" xmlns="http://www.w3.org/2000/svg"><title id="tesseract-install-size-default-vs-all-languages-chart-t">Disk space: default install vs every language</title><desc id="tesseract-install-size-default-vs-all-languages-chart-d">Windows installer: 116.4 MB default, 800.9 MB with all languages. Scoop: 101.3 MB, 801.6 MB with tesseract-languages. Homebrew: 26.5 MB, 712.2 MB with tesseract-lang. apt on Ubuntu 24.04: 96.3 MB, 782.3 MB with tesseract-ocr-all.</desc><text class="ch-title" x="0" y="18">Disk space: default install vs every language</text><line class="ch-grid" x1="190.0" x2="190.0" y1="56" y2="388"/><text class="ch-tick" x="190.0" y="404" text-anchor="middle">0 MB</text><line class="ch-grid" x1="302.0" x2="302.0" y1="56" y2="388"/><text class="ch-tick" x="302.0" y="404" text-anchor="middle">200 MB</text><line class="ch-grid" x1="414.0" x2="414.0" y1="56" y2="388"/><text class="ch-tick" x="414.0" y="404" text-anchor="middle">400 MB</text><line class="ch-grid" x1="526.0" x2="526.0" y1="56" y2="388"/><text class="ch-tick" x="526.0" y="404" text-anchor="middle">600 MB</text><line class="ch-grid" x1="638.0" x2="638.0" y1="56" y2="388"/><text class="ch-tick" x="638.0" y="404" text-anchor="middle">800 MB</text><line class="ch-grid" x1="750.0" x2="750.0" y1="56" y2="388"/><text class="ch-tick" x="750.0" y="404" text-anchor="middle">1000 MB</text><text class="ch-cat" x="178" y="81.0" text-anchor="end">Windows · default</text><rect class="ch-bar ch-base-bar" x="190" y="64" width="65.2" height="26" rx="3"/><text class="ch-val" x="263.2" y="81.0">116.4 MB</text><text class="ch-cat" x="178" y="121.0" text-anchor="end">Windows · all languages</text><rect class="ch-bar ch-good" x="190" y="104" width="448.5" height="26" rx="3"/><text class="ch-val" x="646.5" y="121.0">800.9 MB</text><text class="ch-cat" x="178" y="161.0" text-anchor="end">Scoop · tesseract</text><rect class="ch-bar ch-base-bar" x="190" y="144" width="56.7" height="26" rx="3"/><text class="ch-val" x="254.7" y="161.0">101.3 MB</text><text class="ch-cat" x="178" y="201.0" text-anchor="end">Scoop · + languages</text><rect class="ch-bar ch-good" x="190" y="184" width="448.9" height="26" rx="3"/><text class="ch-val" x="646.9" y="201.0">801.6 MB</text><text class="ch-cat" x="178" y="241.0" text-anchor="end">Homebrew · tesseract</text><rect class="ch-bar ch-base-bar" x="190" y="224" width="14.8" height="26" rx="3"/><text class="ch-val" x="212.8" y="241.0">26.5 MB</text><text class="ch-cat" x="178" y="281.0" text-anchor="end">Homebrew · + languages</text><rect class="ch-bar ch-good" x="190" y="264" width="398.8" height="26" rx="3"/><text class="ch-val" x="596.8" y="281.0">712.2 MB</text><text class="ch-cat" x="178" y="321.0" text-anchor="end">apt · tesseract-ocr</text><rect class="ch-bar ch-base-bar" x="190" y="304" width="53.9" height="26" rx="3"/><text class="ch-val" x="251.9" y="321.0">96.3 MB</text><text class="ch-cat" x="178" y="361.0" text-anchor="end">apt · + all languages</text><rect class="ch-bar ch-good" x="190" y="344" width="438.1" height="26" rx="3"/><text class="ch-val" x="636.1" y="361.0">782.3 MB</text><text class="ch-axis" x="190" y="46">MB on disk, as each tool reports it (10^6 bytes)</text><line class="ch-foot-rule" x1="0" x2="820" y1="422" y2="422"/><text class="ch-foot" x="0" y="440">Source: tesseractocr.org test lab · data: tesseractocr.org/lab · 2026-11-28</text><g class="ch-mark" opacity=".35" transform="translate(804,428) scale(.5)"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="#C8F542"/></g></svg>
+<figcaption>English-only installs take 26.5 to 116 MB; adding every language brings each method to roughly 0.7 to 0.8 GB.<small>Windows Server 2025 Datacenter build 26100 · macOS 26.7.2 arm64 · Ubuntu 24.04 container · 2026-11-28 · data: <a href="/lab/install/">install</a> · <a href="/assets/img/install/tesseract-install-size-default-vs-all-languages-chart.png">PNG</a> · <a href="/assets/img/install/tesseract-install-size-default-vs-all-languages-chart.svg">SVG</a></small></figcaption>
+<details><summary>Data table</summary><div class="table-wrap data-table"><table><thead><tr><th>Model</th><th>MB on disk, as each tool reports it (10^6 bytes)</th></tr></thead><tbody><tr><td>Windows · default</td><td>116.4 MB</td></tr><tr><td>Windows · all languages</td><td>800.9 MB</td></tr><tr><td>Scoop · tesseract</td><td>101.3 MB</td></tr><tr><td>Scoop · + languages</td><td>801.6 MB</td></tr><tr><td>Homebrew · tesseract</td><td>26.5 MB</td></tr><tr><td>Homebrew · + languages</td><td>712.2 MB</td></tr><tr><td>apt · tesseract-ocr</td><td>96.3 MB</td></tr><tr><td>apt · + all languages</td><td>782.3 MB</td></tr></tbody></table></div></details>
+</figure>
+<!-- /chart:tesseract-install-size-default-vs-all-languages-chart -->
+    <h3 id="lang-packages">Install language packages</h3>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="lang-pkgs">Copy</button></div><pre class="term-b" id="lang-pkgs"><span class="p">$ </span>sudo apt install tesseract-ocr-fra tesseract-ocr-deu   <span class="c"># Debian/Ubuntu</span>
+<span class="p">$ </span>brew install tesseract-lang                             <span class="c"># macOS (all)</span>
+<span class="p">$ </span>sudo dnf install tesseract-langpack-fra                 <span class="c"># Fedora</span></pre></div>
+    <p class="small">Packages available per distribution (from each package manager's search): apt 123 <code>tesseract-ocr-&lt;lang&gt;</code>, Fedora 123 <code>tesseract-langpack-*</code>, Arch 129 <code>tesseract-data-*</code>, Alpine 67 <code>tesseract-ocr-data-*</code>. On Windows, tick <em>Additional language data (download)</em> in the installer (122 entries) or run <code>scoop install tesseract-languages</code>. After <code>brew install tesseract-lang</code>, <code>-l eng+fra</code> worked straight away.</p>
+    <h3 id="lang-manual">Install a .traineddata file manually</h3>
+    <ol class="steps-list">
+      <li><span>Download the language file from one of the official repositories: <a class="text-link" href="https://github.com/tesseract-ocr/tessdata_fast" rel="noopener noreferrer">tessdata_fast</a> (speed), <a class="text-link" href="https://github.com/tesseract-ocr/tessdata_best" rel="noopener noreferrer">tessdata_best</a> (accuracy), or <a class="text-link" href="https://github.com/tesseract-ocr/tessdata" rel="noopener noreferrer">tessdata</a> (legacy).</span></li>
+      <li><span>Copy the <code>.traineddata</code> file into your <code>tessdata</code> directory: the folder in the first line of <code>tesseract --list-langs</code>. We saw <code>C:\Program Files\Tesseract-OCR/tessdata/</code>, <code>/usr/share/tesseract-ocr/5/tessdata/</code> (Ubuntu 24.04), <code>/usr/share/tesseract-ocr/4.00/tessdata/</code> (Ubuntu 22.04), <code>/usr/share/tessdata/</code> (Alpine) and <code>/opt/homebrew/share/tessdata/</code>.</span></li>
+      <li><span>If the data lives elsewhere, point the engine at it with the <code>TESSDATA_PREFIX</code> environment variable.</span></li>
+      <li><span>List available languages to confirm: <code>tesseract --list-langs</code>.</span></li>
+    </ol>
+    <div class="table-wrap"><table aria-label="tessdata repositories">
+      <thead><tr><th>Repository</th><th>Trade-off</th><th>Use when</th></tr></thead>
+      <tbody>
+        <tr><td><code>tessdata_fast</code></td><td>Smallest and fastest, slightly lower accuracy</td><td>Real-time or high-volume pipelines</td></tr>
+        <tr><td><code>tessdata_best</code></td><td>Highest accuracy, slower and larger</td><td>Archival or accuracy-critical work</td></tr>
+        <tr><td><code>tessdata</code></td><td>Legacy + LSTM, supports <code>--oem 0</code></td><td>Old models or legacy compatibility</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="g-sec" id="verify" aria-labelledby="verify-heading">
+    <span class="sec-ix">Check</span>
+    <h2 id="verify-heading">Verify the installation</h2>
+    <p>Run these three checks before moving on. If any fails, see the troubleshooting table below.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">verify</div><button class="copy" data-copy="verify-cmds">Copy</button></div><pre class="term-b" id="verify-cmds"><span class="p">$ </span>tesseract --version
+<span class="p">$ </span>tesseract --list-langs
+<span class="p">$ </span>tesseract sample.png stdout -l eng</pre></div>
+    <p class="small">A successful run prints the version, lists <code>eng</code> (plus any installed languages), and outputs recognised text from your image.</p>
+    <p class="small">For example, this is the real output on Ubuntu 24.04, where <code>apt</code> installs Tesseract 5.3.4:</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">Ubuntu 24.04</div></div><pre class="term-b"><span class="p">$ </span>tesseract --version
+tesseract 5.3.4
+ leptonica-1.82.0
+  libgif 5.2.1 : libjpeg 8d (libjpeg-turbo 2.1.5) : libpng 1.6.43 : libtiff 4.5.1 : zlib 1.3 : libwebp 1.3.2 : libopenjp2 2.5.0
+ …
+<span class="p">$ </span>tesseract --list-langs
+List of available languages in "/usr/share/tesseract-ocr/5/tessdata/" (2):
+eng
+osd</pre></div>
+    <p class="small">Version numbers and the library list differ from system to system; any 5.x version is fine. The folder in the first line of <code>--list-langs</code> is where Tesseract looks for <code>.traineddata</code> files, so extra languages go there. <code>osd</code> is the orientation and script detection model that the package installs alongside English. On Windows the version reads <code>tesseract v5.5.3.20260724</code> (Fig. 7); Homebrew on macOS prints <code>tesseract 5.5.4</code>.</p>
+    <p class="small">Calling Tesseract from C# or .NET? The NuGet packages contain Windows DLLs only, so on Linux you link these system libraries yourself: see the <a class="text-link" href="/csharp/">C# / .NET guide</a>.</p>
+    <a class="next" href="/python/">
+      <div><span class="label">Next step · installed and verified</span><b>Run your first OCR from Python</b><span class="d">pytesseract in a few lines, then confidence scores and preprocessing.</span></div>
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+    </a>
+  </section>
+
+  <section class="g-sec" id="upgrade" aria-labelledby="upgrade-heading">
+    <h2 id="upgrade-heading">Upgrade, manage and uninstall</h2>
+    <p>Keep the engine current, or cleanly remove it.</p>
+    <div class="table-wrap"><table aria-label="Upgrade and uninstall commands">
+      <thead><tr><th>Task</th><th>Windows</th><th>macOS</th><th>Linux</th></tr></thead>
+      <tbody>
+        <tr><td>Upgrade</td><td>Rerun the newer installer, or <code>winget upgrade --id tesseract-ocr.tesseract</code>, <code>choco upgrade tesseract</code>, <code>scoop update tesseract</code></td><td><code>brew upgrade tesseract</code></td><td><code>sudo apt upgrade tesseract-ocr</code></td></tr>
+        <tr><td>Uninstall</td><td><code>winget uninstall UB-Mannheim.TesseractOCR</code> or <code>winget uninstall --id tesseract-ocr.tesseract</code> (whichever you installed), or Apps &amp; features</td><td><code>brew uninstall tesseract</code></td><td><code>sudo apt remove tesseract-ocr</code></td></tr>
+        <tr><td>Multiple versions</td><td>Keep one on PATH; check with <code>where tesseract</code></td><td>Avoid mixing brew + MacPorts</td><td>Use a PPA or build from source</td></tr>
+      </tbody></table></div>
+    <p class="small">Moving from winget's <code>UB-Mannheim.TesseractOCR</code> (5.4.0) to 5.5.3 means installing the other id or the installer from the wiki; <code>winget upgrade</code> on the old id has nothing newer to offer. We did not test upgrades.</p>
+  </section>
+
+  <section class="g-sec" id="troubleshooting" aria-labelledby="trouble-heading">
+    <h2 id="trouble-heading">Troubleshooting</h2>
+    <p>Every message below was captured verbatim in our install runs; the file it came from is in the test kit.</p>
+    <ul class="errs">
+      <li><pre>INFO: Could not find files for the given pattern(s).
+'tesseract' is not recognized as an internal or external command,
+operable program or batch file.</pre><div class="err-b"><p><b>Cause:</b> cmd.exe after the UB Mannheim installer or either winget package: none of them adds Tesseract to PATH.</p><p><b>Fix:</b> add <code>C:\Program Files\Tesseract-OCR</code> to your user Path and open a new window (<a class="text-link" href="#win-path">steps above</a>).</p></div></li>
+      <li><pre>tesseract : The term 'tesseract' is not recognized as the name of a cmdlet, function, script file, or operable
+program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.</pre><div class="err-b"><p><b>Cause:</b> the same, in Windows PowerShell 5.1. PowerShell 7 says <code>tesseract: The term 'tesseract' is not recognized as a name of a cmdlet, function, script file, or executable program.</code></p><p><b>Fix:</b> the same Path change, then a new PowerShell window.</p></div></li>
+      <li><pre>This environment variable is too large. This dialog allows setting values up to 2047 characters long.</pre><div class="err-b"><p><b>Cause:</b> the system Path is already longer than the editor accepts (2,516 characters on our runner).</p><p><b>Fix:</b> Cancel and add the folder to the <strong>user</strong> Path instead.</p></div></li>
+      <li><pre>Error opening data file C:\Program Files\Tesseract-OCR/tessdata/xyz.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'xyz'
+Tesseract couldn't load any languages!
+Could not initialize tesseract.</pre><div class="err-b"><p><b>Cause:</b> the language given with <code>-l</code> is not installed. With <code>eng.traineddata</code> in the message, <code>--tessdata-dir</code> or <code>TESSDATA_PREFIX</code> points at a folder without it, or the package shipped no language (Alpine <code>tesseract-ocr</code>, Scoop <code>tesseract</code>, MacPorts <code>tesseract</code>).</p><p><b>Fix:</b> install the language (<code>apt install tesseract-ocr-&lt;lang&gt;</code>, <code>brew install tesseract-lang</code>, <code>apk add tesseract-ocr-data-eng</code>, <code>scoop install tesseract-languages</code>, <code>sudo port install tesseract-eng</code>, or tick it in the Windows installer), or point the option at the folder printed by <code>tesseract --list-langs</code>, or unset it.</p></div></li>
+      <li><pre>pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.</pre><div class="err-b"><p><b>Cause:</b> Python cannot find the binary (here: Tesseract installed, PATH not set on Windows; on macOS a PATH without <code>/opt/homebrew/bin</code>).</p><p><b>Fix:</b> put the Tesseract folder on PATH, or set <code>pytesseract.pytesseract.tesseract_cmd</code> to the full path of <code>tesseract.exe</code>.</p></div></li>
+      <li><pre>sh: 1: tesseract: not found</pre><div class="err-b"><p><b>Cause:</b> not installed (yet). This is Debian/Ubuntu's shell; Fedora, Arch and openSUSE print <code>sh: line 1: tesseract: command not found</code>, zsh on macOS <code>command not found: tesseract</code>. On the Intel Mac we saw the zsh message because <code>brew install</code> was still compiling after 30 minutes.</p><p><b>Fix:</b> install the package; on Intel Macs use MacPorts.</p></div></li>
+      <li><pre>Error, cannot read input file nosuchfile.png: No such file or directory
+Error during processing.</pre><div class="err-b"><p><b>Cause:</b> wrong image path, or in Docker the folder is not mounted.</p><p><b>Fix:</b> check the path; with Docker mount the folder (<code>-v "$PWD:/data"</code>) and use <code>/data/…</code>.</p></div></li>
+      <li><pre>Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 246</pre><div class="err-b"><p><b>Cause:</b> Tesseract 4.1.1 (Ubuntu 22.04) on an image without DPI metadata. Only a warning: the text was still read.</p><p><b>Fix:</b> none needed; pass <code>--dpi 300</code> if you know the resolution, or use a newer Tesseract.</p></div></li>
+    </ul>
+    <span class="src">Source: <a href="/lab/install/ERRORS.md">install/ERRORS.md</a> (each message with its capture file) · Windows Server 2025 Datacenter build 26100 · macOS 26.7.2 arm64 and 15.7.9 x86_64 · Linux containers · 2026-11-18 (Path length: 2,516 characters in the 2026-11-28 re-run, <a href="/lab/install/windows/gui-default/">path-result.json</a>)</span>
+    <div class="table-wrap" style="margin-top:24px"><table aria-label="Tesseract installation troubleshooting">
+      <thead><tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td><code>tesseract: command not found</code> / "not recognized"</td><td>Install directory not on PATH</td><td>Add <code>C:\Program Files\Tesseract-OCR</code> (Windows) or the brew bin (macOS) to PATH and restart the terminal.</td></tr>
+        <tr><td><code>Error opening data file .../eng.traineddata</code></td><td>Language data missing or wrong path</td><td>Install the language package or set <code>TESSDATA_PREFIX</code> to the folder containing <code>eng.traineddata</code>.</td></tr>
+        <tr><td><code>TesseractNotFoundError</code> (Python)</td><td>pytesseract cannot find the binary</td><td>Set <code>pytesseract.pytesseract.tesseract_cmd</code> to the full path, or fix PATH.</td></tr>
+        <tr><td>Wrong version reported</td><td>More than one install on PATH, or winget's old <code>UB-Mannheim.TesseractOCR</code> id (5.4.0)</td><td>Reorder PATH or remove the duplicate; run <code>which -a tesseract</code> / <code>where tesseract</code>.</td></tr>
+        <tr><td>Permission denied</td><td>System install without privileges</td><td>Use <code>sudo</code> on Linux, or Scoop/Conda for a user-level install.</td></tr>
+        <tr><td>Docker cannot find the image file</td><td>Volume not mounted</td><td>Mount the host folder with <code>-v "$PWD:/data"</code> and reference <code>/data/...</code> inside the container.</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="g-sec" id="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Installation FAQ</h2>
+    <div class="faq" style="margin-top:24px">
+      <details class="faq-item"><summary>How do I install Tesseract OCR on Windows?</summary><div class="ans"><p>Download <code>tesseract-ocr-w64-setup-5.5.3.20260724.exe</code> (64-bit) from the UB Mannheim wiki, run it, then add <code>C:\Program Files\Tesseract-OCR</code> to your user Path and open a new terminal: the installer does not change PATH. Check with <code>tesseract --version</code>. <code>winget install --id tesseract-ocr.tesseract -e</code> installs the same 5.5.3 build (also without PATH); <code>choco install tesseract</code> and <code>scoop install tesseract</code> set PATH for you.</p></div></details>
+      <details class="faq-item"><summary>How do I install Tesseract OCR on Ubuntu?</summary><div class="ans"><p>Run <code>sudo apt update &amp;&amp; sudo apt install tesseract-ocr</code> (add <code>libtesseract-dev</code> only to compile against the API). Ubuntu 24.04 installs 5.3.4 with English and OSD; Ubuntu 22.04 still installs 4.1.1. The package is in the <code>universe</code> component. Install <code>tesseract-ocr-all</code> for every language (686 MB). For 5.5.x, the alex-p/tesseract-ocr5 PPA gave 5.5.1 in our test.</p></div></details>
+      <details class="faq-item"><summary>How do I check the Tesseract version?</summary><div class="ans"><p>Run <code>tesseract --version</code> in a terminal. It prints the engine version and the linked Leptonica version, for example <code>tesseract v5.5.3.20260724</code> and <code>leptonica-1.87.0</code> on Windows, or <code>tesseract 5.3.4</code> on Ubuntu 24.04.</p></div></details>
+      <details class="faq-item"><summary>Where does Tesseract get installed?</summary><div class="ans"><p>Windows installer, winget and Chocolatey: <code>C:\Program Files\Tesseract-OCR</code>; Scoop: <code>~\scoop\apps\tesseract</code>. Homebrew: <code>/opt/homebrew/bin/tesseract</code> on Apple Silicon (data in <code>/opt/homebrew/share/tessdata</code>), <code>/usr/local</code> on Intel. MacPorts: <code>/opt/local</code>. Linux: <code>/usr/bin/tesseract</code>, with language data in <code>/usr/share/tesseract-ocr/5/tessdata</code> on Ubuntu 24.04 (<code>/usr/share/tessdata</code> on Alpine). <code>tesseract --list-langs</code> prints the data folder.</p></div></details>
+      <details class="faq-item"><summary>How do I install additional Tesseract languages?</summary><div class="ans"><p>Use your package manager (for example <code>sudo apt install tesseract-ocr-fra</code>, <code>brew install tesseract-lang</code> or <code>apk add tesseract-ocr-data-fra</code>), tick Additional language data in the Windows installer, or download the .traineddata file from the tessdata_fast or tessdata_best repository into the folder that <code>tesseract --list-langs</code> prints. Set <code>TESSDATA_PREFIX</code> if the data is stored elsewhere.</p></div></details>
+      <details class="faq-item"><summary>Do I need to install anything for Python?</summary><div class="ans"><p>Yes. The Python wrapper <code>pytesseract</code> calls the Tesseract binary, so install the engine first, then <code>pip install pytesseract pillow</code>. pip does not install Tesseract itself. If the binary is not on PATH, pytesseract raises <code>TesseractNotFoundError</code>. The <a href="/python/">Python guide</a> shows a minimal example.</p></div></details>
+      <details class="faq-item"><summary>Can I install Tesseract without administrator rights?</summary><div class="ans"><p>Scoop installs into your user profile and conda (<code>conda install -c conda-forge tesseract</code>) into its own environment, so both should work without admin rights; we could not prove it because our Windows test machine always runs as an administrator. The UB Mannheim installer installs into Program Files, and its wiki lists installers only, no portable build.</p></div></details>
+      <details class="faq-item"><summary>Is Tesseract free to install and use commercially?</summary><div class="ans"><p>Yes. Tesseract is released under the Apache 2.0 licence and is free for personal, academic and commercial use.</p></div></details>
+    </div>
+  </section>
+
+  <section class="g-sec" aria-labelledby="related-heading">
+    <h2 id="related-heading">Next steps</h2>
+    <p>Once the engine is installed, learn how to run it.</p>
+    <nav class="related" aria-label="Related guides"><a href="/python/"><strong>Tesseract OCR in Python</strong><span>pytesseract, preprocessing, confidence scores and common errors.</span></a><a href="/pdf/"><strong>OCR PDFs and create searchable PDFs</strong><span>CLI, OCRmyPDF and Python pipelines for scanned PDFs.</span></a><a href="/libraries/"><strong>Libraries &amp; wrappers by language</strong><span>pytesseract, tesseract.js, Tess4J, gosseract and more.</span></a><a href="/ocr-online/"><strong>Free online OCR tool</strong><span>Extract text from images and PDFs in your browser.</span></a></nav>
+  </section>
+  <div class="g-end"></div>
+</article>
+
+<aside class="g-rail" aria-label="On this page and advertisement">
+  <nav aria-labelledby="rail-toc-title">
+    <div class="toc-title"><p class="label" id="rail-toc-title" style="margin:0">On this page</p><span class="toc-pct" aria-hidden="true">0%</span></div>
+    <ol class="toc" data-toc>
+      <li><a href="#quickstart-heading">Quick install (one command)</a></li><li><a href="#method-heading">Which installation method should I use?</a></li><li><a href="#video-heading">Video: install Tesseract and fix “not recognized”</a></li><li><a href="#win-heading">Install on Windows</a></li><li><a href="#mac-heading">Install on macOS</a></li><li><a href="#linux-heading">Install on Linux</a></li><li><a href="#wsl-heading">Install on Windows with WSL2</a></li><li><a href="#docker-heading">Install with Docker</a></li><li><a href="#conda-heading">Install with Conda</a></li><li><a href="#lang-heading">Install language data (tessdata)</a></li><li><a href="#verify-heading">Verify the installation</a></li><li><a href="#upgrade-heading">Upgrade, manage and uninstall</a></li><li><a href="#trouble-heading">Troubleshooting</a></li><li><a href="#faq-heading">Installation FAQ</a></li><li><a href="#related-heading">Next steps</a></li>
+    </ol>
+  </nav>
+  <!-- Ezoic slot 107: rail, floats via Ezoic (sidebar_floating_1). The rail is a tall track; no own sticky layer. -->
+  <div class="ezoic-ad-wrapper ad-frame rail-ad" data-ad-min-vw="1200"><div id="ezoic-pub-ad-placeholder-107"></div></div>
+</aside>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a href="/" class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="var(--accent, #C8F542)"/></svg><span>Tesseract<b>OCR</b></span></a><p style="margin-top:16px;max-width:44ch">Independent, tested guides to the open-source Tesseract OCR engine — plus a free online OCR tool.</p></div>
+      <div class="lg"><h4>Developer resources</h4><a href="/install/">Install guide</a><a href="/python/">Python guide</a><a href="/csharp/">C# / .NET guide</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF guide</a><a href="/train/">Train guide</a><a href="/api/">API guide</a></div>
+      <div class="lg"><h4>Community</h4><a href="https://github.com/tesseract-ocr/tesseract" rel="noopener">GitHub</a><a href="https://groups.google.com/g/tesseract-ocr" rel="noopener">Forum</a><a href="https://github.com/tesseract-ocr/tesseract/releases" rel="noopener">Releases</a></div>
+    </div>
+    <nav class="foot-pages" aria-label="Site pages"><a href="/">Home</a><a href="/install/">Install</a><a href="/python/">Python</a><a href="/csharp/">C#</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF</a><a href="/train/">Train</a><a href="/api/">API</a><a href="/doc/">Docs</a><a href="/ocr-online/">Online OCR</a><a href="/about/">About</a><a href="/sponsor/">Sponsor</a><a href="/privacy/">Privacy policy</a></nav>
+    <small>Released under the Apache 2.0 License. Maintained by the open source community.<br><strong>Disclaimer:</strong> TesseractOCR.org is an independent, community-driven documentation project and is not affiliated with, endorsed by, or connected to the official Tesseract OCR project or its maintainers.</small>
+  </div>
+</footer>
+
+<script src="/assets/lab/lab.min.js?v=20261118" defer></script>
+</body>
+</html>

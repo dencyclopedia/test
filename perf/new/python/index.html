@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://www.ezojs.com">
+    <link rel="preconnect" href="https://ezoicanalytics.com">
+    <link rel="preconnect" href="https://cmp.gatekeeperconsent.com">
+    <link rel="preconnect" href="https://the.gatekeeperconsent.com">
+    <link rel="dns-prefetch" href="https://g.ezoic.net">
+    <link rel="dns-prefetch" href="https://go.ezoic.net">
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script async src="https://www.ezojs.com/ezoic/sa.min.js"></script>
+    <script async src="https://ezoicanalytics.com/analytics.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CEH3DE1YK"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8CEH3DE1YK');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesseract OCR in Python (pytesseract) — Complete Guide</title>
+    <meta name="description" content="Use Tesseract OCR in Python with pytesseract: install, image_to_string, OpenCV/Pillow preprocessing, PDFs, confidence filtering, PSM/OEM tuning and common error fixes.">
+    <meta name="author" content="TesseractOCR.org">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://tesseractocr.org/python/" />
+    <link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Tesseract OCR guides — TesseractOCR.org" href="https://tesseractocr.org/feed.xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://tesseractocr.org/python/">
+    <meta property="og:title" content="Tesseract OCR in Python (pytesseract) — Complete Guide">
+    <meta property="og:description" content="Use Tesseract OCR in Python with pytesseract: install, image_to_string, OpenCV/Pillow preprocessing, PDFs, confidence filtering, PSM/OEM tuning and common error fixes.">
+    <meta property="og:image" content="https://tesseractocr.org/assets/og/pytesseract-preprocessing-no-single-pipeline-wins-16x9.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Bar chart: adaptive thresholding fixed a lighting gradient (23.71% to 0.17% CER) but wrecked noisy pages (95.78%)">
+    <meta property="og:site_name" content="Tesseract OCR">
+    <meta property="og:locale" content="en_US">
+    <meta property="article:published_time" content="2026-10-03">
+    <meta property="article:modified_time" content="2026-11-28">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tesseract OCR in Python (pytesseract) — Complete Guide">
+    <meta name="twitter:description" content="Use Tesseract OCR in Python with pytesseract: install, image_to_string, OpenCV/Pillow preprocessing, PDFs, confidence filtering, PSM/OEM tuning and common error fixes.">
+    <meta name="twitter:image" content="https://tesseractocr.org/assets/og/pytesseract-preprocessing-no-single-pipeline-wins-16x9.jpg">
+    <meta name="twitter:image:alt" content="Bar chart: adaptive thresholding fixed a lighting gradient (23.71% to 0.17% CER) but wrecked noisy pages (95.78%)">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://tesseractocr.org/python/#article",
+          "headline": "Tesseract OCR in Python (pytesseract) — Complete Guide",
+          "description": "A tested guide to pytesseract: install, the core API (get_languages, timeout=, Output.DATAFRAME), measured PSM choice per image type, a preprocessing comparison on 104 synthetic images, a 52,107-word confidence study, throughput of loops, pools and tesserocr, PDFs with the right DPI, a comparison with EasyOCR and PaddleOCR, and verbatim errors.",
+          "inLanguage": "en",
+          "datePublished": "2026-10-03",
+          "dateModified": "2026-11-28",
+          "proficiencyLevel": "Intermediate",
+          "about": {
+            "@type": "SoftwareApplication",
+            "name": "Tesseract OCR",
+            "url": "https://tesseractocr.org/"
+          },
+          "author": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://tesseractocr.org/python/"
+          },
+          "image": [
+            "https://tesseractocr.org/assets/og/pytesseract-preprocessing-no-single-pipeline-wins-16x9.jpg",
+            "https://tesseractocr.org/assets/og/pytesseract-preprocessing-no-single-pipeline-wins-4x3.jpg",
+            "https://tesseractocr.org/assets/og/pytesseract-preprocessing-no-single-pipeline-wins-1x1.jpg"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://tesseractocr.org/python/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://tesseractocr.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Python",
+              "item": "https://tesseractocr.org/python/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://tesseractocr.org/python/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I use Tesseract OCR in Python?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Install the Tesseract engine first, then run pip install pytesseract pillow. Open an image with Pillow and call pytesseract.image_to_string(image). pytesseract is a wrapper that calls the tesseract binary, so the engine must be installed and on the PATH (or set pytesseract.pytesseract.tesseract_cmd)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why do I get TesseractNotFoundError?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "pytesseract cannot find the tesseract binary. Install the engine, make sure it is on the PATH, or set pytesseract.pytesseract.tesseract_cmd to the full path of the executable. The full message is: tesseract is not installed or it's not in your PATH."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I improve OCR accuracy in Python?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Choose the page segmentation mode first: on our receipts --psm 6 gave 0.24% character errors against 8.87% with the default PSM 3 (5.5.5 reads photographed receipts worse than 5.5.4 under PSM 3). Then fix only the damage your images have: adaptive thresholding or Sauvola for uneven lighting, a 3×3 median for heavy noise, deskew for skew. No single preprocessing pipeline won in our test, and the wrong step made results far worse. Also pass the real resolution (--dpi 300) and the right lang=."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I OCR a PDF in Python?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use pdf2image (which needs poppler) to convert pages to images, then run pytesseract on each page. For a searchable PDF, call pytesseract.image_to_pdf_or_hocr(page, extension='pdf', config='--dpi 300') and merge the pages. Without --dpi 300 our pages came out 35 × 50 inches and the text layer had more errors (0.588% vs 0.130% CER)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I get word positions and confidence scores?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use pytesseract.image_to_data(image, output_type=Output.DICT) (or Output.DATAFRAME with pandas). It returns bounding boxes (left, top, width, height) and a 0–100 conf per word. In our 52,107-word test, a threshold of 90 flagged 84.9% of wrong words and 5.6% of correct ones; 60–70 kept 98.6–99.2% of correct words."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is pytesseract slow?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each call starts a new tesseract process, about 65 ms of overhead. A plain loop managed 1.73 images/s on our 4-vCPU runner; a multiprocessing Pool(4) 4.80 images/s, one multi-page TIFF 3.20, and tesserocr with one engine per worker in a Pool(4) 7.64. Set OMP_THREAD_LIMIT=1 before using a pool: without it our Pool(4) did not finish in 600 seconds."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://tesseractocr.org/#organization",
+          "name": "TesseractOCR.org",
+          "url": "https://tesseractocr.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tesseractocr.org/assets/logo-512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive.jpg",
+          "width": 820,
+          "height": 717,
+          "caption": "The same step can rescue one image and ruin another: Sauvola took a faded receipt from empty output to 6.26% CER but turned a clean low-contrast read into 188% CER. Synthetic test images; OCR output from the bench run.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/python/pytesseract-image-to-data-word-confidence-boxes.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/python/pytesseract-image-to-data-word-confidence-boxes.jpg",
+          "width": 820,
+          "height": 1051,
+          "caption": "Low confidence is a hint, not a guarantee: on this faded receipt 1 of the 3 words below conf 60 was wrong, and 3 more wrong words scored 60 or higher. Synthetic receipt; boxes and scores from the bench run.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="/assets/lab/lab.min.css?v=20261119">
+    <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}d.setAttribute('data-theme',t);d.classList.add('js');if(/[?&]zones=1/.test(location.search))d.classList.add('zones');})();</script>
+    <style>/* page-scoped table rules (copied from /install/): wrapping code, scroll shadows, sticky first column on mobile */
+        
+        
+        
+        
+      @media (max-width:700px){.g-article .table-wrap th,.g-article .table-wrap td{padding-left:10px;padding-right:10px}}
+    </style>
+</head>
+<body>
+<a href="#main-content" class="skip">Skip to main content</a>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-in">
+    <a href="/" class="brand" aria-label="Tesseract OCR home"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="var(--accent, #C8F542)"/></svg><span>Tesseract<b>OCR</b></span></a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="/ocr-online/" class="nav-tool">Online OCR</a></li>
+      <li><a href="/install/">Install</a></li>
+      <li><a href="/python/" aria-current="page">Python</a></li>
+      <li><a href="/libraries/">Libraries</a></li>
+      <li><a href="/pdf/">PDF</a></li>
+      <li><a href="/train/">Train</a></li>
+      <li><a href="/api/">API</a></li>
+      <li><a href="/doc/">Docs</a></li>
+      <li><a href="/about/">About</a></li>
+    </ul>
+    <div class="nav-act">
+      <div class="lang-pick" data-lang>
+        <button class="icon-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Change language">EN</button>
+        <ul class="lang-menu" id="lang-menu" role="list" hidden>
+          <li><a href="/python/" hreflang="en" aria-current="page">English <span>en</span></a></li>
+          <li><a href="/es/python/" hreflang="es" lang="es">Español <span>es</span></a></li>
+          <li><a href="/pt/python/" hreflang="pt" lang="pt">Português <span>pt</span></a></li>
+          <li><a href="/de/python/" hreflang="de" lang="de">Deutsch <span>de</span></a></li>
+          <li><a href="/fr/python/" hreflang="fr" lang="fr">Français <span>fr</span></a></li>
+          <li><a href="/it/python/" hreflang="it" lang="it">Italiano <span>it</span></a></li>
+          <li><a href="/ja/python/" hreflang="ja" lang="ja">日本語 <span>ja</span></a></li>
+          <li><a href="/zh/python/" hreflang="zh" lang="zh">简体中文 <span>zh</span></a></li>
+          <li><a href="/tr/python/" hreflang="tr" lang="tr">Türkçe <span>tr</span></a></li>
+          <li><a href="/id/python/" hreflang="id" lang="id">Bahasa Indonesia <span>id</span></a></li>
+        </ul>
+      </div>
+      <a class="icon-btn gh" href="https://github.com/tesseract-ocr/tesseract" rel="noopener noreferrer">GitHub</a>
+      <button id="theme-toggle" class="icon-btn theme-toggle" aria-label="Toggle light or dark theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
+      <button class="icon-btn nav-menu" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  <span class="nav-progress" aria-hidden="true"></span>
+</nav>
+
+<main id="main-content">
+<div class="g-layout">
+<article class="g-article">
+  <header class="g-hero">
+    <div class="meta">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Python</li></ol></nav>
+      <span class="label page-updated">Last updated: <time datetime="2026-11-28">November 28, 2026</time></span>
+    </div>
+    <div class="badge"><i aria-hidden="true"></i>Developer guide</div>
+    <h1 data-conf="conf 91.9">Tesseract OCR in Python<br><span class="rec">with pytesseract.</span></h1>
+    <p class="hero-sub">A complete, tested guide to <strong>pytesseract</strong> — installation, the core API, image preprocessing, PDFs, confidence scores, PSM/OEM configuration, performance and the errors people actually hit.</p>
+
+    <!-- Tested-on box: bench/python-throughput/results/meta.json, bench/preprocess/results/meta.json -->
+    <aside class="tested" aria-label="Tested on">
+      <div class="tested-h"><span class="label">Tested on · 2026-11-28</span><a href="/lab/bench/preprocess/">test kit + raw logs →</a></div>
+      <ul>
+        <li><b>pytesseract 0.3.13 → Tesseract 5.5.5</b><span>tesserocr 2.13.0 (its PyPI wheel bundles 5.5.4) · OpenCV 5.1.0</span><span>eng: tessdata (standard) and tessdata_fast</span></li>
+        <li><b>development container (accuracy only)</b><span>Intel(R) Xeon(R) Processor @ 2.30GHz · 4 cores</span><span>preprocessing, PSM, word confidence</span></li>
+        <li><b>GitHub Actions ubuntu-24.04 runner</b><span>Intel(R) Xeon(R) 6975P-C · 4 vCPU · 15 GiB</span><span>run 46119392458 · throughput</span></li>
+      </ul>
+    </aside>
+
+    <details class="toc-inline"><summary class="label">On this page</summary>
+      <ol class="toc" data-toc>
+<li><a href="#quick-heading">Quickstart (three lines)</a></li><li><a href="#video-heading">Video: Tesseract OCR in Python</a></li><li><a href="#pyinstall-heading">Install pytesseract</a></li><li><a href="#api-heading">Core API</a></li><li><a href="#config-heading">Configuration: PSM, OEM, languages and whitelisting</a></li><li><a href="#pre-heading">Image preprocessing</a></li><li><a href="#conf-heading">Word positions and confidence scores</a></li><li><a href="#pdf-heading">OCR a PDF in Python</a></li><li><a href="#perf-heading">Performance</a></li><li><a href="#alt-heading">pytesseract vs EasyOCR vs PaddleOCR</a></li><li><a href="#err-heading">Error catalog</a></li><li><a href="#test-heading">Test and measure accuracy</a></li><li><a href="#faq-heading">Python FAQ</a></li><li><a href="#related-heading">Next steps</a></li>
+      </ol>
+    </details>
+  </header>
+
+  <!-- Ezoic slot 101 (top_of_page) — position unchanged -->
+  <div class="ezoic-ad-wrapper ad-frame ad-top"><div id="ezoic-pub-ad-placeholder-101"></div></div>
+
+  <section class="g-sec" id="quickstart" aria-labelledby="quick-heading">
+    <span class="sec-ix">Step 1</span>
+    <h2 id="quick-heading">Quickstart (three lines)</h2>
+    <p>Install the engine first, then run this. The full setup follows below.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">ocr.py</div><button class="copy" data-copy="quick-py">Copy</button></div><pre class="term-b" id="quick-py">import pytesseract
+from PIL import Image
+
+text = pytesseract.image_to_string(Image.open("image.png"))
+print(text)</pre></div>
+    <p>That is all most scripts need. What follows is what we measured running pytesseract and Tesseract 5.5.5 on our synthetic test corpus: which settings change the result, and by how much.</p>
+    <ul class="kpis" aria-label="Key measurements on this page">
+      <li><b class="good">0.24%</b><span>CER on receipts with <code>--psm 6</code>, vs 8.87% with the default PSM 3</span></li>
+      <li><b>90</b><span>confidence threshold that flagged 84.9% of wrong words</span></li>
+      <li><b class="good">4.4×</b><span>tesserocr in a 4-process pool vs a pytesseract loop</span></li>
+    </ul>
+    <span class="src">Source: <a href="/lab/bench/psm/">bench/psm</a>, <a href="/lab/bench/preprocess/">bench/preprocess</a>, <a href="/lab/bench/python-throughput/">bench/python-throughput</a> · Tesseract 5.5.5 (tesserocr wheel: 5.5.4) · synthetic test images · 2026-11-28</span>
+  </section>
+
+  <!-- Explainer video (Humix / open.video) -->
+  <section class="g-sec" id="video" aria-labelledby="video-heading">
+    <h2 id="video-heading">Video: Tesseract OCR in Python</h2>
+    <p>Three lines of code, confidence scores, OpenCV preprocessing and the common errors, in about 3 minutes.</p>
+    <figure class="video" style="margin:0">
+      <div class="video-frame"><script data-ezscrex="false" data-cfasync="false">(window.openVideoPlayers = window.openVideoPlayers || []).push({target: document.currentScript, videoID: 'JDMji1-zGXu'});</script></div>
+      <figcaption class="label">3:08 · English narration with on-screen captions</figcaption>
+    </figure>
+    <script async data-ezscrex="false" data-cfasync="false" src="https://open.video/video.js"></script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Tesseract OCR in Python: pytesseract + OpenCV Tutorial", "description": "Turn any image into text with three lines of Python. Real code, real output: pytesseract setup, image_to_string, word boxes and confidence with image_to_data, PSM and whitelist config, OpenCV preprocessing that rescues a noisy scan, OCR for PDFs with pdf2image, multiprocessing for speed, and fixes for the most common errors.", "thumbnailUrl": ["https://video-meta.open.video/poster/B5i0Vnmkx7Rt/t1792132123_poster.005.jpg"], "uploadDate": "2026-10-16T06:27:34+00:00", "duration": "PT3M8S", "embedUrl": "https://open.video/embed?contentId=JDMji1-zGXu", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://tesseractocr.org/#organization", "name": "TesseractOCR.org", "url": "https://tesseractocr.org/"}}</script>
+  </section>
+
+  <section class="g-sec" id="install" aria-labelledby="pyinstall-heading">
+    <h2 id="pyinstall-heading">Install pytesseract</h2>
+    <p><code>pytesseract</code> is only a wrapper — it calls the Tesseract binary, so the engine must be installed first.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="pip-cmd">Copy</button></div><pre class="term-b" id="pip-cmd"><span class="p">$ </span>pip install pytesseract pillow
+<span class="c"># optional, for preprocessing:</span>
+<span class="p">$ </span>pip install opencv-python numpy
+<span class="c"># optional, for PDF input (also needs poppler-utils):</span>
+<span class="p">$ </span>pip install pdf2image</pre></div>
+    <p>If the engine is not on your PATH (common on Windows), point pytesseract at it explicitly, then check that it answers:</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">python</div><button class="copy" data-copy="cmd-path">Copy</button></div><pre class="term-b" id="cmd-path">import pytesseract
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+
+print(pytesseract.get_tesseract_version())   <span class="c"># 5.5.5 in our runs</span>
+print(pytesseract.get_languages())           <span class="c"># codes of the installed language packs</span></pre></div>
+    <p>Without a reachable binary every call raises <code>TesseractNotFoundError</code> (verbatim message in the <a class="text-link" href="#err-heading">error catalog</a>). New to the engine? See the <a class="text-link" href="/install/">installation guide</a> for Windows, macOS, Linux, Docker and WSL.</p>
+  </section>
+
+  <!-- Ezoic slot 109 (under_first_paragraph) — position unchanged -->
+  <div class="ezoic-ad-wrapper ad-frame ad-reserve"><div id="ezoic-pub-ad-placeholder-109"></div></div>
+
+  <section class="g-sec" id="api" aria-labelledby="api-heading">
+    <h2 id="api-heading">Core API</h2>
+    <p>pytesseract exposes one function per output type. Pick the one that matches what you need.</p>
+    <p>The pytesseract docs are its README; this table covers the functions you will use in version 0.3.13, the current release (August 2024).</p>
+    <div class="table-wrap"><table aria-label="pytesseract core functions">
+      <thead><tr><th>Function</th><th>Returns</th><th>Use when</th></tr></thead>
+      <tbody>
+        <tr><td><code>image_to_string</code></td><td>Plain text</td><td>You only need the recognised text</td></tr>
+        <tr><td><code>image_to_data</code></td><td>Word boxes + confidence (str, dict, bytes or pandas DataFrame)</td><td>Highlighting text, filtering low-confidence words</td></tr>
+        <tr><td><code>image_to_boxes</code></td><td>Per-character boxes</td><td>Character-level geometry</td></tr>
+        <tr><td><code>image_to_pdf_or_hocr</code></td><td>Searchable PDF or hOCR</td><td>Building searchable PDFs or web overlays</td></tr>
+        <tr><td><code>image_to_osd</code></td><td>Orientation and script detection</td><td>Detecting rotation or script before OCR</td></tr>
+        <tr><td><code>image_to_alto_xml</code></td><td>ALTO XML</td><td>Archival / library pipelines</td></tr>
+        <tr><td><code>get_languages</code></td><td>List of installed language codes</td><td>Checking a pack is there before <code>lang=</code></td></tr>
+        <tr><td><code>get_tesseract_version</code></td><td>Engine version</td><td>Logging, sanity checks</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="https://pypi.org/project/pytesseract/" rel="noopener">pytesseract 0.3.13 on PyPI</a>, released 2024-08-16 (registry date from <a href="/lab/bench/bindings/">bench/bindings</a>, results/versions.json)</span>
+    <div class="term" style="margin-top:24px"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">api.py</div><button class="copy" data-copy="api-code">Copy</button></div><pre class="term-b" id="api-code">import pytesseract
+from PIL import Image
+from pytesseract import Output
+
+img = Image.open("image.png")
+
+text = pytesseract.image_to_string(img)                          <span class="c"># plain text</span>
+data = pytesseract.image_to_data(img, output_type=Output.DICT)   <span class="c"># boxes + conf</span>
+osd  = pytesseract.image_to_osd(img)                             <span class="c"># orientation / script</span>
+pdf  = pytesseract.image_to_pdf_or_hocr(img, extension="pdf", config="--dpi 300")</pre></div>
+    <h3 id="api-extras">Output.DATAFRAME, timeout= and get_languages</h3>
+    <p>Three parts of the API that most tutorials skip. <code>Output.DATAFRAME</code> needs pandas installed; it parses the same TSV as <code>Output.DICT</code>, with <code>conf</code> as a float and <code>-1</code> for non-word rows. <code>timeout=</code> (seconds) kills the tesseract process and raises <code>RuntimeError: Tesseract process timeout</code>.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">api_extras.py</div><button class="copy" data-copy="api-extras-code">Copy</button></div><pre class="term-b" id="api-extras-code">import pytesseract
+from pytesseract import Output
+
+if "deu" not in pytesseract.get_languages():
+    raise SystemExit("install the deu language pack first")
+
+df = pytesseract.image_to_data("receipt.png", config="--psm 6",
+                               output_type=Output.DATAFRAME)   <span class="c"># needs pandas</span>
+words = df[(df.conf &gt;= 0) &amp; df.text.notna()]
+print(words[words.conf &lt; 60][["text", "conf"]])                <span class="c"># words to review</span>
+
+try:
+    text = pytesseract.image_to_string("big_scan.png", timeout=30)
+except RuntimeError as e:                                      <span class="c"># "Tesseract process timeout"</span>
+    text = ""</pre></div>
+    <p class="small">Passing a file path (as here) instead of a PIL image lets Tesseract read the file itself, including its DPI. Why that matters is under <a class="text-link" href="#dpi">configuration</a>.</p>
+  </section>
+
+  <!-- Ezoic slot 111 (mid_content) — position unchanged -->
+  <div class="ezoic-ad-wrapper ad-frame ad-mid"><div id="ezoic-pub-ad-placeholder-111"></div></div>
+
+  <section class="g-sec" id="config" aria-labelledby="config-heading">
+    <h2 id="config-heading">Configuration: PSM, OEM, languages and whitelisting</h2>
+    <p>Pass options as a space-separated string to <code>config=</code>.</p>
+    <p>The page segmentation mode (<code>--psm</code>) changed our results more than any preprocessing step, so measure it before anything else.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">config.py</div><button class="copy" data-copy="config-code">Copy</button></div><pre class="term-b" id="config-code"><span class="c"># Receipts, labels, forms: one uniform block (0.24% CER on our receipts vs 8.87% with PSM 3)</span>
+text = pytesseract.image_to_string(img, lang="eng", config="--oem 1 --psm 6")
+
+<span class="c"># Digits only (receipt totals, meter readings)</span>
+text = pytesseract.image_to_string(img, config="--psm 7 -c tessedit_char_whitelist=0123456789.")
+
+<span class="c"># Mixed languages</span>
+text = pytesseract.image_to_string(img, lang="eng+fra")</pre></div>
+    <h3 id="psm-matrix">PSM × image type, measured</h3>
+    <p>We ran all 14 modes on 34 synthetic images of five kinds (Tesseract 5.5.5, eng standard model, <code>--oem 1</code>). Mean character error rate (CER), lower is better; the grey line under each mode gives clean pages (3), single lines (8) and single words (10):</p>
+    <div class="table-wrap"><table aria-label="Mean CER per PSM and image type">
+      <thead><tr><th>PSM</th><th>Receipts (4)</th><th>Labels + UI (9)</th></tr></thead>
+      <tbody>
+        <tr><td><strong>3</strong> auto (default)<span class="t-sub">page 0.00% · line 0.62% · word 1.67%</span></td><td><strong>8.87%</strong> <span class="t-sub">median 0.55%</span></td><td>20.58%</td></tr>
+        <tr><td><strong>4</strong> single column<span class="t-sub">page 0.00% · line 0.62% · word 1.67%</span></td><td>0.34%</td><td>6.01%</td></tr>
+        <tr><td><strong>6</strong> single block<span class="t-sub">page 0.00% · line 0.62% · word 1.67%</span></td><td><strong>0.24%</strong></td><td><strong>4.95%</strong></td></tr>
+        <tr><td><strong>7</strong> single line<span class="t-sub">page 99.95% · line 0.62% · word 1.67%</span></td><td>100.00%</td><td>95.52%</td></tr>
+        <tr><td><strong>8</strong> single word<span class="t-sub">page 99.97% · line 2.27% · word 6.91%</span></td><td>99.66%</td><td>99.30%</td></tr>
+        <tr><td><strong>11</strong> sparse text<span class="t-sub">page 0.00% · line 0.62% · word 1.67%</span></td><td>5.38%</td><td>8.49%</td></tr>
+        <tr><td><strong>13</strong> raw line<span class="t-sub">page 99.97% · line 2.27% · word 6.91%</span></td><td>99.66%</td><td>99.30%</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/bench/psm/">bench/psm</a> (results/summary.csv, all 476 raw outputs in results/raw/) · development container, Intel(R) Xeon(R) Processor @ 2.30GHz · Tesseract 5.5.5 · 2026-11-28</span>
+    <ul class="list">
+      <li><strong>Receipts: use PSM 6 or 4.</strong> PSM 3 reads the right-aligned price column as a separate block, so prices land away from their items. Its mean of 8.87% comes from one or two receipts going badly (the median is 0.55%), which is exactly the failure you cannot predict. With 5.5.5 it got worse on photographed receipts: in our preprocessing test the two simulated phone photos of receipts went from 19.71% CER (5.5.4) to 37.41% (5.5.5) with the default PSM 3, because the price column is now written as a separate block after the item names (the words were found more often, 69.1% to 86.8% unordered recall, but in the wrong order). We did not run <code>--psm 6</code> on those two photos.</li>
+      <li><strong>Labels and screenshots:</strong> PSM 6 had the lowest CER (4.95%) vs 20.58% for PSM 3, yet word recall was about the same (95.2–95.6%) for PSM 3, 4, 6 and 11 — the difference is reading order, not missed words.</li>
+      <li><strong>PSM 7, 8 and 13 on a full page</strong> returned empty or near-empty output (99.9% CER). Use them only on crops.</li>
+      <li><strong>PSM 0</strong> fails with <code>--oem 1</code>: <code>Error, OSD requires a model for the legacy engine</code>. Use <code>image_to_osd</code> with the default OEM.</li>
+    </ul>
+    <p>OEM modes: <code>--oem 3</code> (default: uses LSTM when available), <code>--oem 1</code> (LSTM only), <code>--oem 0</code> (legacy; works only with the standard <code>tessdata</code> models — tessdata_fast and tessdata_best print <code>Error: Tesseract (legacy) engine requested, but components are not present</code>). Full reference in the <a class="text-link" href="/doc/">documentation</a>.</p>
+    <span class="src">Source: <a href="/lab/bench/errors/">bench/errors</a> (results/errors.json) · Tesseract 5.5.5</span>
+    <h3 id="dpi">The DPI that pytesseract drops</h3>
+    <div class="check"><span class="label">We checked · DPI and PIL images</span>
+      <p>When you pass a PIL image or a NumPy array, pytesseract writes it to a temporary PNG <strong>without a resolution</strong>, so Tesseract estimates one (it prints, for example, <code>Estimating resolution as 412</code>). That alone changed results in three of our benchmarks:</p>
+      <ul class="list">
+        <li>On a 5°-skewed synthetic page the CLI, reading the file's correct 300 DPI, made <strong>76.24%</strong> character errors; pytesseract on the same pixels, with no DPI, made <strong>0.89%</strong>.</li>
+        <li>On 10 clean 300-DPI pages it went the other way: pytesseract's output differed from the CLI on 3 of 10 (CER 0.631% vs 0.566%).</li>
+        <li>Searchable PDFs built from <code>pdf2image</code> pages came out at 2551.89 × 3608.23 pt (35 × 50 inches): Tesseract assumed 70 DPI.</li>
+      </ul>
+      <p>Pass the real resolution — <code>config="--dpi 300"</code> — or pass the file path instead of a PIL image, so pytesseract gives the same text as the CLI and PDFs get the right page size. If one page then reads badly, that page is worth a closer look; the DPI did not cause the error, it only stopped hiding it.</p>
+      <span class="src">Source: <a href="/lab/bench/preprocess/">bench/preprocess</a> (README, per_image.csv), <a href="/lab/bench/accuracy/">bench/accuracy</a> (per_image.csv, doyle_carlito_skew5), <a href="/lab/bench/bindings/">bench/bindings</a>, <a href="/lab/bench/pdf/">bench/pdf</a> · Tesseract 5.5.5</span>
+    </div>
+  </section>
+
+  <section class="g-sec" id="preprocessing" aria-labelledby="pre-heading">
+    <h2 id="pre-heading">Image preprocessing</h2>
+    <p>Clean input is the single biggest factor in accuracy — but no single preprocessing pipeline wins.</p>
+    <p>We ran 13 common OpenCV / scikit-image pipelines on 104 synthetic images (80 degraded pages, 18 clean 150-DPI pages, 4 faded thermal receipts, 2 phone photos of receipts) through <code>pytesseract.image_to_string</code> with fixed parameters. Every step that rescued one kind of damage wrecked another.</p>
+<!-- chart:pytesseract-preprocessing-cer-by-damage-chart -->
+<figure class="chart" id="pytesseract-preprocessing-cer-by-damage-chart">
+<svg class="chart-svg" viewBox="0 0 820 528" width="820" height="528" role="img" aria-labelledby="pytesseract-preprocessing-cer-by-damage-chart-t pytesseract-preprocessing-cer-by-damage-chart-d" xmlns="http://www.w3.org/2000/svg"><title id="pytesseract-preprocessing-cer-by-damage-chart-t">Mean CER per damage type: as loaded vs one preprocessing step</title><desc id="pytesseract-preprocessing-cer-by-damage-chart-d">Lighting gradient 75%: raw 23.71%, adaptive threshold 0.17%. Noise sigma 30: raw 0.17%, adaptive 95.78%. Noise sigma 50: raw 3.94%, median 3x3 0.13%. Skew 5 degrees: raw 1.05%, deskew 0.09%. Low contrast: raw 0.17%, Sauvola 105.98%.</desc><text class="ch-title" x="0" y="18">Mean CER per damage type: as loaded vs one preprocessing step</text><line class="ch-grid" x1="190.0" x2="190.0" y1="56" y2="468"/><text class="ch-tick" x="190.0" y="484" text-anchor="middle">0%</text><line class="ch-grid" x1="283.3" x2="283.3" y1="56" y2="468"/><text class="ch-tick" x="283.3" y="484" text-anchor="middle">20%</text><line class="ch-grid" x1="376.7" x2="376.7" y1="56" y2="468"/><text class="ch-tick" x="376.7" y="484" text-anchor="middle">40%</text><line class="ch-grid" x1="470.0" x2="470.0" y1="56" y2="468"/><text class="ch-tick" x="470.0" y="484" text-anchor="middle">60%</text><line class="ch-grid" x1="563.3" x2="563.3" y1="56" y2="468"/><text class="ch-tick" x="563.3" y="484" text-anchor="middle">80%</text><line class="ch-grid" x1="656.7" x2="656.7" y1="56" y2="468"/><text class="ch-tick" x="656.7" y="484" text-anchor="middle">100%</text><line class="ch-grid" x1="750.0" x2="750.0" y1="56" y2="468"/><text class="ch-tick" x="750.0" y="484" text-anchor="middle">120%</text><text class="ch-cat" x="178" y="81.0" text-anchor="end">lighting 75% · raw</text><rect class="ch-bar ch-base-bar" x="190" y="64" width="110.6" height="26" rx="3"/><text class="ch-val" x="308.6" y="81.0">23.71%</text><text class="ch-cat" x="178" y="121.0" text-anchor="end">lighting · adaptive</text><rect class="ch-bar ch-good" x="190" y="104" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="121.0">0.17%</text><text class="ch-cat" x="178" y="161.0" text-anchor="end">noise σ30 · raw</text><rect class="ch-bar ch-base-bar" x="190" y="144" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="161.0">0.17%</text><text class="ch-cat" x="178" y="201.0" text-anchor="end">noise σ30 · adaptive</text><rect class="ch-bar ch-good" x="190" y="184" width="447.0" height="26" rx="3"/><text class="ch-val" x="645.0" y="201.0">95.78%</text><text class="ch-cat" x="178" y="241.0" text-anchor="end">noise σ50 · raw</text><rect class="ch-bar ch-base-bar" x="190" y="224" width="18.4" height="26" rx="3"/><text class="ch-val" x="216.4" y="241.0">3.94%</text><text class="ch-cat" x="178" y="281.0" text-anchor="end">noise σ50 · median 3×3</text><rect class="ch-bar ch-good" x="190" y="264" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="281.0">0.13%</text><text class="ch-cat" x="178" y="321.0" text-anchor="end">skew 5° · raw</text><rect class="ch-bar ch-base-bar" x="190" y="304" width="4.9" height="26" rx="3"/><text class="ch-val" x="202.9" y="321.0">1.05%</text><text class="ch-cat" x="178" y="361.0" text-anchor="end">skew 5° · deskew</text><rect class="ch-bar ch-good" x="190" y="344" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="361.0">0.09%</text><text class="ch-cat" x="178" y="401.0" text-anchor="end">low contrast · raw</text><rect class="ch-bar ch-base-bar" x="190" y="384" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="401.0">0.17%</text><text class="ch-cat" x="178" y="441.0" text-anchor="end">low contrast · Sauvola</text><rect class="ch-bar ch-good" x="190" y="424" width="494.6" height="26" rx="3"/><text class="ch-val" x="692.5" y="441.0">105.98%</text><text class="ch-axis" x="190" y="46">Mean character error rate (lower is better)</text><line class="ch-foot-rule" x1="0" x2="820" y1="502" y2="502"/><text class="ch-foot" x="0" y="520">Source: tesseractocr.org test lab · data: tesseractocr.org/lab · 2026-11-28</text><g class="ch-mark" opacity=".35" transform="translate(804,508) scale(.5)"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="#C8F542"/></g></svg>
+<figcaption>Each step fixed one kind of damage and broke another: adaptive thresholding cured the lighting gradient but destroyed noisy pages, Sauvola destroyed low-contrast ones. Deskew and a 3×3 median helped where they were aimed.<small>development container, Intel Xeon @ 2.30GHz · pytesseract 0.3.13 · Tesseract 5.5.5 · 2026-11-28 · synthetic pages, 4 per damage level · data: <a href="/lab/bench/preprocess/">bench/preprocess</a> · <a href="/assets/img/python/pytesseract-preprocessing-cer-by-damage-chart.png">PNG</a> · <a href="/assets/img/python/pytesseract-preprocessing-cer-by-damage-chart.svg">SVG</a></small></figcaption>
+<details><summary>Data table</summary><div class="table-wrap data-table"><table><thead><tr><th>Model</th><th>Mean character error rate (lower is better)</th></tr></thead><tbody><tr><td>lighting 75% · raw</td><td>23.71%</td></tr><tr><td>lighting · adaptive</td><td>0.17%</td></tr><tr><td>noise σ30 · raw</td><td>0.17%</td></tr><tr><td>noise σ30 · adaptive</td><td>95.78%</td></tr><tr><td>noise σ50 · raw</td><td>3.94%</td></tr><tr><td>noise σ50 · median 3×3</td><td>0.13%</td></tr><tr><td>skew 5° · raw</td><td>1.05%</td></tr><tr><td>skew 5° · deskew</td><td>0.09%</td></tr><tr><td>low contrast · raw</td><td>0.17%</td></tr><tr><td>low contrast · Sauvola</td><td>105.98%</td></tr></tbody></table></div></details>
+</figure>
+<!-- /chart:pytesseract-preprocessing-cer-by-damage-chart -->
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive.avif 1x, /assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive@2x.avif 2x">
+        <source type="image/webp" srcset="/assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive.webp 1x, /assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive@2x.webp 2x">
+        <img src="/assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive.jpg" srcset="/assets/img/python/pytesseract-preprocessing-before-after-sauvola-adaptive@2x.jpg 2x" width="820" height="717" loading="lazy" decoding="async"
+             alt="Before/after: Sauvola fixes a faded receipt (100% to 6.26% CER) but wrecks a low-contrast page; adaptive wrecks a noisy one">
+      </picture>
+      <figcaption><span class="label">Fig. 1</span><span>The same step can rescue one image and ruin another: Sauvola took a faded receipt from empty output to 6.26% CER but turned a clean low-contrast read into 188% CER. Synthetic test images; OCR output from the bench run.</span><small>Tested on development container (accuracy only), Intel(R) Xeon(R) Processor @ 2.30GHz, 4 cores · Tesseract 5.5.5 · 2026-11 · synthetic test image · <a href="/lab/bench/preprocess/">bench/preprocess</a></small></figcaption>
+    </figure>
+    <div class="table-wrap"><table aria-label="Which preprocessing step helps which damage">
+      <thead><tr><th>Damage</th><th>Helped (mean CER)</th><th>Hurt</th></tr></thead>
+      <tbody>
+        <tr><td>Uneven lighting (75% gradient)</td><td>Adaptive threshold or Sauvola: 23.71% → 0.17%</td><td>2× upscale: 59.94%</td></tr>
+        <tr><td>Heavy noise (σ 50)</td><td>Median 3×3: 3.94% → 0.13%; NL-means denoise 1.09%</td><td>Adaptive and Sauvola: 100%</td></tr>
+        <tr><td>Skew (5°)</td><td>Deskew: 1.05% → 0.09%</td><td>2× upscale: 2.03%</td></tr>
+        <tr><td>Faded thermal receipts (4)</td><td>Sauvola: 25.59% → 1.93%; denoise + Otsu 8.44%</td><td>Adaptive: 95.19%</td></tr>
+        <tr><td>Receipt phone photos (2)</td><td>Sauvola: 37.41% → 4.45% (raw was 19.71% with 5.5.4)</td><td>—</td></tr>
+        <tr><td>Low contrast, blur, JPEG q30</td><td>Nothing needed (0.09–0.17% raw)</td><td>Sauvola on low contrast: 105.98%</td></tr>
+        <tr><td>Clean pages at 150 DPI</td><td>2× upscale, marginal: 0.08% → 0.06%</td><td>Median 3×3: 1.08%</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/bench/preprocess/">bench/preprocess</a> (results/summary.csv, summary_by_level.csv) · pytesseract 0.3.13, Tesseract 5.5.5, eng standard, <code>--oem 1 --psm 3</code> · development container, Intel(R) Xeon(R) Processor @ 2.30GHz · synthetic images · 2026-11-28</span>
+    <ul class="list">
+      <li><strong>Global Otsu changed little</strong> (within 0.9 points of raw on every level): Tesseract already binarises with Otsu internally.</li>
+      <li><strong>2× upscaling of 300-DPI images hurt</strong> more often than it helped. Upscale only genuinely small text.</li>
+      <li>The <strong>"full" chain</strong> (denoise → deskew → Otsu) was never the best, and was worse than raw on blurred pages (0.09% → 0.62%).</li>
+      <li><strong>Deskew and a 3×3 median</strong> were the safest steps: they helped where they were aimed and cost little elsewhere.</li>
+    </ul>
+    <p>So: classify your input first, apply only the step for that damage, and check it on a few real images with ground truth (see <a class="text-link" href="#test-heading">testing</a>). These are the exact functions we benchmarked:</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">preprocess.py</div><button class="copy" data-copy="pre-code">Copy</button></div><pre class="term-b" id="pre-code">import cv2, numpy as np, pytesseract
+from skimage.filters import threshold_sauvola
+
+img = cv2.imread("receipt.jpg")
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)        <span class="c"># thresholds need 1 channel</span>
+
+def sauvola(g):           <span class="c"># faded receipts, phone photos</span>
+    return ((g &gt; threshold_sauvola(g, window_size=25, k=0.2)) * 255).astype(np.uint8)
+
+def adaptive(g):          <span class="c"># uneven lighting - never on noisy scans</span>
+    return cv2.adaptiveThreshold(g, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
+                                 cv2.THRESH_BINARY, 31, 15)
+
+def median3(g):           <span class="c"># heavy speckle noise</span>
+    return cv2.medianBlur(g, 3)
+
+text = pytesseract.image_to_string(sauvola(gray), config="--psm 6 --dpi 300")</pre></div>
+    <p class="small">Deskew used the angle of <code>cv2.minAreaRect</code> over the dark pixels and <code>cv2.warpAffine</code>; the full code of all 13 pipelines is <code>bench/preprocess/run.py</code> in the test kit. Parameters were fixed, not tuned per image, and each image had one kind of damage.</p>
+  </section>
+
+  <section class="g-sec" id="confidence" aria-labelledby="conf-heading">
+    <h2 id="conf-heading">Word positions and confidence scores</h2>
+    <p>Use <code>image_to_data</code> to get per-word boxes and a 0–100 confidence score, then filter noise.</p>
+    <p>Where should the threshold be? We scored 52,107 words from 285 synthetic images (clean, degraded and receipt sets) against ground truth: 49,839 were right and 2,268 wrong (more than the 2,159 with 5.5.4, partly the receipt reading-order effect above). The median confidence was 96.3 for right words and 54.9 for wrong ones.</p>
+<!-- chart:pytesseract-word-confidence-histogram-chart -->
+<figure class="chart" id="pytesseract-word-confidence-histogram-chart">
+<svg class="chart-svg" viewBox="0 0 820 414" width="820" height="414" role="img" aria-labelledby="pytesseract-word-confidence-histogram-chart-t pytesseract-word-confidence-histogram-chart-d" xmlns="http://www.w3.org/2000/svg"><title id="pytesseract-word-confidence-histogram-chart-t">image_to_data word confidence: correct vs wrong words</title><desc id="pytesseract-word-confidence-histogram-chart-d">52,107 words from 285 images. 84.0% of the 49,839 correct words scored 95 or more; the 2,268 wrong words were spread over the whole range, 8.4% of them below 5 and 8.4% at 95 or more.</desc><text class="ch-title" x="0" y="18">image_to_data word confidence: correct vs wrong words</text><text class="ch-axis" x="0" y="64">Share of each group (%)</text><rect class="ch-key ch-s1" x="0" y="36" width="12" height="12" rx="2"/><text class="ch-dl" x="18" y="46">correct words (49,839)</text><rect class="ch-key ch-s2" x="200.6" y="36" width="12" height="12" rx="2"/><text class="ch-dl" x="218.6" y="46">wrong words (2,268)</text><line class="ch-grid" x1="56" x2="804" y1="334.0" y2="334.0"/><text class="ch-tick" x="48" y="338.0" text-anchor="end">0%</text><line class="ch-grid" x1="56" x2="804" y1="271.5" y2="271.5"/><text class="ch-tick" x="48" y="275.5" text-anchor="end">22.5%</text><line class="ch-grid" x1="56" x2="804" y1="209.0" y2="209.0"/><text class="ch-tick" x="48" y="213.0" text-anchor="end">45%</text><line class="ch-grid" x1="56" x2="804" y1="146.5" y2="146.5"/><text class="ch-tick" x="48" y="150.5" text-anchor="end">67.5%</text><line class="ch-grid" x1="56" x2="804" y1="84.0" y2="84.0"/><text class="ch-tick" x="48" y="88.0" text-anchor="end">90%</text><rect class="ch-s1" x="59.7" y="333.9" width="14.0" height="0.5"/><rect class="ch-s2" x="74.7" y="310.6" width="14.0" height="23.4"/><text class="ch-tick" x="56.0" y="352" text-anchor="middle">0</text><rect class="ch-s1" x="97.1" y="334.0" width="14.0" height="0.5"/><rect class="ch-s2" x="112.1" y="330.2" width="14.0" height="3.8"/><rect class="ch-s1" x="134.5" y="334.0" width="14.0" height="0.5"/><rect class="ch-s2" x="149.5" y="327.4" width="14.0" height="6.6"/><text class="ch-tick" x="130.8" y="352" text-anchor="middle">10</text><rect class="ch-s1" x="171.9" y="333.9" width="14.0" height="0.5"/><rect class="ch-s2" x="186.9" y="325.7" width="14.0" height="8.3"/><rect class="ch-s1" x="209.3" y="333.9" width="14.0" height="0.5"/><rect class="ch-s2" x="224.3" y="323.8" width="14.0" height="10.2"/><text class="ch-tick" x="205.6" y="352" text-anchor="middle">20</text><rect class="ch-s1" x="246.7" y="333.9" width="14.0" height="0.5"/><rect class="ch-s2" x="261.7" y="321.1" width="14.0" height="12.9"/><rect class="ch-s1" x="284.1" y="333.8" width="14.0" height="0.5"/><rect class="ch-s2" x="299.1" y="318.8" width="14.0" height="15.2"/><text class="ch-tick" x="280.4" y="352" text-anchor="middle">30</text><rect class="ch-s1" x="321.5" y="333.8" width="14.0" height="0.5"/><rect class="ch-s2" x="336.5" y="319.2" width="14.0" height="14.8"/><rect class="ch-s1" x="358.9" y="333.7" width="14.0" height="0.5"/><rect class="ch-s2" x="373.9" y="319.4" width="14.0" height="14.6"/><text class="ch-tick" x="355.2" y="352" text-anchor="middle">40</text><rect class="ch-s1" x="396.3" y="333.7" width="14.0" height="0.5"/><rect class="ch-s2" x="411.3" y="319.9" width="14.0" height="14.1"/><rect class="ch-s1" x="433.7" y="333.6" width="14.0" height="0.5"/><rect class="ch-s2" x="448.7" y="318.3" width="14.0" height="15.7"/><text class="ch-tick" x="430.0" y="352" text-anchor="middle">50</text><rect class="ch-s1" x="471.1" y="333.4" width="14.0" height="0.6"/><rect class="ch-s2" x="486.1" y="322.4" width="14.0" height="11.6"/><rect class="ch-s1" x="508.5" y="333.2" width="14.0" height="0.8"/><rect class="ch-s2" x="523.5" y="320.3" width="14.0" height="13.7"/><text class="ch-tick" x="504.8" y="352" text-anchor="middle">60</text><rect class="ch-s1" x="545.9" y="333.1" width="14.0" height="0.9"/><rect class="ch-s2" x="560.9" y="319.4" width="14.0" height="14.6"/><rect class="ch-s1" x="583.3" y="332.7" width="14.0" height="1.3"/><rect class="ch-s2" x="598.3" y="320.8" width="14.0" height="13.2"/><text class="ch-tick" x="579.6" y="352" text-anchor="middle">70</text><rect class="ch-s1" x="620.7" y="332.2" width="14.0" height="1.8"/><rect class="ch-s2" x="635.7" y="318.6" width="14.0" height="15.4"/><rect class="ch-s1" x="658.1" y="331.4" width="14.0" height="2.6"/><rect class="ch-s2" x="673.1" y="321.3" width="14.0" height="12.7"/><text class="ch-tick" x="654.4" y="352" text-anchor="middle">80</text><rect class="ch-s1" x="695.5" y="328.0" width="14.0" height="6.0"/><rect class="ch-s2" x="710.5" y="319.1" width="14.0" height="14.9"/><rect class="ch-s1" x="732.9" y="305.2" width="14.0" height="28.8"/><rect class="ch-s2" x="747.9" y="315.4" width="14.0" height="18.6"/><text class="ch-tick" x="729.2" y="352" text-anchor="middle">90</text><rect class="ch-s1" x="770.3" y="100.6" width="14.0" height="233.4"/><rect class="ch-s2" x="785.3" y="310.6" width="14.0" height="23.4"/><text class="ch-tick" x="804.0" y="352" text-anchor="middle">100</text><line class="ch-ref" x1="729.2" x2="729.2" y1="78" y2="334"/><text class="ch-ref-l" x="723.2" y="92" text-anchor="end">conf 90</text><line class="ch-base" x1="56" x2="804" y1="334" y2="334"/><text class="ch-axis" x="804" y="370" text-anchor="end">Word confidence (conf), 5-point bins</text><line class="ch-foot-rule" x1="0" x2="820" y1="388" y2="388"/><text class="ch-foot" x="0" y="406">Source: tesseractocr.org test lab · data: tesseractocr.org/lab · 2026-11-28</text><g class="ch-mark" opacity=".35" transform="translate(804,394) scale(.5)"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="#C8F542"/></g></svg>
+<figcaption>Correct words pile up at 95–100; wrong words are spread across the whole scale, so any threshold trades caught errors against lost good words.<small>development container, Intel Xeon @ 2.30GHz · pytesseract 0.3.13 · Tesseract 5.5.5 · 2026-11-28 · 285 synthetic images, 52,107 words · data: <a href="/lab/bench/preprocess/">bench/preprocess</a> · <a href="/assets/img/python/pytesseract-word-confidence-histogram-chart.png">PNG</a> · <a href="/assets/img/python/pytesseract-word-confidence-histogram-chart.svg">SVG</a></small></figcaption>
+<details><summary>Data table</summary><div class="table-wrap data-table"><table><thead><tr><th>Word confidence (conf), 5-point bins</th><th>correct words (49,839)</th><th>wrong words (2,268)</th></tr></thead><tbody><tr><td>0-5</td><td>0.0% (14)</td><td>8.4% (191)</td></tr><tr><td>5-10</td><td>0.0% (5)</td><td>1.4% (31)</td></tr><tr><td>10-15</td><td>0.0% (6)</td><td>2.4% (54)</td></tr><tr><td>15-20</td><td>0.0% (13)</td><td>3.0% (68)</td></tr><tr><td>20-25</td><td>0.0% (17)</td><td>3.7% (83)</td></tr><tr><td>25-30</td><td>0.0% (19)</td><td>4.6% (105)</td></tr><tr><td>30-35</td><td>0.1% (36)</td><td>5.5% (124)</td></tr><tr><td>35-40</td><td>0.1% (32)</td><td>5.3% (121)</td></tr><tr><td>40-45</td><td>0.1% (48)</td><td>5.2% (119)</td></tr><tr><td>45-50</td><td>0.1% (55)</td><td>5.1% (115)</td></tr><tr><td>50-55</td><td>0.1% (68)</td><td>5.6% (128)</td></tr><tr><td>55-60</td><td>0.2% (102)</td><td>4.2% (95)</td></tr><tr><td>60-65</td><td>0.3% (136)</td><td>4.9% (112)</td></tr><tr><td>65-70</td><td>0.3% (164)</td><td>5.2% (119)</td></tr><tr><td>70-75</td><td>0.5% (232)</td><td>4.8% (108)</td></tr><tr><td>75-80</td><td>0.6% (316)</td><td>5.6% (126)</td></tr><tr><td>80-85</td><td>0.9% (461)</td><td>4.6% (104)</td></tr><tr><td>85-90</td><td>2.2% (1,077)</td><td>5.4% (122)</td></tr><tr><td>90-95</td><td>10.4% (5,162)</td><td>6.7% (152)</td></tr><tr><td>95-100</td><td>84.0% (41,876)</td><td>8.4% (191)</td></tr></tbody></table></div></details>
+</figure>
+<!-- /chart:pytesseract-word-confidence-histogram-chart -->
+    <div class="table-wrap"><table aria-label="Effect of a confidence threshold">
+      <thead><tr><th>Keep words with conf ≥</th><th>Correct words kept</th><th>Wrong words removed</th><th>Kept words that are correct</th></tr></thead>
+      <tbody>
+        <tr><td>0 (keep all)</td><td>100.0%</td><td>0.0%</td><td>95.65%</td></tr>
+        <tr><td>50</td><td>99.51%</td><td>44.6%</td><td>97.53%</td></tr>
+        <tr><td>60</td><td>99.17%</td><td>54.4%</td><td>97.95%</td></tr>
+        <tr><td>70</td><td>98.57%</td><td>64.6%</td><td>98.39%</td></tr>
+        <tr><td>80</td><td>97.47%</td><td>74.9%</td><td>98.84%</td></tr>
+        <tr><td><strong>90</strong></td><td>94.38%</td><td><strong>84.9%</strong></td><td>99.28%</td></tr>
+        <tr><td>95</td><td>84.02%</td><td>91.6%</td><td>99.55%</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/bench/preprocess/">bench/preprocess</a> (confidence.py, results/confidence_thresholds.csv, confidence_hist.csv, meta_confidence.json) · Tesseract 5.5.5, eng standard, <code>--oem 1 --psm 3</code> · development container, Intel(R) Xeon(R) Processor @ 2.30GHz · 2026-11-28</span>
+    <ul class="list">
+      <li><strong>To flag words for review, use 90.</strong> It had the best balance: it flagged 84.9% of the wrong words and 5.6% of the right ones.</li>
+      <li><strong>To drop noise but keep almost every real word, use 60–70.</strong> That kept 98.6–99.2% of correct words and still removed 54–65% of wrong ones. The common "60" is a reasonable choice, but it is a trade-off, not a magic number.</li>
+      <li><strong>High confidence is not a guarantee:</strong> 191 wrong words (8% of all wrong words) scored 95 or more.</li>
+    </ul>
+    <figure class="fig">
+      <picture>
+        <source type="image/avif" srcset="/assets/img/python/pytesseract-image-to-data-word-confidence-boxes.avif 1x, /assets/img/python/pytesseract-image-to-data-word-confidence-boxes@2x.avif 2x">
+        <source type="image/webp" srcset="/assets/img/python/pytesseract-image-to-data-word-confidence-boxes.webp 1x, /assets/img/python/pytesseract-image-to-data-word-confidence-boxes@2x.webp 2x">
+        <img src="/assets/img/python/pytesseract-image-to-data-word-confidence-boxes.jpg" srcset="/assets/img/python/pytesseract-image-to-data-word-confidence-boxes@2x.jpg 2x" width="820" height="1051" loading="lazy" decoding="async"
+             alt="Faded receipt with image_to_data word boxes: 1 of 3 words under conf 60 is wrong, but 3 wrong words scored 60 or more">
+      </picture>
+      <figcaption><span class="label">Fig. 2</span><span>Low confidence is a hint, not a guarantee: on this faded receipt 1 of the 3 words below conf 60 was wrong, and 3 more wrong words scored 60 or higher. Synthetic receipt; boxes and scores from the bench run.</span><small>Tested on development container (accuracy only), Intel(R) Xeon(R) Processor @ 2.30GHz, 4 cores · Tesseract 5.5.5 · 2026-11 · synthetic test image · <a href="/lab/bench/preprocess/">bench/preprocess</a></small></figcaption>
+    </figure>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">confidence.py</div><button class="copy" data-copy="conf-code">Copy</button></div><pre class="term-b" id="conf-code">from pytesseract import Output
+
+REVIEW_BELOW = 90   <span class="c"># flags ~85% of wrong words in our test; use 60-70 to only drop noise</span>
+
+data = pytesseract.image_to_data(img, output_type=Output.DICT)
+for text, conf, x, y in zip(data["text"], data["conf"], data["left"], data["top"]):
+    if not text.strip() or float(conf) &lt; 0:     <span class="c"># -1 = block/line rows, not words</span>
+        continue
+    flag = "REVIEW" if float(conf) &lt; REVIEW_BELOW else ""
+    print(f"{float(conf):5.1f} {x:5d},{y:<5d} {text} {flag}")</pre></div>
+    <p class="small">"Wrong" means the word did not match the aligned ground-truth word exactly (case and punctuation included). Receipt prices read correctly but output in a different order also count as wrong, so the error share is an upper bound.</p>
+  </section>
+
+  <section class="g-sec" id="pdf" aria-labelledby="pdf-heading">
+    <h2 id="pdf-heading">OCR a PDF in Python</h2>
+    <p>Tesseract takes images, so rasterise PDF pages first with <code>pdf2image</code> (which needs the poppler tools).</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">pdf.py</div><button class="copy" data-copy="pdf-code">Copy</button></div><pre class="term-b" id="pdf-code">import io, pytesseract
+from pdf2image import convert_from_path
+from pypdf import PdfWriter, PdfReader
+
+pages = convert_from_path("scan.pdf", dpi=300)   <span class="c"># needs poppler (pdfinfo, pdftoppm)</span>
+writer = PdfWriter()
+for page in pages:
+    pdf_bytes = pytesseract.image_to_pdf_or_hocr(page, extension="pdf",
+                                                 config="--dpi 300")  <span class="c"># must match dpi= above</span>
+    writer.add_page(PdfReader(io.BytesIO(pdf_bytes)).pages[0])
+with open("scan_searchable.pdf", "wb") as f:
+    writer.write(f)</pre></div>
+    <ul class="kpis" aria-label="Effect of --dpi 300 on the PDF pipeline">
+      <li><b class="bad">35 × 50 in</b><span>page size without <code>--dpi</code> (2551.89 × 3608.23 pt)</span></li>
+      <li><b class="good">A4</b><span>page size with <code>config="--dpi 300"</code></span></li>
+      <li><b class="good">0.130%</b><span>text-layer CER with it, vs 0.588% without</span></li>
+    </ul>
+    <span class="src">Source: <a href="/lab/bench/pdf/">bench/pdf</a> (results/methods.json) · 20-page synthetic scan · GitHub Actions ubuntu-24.04 runner, AMD EPYC 9V45, run 46111409994 · Tesseract 5.5.5 · pdf2image 1.17.0</span>
+    <p>Without poppler, <code>convert_from_path</code> raises <code>pdf2image.exceptions.PDFInfoNotInstalledError: Unable to get page count. Is poppler installed and in PATH?</code> Install <code>poppler-utils</code> (Linux), <code>brew install poppler</code> (macOS), or on Windows pass the poppler <code>bin</code> folder via <code>poppler_path=</code>. For a whole-document workflow, OCRmyPDF was the fastest method in our test (17.6 s for 20 pages vs 34.2 s for this loop, same run): see the <a class="text-link" href="/pdf/">PDF guide</a>.</p>
+  </section>
+
+  <section class="g-sec" id="performance" aria-labelledby="perf-heading">
+    <h2 id="perf-heading">Performance</h2>
+    <p>pytesseract shells out to the CLI for every call, so throughput depends on how you structure it.</p>
+    <p>We timed 30 synthetic 300-DPI pages (2481×1170 px) on a 4-vCPU runner, median of 5 runs, every strategy with the same model (eng, tessdata_fast). Each pytesseract call costs about 65 ms of process start and model load before any OCR happens.</p>
+<!-- chart:pytesseract-throughput-multiprocessing-tesserocr-chart -->
+<figure class="chart" id="pytesseract-throughput-multiprocessing-tesserocr-chart">
+<svg class="chart-svg" viewBox="0 0 820 328" width="820" height="328" role="img" aria-labelledby="pytesseract-throughput-multiprocessing-tesserocr-chart-t pytesseract-throughput-multiprocessing-tesserocr-chart-d" xmlns="http://www.w3.org/2000/svg"><title id="pytesseract-throughput-multiprocessing-tesserocr-chart-t">Images per second, 30 images, 4 vCPU</title><desc id="pytesseract-throughput-multiprocessing-tesserocr-chart-d">pytesseract per-call loop 1.734 images/s; one multi-page TIFF in one call 3.196; tesserocr (wheel with Tesseract 5.5.4) with one reused API 3.057; pytesseract with multiprocessing Pool(4) 4.804; tesserocr Pool(4), one API per worker 7.640. With OMP_THREAD_LIMIT unset, pytesseract Pool(4) did not finish in 600 s.</desc><text class="ch-title" x="0" y="18">Images per second, 30 images, 4 vCPU</text><line class="ch-grid" x1="190.0" x2="190.0" y1="56" y2="268"/><text class="ch-tick" x="190.0" y="284" text-anchor="middle">0.0</text><line class="ch-grid" x1="302.0" x2="302.0" y1="56" y2="268"/><text class="ch-tick" x="302.0" y="284" text-anchor="middle">2.0</text><line class="ch-grid" x1="414.0" x2="414.0" y1="56" y2="268"/><text class="ch-tick" x="414.0" y="284" text-anchor="middle">4.0</text><line class="ch-grid" x1="526.0" x2="526.0" y1="56" y2="268"/><text class="ch-tick" x="526.0" y="284" text-anchor="middle">6.0</text><line class="ch-grid" x1="638.0" x2="638.0" y1="56" y2="268"/><text class="ch-tick" x="638.0" y="284" text-anchor="middle">8.0</text><line class="ch-grid" x1="750.0" x2="750.0" y1="56" y2="268"/><text class="ch-tick" x="750.0" y="284" text-anchor="middle">10.0</text><text class="ch-cat" x="178" y="81.0" text-anchor="end">pytesseract loop</text><rect class="ch-bar ch-base-bar" x="190" y="64" width="97.1" height="26" rx="3"/><text class="ch-val" x="295.1" y="81.0">1.73</text><text class="ch-cat" x="178" y="121.0" text-anchor="end">one multi-page TIFF</text><rect class="ch-bar ch-good" x="190" y="104" width="179.0" height="26" rx="3"/><text class="ch-val" x="377.0" y="121.0">3.20</text><text class="ch-cat" x="178" y="161.0" text-anchor="end">tesserocr, 1 API</text><rect class="ch-bar ch-good" x="190" y="144" width="171.2" height="26" rx="3"/><text class="ch-val" x="369.2" y="161.0">3.06</text><text class="ch-cat" x="178" y="201.0" text-anchor="end">pytesseract Pool(4)</text><rect class="ch-bar ch-good" x="190" y="184" width="269.0" height="26" rx="3"/><text class="ch-val" x="467.0" y="201.0">4.80</text><text class="ch-cat" x="178" y="241.0" text-anchor="end">tesserocr Pool(4)</text><rect class="ch-bar ch-good" x="190" y="224" width="427.8" height="26" rx="3"/><text class="ch-val" x="625.8" y="241.0">7.64</text><text class="ch-axis" x="190" y="46">Images per second (higher is better)</text><line class="ch-foot-rule" x1="0" x2="820" y1="302" y2="302"/><text class="ch-foot" x="0" y="320">Source: tesseractocr.org test lab · data: tesseractocr.org/lab · 2026-11-28</text><g class="ch-mark" opacity=".35" transform="translate(804,308) scale(.5)"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="#C8F542"/></g></svg>
+<figcaption>tesserocr with one API per worker process was 4.4× faster than a pytesseract loop in the same run (the tesserocr wheel still bundles Tesseract 5.5.4). All runs set OMP_THREAD_LIMIT=1; without it, the pytesseract Pool(4) did not finish in 600 s.<small>GitHub Actions ubuntu-24.04 runner, Intel Xeon 6975P-C · Tesseract 5.5.5 (tesserocr wheel: 5.5.4) · run 46119392458 · 2026-11-28 · data: <a href="/lab/bench/python-throughput/">bench/python-throughput</a> · <a href="/assets/img/python/pytesseract-throughput-multiprocessing-tesserocr-chart.png">PNG</a> · <a href="/assets/img/python/pytesseract-throughput-multiprocessing-tesserocr-chart.svg">SVG</a></small></figcaption>
+<details><summary>Data table</summary><div class="table-wrap data-table"><table><thead><tr><th>Model</th><th>Images per second (higher is better)</th></tr></thead><tbody><tr><td>pytesseract loop</td><td>1.73</td></tr><tr><td>one multi-page TIFF</td><td>3.20</td></tr><tr><td>tesserocr, 1 API</td><td>3.06</td></tr><tr><td>pytesseract Pool(4)</td><td>4.80</td></tr><tr><td>tesserocr Pool(4)</td><td>7.64</td></tr></tbody></table></div></details>
+</figure>
+<!-- /chart:pytesseract-throughput-multiprocessing-tesserocr-chart -->
+    <div class="table-wrap"><table aria-label="Performance options for Tesseract in Python">
+      <thead><tr><th>Approach (30 images)</th><th>Images/s</th><th>Trade-off</th></tr></thead>
+      <tbody>
+        <tr><td><code>pytesseract</code> per call (loop)</td><td>1.734<span class="t-sub">17.3 s</span></td><td>Spawns a process each call</td></tr>
+        <tr><td><code>pytesseract</code> + <code>Pool(2)</code></td><td>3.278<span class="t-sub">9.2 s</span></td><td>Needs <code>OMP_THREAD_LIMIT=1</code></td></tr>
+        <tr><td><code>pytesseract</code> + <code>Pool(4)</code></td><td>4.804<span class="t-sub">6.2 s</span></td><td>Needs <code>OMP_THREAD_LIMIT=1</code></td></tr>
+        <tr><td>One multi-page TIFF, one call</td><td>3.196<span class="t-sub">9.4 s</span></td><td>One process for many pages; same settings for all</td></tr>
+        <tr><td><code>tesserocr</code>, one API reused</td><td>3.057<span class="t-sub">9.8 s</span></td><td>Native binding, engine stays loaded (wheel with Tesseract 5.5.4)</td></tr>
+        <tr><td><strong><code>tesserocr</code>, <code>Pool(4)</code>, one API per worker</strong></td><td><strong>7.640</strong><span class="t-sub">3.9 s</span></td><td>Fastest; use the <code>spawn</code> start method</td></tr>
+        <tr><td><code>pytesseract</code> + <code>Pool(4)</code>, <code>OMP_THREAD_LIMIT</code> unset</td><td>did not finish<span class="t-sub">&gt; 600 s</span></td><td>Thread oversubscription</td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/bench/python-throughput/">bench/python-throughput</a> (results/throughput.json) · GitHub Actions ubuntu-24.04 runner, Intel(R) Xeon(R) 6975P-C, 4 vCPU, run 46119392458 · Tesseract 5.5.5 (tesserocr wheel: 5.5.4) · pytesseract 0.3.13 · tesserocr 2.13.0 · 2026-11-28</span>
+    <div class="check"><span class="label">We checked · multiprocessing without OMP_THREAD_LIMIT</span>
+      <p>With <code>OMP_THREAD_LIMIT</code> unset, a <code>Pool(4)</code> of pytesseract workers did not finish 30 images in 600 s; with <code>OMP_THREAD_LIMIT=1</code> the same pool took 6.2 s. Each tesseract process starts one OpenMP thread per core, so four processes oversubscribe four vCPUs badly. A single sequential loop was unaffected (1.664 vs 1.734 images/s). Set the variable before the pool starts.</p>
+    </div>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">batch.py</div><button class="copy" data-copy="perf-code">Copy</button></div><pre class="term-b" id="perf-code">import os
+os.environ["OMP_THREAD_LIMIT"] = "1"        <span class="c"># before any OCR or pool start</span>
+from multiprocessing import get_context
+import tesserocr
+
+_api = None
+def init():
+    global _api
+    _api = tesserocr.PyTessBaseAPI(path="/usr/share/tesseract-ocr/5/tessdata",
+                                 lang="eng")   <span class="c"># one engine per worker</span>
+
+def ocr(path):
+    _api.SetImageFile(path)                     <span class="c"># file path: DPI is read from the file</span>
+    return _api.GetUTF8Text()
+
+if __name__ == "__main__":
+    paths = [f"scans/{n}" for n in sorted(os.listdir("scans"))]
+    with get_context("spawn").Pool(4, initializer=init) as pool:
+        texts = pool.map(ocr, paths)</pre></div>
+    <p class="small">Forking a pool after the parent process had already used tesserocr hung our first run (fork after OpenMP initialisation); <code>spawn</code> avoids it. The tesserocr PyPI wheel bundles its own Tesseract 5.5.4 and Leptonica 1.87.0 (not 5.5.5), so it does not need the system engine. Per-language overhead and memory for every binding: <a class="text-link" href="/libraries/">Tesseract libraries compared</a>.</p>
+  </section>
+
+  <section class="g-sec" id="alternatives" aria-labelledby="alt-heading">
+    <h2 id="alt-heading">pytesseract vs EasyOCR vs PaddleOCR</h2>
+    <p>Should you use Tesseract from Python at all? We ran the same 56 synthetic images through Tesseract 5.5.5, EasyOCR 1.7.2 and PaddleOCR 3.7.0, all on CPU.</p>
+    <div class="table-wrap"><table aria-label="Tesseract vs EasyOCR vs PaddleOCR, mean CER">
+      <thead><tr><th>Image set</th><th>Tesseract</th><th>EasyOCR</th><th>Paddle&shy;OCR</th></tr></thead>
+      <tbody>
+        <tr><td>Clean pages (6)</td><td><strong>0.04%</strong></td><td>2.49%</td><td>0.63%</td></tr>
+        <tr><td>Degraded pages (16)</td><td>3.28%</td><td>7.31%</td><td><strong>0.39%</strong></td></tr>
+        <tr><td>Receipts (16)</td><td>22.49%<span class="t-sub">PSM 3</span></td><td>6.17%</td><td><strong>1.18%</strong></td></tr>
+        <tr><td>UI screenshots (10)</td><td>23.36%<span class="t-sub">PSM 3</span></td><td>12.24%</td><td><strong>5.98%</strong></td></tr>
+        <tr><td>Seconds per 300-DPI page</td><td><strong>0.70–0.94</strong><span class="t-sub">1 thread</span></td><td>14.2–24.6<span class="t-sub">4 cores</span></td><td>25.9–38.3<span class="t-sub">4 cores</span></td></tr>
+      </tbody></table></div>
+    <span class="src">Source: <a href="/lab/bench/engines/">bench/engines</a> (results/summary.csv, results/timing/, harness scripts run.py, run_easyocr.py, run_paddleocr.py) · accuracy: development container, Intel(R) Xeon(R) Processor @ 2.30GHz · speed: GitHub Actions ubuntu24 runner, Intel(R) Xeon(R) 6975P-C, run 46115474785 · 2026-11-28</span>
+    <p>Tesseract was the most accurate on clean print and 20–43× faster per page (same run). PaddleOCR was the most robust on damaged images, receipts and screenshots. Much of Tesseract's receipt gap is reading order with the default PSM 3: with <code>--psm 6</code> it got 0.24% CER on clean receipts (table above). Install size differs as much: EasyOCR with CPU-only torch added 1,405 MB and PaddleOCR 1,329 MB of Python packages, against 278.3 MB for Tesseract 5.5.5 built from source plus a 4.1–23.5 MB eng model. If your input is clean documents, stay with pytesseract; if it is phone photos and screenshots, test PaddleOCR on your own images with the harness in the test kit.</p>
+  </section>
+
+  <section class="g-sec" id="errors" aria-labelledby="err-heading">
+    <h2 id="err-heading">Error catalog</h2>
+    <p>The errors below account for most pytesseract problems. Each was captured verbatim (pytesseract 0.3.13, Python 3.13, Tesseract 5.5.5); the command that produced it is in the test kit.</p>
+    <ul class="errs">
+      <li><pre>  File ".../site-packages/pytesseract/pytesseract.py", line 280, in run_tesseract
+    raise TesseractNotFoundError()
+pytesseract.pytesseract.TesseractNotFoundError: tesseract is not installed or it's not in your PATH. See README file for more information.</pre><div class="err-b"><p><b>Cause:</b> the tesseract binary is not on PATH (pytesseract only wraps the CLI).</p><p><b>Fix:</b> install the engine, or set <code>pytesseract.pytesseract.tesseract_cmd</code> to its full path.</p></div></li>
+      <li><pre>pytesseract.pytesseract.TesseractError: (1, 'Error opening data file /tmp/tmp.LaDmDRnE9L/onlyeng/fra.traineddata Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory. Failed loading language \'fra\' Tesseract couldn\'t load any languages! Could not initialize tesseract.')</pre><div class="err-b"><p><b>Cause:</b> <code>lang="fra"</code> but no <code>fra.traineddata</code> in the tessdata folder in use.</p><p><b>Fix:</b> install the language pack (check with <code>pytesseract.get_languages()</code>) or point <code>TESSDATA_PREFIX</code> / <code>--tessdata-dir</code> at the folder that has it. With <code>lang="eng+fra"</code> and only fra missing, the CLI prints the same lines but runs with eng and exits 0.</p></div></li>
+      <li><pre>  File ".../site-packages/pytesseract/pytesseract.py", line 152, in timeout_manager
+    raise RuntimeError('Tesseract process timeout')
+RuntimeError: Tesseract process timeout</pre><div class="err-b"><p><b>Cause:</b> <code>timeout=</code> elapsed; pytesseract kills the tesseract process.</p><p><b>Fix:</b> raise the timeout or shrink the image.</p></div></li>
+      <li><pre>cv2.error: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/thresh.cpp:1497: error: (-2:Unspecified error) in function 'double cv::threshold(InputArray, OutputArray, double, double, int)'
+&gt; THRESH_OTSU mode:
+&gt;     'src_type == CV_8UC1 || src_type == CV_16UC1'
+&gt; where
+&gt;     'src_type' is 64 (CV_8UC3)</pre><div class="err-b"><p><b>Cause:</b> Otsu thresholding needs an 8-bit single-channel image; <code>cv2.imread</code> gives BGR. Older guides (this page included, before November 2026) quote it as <code>(-215:Assertion failed) src.type() == CV_8UC1</code>; OpenCV 5.1.0 no longer prints that line, so search for <code>THRESH_OTSU mode</code> instead.</p><p><b>Fix:</b> <code>cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)</code> first.</p></div></li>
+      <li><pre>pdf2image.exceptions.PDFInfoNotInstalledError: Unable to get page count. Is poppler installed and in PATH?</pre><div class="err-b"><p><b>Cause:</b> <code>pdfinfo</code>/<code>pdftoppm</code> (poppler-utils) missing.</p><p><b>Fix:</b> install poppler-utils; on Windows pass <code>poppler_path=</code>.</p></div></li>
+      <li><pre>pdf2image.exceptions.PDFPageCountError: Unable to get page count.
+Command Line Error: Incorrect password</pre><div class="err-b"><p><b>Cause:</b> encrypted PDF.</p><p><b>Fix:</b> <code>convert_from_path(..., userpw="...")</code>.</p></div></li>
+      <li><pre>PIL.UnidentifiedImageError: cannot identify image file 'line.svg'</pre><div class="err-b"><p><b>Cause:</b> Pillow cannot open SVG (neither can Tesseract).</p><p><b>Fix:</b> rasterise to PNG first.</p></div></li>
+    </ul>
+    <span class="src">Source: <a href="/lab/bench/errors/">bench/errors</a> (results/errors.json: 72 verbatim captures; traceback paths shortened to <code>.../site-packages</code>)</span>
+    <div class="table-wrap" style="margin-top:24px"><table aria-label="pytesseract symptoms and fixes">
+      <thead><tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr></thead>
+      <tbody>
+        <tr><td>Empty or garbled output</td><td>Wrong PSM for the layout, or a preprocessing step that does not suit the damage</td><td>Try <code>--psm</code> 6, 4 or 11; remove preprocessing and compare</td></tr>
+        <tr><td>Different text than the CLI</td><td>PIL image passed, DPI lost</td><td><code>config="--dpi 300"</code> or pass the file path</td></tr>
+        <tr><td>Very slow in a loop</td><td>One process per call (~65 ms each)</td><td>Multi-page TIFF, a pool with <code>OMP_THREAD_LIMIT=1</code>, or <code>tesserocr</code></td></tr>
+        <tr><td>Pool hangs or crawls</td><td>OMP thread limit unset, or fork after tesserocr</td><td>Set it to 1; use the <code>spawn</code> start method</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <section class="g-sec" id="testing" aria-labelledby="test-heading">
+    <h2 id="test-heading">Test and measure accuracy</h2>
+    <p>Measure character and word error rates instead of eyeballing output.</p>
+    <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">eval.py</div><button class="copy" data-copy="eval-code">Copy</button></div><pre class="term-b" id="eval-code">import pytesseract, jiwer
+from PIL import Image
+
+hypothesis = pytesseract.image_to_string(Image.open("sample.png"))
+reference  = open("sample.gt.txt").read()
+
+print("CER:", jiwer.cer(reference, hypothesis))
+print("WER:", jiwer.wer(reference, hypothesis))</pre></div>
+    <p>Keep a small set of representative images with ground-truth text as regression fixtures, and re-run when you change preprocessing or config. Every number on this page was measured that way: our scorer (<code>tools/metrics.py</code> in the test kit) normalises Unicode (NFC) and collapses whitespace before computing CER and WER, and keeps case and punctuation. A CER above 100% means the output was longer than the truth — mostly invented characters.</p>
+  </section>
+
+  <section class="g-sec" id="faq" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Python FAQ</h2>
+    <div class="faq" style="margin-top:24px">
+      <details class="faq-item"><summary>How do I use Tesseract OCR in Python?</summary><div class="ans"><p>Install the Tesseract engine first, then run <code>pip install pytesseract pillow</code>. Open an image with Pillow and call <code>pytesseract.image_to_string(image)</code>. pytesseract is a wrapper that calls the tesseract binary, so the engine must be installed and on the PATH (or set <code>pytesseract.pytesseract.tesseract_cmd</code>).</p></div></details>
+      <details class="faq-item"><summary>Why do I get TesseractNotFoundError?</summary><div class="ans"><p>pytesseract cannot find the tesseract binary. Install the engine, make sure it is on the PATH, or set <code>pytesseract.pytesseract.tesseract_cmd</code> to the full path of the executable. The full message is: tesseract is not installed or it's not in your PATH.</p></div></details>
+      <details class="faq-item"><summary>How do I improve OCR accuracy in Python?</summary><div class="ans"><p>Choose the page segmentation mode first: on our receipts <code>--psm 6</code> gave 0.24% character errors against 8.87% with the default PSM 3 (5.5.5 reads photographed receipts worse than 5.5.4 under PSM 3). Then fix only the damage your images have: adaptive thresholding or Sauvola for uneven lighting, a 3×3 median for heavy noise, deskew for skew. No single preprocessing pipeline won in our test, and the wrong step made results far worse. Also pass the real resolution (<code>--dpi 300</code>) and the right <code>lang=</code>.</p></div></details>
+      <details class="faq-item"><summary>How do I OCR a PDF in Python?</summary><div class="ans"><p>Use pdf2image (which needs poppler) to convert pages to images, then run pytesseract on each page. For a searchable PDF, call <code>pytesseract.image_to_pdf_or_hocr(page, extension='pdf', config='--dpi 300')</code> and merge the pages. Without <code>--dpi 300</code> our pages came out 35 × 50 inches and the text layer had more errors (0.588% vs 0.130% CER).</p></div></details>
+      <details class="faq-item"><summary>How do I get word positions and confidence scores?</summary><div class="ans"><p>Use <code>pytesseract.image_to_data(image, output_type=Output.DICT)</code> (or <code>Output.DATAFRAME</code> with pandas). It returns bounding boxes (<code>left</code>, <code>top</code>, <code>width</code>, <code>height</code>) and a 0–100 <code>conf</code> per word. In our 52,107-word test, a threshold of 90 flagged 84.9% of wrong words and 5.6% of correct ones; 60–70 kept 98.6–99.2% of correct words.</p></div></details>
+      <details class="faq-item"><summary>Is pytesseract slow?</summary><div class="ans"><p>Each call starts a new tesseract process, about 65 ms of overhead. A plain loop managed 1.73 images/s on our 4-vCPU runner; a multiprocessing Pool(4) 4.80 images/s, one multi-page TIFF 3.20, and tesserocr with one engine per worker in a Pool(4) 7.64. Set <code>OMP_THREAD_LIMIT=1</code> before using a pool: without it our Pool(4) did not finish in 600 seconds.</p></div></details>
+    </div>
+  </section>
+
+  <section class="g-sec" aria-labelledby="related-heading">
+    <h2 id="related-heading">Next steps</h2>
+    <p>Go deeper on the engine and the ecosystem.</p>
+    <nav class="related" aria-label="Related guides"><a href="/install/"><strong>Install Tesseract on Windows, macOS &amp; Linux</strong><span>Packages, PATH setup, language data and verification.</span></a><a href="/pdf/"><strong>OCR PDFs and create searchable PDFs</strong><span>CLI, OCRmyPDF and Python pipelines for scanned PDFs.</span></a><a href="/libraries/"><strong>Tesseract libraries compared</strong><span>Per-call overhead, memory and output of 9 bindings, measured.</span></a><a href="/train/"><strong>Train Tesseract on custom fonts</strong><span>Fine-tune models with tesstrain and measure CER.</span></a><a href="/api/"><strong>Run Tesseract as a REST API</strong><span>FastAPI service, Docker image, scaling and security.</span></a><a href="/csharp/"><strong>Tesseract OCR in C# and .NET</strong><span>NuGet packages, the Linux fix, ASP.NET Core and measured benchmarks.</span></a></nav>
+  </section>
+  <div class="g-end"></div>
+</article>
+
+<aside class="g-rail" aria-label="On this page and advertisement">
+  <nav aria-labelledby="rail-toc-title">
+    <div class="toc-title"><p class="label" id="rail-toc-title" style="margin:0">On this page</p><span class="toc-pct" aria-hidden="true">0%</span></div>
+    <ol class="toc" data-toc>
+<li><a href="#quick-heading">Quickstart (three lines)</a></li><li><a href="#video-heading">Video: Tesseract OCR in Python</a></li><li><a href="#pyinstall-heading">Install pytesseract</a></li><li><a href="#api-heading">Core API</a></li><li><a href="#config-heading">Configuration: PSM, OEM, languages and whitelisting</a></li><li><a href="#pre-heading">Image preprocessing</a></li><li><a href="#conf-heading">Word positions and confidence scores</a></li><li><a href="#pdf-heading">OCR a PDF in Python</a></li><li><a href="#perf-heading">Performance</a></li><li><a href="#alt-heading">pytesseract vs EasyOCR vs PaddleOCR</a></li><li><a href="#err-heading">Error catalog</a></li><li><a href="#test-heading">Test and measure accuracy</a></li><li><a href="#faq-heading">Python FAQ</a></li><li><a href="#related-heading">Next steps</a></li>
+    </ol>
+  </nav>
+  <!-- Ezoic slot 107: rail, floats via Ezoic (sidebar_floating_1). The rail is a tall track; no own sticky layer. -->
+  <div class="ezoic-ad-wrapper ad-frame rail-ad" data-ad-min-vw="1200"><div id="ezoic-pub-ad-placeholder-107"></div></div>
+</aside>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a href="/" class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="var(--accent, #C8F542)"/></svg><span>Tesseract<b>OCR</b></span></a><p style="margin-top:16px;max-width:44ch">Independent, tested guides to the open-source Tesseract OCR engine — plus a free online OCR tool.</p></div>
+      <div class="lg"><h4>Developer resources</h4><a href="/install/">Install guide</a><a href="/python/">Python guide</a><a href="/csharp/">C# / .NET guide</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF guide</a><a href="/train/">Train guide</a><a href="/api/">API guide</a></div>
+      <div class="lg"><h4>Community</h4><a href="https://github.com/tesseract-ocr/tesseract" rel="noopener">GitHub</a><a href="https://groups.google.com/g/tesseract-ocr" rel="noopener">Forum</a><a href="https://github.com/tesseract-ocr/tesseract/releases" rel="noopener">Releases</a></div>
+    </div>
+    <nav class="foot-pages" aria-label="Site pages"><a href="/">Home</a><a href="/install/">Install</a><a href="/python/">Python</a><a href="/csharp/">C#</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF</a><a href="/train/">Train</a><a href="/api/">API</a><a href="/doc/">Docs</a><a href="/ocr-online/">Online OCR</a><a href="/about/">About</a><a href="/sponsor/">Sponsor</a><a href="/privacy/">Privacy policy</a></nav>
+    <small>Released under the Apache 2.0 License. Maintained by the open source community.<br><strong>Disclaimer:</strong> TesseractOCR.org is an independent, community-driven documentation project and is not affiliated with, endorsed by, or connected to the official Tesseract OCR project or its maintainers.</small>
+  </div>
+</footer>
+
+<script src="/assets/lab/lab.min.js?v=20261118" defer></script>
+</body>
+</html>

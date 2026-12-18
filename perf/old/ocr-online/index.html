@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <link rel="preconnect" href="https://www.ezojs.com">
+    <link rel="preconnect" href="https://ezoicanalytics.com">
+    <link rel="preconnect" href="https://cmp.gatekeeperconsent.com">
+    <link rel="preconnect" href="https://the.gatekeeperconsent.com">
+    <link rel="dns-prefetch" href="https://g.ezoic.net">
+    <link rel="dns-prefetch" href="https://go.ezoic.net">
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script async src="https://www.ezojs.com/ezoic/sa.min.js"></script>
+    <script async src="https://ezoicanalytics.com/analytics.js"></script>
+<!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CEH3DE1YK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-8CEH3DE1YK');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Online OCR — Extract Text from Images &amp; PDFs | Tesseract</title>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- CORE SEO & METADATA                     -->
+    <!-- ═══════════════════════════════════════ -->
+    <meta name="description" content="Free online OCR powered by Tesseract. Extract text from images and PDFs (up to 20 pages) in 100+ languages, then copy it or save a searchable PDF. Runs in your browser.">
+    <meta name="author" content="TesseractOCR.org">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+        <link rel="canonical" href="https://tesseractocr.org/ocr-online/" />
+    <link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Tesseract OCR guides — TesseractOCR.org" href="https://tesseractocr.org/feed.xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- FONTS & STYLES                          -->
+    <!-- ═══════════════════════════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=4">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- OPEN GRAPH / SOCIAL                     -->
+    <!-- ═══════════════════════════════════════ -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tesseractocr.org/ocr-online/">
+    <meta property="og:title" content="Free Online OCR — Extract Text from Images &amp; PDFs | Tesseract">
+    <meta property="og:description" content="Free online OCR powered by Tesseract. Extract text from images and PDFs (up to 20 pages) in 100+ languages, then copy it or save a searchable PDF. Runs in your browser.">
+    <meta property="og:image" content="https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="A receipt with Tesseract&#x27;s word boxes next to the text extracted from it: 41 words at 95% mean confidence">
+    <meta property="og:site_name" content="Tesseract OCR">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Free Online OCR — Extract Text from Images &amp; PDFs | Tesseract">
+    <meta name="twitter:description" content="Free online OCR powered by Tesseract. Extract text from images and PDFs (up to 20 pages) in 100+ languages, then copy it or save a searchable PDF. Runs in your browser.">
+    <meta name="twitter:image" content="https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg">
+    <meta name="twitter:image:alt" content="A receipt with Tesseract&#x27;s word boxes next to the text extracted from it: 41 words at 95% mean confidence">
+
+    <!-- Theme Initialization -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            document.documentElement.setAttribute('data-theme', savedTheme || 'light');
+        })();
+    </script>
+
+    <!-- STRUCTURED DATA (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Tesseract Online OCR Converter",
+      "url": "https://tesseractocr.org/ocr-online/",
+      "description": "Free web-based Optical Character Recognition (OCR) tool powered by Tesseract.js. Convert images and documents to text directly in your browser.",
+      "applicationCategory": "UtilitiesApplication",
+      "dateModified": "2026-10-16",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "image": [
+        "https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg",
+        "https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-4x3.jpg",
+        "https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-1x1.jpg"
+      ],
+      "screenshot": "https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://tesseractocr.org/#organization",
+        "name": "TesseractOCR.org",
+        "url": "https://tesseractocr.org/"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://tesseractocr.org/ocr-online/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://tesseractocr.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Online OCR",
+              "item": "https://tesseractocr.org/ocr-online/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://tesseractocr.org/ocr-online/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is the online OCR free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The tool is completely free, runs in your browser with no sign-up, and has no page or usage limits."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my images uploaded to a server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. OCR runs entirely in your browser via Tesseract.js WebAssembly, so your images and documents never leave your device."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which file formats are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "PNG, JPG/JPEG, WEBP, BMP and GIF images, plus PDF files of up to 20 pages — each page is rendered and recognized in your browser. You can download the result as plain text or as a searchable PDF. For larger batches, use the command-line or Python workflow in the PDF guide."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which languages can it recognize?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Over 100 languages via Tesseract's LSTM models, including English, Spanish, Portuguese, German, French, Italian, Japanese, Chinese, Turkish and Indonesian."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <div class="bg-glow"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/" class="logo" aria-label="Tesseract OCR"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract</span></a>
+            <ul class="nav-links" id="nav-links" role="list">
+                <li><a href="/ocr-online/" class="nav-pill-badge active">Online OCR ★</a></li>
+                <li><a href="/install/">Install</a></li>
+                <li><a href="/python/">Python</a></li>
+                <li><a href="/libraries/">Libraries</a></li>
+                <li><a href="/pdf/">PDF</a></li>
+                <li><a href="/train/">Train</a></li>
+                <li><a href="/api/">API</a></li>
+                <li><a href="/doc/">Docs</a></li>
+                <li><a href="/about/">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-dropdown" aria-label="Select language">
+                    <button class="lang-dropdown-btn" aria-haspopup="true" aria-expanded="false" aria-label="Change language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>EN</span></button>
+                    <div class="lang-dropdown-menu" role="menu">
+                        <a href="/ocr-online/" class="lang-dropdown-item active" role="menuitem"><span class="lang-flag">🇺🇸</span> English</a>
+                        <a href="/es/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇪🇸</span> Español</a>
+                        <a href="/pt/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇧🇷</span> Português</a>
+                        <a href="/de/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇩🇪</span> Deutsch</a>
+                        <a href="/fr/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇫🇷</span> Français</a>
+                        <a href="/it/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇹</span> Italiano</a>
+                        <a href="/ja/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇯🇵</span> 日本語</a>
+                        <a href="/zh/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇨🇳</span> 简体中文</a>
+                        <a href="/tr/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇹🇷</span> Türkçe</a>
+                        <a href="/id/ocr-online/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇩</span> Bahasa Indonesia</a>
+                    </div>
+                </div>
+                <a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+                <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN TOOL SECTION -->
+    <main id="main-content" class="subpage">
+        <div class="page-layout page-layout--tool">
+        <article class="page-article">
+        <header class="hero tool-hero">
+            <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Online OCR</li></ol><p class="page-updated">Last updated: <time datetime="2026-10-16">October 16, 2026</time></p></nav>
+            <div class="badge">100% Private & In-Browser WebAssembly</div>
+            <h1 class="hero-title">
+                Free Online OCR Converter.<br>
+                <span>Extract Text From Image Instantly.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Convert scanned photos, receipts, documents, and screenshots into editable text. Powered by Tesseract Neural Networks. No file uploads needed—processing happens entirely in your browser.
+            </p>
+        </header>
+
+        <details class="toc-inline"><summary>On this page</summary><ol data-toc-list></ol></details>
+
+        <!-- Ezoic Ad Slot 101: Top of Page (top_of_page) -->
+        <div class="ezoic-ad-wrapper ad-top">
+            <div id="ezoic-pub-ad-placeholder-101"></div>
+        </div>
+
+        <section class="section tool-section" id="ocr-tool" aria-label="Extract text">
+            <div class="ocr-app-container">
+                <div class="tool-controls">
+                    <div class="control-group">
+                        <label for="language-select">Document language</label>
+                        <select id="language-select" class="custom-select">
+                            <option value="eng" selected>English (eng)</option>
+                            <option value="spa">Español (spa)</option>
+                            <option value="por">Português (por)</option>
+                            <option value="fra">Français (fra)</option>
+                            <option value="deu">Deutsch (deu)</option>
+                            <option value="ita">Italiano (ita)</option>
+                            <option value="nld">Nederlands (nld)</option>
+                            <option value="pol">Polski (pol)</option>
+                            <option value="tur">Türkçe (tur)</option>
+                            <option value="ind">Bahasa Indonesia (ind)</option>
+                            <option value="msa">Bahasa Melayu (msa)</option>
+                            <option value="vie">Tiếng Việt (vie)</option>
+                            <option value="fil">Filipino (fil)</option>
+                            <option value="cat">Català (cat)</option>
+                            <option value="ces">Čeština (ces)</option>
+                            <option value="slk">Slovenčina (slk)</option>
+                            <option value="hun">Magyar (hun)</option>
+                            <option value="ron">Română (ron)</option>
+                            <option value="hrv">Hrvatski (hrv)</option>
+                            <option value="swe">Svenska (swe)</option>
+                            <option value="dan">Dansk (dan)</option>
+                            <option value="nor">Norsk (nor)</option>
+                            <option value="fin">Suomi (fin)</option>
+                            <option value="ell">Ελληνικά (ell)</option>
+                            <option value="rus">Русский (rus)</option>
+                            <option value="ukr">Українська (ukr)</option>
+                            <option value="bul">Български (bul)</option>
+                            <option value="srp">Српски (srp)</option>
+                            <option value="heb">עברית (heb)</option>
+                            <option value="ara">العربية (ara)</option>
+                            <option value="fas">فارسی (fas)</option>
+                            <option value="urd">اردو (urd)</option>
+                            <option value="hin">हिन्दी (hin)</option>
+                            <option value="mar">मराठी (mar)</option>
+                            <option value="ben">বাংলা (ben)</option>
+                            <option value="tam">தமிழ் (tam)</option>
+                            <option value="tel">తెలుగు (tel)</option>
+                            <option value="tha">ไทย (tha)</option>
+                            <option value="chi_sim">简体中文 (chi_sim)</option>
+                            <option value="chi_tra">繁體中文 (chi_tra)</option>
+                            <option value="jpn">日本語 (jpn)</option>
+                            <option value="jpn_vert">日本語 縦書き (jpn_vert)</option>
+                            <option value="kor">한국어 (kor)</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="language2-select">Second language (optional)</label>
+                        <select id="language2-select" class="custom-select">
+                            <option value="" selected>None</option>
+                            <option value="eng">English (eng)</option>
+                            <option value="spa">Español (spa)</option>
+                            <option value="por">Português (por)</option>
+                            <option value="fra">Français (fra)</option>
+                            <option value="deu">Deutsch (deu)</option>
+                            <option value="ita">Italiano (ita)</option>
+                            <option value="nld">Nederlands (nld)</option>
+                            <option value="pol">Polski (pol)</option>
+                            <option value="tur">Türkçe (tur)</option>
+                            <option value="ind">Bahasa Indonesia (ind)</option>
+                            <option value="msa">Bahasa Melayu (msa)</option>
+                            <option value="vie">Tiếng Việt (vie)</option>
+                            <option value="fil">Filipino (fil)</option>
+                            <option value="cat">Català (cat)</option>
+                            <option value="ces">Čeština (ces)</option>
+                            <option value="slk">Slovenčina (slk)</option>
+                            <option value="hun">Magyar (hun)</option>
+                            <option value="ron">Română (ron)</option>
+                            <option value="hrv">Hrvatski (hrv)</option>
+                            <option value="swe">Svenska (swe)</option>
+                            <option value="dan">Dansk (dan)</option>
+                            <option value="nor">Norsk (nor)</option>
+                            <option value="fin">Suomi (fin)</option>
+                            <option value="ell">Ελληνικά (ell)</option>
+                            <option value="rus">Русский (rus)</option>
+                            <option value="ukr">Українська (ukr)</option>
+                            <option value="bul">Български (bul)</option>
+                            <option value="srp">Српски (srp)</option>
+                            <option value="heb">עברית (heb)</option>
+                            <option value="ara">العربية (ara)</option>
+                            <option value="fas">فارسی (fas)</option>
+                            <option value="urd">اردو (urd)</option>
+                            <option value="hin">हिन्दी (hin)</option>
+                            <option value="mar">मराठी (mar)</option>
+                            <option value="ben">বাংলা (ben)</option>
+                            <option value="tam">தமிழ் (tam)</option>
+                            <option value="tel">తెలుగు (tel)</option>
+                            <option value="tha">ไทย (tha)</option>
+                            <option value="chi_sim">简体中文 (chi_sim)</option>
+                            <option value="chi_tra">繁體中文 (chi_tra)</option>
+                            <option value="jpn">日本語 (jpn)</option>
+                            <option value="jpn_vert">日本語 縦書き (jpn_vert)</option>
+                            <option value="kor">한국어 (kor)</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="ocr-mode-select">Layout mode</label>
+                        <select id="ocr-mode-select" class="custom-select">
+                            <option value="3" selected>Automatic page layout (PSM 3)</option>
+                            <option value="6">Single block / receipt (PSM 6)</option>
+                            <option value="7">Single line of text (PSM 7)</option>
+                            <option value="11">Sparse text, banners, graphics (PSM 11)</option>
+                        </select>
+                        <label class="checkbox-label"><input type="checkbox" id="enhance-checkbox"> Enhance contrast (grayscale)</label>
+                    </div>
+                </div>
+
+                <div class="workspace-grid">
+                    <div class="workspace-card input-card">
+                        <div class="card-header">
+                            <h2 class="card-title">1. Add an image or PDF</h2>
+                            <button type="button" id="clear-btn" class="btn-text" hidden>Clear</button>
+                        </div>
+                        <div id="dropzone" class="dropzone" tabindex="0" role="button" aria-label="Choose or drop a file">
+                            <input type="file" id="file-input" accept="image/png,image/jpeg,image/webp,image/bmp,image/gif,application/pdf,.pdf" hidden>
+                            <div id="dropzone-prompt" class="dropzone-prompt">
+                                <div class="upload-icon"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg></div>
+                                <p class="dropzone-title">Drag &amp; drop an image or PDF here</p>
+                                <p>PNG, JPG, WEBP, BMP, GIF or PDF (up to 20 pages) · max 20 MB</p>
+                                <p class="paste-hint">Tip: paste a screenshot with Ctrl+V / ⌘+V</p>
+                                <button type="button" id="browse-btn" class="btn btn-secondary btn-sm">Browse files</button>
+                            </div>
+                            <div id="preview-container" class="preview-container" hidden>
+                                <img id="image-preview" alt="Preview of the selected image">
+                                <p id="file-meta" class="file-meta"></p>
+                            </div>
+                        </div>
+                        <div class="sample-images-bar">
+                            <span>Or try a sample:</span>
+                            <button type="button" class="sample-btn" data-sample="receipt">Receipt</button>
+                            <button type="button" class="sample-btn" data-sample="book">Book page</button>
+                            <button type="button" class="sample-btn" data-sample="sign">Street sign</button>
+                        </div>
+                        <button type="button" id="extract-btn" class="btn btn-primary btn-block" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg> Extract text</button>
+                        <div id="progress-container" class="progress-container" hidden>
+                            <div class="progress-info">
+                                <span id="status-text"></span>
+                                <span id="progress-percent">0%</span>
+                            </div>
+                            <div class="progress-bar-track"><div id="progress-bar-fill" class="progress-bar-fill"></div></div>
+                        </div>
+                        <p id="tool-message" class="tool-message" role="status" aria-live="polite" hidden></p>
+                    </div>
+
+                    <div class="workspace-card output-card">
+                        <div class="card-header">
+                            <h2 class="card-title">2. Recognized text</h2>
+                            <div id="result-stats" class="result-stats" hidden>
+                                <span id="word-count-badge" class="stat-badge"></span>
+                                <span id="confidence-badge" class="stat-badge badge-success"></span>
+                            </div>
+                        </div>
+                        <div class="output-wrapper">
+                            <textarea id="output-text" aria-label="Recognized text" placeholder="The recognized text appears here. You can edit it before copying or downloading." spellcheck="false"></textarea>
+                        </div>
+                        <div class="output-actions">
+                            <button type="button" id="clean-text-btn" class="btn btn-secondary" disabled title="Remove lines that contain only symbols or stray characters"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> <span class="btn-label">Clean text</span></button>
+                            <button type="button" id="copy-btn" class="btn btn-secondary" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> <span class="btn-label">Copy</span></button>
+                            <button type="button" id="download-txt-btn" class="btn btn-secondary" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> <span class="btn-label">Download TXT</span></button>
+                            <button type="button" id="export-pdf-btn" class="btn btn-primary" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> <span class="btn-label">Searchable PDF</span></button>
+                        </div>
+                        <div class="ocr-next"><p class="ocr-next-title">What next?</p><div class="ocr-next-links"><a href="/python/" target="_blank" rel="noopener">Tesseract OCR in Python</a><a href="/pdf/" target="_blank" rel="noopener">OCR PDFs and create searchable PDFs</a><a href="/train/" target="_blank" rel="noopener">Train Tesseract on custom fonts</a></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ezoic Ad Slot 111: Post-Tool Divider (mid_content) -->
+        <div class="ezoic-ad-wrapper">
+            <div id="ezoic-pub-ad-placeholder-111"></div>
+        </div>
+
+        <!-- SEO INFORMATIONAL CONTENT -->
+        <section class="section seo-content reveal">
+            <h2>Why Choose Tesseract Online OCR?</h2>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>100% Private & In-Browser</h3>
+                    <p>Your documents contain sensitive data. Tesseract.js executes entirely within your browser via WebAssembly, so your files are never transmitted to any third-party server.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                    </div>
+                    <h3>100+ Languages Supported</h3>
+                    <p>Powered by Tesseract's neural network LSTM models trained across major global languages including Latin, Cyrillic, Arabic, Chinese, Devanagari, Japanese, and Korean.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3>High Speed & Neural LSTM</h3>
+                    <p>Utilizes multi-threading and SIMD WebAssembly acceleration inside Chrome, Firefox, Safari, and Edge to scan most documents in a few seconds.</p>
+                </div>
+            </div>
+
+
+            <!-- HOW IT WORKS -->
+            <div class="how-it-works">
+                <h2>How to Extract Text from Images</h2>
+                <h3 id="video">Video: get clean text from any image</h3>
+                <p>A 3-minute walkthrough of this tool, including the layout mode setting that fixes most messy results.</p>
+                <figure class="video-embed">
+                    <div class="video-frame"><script data-ezscrex="false" data-cfasync="false">(window.openVideoPlayers = window.openVideoPlayers || []).push({target: document.currentScript, videoID: 'JmgPie_yHWu'});</script></div>
+                    <figcaption>3:06 · English narration with on-screen captions</figcaption>
+                </figure>
+                <script async data-ezscrex="false" data-cfasync="false" src="https://open.video/video.js"></script>
+                <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Extract Text from Images & PDFs Free: Online OCR Step by Step", "description": "Got messy or missing text from a photo? This walkthrough of the free online OCR tool on tesseractocr.org shows how to add files (drag & drop, browse, paste), pick the language, choose the right layout mode (watch the receipt prices come back), enhance contrast, use the results and save searchable PDFs — all processed privately in your browser.", "thumbnailUrl": ["https://video-meta.open.video/poster/8CqCMz4dsRtt/t1792132058_poster.005.jpg"], "uploadDate": "2026-10-16T06:25:20+00:00", "duration": "PT3M6S", "embedUrl": "https://open.video/embed?contentId=JmgPie_yHWu", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://tesseractocr.org/#organization", "name": "TesseractOCR.org", "url": "https://tesseractocr.org/"}}</script>
+                <div class="steps-container">
+                    <div class="step-card">
+                        <div class="step-num">1</div>
+                        <h4>Upload Image</h4>
+                        <p>Drag and drop any scanned image, screenshot, or receipt into the dropzone above.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">2</div>
+                        <h4>Select Language</h4>
+                        <p>Pick the language matching your document to load the corresponding trained LSTM model.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-num">3</div>
+                        <h4>Extract & Copy</h4>
+                        <p>Click "Extract Text Now" and instantly copy your recognized text or export to TXT and PDF.</p>
+                    </div>
+                </div>
+                <div style="margin-top: 2rem; padding: 1.25rem; background: var(--surface); border: 1px solid var(--surface-border); border-radius: 12px; text-align: center;">
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin: 0;">
+                        Building an automated pipeline? Learn how to preprocess scans with the <a href="https://pillowpython.com/doc/" target="_blank" rel="noopener" style="color: var(--neon-blue); font-weight: 600; text-decoration: underline;">Python Pillow Library</a> or explore <a href="https://paddleocr.dev" target="_blank" rel="noopener" style="color: var(--neon-blue); font-weight: 600; text-decoration: underline;">PaddleOCR</a> for deep learning table recognition.
+                    </p>
+                </div>
+            </div>
+
+            <div class="section-header" style="margin-top:3rem;">
+                <h2>Frequently asked questions</h2>
+            </div>
+            <div class="faq-accordion">
+                <details class="faq-item"><summary>Is the online OCR free?</summary><div class="faq-content"><p>Yes. The tool is completely free, runs in your browser with no sign-up, and has no page or usage limits.</p></div></details>
+                <details class="faq-item"><summary>Are my images uploaded to a server?</summary><div class="faq-content"><p>No. OCR runs entirely in your browser via Tesseract.js WebAssembly, so your images and documents never leave your device.</p></div></details>
+                <details class="faq-item"><summary>Which file formats are supported?</summary><div class="faq-content"><p>PNG, JPG/JPEG, WEBP, BMP and GIF images, plus PDF files of up to 20 pages — each page is rendered and recognized in your browser. You can download the result as plain text or as a searchable PDF. For larger batches, use the command-line or Python workflow in the <a href="/pdf/">PDF guide</a>.</p></div></details>
+                <details class="faq-item"><summary>Which languages can it recognize?</summary><div class="faq-content"><p>Over 100 languages via Tesseract's LSTM models, including English, Spanish, Portuguese, German, French, Italian, Japanese, Chinese, Turkish and Indonesian.</p></div></details>
+            </div>
+        </section>
+
+        <section class="section" data-related="ocr_footer" aria-labelledby="related-heading">
+            <div class="section-header">
+                <h2 id="related-heading">Next steps</h2>
+            </div>
+            <nav class="related-guides" aria-label="Related guides"><a class="related-card" href="/python/"><strong>Tesseract OCR in Python</strong><span>pytesseract, preprocessing, confidence scores and common errors.</span></a><a class="related-card" href="/pdf/"><strong>OCR PDFs and create searchable PDFs</strong><span>CLI, OCRmyPDF and Python pipelines for scanned PDFs.</span></a><a class="related-card" href="/install/"><strong>Install Tesseract on Windows, macOS &amp; Linux</strong><span>Packages, PATH setup, language data and verification.</span></a><a class="related-card" href="/train/"><strong>Train Tesseract on custom fonts</strong><span>Fine-tune models with tesstrain and measure CER.</span></a></nav>
+        </section>
+
+    
+        </article>
+        <aside class="page-rail">
+            <nav class="rail-toc" aria-labelledby="rail-toc-title"><p class="rail-toc-title" id="rail-toc-title">On this page</p><ol data-toc-list></ol></nav>
+            <!-- Ezoic Ad Slot 107: Side rail, floats via Ezoic (sidebar_floating_1) -->
+            <div class="ezoic-ad-wrapper rail-ad" data-ad-min-vw="1200">
+                <div id="ezoic-pub-ad-placeholder-107"></div>
+            </div>
+        </aside>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract OCR</span></div>
+                <p>Independent, tested guides to the open-source Tesseract OCR engine — plus a free online OCR tool.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group"><h4>Developer resources</h4><a href="/install/">Install guide</a><a href="/python/">Python guide</a><a href="/csharp/">C# / .NET guide</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF guide</a><a href="/train/">Train guide</a><a href="/api/">API guide</a></div>
+                <div class="link-group"><h4>Community</h4><a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener">GitHub</a><a href="https://groups.google.com/g/tesseract-ocr" target="_blank" rel="noopener">Forum</a><a href="https://github.com/tesseract-ocr/tesseract/releases" target="_blank" rel="noopener">Releases</a></div>
+            </div>
+        </div>
+        <nav class="footer-pages" aria-label="Site pages">
+            <a href="/">Home</a><a href="/install/">Install</a><a href="/python/">Python</a><a href="/csharp/">C#</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF</a><a href="/train/">Train</a><a href="/api/">API</a><a href="/doc/">Docs</a><a href="/ocr-online/">Online OCR</a><a href="/about/">About</a><a href="/privacy/">Privacy policy</a>
+        </nav>
+        <div class="footer-bottom">
+            <p>Released under the Apache 2.0 License. Maintained by the open source community.</p>
+            <p class="disclaimer" style="margin-top:1rem; font-size:0.75rem; color:var(--text-secondary); opacity:0.8; line-height:1.5;"><strong>Disclaimer:</strong> TesseractOCR.org is an independent, community-driven documentation project and is not affiliated with, endorsed by, or connected to the official Tesseract OCR project or its maintainers.</p>
+        </div>
+    </footer>
+
+    <script type="application/json" id="ocr-i18n">{"preparing": "Preparing image…", "loadingModel": "Loading OCR engine and language data…", "recognizing": "Recognizing text…", "recognizingPage": "Recognizing page {n} of {total}…", "renderingPage": "Reading PDF page {n} of {total}…", "pageLabel": "Page {n}", "words": "{n} words", "confidence": "Confidence: {n}%", "cleaned": "Cleaned", "copied": "Copied!", "noText": "No text was found. Try another layout mode, the correct language or a sharper image.", "errType": "Unsupported file. Please choose a PNG, JPG, WEBP, BMP or GIF image, or a PDF.", "errSize": "The file is larger than 20 MB. Please use a smaller file.", "errDecode": "This file could not be read.", "errOcr": "Text recognition failed. Check your connection (the language model downloads on first use) and try again.", "errPdf": "The PDF could not be created.", "warnPages": "Only the first {max} of {total} pages will be processed.", "buildingPdf": "Building the PDF…"}</script>
+    <script src="/assets/ocr-tool.js?v=3" defer></script>
+    <script src="/script.js?v=3" defer></script>
+</body>
+</html>

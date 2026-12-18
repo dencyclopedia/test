@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <link rel="preconnect" href="https://www.ezojs.com">
+    <link rel="preconnect" href="https://ezoicanalytics.com">
+    <link rel="preconnect" href="https://cmp.gatekeeperconsent.com">
+    <link rel="preconnect" href="https://the.gatekeeperconsent.com">
+    <link rel="dns-prefetch" href="https://g.ezoic.net">
+    <link rel="dns-prefetch" href="https://go.ezoic.net">
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script async src="https://www.ezojs.com/ezoic/sa.min.js"></script>
+    <script async src="https://ezoicanalytics.com/analytics.js"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CEH3DE1YK"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8CEH3DE1YK');</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesseract OCR — Kostenlose Open-Source-OCR-Engine (Download)</title>
+    <meta name="description" content="Tesseract ist die kostenlose Open-Source-OCR-Engine, die Text aus Bildern und gescannten PDFs in über 100 Sprachen erkennt – komplett offline. Installation, CLI, Python und Online-Demo.">
+    <meta name="author" content="TesseractOCR.org">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+        <link rel="canonical" href="https://tesseractocr.org/de/" />
+    <link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Tesseract-OCR-Anleitungen — TesseractOCR.org" href="https://tesseractocr.org/de/feed.xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tesseractocr.org/de/">
+    <meta property="og:title" content="Tesseract OCR — Kostenlose Open-Source-OCR-Engine (Download)">
+    <meta property="og:description" content="Tesseract ist die kostenlose Open-Source-OCR-Engine, die Text aus Bildern und gescannten PDFs in über 100 Sprachen erkennt – komplett offline. Installation, CLI, Python und Online-Demo.">
+    <meta property="og:image" content="https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="„Texterkennung“ in acht Schriften (Englisch, Russisch, Hindi, Chinesisch, Arabisch, Griechisch, Japanisch, Deutsch), jeweils korrekt von Tesseract gelesen">
+    <meta property="og:site_name" content="Tesseract OCR">
+    <meta property="og:locale" content="de_DE">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tesseract OCR — Kostenlose Open-Source-OCR-Engine (Download)">
+    <meta name="twitter:description" content="Tesseract ist die kostenlose Open-Source-OCR-Engine, die Text aus Bildern und gescannten PDFs in über 100 Sprachen erkennt – komplett offline. Installation, CLI, Python und Online-Demo.">
+    <meta name="twitter:image" content="https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg">
+    <meta name="twitter:image:alt" content="„Texterkennung“ in acht Schriften (Englisch, Russisch, Hindi, Chinesisch, Arabisch, Griechisch, Japanisch, Deutsch), jeweils korrekt von Tesseract gelesen">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://tesseractocr.org/de/#software",
+          "name": "Tesseract OCR",
+          "alternateName": [
+            "Tesseract",
+            "tesseract-ocr"
+          ],
+          "applicationCategory": "DeveloperApplication",
+          "applicationSubCategory": "Optical Character Recognition",
+          "operatingSystem": "Linux, macOS, Windows",
+          "description": "Tesseract ist eine kostenlose Open-Source-Engine für optische Zeichenerkennung (OCR). Ursprünglich bei Hewlett-Packard entwickelt (1985–1994), 2005 als Open Source veröffentlicht und ab 2006 von Google weiterentwickelt, extrahiert sie mit einer LSTM-Engine (seit Version 4.0) Text aus Bildern und gescannten Dokumenten in über 100 Sprachen – komplett offline.",
+          "softwareVersion": "5.5.5",
+          "datePublished": "1985-01-01",
+          "dateModified": "2026-11-28",
+          "url": "https://tesseractocr.org/de/",
+          "downloadUrl": "https://github.com/tesseract-ocr/tesseract/releases",
+          "sourceCodeRepository": "https://github.com/tesseract-ocr/tesseract",
+          "license": "https://www.apache.org/licenses/LICENSE-2.0",
+          "programmingLanguage": "C++",
+          "featureList": [
+            "100+ language support",
+            "LSTM neural network engine (since 4.0)",
+            "Searchable PDF generation",
+            "hOCR, ALTO, TSV output formats",
+            "14 Page Segmentation Modes",
+            "Custom model training via tesstrain",
+            "Python, Node.js, Go wrappers",
+            "WebAssembly browser support",
+            "Offline processing — complete data privacy"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "screenshot": "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg",
+          "softwareRequirements": "No special hardware (runs on CPU), Leptonica library required for compilation.",
+          "permissions": "None required (runs entirely offline).",
+          "releaseNotes": "https://github.com/tesseract-ocr/tesseract/releases",
+          "citation": [
+            {
+              "@type": "CreativeWork",
+              "name": "An Overview of the Tesseract OCR Engine",
+              "url": "https://github.com/tesseract-ocr/docs/blob/main/tesseract_overview.pdf"
+            }
+          ],
+          "mentions": [
+            {
+              "@type": "Thing",
+              "name": "Leptonica",
+              "url": "https://en.wikipedia.org/wiki/Leptonica"
+            },
+            {
+              "@type": "Thing",
+              "name": "Long Short-Term Memory (LSTM)",
+              "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+            },
+            {
+              "@type": "Organization",
+              "name": "Hewlett-Packard",
+              "url": "https://en.wikipedia.org/wiki/Hewlett-Packard"
+            },
+            {
+              "@type": "Organization",
+              "name": "Google",
+              "url": "https://en.wikipedia.org/wiki/Google"
+            }
+          ],
+          "image": [
+            "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg",
+            "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-4x3.jpg",
+            "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-1x1.jpg"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://tesseractocr.org/#organization",
+          "name": "TesseractOCR.org",
+          "url": "https://tesseractocr.org/de/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tesseractocr.org/assets/logo-512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://tesseractocr.org/de/#website",
+          "url": "https://tesseractocr.org/de/",
+          "name": "Tesseract OCR",
+          "inLanguage": "de",
+          "publisher": {
+            "@id": "https://tesseractocr.org/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://tesseractocr.org/de/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Was ist Tesseract OCR und was macht es in der Praxis?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tesseract ist OCR-Software: Es nimmt Bilder mit Text – gescannte Seiten, Rechnungen, Kassenbons, Screenshots, Fotos von Dokumenten – und wandelt die Pixel in maschinenlesbaren, durchsuchbaren und bearbeitbaren Text um. Es kann außerdem Position und Konfidenzwert jedes Wortes liefern und durchsuchbare PDFs schreiben. Viele Dokumentenscanner, mobile Scan-Apps, Archivwerkzeuge und Bibliotheken nutzen es als OCR-Engine, von Apps für Einzelnutzer bis zu Dokumenten-Pipelines in Unternehmen."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Darf ich Tesseract OCR kommerziell kostenlos nutzen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Tesseract OCR ist kostenlos und Open Source unter der freizügigen Apache License 2.0; Sie können es also in privaten, akademischen und kommerziellen Projekten ohne Lizenz- oder API-Gebühren nutzen. Behalten Sie bei der Weitergabe die Lizenz- und Copyright-Hinweise bei."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Unter welcher Lizenz steht die Tesseract-OCR-Engine?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Die Tesseract-OCR-Engine steht unter der Apache License, Version 2.0 (die Datei LICENSE im offiziellen Repository). Die offiziellen trainierten Modelle in den tessdata-Repositories stehen ebenfalls unter Apache-2.0. Die Lizenz erlaubt kommerzielle Nutzung, Änderung und Weitergabe; sie verlangt, Lizenztext und Hinweise beizubehalten, und enthält eine ausdrückliche Patentlizenz."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Wo ist das offizielle GitHub-Repository von Tesseract OCR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Der offizielle Quellcode liegt unter github.com/tesseract-ocr/tesseract, die Releases im Reiter „Releases“ (aktuell: 5.5.5 vom 26.11.2026). Die Sprachmodelle liegen in tesseract-ocr/tessdata (plus tessdata_fast und tessdata_best). TesseractOCR.org ist eine unabhängige Anleitung und steht in keiner Verbindung zu diesem Projekt."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ist Tesseract OCR 2026 noch gut?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Für gedruckte Dokumente ja. In unseren Tests 2026 las Tesseract 5.5.5 saubere 300-DPI-Seiten mit 0,04 % Zeichenfehlern, besser als EasyOCR (2,49 %) und PaddleOCR (0,63 %), und auf einer CPU etwa 20- bis 43-mal schneller. PaddleOCR war bei beschädigten Seiten, Kassenbons, Screenshots und Chinesisch robuster. Tesseract läuft außerdem komplett offline und ist in wenigen Minuten installiert – damit bleibt es eine solide Open-Source-Lösung für die Digitalisierung von Dokumenten."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Gilt Tesseract OCR als KI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Seine Haupt-Engine schon. Seit Version 4.0 (2018) liest Tesseract Textzeilen mit einem rekurrenten neuronalen Long-Short-Term-Memory-Netz (LSTM), einem Deep-Learning-Modell. Die ältere Mustererkennungs-Engine aus Version 3 ist in den Versionen 4 und 5 weiterhin enthalten und lässt sich mit --oem 0 wählen (sie braucht Modelle mit Legacy-Daten); in unseren Tests war sie weniger genau als die LSTM-Engine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Was ist der Unterschied zwischen Tesseract v4 und v5?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Version 4.0.0 (29.10.2018) führte die Engine mit neuronalem LSTM-Netz ein. Version 5.0.0 (30.11.2021) führte dieselbe Engine und dieselben offiziellen Modelle fort, mit vielen Fehlerkorrekturen sowie modernisiertem Code und Trainingswerkzeugen. 4.x gegen 5.x haben wir nicht gemessen; zwischen 5.3.4, 5.5.4 und 5.5.5 lag die mittlere Fehlerrate auf unseren sauberen Seiten bei 3,09 %, 3,09 % und 3,21 %, und der Ausgabetext unterschied sich bei 62 bis 65 von 269 Bildern. Nutzen Sie das neueste 5.x-Release (5.5.5)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hat Tesseract eine grafische Benutzeroberfläche (GUI)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nein. Tesseract ist eine C/C++-Bibliothek und ein Kommandozeilenprogramm (CLI). Für eine grafische Oberfläche nutzen Sie eine Anwendung von Drittanbietern auf Basis der Engine, etwa gImageReader, NAPS2 oder NormCap, oder unser kostenloses Online-OCR-Tool im Browser."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Funktioniert Tesseract im Browser?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. tesseract.js kompiliert die C++-Engine zu WebAssembly (WASM), sodass das neuronale Netz von Tesseract im Browser des Nutzers läuft, ohne Backend-Server oder serverseitige Verarbeitung – praktisch für clientseitige OCR-Anwendungen. Unser Online-OCR-Tool nutzt tesseract.js 5.1.1, das einen Tesseract-5.1.0-Kern meldet."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Wie trainiere ich Tesseract OCR auf eine eigene Schriftart?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nutzen Sie das Repository tesstrain: einen Makefile-basierten Workflow, der Zeilenbilder mit Ground-Truth-Text in .lstmf-Dateien umwandelt und ein vorhandenes .traineddata-Modell feintunt, damit es neue Schriftarten oder Glyphen lernt. Das Training läuft auf der CPU. Unsere Trainings-Anleitung zeigt einen getesteten Lauf."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Warum ist die Ausgabe von Tesseract OCR manchmal Kauderwelsch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Meist liegt es am Bild oder am Layout-Modus. In unseren Tests waren die größten Ursachen niedrige Auflösung (Text in 8 pt bei 70 DPI: 58,60 % Zeichenfehler), ein starker Schatten oder Helligkeitsverlauf (23,71 %), 5° Schräglage (19,89 %) und der falsche Seitensegmentierungsmodus bei Kassenbons und Screenshots. Scannen Sie mit 300 DPI, korrigieren Sie die Schräglage, gleichen Sie die Beleuchtung aus und probieren Sie --psm 6."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Welche Bildformate unterstützt Tesseract OCR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tesseract liest Bilder über die Bibliothek Leptonica, die Formate hängen also davon ab, wie Leptonica gebaut wurde. Unsere Tesseract-5.5.5-Builds listen in tesseract --version libgif, libjpeg, libpng, libtiff, libwebp und libopenjp2 auf, lesen also PNG, JPEG, TIFF, GIF, WebP und JPEG 2000; BMP und PNM sind in Leptonica eingebaut. Verlustfreies PNG oder TIFF mit 300 DPI ist eine sichere Wahl, doch in unseren Tests erhöhte selbst JPEG-Qualität 30 die Fehlerrate bei 300-DPI-Seiten nicht."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Wie genau ist Tesseract OCR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Auf sauberen, gedruckten Seiten mit 150–600 DPI machte Tesseract 5.5.5 in unseren Tests 0,03–0,15 % Zeichenfehler (0,03 % bei Text in 8 pt mit 300 DPI). Die Genauigkeit sinkt bei sehr niedriger Auflösung, starken Helligkeitsverläufen, Schräglage, Kassenbons und Screenshots im Standard-Layoutmodus, bei Koreanisch und bei Handschrift (für die es nicht gemacht ist). Die Benchmarks oben zeigen die gemessenen Werte."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Funktioniert Tesseract OCR offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Tesseract ist eine lokale OCR-Engine: Es verarbeitet Bilder auf Ihrem eigenen Rechner. Wir haben einen kompletten Lauf mitgeschnitten und null Netzwerk-Systemaufrufe gefunden, und die OCR funktionierte bei abgeschaltetem Netzwerk. Damit eignet es sich für medizinische, juristische oder finanzielle Dokumente, die nicht an Cloud-OCR-APIs geschickt werden dürfen."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Tesseract OCR oder Google Cloud Vision API – was sollte ich nutzen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tesseract OCR ist kostenlos, Open Source und läuft komplett offline – passend für datenschutzkritische Arbeit, große Mengen ohne Kosten pro Aufruf und abgeschottete Systeme. Die Google Cloud Vision API ist ein kostenpflichtiger Cloud-Dienst: Bilder gehen an die Server von Google und werden pro Request abgerechnet, und sie verarbeitet auch Handschrift. Die Vision API haben wir nicht gemessen; testen Sie beide an einer Stichprobe Ihrer eigenen Dokumente. Wählen Sie Tesseract, wenn Kosten, Datenschutz oder Offline-Betrieb zählen."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Wie verbessere ich die Genauigkeit von Tesseract OCR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Beheben Sie das Problem, das Ihre Bilder tatsächlich haben; in unseren Tests half keine einzelne Vorverarbeitungskette jedem Bild. Schritte mit messbarem Unterschied:Mindestens 150 DPI, idealerweise 300 – kleiner Text scheitert unter 150 DPI; 600 DPI waren nicht besser.Schräglage korrigieren – um 5° gedrehte Seiten gingen nach der Korrektur von 1,05 % auf 0,09 % CER.Beleuchtung ausgleichen – adaptive Schwellwerte behoben einen starken Helligkeitsverlauf (23,71 % auf 0,17 %), ruinieren aber verrauschte Bilder.Starkes Rauschen entfernen – ein 3×3-Medianfilter brachte starkes Rauschen von 3,94 % auf 0,13 %.Den richtigen PSM wählen – --psm 6 für Kassenbons und einheitliche Blöcke, --psm 7 für einzelne Zeilen.Das richtige Sprachmodell verwenden – z. B. -l deu+eng für gemischte deutsch-englische Dokumente und -c preserve_interword_spaces=1 für Chinesisch und Japanisch.Python-Bibliotheken wie Pillow (PIL) und OpenCV sind die Standardwahl für Pipelines zur Bildvorverarbeitung, bevor die Eingaben an Tesseract gehen."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Welche modernen Deep-Learning-Alternativen zu Tesseract gibt es?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Zwei Open-Source-Projekte sollten Sie kennen:PaddleOCR: ein Deep-Learning-OCR-Toolkit; Version 3.7.0 nutzte in unserem Test standardmäßig PP-OCRv6-Modelle für Englisch. Es war bei beschädigten Seiten, Kassenbons, Screenshots und Chinesisch genauer als Tesseract, brauchte aber rund 25–39 s pro Seite auf einer 4-Kern-CPU und eine 1,3-GB-Installation. (Anleitung)Docling: ein Open-Source-Werkzeug zur Dokumentkonvertierung, das PDFs, Bilder und Office-Dateien in Markdown und JSON umwandelt (etwa für LLM-Pipelines) und darunter OCR-Engines wie Tesseract nutzen kann. (Anleitung)"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6.jpg",
+          "width": 820,
+          "height": 818,
+          "caption": "Bei einem Kassenbon las der Standard --psm 3 die Preisspalte als eigenen Block und verlor die Zuordnung der Preise; --psm 6 lieferte jede Zeile intakt. Synthetischer Test-Kassenbon; OCR-Ausgabe wörtlich aus dem Benchmark-Lauf.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer.jpg",
+          "width": 820,
+          "height": 566,
+          "caption": "Die PDF-Ausgabe von Tesseract legte über jedes Wort des Scans ein unsichtbares, markierbares Wort: 20 Seiten in 29,7 s, 0,142 % CER in der Textebene. Synthetischer Scan mit 20 Seiten.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://tesseractocr.org/assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6.jpg#image",
+          "contentUrl": "https://tesseractocr.org/assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6.jpg",
+          "width": 820,
+          "height": 671,
+          "caption": "Jedes Wort des Posteingangs wurde in beiden Fällen gefunden; --psm 6 hielt Absender, Betreff und Datum in einer Zeile, während der Standard --psm 3 die drei Spalten nacheinander ausgab. Synthetischer UI-Screenshot.",
+          "creator": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org"
+          },
+          "creditText": "tesseractocr.org test lab",
+          "copyrightNotice": "© 2026 tesseractocr.org",
+          "license": "https://tesseractocr.org/about/#image-licence",
+          "acquireLicensePage": "https://tesseractocr.org/about/#image-licence"
+        }
+      ]
+    }
+    </script>
+    <link rel="stylesheet" href="/assets/lab/lab.min.css?v=20261119">
+    <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}d.setAttribute('data-theme',t);d.classList.add('js');if(/[?&]zones=1/.test(location.search))d.classList.add('zones');})();</script>
+    <style>/* homepage only: article column under the section heads, h3 rhythm, tables (copied from /install/), finder ids */
+      .home-body{margin-left:calc(180px + var(--s5));max-width:940px}
+      .home-body > p{color:var(--text-2);max-width:70ch}
+      .home-body > h3{margin:var(--s8) 0 var(--s3);scroll-margin-top:90px}
+      .home-body .fig,.home-body .chart{margin:var(--s5) 0}
+      .home-body .table-wrap{margin-top:var(--s5)}
+      .home-body .src,.stats-src{display:block;margin-top:var(--s3)}
+      .stats-src{margin:var(--s3) 0 0}
+      .usage-title{font-size:1.6rem;font-weight:700;letter-spacing:-.025em;line-height:1.2;color:var(--text);margin:12px 0 16px}
+      .hero-tested{margin:var(--s5) 0 0;color:var(--text-3)}
+      .hero-tested a{color:var(--accent-text)}
+      .install-win{font-size:1rem!important}
+      .compare-cap{margin-left:auto;max-width:420px}
+      .proof p a{color:inherit}
+      .faq.home-body{margin-top:0}
+      
+      
+      .lang-grid-fade{display:none}
+      .lang-grid-wrapper.is-open + .lang-more-row{margin-top:var(--s4);padding-top:0;background:none}
+      @media (max-width:899px){.home-body{margin-left:0}}
+      
+      .home-body .tested{margin-bottom:var(--s5)}
+      @media (min-width:900px){.home-body .kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+      .paths li{display:flex}.paths .path{width:100%}
+      .compare picture,.compare picture img{position:absolute;inset:0;width:100%;height:100%}
+      .home-body .src + p{margin-top:var(--s5)}
+</style>
+</head>
+<body>
+<a href="#main-content" class="skip">Zum Hauptinhalt springen</a>
+
+<nav class="nav" aria-labHauptnavigationtion">
+  <div class="nav-in">
+    <a href="/de/" class="brand" aria-label="Tesseract OCR – Startseite" aria-current="page"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="var(--accent, #C8F542)"/></svg><span>Tesseract<b>OCR</b></span></a>
+    <ul class="nav-links" id="nav-links" role="list">
+      <li><a href="/de/ocr-online/" class="nav-tool">Online-OCR</a></li>
+      <li><a href="/de/install/">Installieren</a></li>
+      <li><a href="/de/python/">Python</a></li>
+      <li><a href="/de/libraries/">Bibliotheken</a></li>
+      <li><a href="/de/pdf/">PDF</a></li>
+      <li><a href="/de/train/">Training</a></li>
+      <li><a href="/de/api/">API</a></li>
+      <li><a href="/de/doc/">Doku</a></li>
+      <li><a href="/de/about/">Über uns</a></li>
+    </ul>
+    <div class="nav-act">
+      <div class="lang-pick" data-lang>
+        <button class="icon-btn" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Sprache wechseln">DE</button>
+        <ul class="lang-menu" id="lang-menu" role="list" hidden>
+          <li><a href="/" hreflang="en">English <span>en</span></a></li>
+          <li><a href="/es/" hreflang="es" lang="es">Español <span>es</span></a></li>
+          <li><a href="/pt/" hreflang="pt" lang="pt">Português <span>pt</span></a></li>
+          <li><a href="/de/" hreflang="de" lang="de" aria-current="page">Deutsch <span>de</span></a></li>
+          <li><a href="/fr/" hreflang="fr" lang="fr">Français <span>fr</span></a></li>
+          <li><a href="/it/" hreflang="it" lang="it">Italiano <span>it</span></a></li>
+          <li><a href="/ja/" hreflang="ja" lang="ja">日本語 <span>ja</span></a></li>
+          <li><a href="/zh/" hreflang="zh" lang="zh">简体中文 <span>zh</span></a></li>
+          <li><a href="/tr/" hreflang="tr" lang="tr">Türkçe <span>tr</span></a></li>
+          <li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia <span>id</span></a></li>
+        </ul>
+      </div>
+      <a class="icon-btn gh" href="https://github.com/tesseract-ocr/tesseract" rel="noopener noreferrer">GitHub</a>
+      <button id="theme-toggle" class="icon-btn theme-toggle" aria-label="Helles oder dunkles Design umschalten">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      </button>
+      <button class="icon-btn nav-menu" aria-label="Menü öffnen" aria-controls="nav-links" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    </div>
+  </div>
+  </nav>
+
+<main id="main-content">
+  <!-- HERO: H1 + intro are plain server-rendered text (desktop LCP = H1). The bench (receipt + real
+       Tesseract 5.5.5 TSV boxes) is server-rendered too; /assets/lab/hero.min.js is loaded by lab.js only on
+       desktop, motion allowed, capable device, after load + idle, and only animates it. -->
+  <header class="hero" id="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="badge"><i aria-hidden="true"></i>Tesseract 5.5.5 – aktuelle stabile Version</div>
+          <h1 data-conf="conf 93.4">Die beste kostenlose<br> <span class="rec" style="white-space:normal">OCR-Engine der Welt.</span></h1>
+          <p class="hero-sub"><strong>Tesseract OCR ist die kostenlose Open-Source-Engine für Texterkennung (OCR) und der Industriestandard.</strong> Neuronale LSTM-Netze lesen Text aus Bildern und Scans in über 100 Sprachen – auf sauberen 300-DPI-Seiten mit nur <a class="text-link" href="#benchmarks">0,03–0,07 % Zeichenfehlern in unseren Tests</a>. Läuft komplett offline: Ihre Dokumente bleiben auf Ihrem Rechner.</p>
+          <div class="hero-cta">
+            <a href="/de/ocr-online/" class="btn btn-primary" aria-label="Tesseract-Online-OCR-Demo ausprobieren">Online-OCR-Demo testen <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></a>
+            <a href="#install" class="btn" aria-label="Tesseract OCR installieren und herunterladen">Installieren / Download <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg></a>
+            <a href="https://github.com/tesseract-ocr/tesseract" rel="noopener noreferrer" class="btn btn-ghost" aria-label="Tesseract OCR auf GitHub ansehen">GitHub</a>
+            <a href="/de/doc/" class="btn btn-ghost" aria-label="Die Dokumentation zu Tesseract OCR lesen">Doku</a>
+          </div>
+          <p class="hero-tested label">Getestet mit Tesseract 5.5.5 · aktualisiert am <time datetime="2026-11-28">2026-11-28</time> · <a href="/lab/bench/">Test-Kit + Rohdaten</a></p>
+        </div>
+
+        <div class="bench" aria-hidden="true">
+          <div class="hc-stage" id="hc-stage"><svg class="hc-static" viewBox="0 0 560 560" aria-hidden="true" focusable="false"><g class="hc-lines"><line class="hc-far" x1="287.3" y1="249.8" x2="406.0" y2="240.2"/><line class="hc-far" x1="287.3" y1="249.8" x2="266.7" y2="357.9"/><line class="hc-far" x1="287.3" y1="249.8" x2="226.2" y2="187.5"/><line class="hc-far" x1="287.3" y1="249.8" x2="243.8" y2="241.0"/><line class="hc-far" x1="406.0" y1="240.2" x2="395.1" y2="386.2"/><line class="hc-far" x1="406.0" y1="240.2" x2="371.0" y2="144.5"/><line class="hc-mid" x1="406.0" y1="240.2" x2="393.1" y2="223.3"/><line class="hc-far" x1="266.7" y1="357.9" x2="395.1" y2="386.2"/><line class="hc-far" x1="266.7" y1="357.9" x2="189.5" y2="325.4"/><line class="hc-far" x1="266.7" y1="357.9" x2="210.3" y2="383.8"/><line class="hc-mid" x1="395.1" y1="386.2" x2="346.1" y2="351.2"/><line class="hc-near" x1="395.1" y1="386.2" x2="373.7" y2="441.0"/><line class="hc-far" x1="226.2" y1="187.5" x2="371.0" y2="144.5"/><line class="hc-far" x1="226.2" y1="187.5" x2="189.5" y2="325.4"/><line class="hc-far" x1="226.2" y1="187.5" x2="137.5" y2="148.5"/><line class="hc-mid" x1="371.0" y1="144.5" x2="346.1" y2="351.2"/><line class="hc-near" x1="371.0" y1="144.5" x2="320.9" y2="40.6"/><line class="hc-far" x1="189.5" y1="325.4" x2="346.1" y2="351.2"/><line class="hc-mid" x1="189.5" y1="325.4" x2="62.9" y2="348.7"/><line class="hc-near" x1="346.1" y1="351.2" x2="243.5" y2="432.0"/><line class="hc-near" x1="243.8" y1="241.0" x2="393.1" y2="223.3"/><line class="hc-mid" x1="243.8" y1="241.0" x2="210.3" y2="383.8"/><line class="hc-mid" x1="243.8" y1="241.0" x2="137.5" y2="148.5"/><line class="hc-near" x1="393.1" y1="223.3" x2="373.7" y2="441.0"/><line class="hc-near" x1="393.1" y1="223.3" x2="320.9" y2="40.6"/><line class="hc-near" x1="210.3" y1="383.8" x2="373.7" y2="441.0"/><line class="hc-near" x1="210.3" y1="383.8" x2="62.9" y2="348.7"/><line class="hc-near" x1="373.7" y1="441.0" x2="243.5" y2="432.0"/><line class="hc-near" x1="137.5" y1="148.5" x2="320.9" y2="40.6"/><line class="hc-near" x1="137.5" y1="148.5" x2="62.9" y2="348.7"/><line class="hc-near" x1="320.9" y1="40.6" x2="243.5" y2="432.0"/><line class="hc-near" x1="62.9" y1="348.7" x2="243.5" y2="432.0"/></g><g class="hc-dots"><circle cx="287.3" cy="249.8" r="1.6"/><circle cx="406.0" cy="240.2" r="1.6"/><circle cx="266.7" cy="357.9" r="1.6"/><circle cx="395.1" cy="386.2" r="1.6"/><circle cx="226.2" cy="187.5" r="1.6"/><circle cx="371.0" cy="144.5" r="2.2"/><circle cx="189.5" cy="325.4" r="1.6"/><circle cx="346.1" cy="351.2" r="2.2"/><circle cx="243.8" cy="241.0" r="1.6"/><circle cx="393.1" cy="223.3" r="2.2"/><circle cx="210.3" cy="383.8" r="1.6"/><circle cx="373.7" cy="441.0" r="2.2"/><circle cx="137.5" cy="148.5" r="2.2"/><circle cx="320.9" cy="40.6" r="2.2"/><circle cx="62.9" cy="348.7" r="2.2"/><circle cx="243.5" cy="432.0" r="2.2"/></g></svg></div>
+          <div class="doc">
+            <picture><source srcset="/assets/samples/receipt.avif" type="image/avif"><img src="/assets/samples/receipt.webp" width="600" height="960" alt="Synthetischer Test-Kassenbon mit den Wortboxen, die Tesseract 5.5.5 gefunden hat" decoding="async"></picture>
+            <svg viewBox="0 0 600 960" class="boxes"><g class="wb wb--hi" data-t="0.0891"><rect x="196" y="71" width="103" height="29" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.0901"><rect x="309" y="72" width="103" height="29" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.1354"><rect x="175" y="117" width="33" height="26" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.1359"><rect x="218" y="117" width="111" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.1370"><rect x="339" y="118" width="95" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.2297"><rect x="60" y="207" width="49" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.2302"><rect x="120" y="207" width="66" height="28" rx="3"/></g>
+<g class="wb wb--mid" data-t="0.2313"><rect x="197" y="209" width="34" height="26" rx="3"/><text x="235" y="218">89</text></g>
+<g class="wb wb--hi" data-t="0.2339"><rect x="406" y="211" width="65" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.2807"><rect x="60" y="253" width="139" height="33" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.2792"><rect x="210" y="254" width="65" height="28" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.2818"><rect x="406" y="257" width="65" height="27" rx="3"/></g>
+<g class="wb wb--mid" data-t="0.3286"><rect x="60" y="299" width="154" height="33" rx="3"/><text x="218" y="308">92</text></g>
+<g class="wb wb--hi" data-t="0.3323"><rect x="225" y="305" width="64" height="28" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.3281"><rect x="300" y="302" width="35" height="26" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.3297"><rect x="405" y="303" width="65" height="27" rx="3"/></g>
+<g class="wb wb--mid" data-t="0.3740"><rect x="59" y="345" width="109" height="28" rx="3"/><text x="172" y="354">90</text></g>
+<g class="wb wb--mid" data-t="0.3776"><rect x="180" y="346" width="79" height="33" rx="3"/><text x="263" y="355">90</text></g>
+<g class="wb wb--hi" data-t="0.3776"><rect x="406" y="349" width="64" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.4214"><rect x="58" y="391" width="66" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.4224"><rect x="134" y="391" width="141" height="29" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.4240"><rect x="284" y="394" width="52" height="26" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.4255"><rect x="404" y="395" width="65" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.4698"><rect x="58" y="437" width="95" height="28" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.4703"><rect x="163" y="438" width="80" height="27" rx="3"/></g>
+<g class="wb wb--mid" data-t="0.4740"><rect x="254" y="439" width="64" height="32" rx="3"/><text x="322" y="448">89</text></g>
+<g class="wb wb--hi" data-t="0.4734"><rect x="404" y="441" width="65" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.5656"><rect x="57" y="529" width="125" height="28" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.5693"><rect x="389" y="533" width="78" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.6130"><rect x="56" y="575" width="52" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.6141"><rect x="116" y="576" width="37" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.6172"><rect x="402" y="579" width="65" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.6620"><rect x="55" y="621" width="88" height="29" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.6661"><rect x="414" y="625" width="86" height="29" rx="3"/></g>
+<g class="wb wb--mid" data-t="0.7568"><rect x="55" y="713" width="65" height="27" rx="3"/><text x="124" y="722">93</text></g>
+<g class="wb wb--lo" data-t="0.7583"><rect x="131" y="714" width="125" height="28" rx="3"/><text x="260" y="723">71</text></g>
+<g class="wb wb--hi" data-t="0.7599"><rect x="280" y="716" width="126" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.8052"><rect x="120" y="759" width="82" height="28" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.8109"><rect x="211" y="765" width="50" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.8068"><rect x="272" y="761" width="51" height="27" rx="3"/></g>
+<g class="wb wb--hi" data-t="0.8104"><rect x="333" y="761" width="135" height="34" rx="3"/></g></svg>
+            <div class="scanline" id="scanline"></div>
+          </div>
+          <div class="readout">
+            <div class="readout-h"><span class="label"><span class="live-dot"></span>tesseract · eng</span><span class="label">conf</span></div>
+            <div class="readout-win"><ol id="readout"><li class="ro ro--hi" data-t="0.0891"><span class="ro-w">CORNER</span><span class="ro-c">95.8</span></li>
+<li class="ro ro--hi" data-t="0.0901"><span class="ro-w">MARKET</span><span class="ro-c">95.8</span></li>
+<li class="ro ro--hi" data-t="0.1354"><span class="ro-w">12</span><span class="ro-c">96,9</span></li>
+<li class="ro ro--hi" data-t="0.1359"><span class="ro-w">Harbour</span><span class="ro-c">96.7</span></li>
+<li class="ro ro--hi" data-t="0.1370"><span class="ro-w">Street</span><span class="ro-c">96.2</span></li>
+<li class="ro ro--hi" data-t="0.2297"><span class="ro-w">Oat</span><span class="ro-c">95.0</span></li>
+<li class="ro ro--hi" data-t="0.2302"><span class="ro-w">milk</span><span class="ro-c">93.3</span></li>
+<li class="ro ro--mid" data-t="0.2313"><span class="ro-w">1L</span><span class="ro-c">88,5</span></li>
+<li class="ro ro--hi" data-t="0.2339"><span class="ro-w">2,49</span><span class="ro-c">96,3</span></li>
+<li class="ro ro--hi" data-t="0.2807"><span class="ro-w">Sourdough</span><span class="ro-c">96.5</span></li>
+<li class="ro ro--hi" data-t="0.2792"><span class="ro-w">loaf</span><span class="ro-c">95.0</span></li>
+<li class="ro ro--hi" data-t="0.2818"><span class="ro-w">3,80</span><span class="ro-c">96,5</span></li>
+<li class="ro ro--mid" data-t="0.3286"><span class="ro-w">Free-range</span><span class="ro-c">92.0</span></li>
+<li class="ro ro--hi" data-t="0.3323"><span class="ro-w">eggs</span><span class="ro-c">95.7</span></li>
+<li class="ro ro--hi" data-t="0.3281"><span class="ro-w">x6</span><span class="ro-c">96,9</span></li>
+<li class="ro ro--hi" data-t="0.3297"><span class="ro-w">2,95</span><span class="ro-c">95,8</span></li>
+<li class="ro ro--mid" data-t="0.3740"><span class="ro-w">Bananas</span><span class="ro-c">90.2</span></li>
+<li class="ro ro--mid" data-t="0.3776"><span class="ro-w">1.2kg</span><span class="ro-c">90.2</span></li>
+<li class="ro ro--hi" data-t="0.3776"><span class="ro-w">1,38</span><span class="ro-c">96,8</span></li>
+<li class="ro ro--hi" data-t="0.4214"><span class="ro-w">Dark</span><span class="ro-c">96.0</span></li>
+<li class="ro ro--hi" data-t="0.4224"><span class="ro-w">chocolate</span><span class="ro-c">96.1</span></li>
+<li class="ro ro--hi" data-t="0.4240"><span class="ro-w">85%</span><span class="ro-c">96,9</span></li>
+<li class="ro ro--hi" data-t="0.4255"><span class="ro-w">2,20</span><span class="ro-c">95,7</span></li>
+<li class="ro ro--hi" data-t="0.4698"><span class="ro-w">Coffee</span><span class="ro-c">96.4</span></li>
+<li class="ro ro--hi" data-t="0.4703"><span class="ro-w">beans</span><span class="ro-c">96.4</span></li>
+<li class="ro ro--mid" data-t="0.4740"><span class="ro-w">250g</span><span class="ro-c">88,8</span></li>
+<li class="ro ro--hi" data-t="0.4734"><span class="ro-w">6,50</span><span class="ro-c">96,8</span></li>
+<li class="ro ro--hi" data-t="0.5656"><span class="ro-w">SUBTOTAL</span><span class="ro-c">96.0</span></li>
+<li class="ro ro--hi" data-t="0.5693"><span class="ro-w">19,32</span><span class="ro-c">96,2</span></li>
+<li class="ro ro--hi" data-t="0.6130"><span class="ro-w">VAT</span><span class="ro-c">96.0</span></li>
+<li class="ro ro--hi" data-t="0.6141"><span class="ro-w">5%</span><span class="ro-c">96,0</span></li>
+<li class="ro ro--hi" data-t="0.6172"><span class="ro-w">0,97</span><span class="ro-c">96,6</span></li>
+<li class="ro ro--hi" data-t="0.6620"><span class="ro-w">TOTAL</span><span class="ro-c">96.4</span></li>
+<li class="ro ro--hi" data-t="0.6661"><span class="ro-w">20,29</span><span class="ro-c">96,3</span></li>
+<li class="ro ro--mid" data-t="0.7568"><span class="ro-w">CARD</span><span class="ro-c">92.9</span></li>
+<li class="ro ro--lo" data-t="0.7583"><span class="ro-w">****4821</span><span class="ro-c">71,4</span></li>
+<li class="ro ro--hi" data-t="0.7599"><span class="ro-w">APPROVED</span><span class="ro-c">94.1</span></li>
+<li class="ro ro--hi" data-t="0.8052"><span class="ro-w">Thank</span><span class="ro-c">96.5</span></li>
+<li class="ro ro--hi" data-t="0.8109"><span class="ro-w">you</span><span class="ro-c">96.9</span></li>
+<li class="ro ro--hi" data-t="0.8068"><span class="ro-w">for</span><span class="ro-c">96.5</span></li>
+<li class="ro ro--hi" data-t="0.8104"><span class="ro-w">shopping!</span><span class="ro-c">96.4</span></li></ol></div>
+            <div class="readout-f"><div><b>41</b><span>Wörter</span></div><div><b>94,7</b><span>mittlere Konfidenz</span></div></div>
+          </div>
+          <div class="bench-cap">receipt.png · tesseract 5.5.5 · tessdata_best · echte TSV-Ausgabe</div>
+        </div>
+      </div>
+
+      <nav class="paths related-guides" data-related="path" aria-label="Wählen Sie Ihren Weg">
+        <p class="label">Wählen Sie Ihren Weg</p>
+        <ul>
+          <li><a class="path path--primary" href="/de/install/"><span class="path-ix">01</span><b>Installieren</b><small>Windows, macOS, Linux, Docker</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+          <li><a class="path" href="/de/ocr-online/"><span class="path-ix">02</span><b>Online-OCR</b><small>Bild zu Text im Browser</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+          <li><a class="path" href="/de/python/"><span class="path-ix">03</span><b>Python</b><small>pytesseract, OpenCV, Konfidenz</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+          <li><a class="path" href="/de/pdf/"><span class="path-ix">04</span><b>PDF</b><small>Durchsuchbare PDFs, OCRmyPDF</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></li>
+        </ul>
+      </nav>
+
+      <div class="proof">
+        <p>Ursprünglich bei Hewlett-Packard entwickelt (1985–1994), 2005 von HP als Open Source veröffentlicht und ab 2006 von Google weiterentwickelt. Heute wird Tesseract von seiner Community auf GitHub gepflegt, mit Stefan Weil als leitendem Entwickler und Zdenko Podobny als Maintainer (<a class="text-link" href="https://github.com/tesseract-ocr/tesseract#history" rel="noopener noreferrer">Upstream-README</a>).</p>
+        <div class="proof-logos" aria-label="Woher Tesseract OCR stammt und wo es paketiert wird"><span>Hewlett-Packard</span><span>Google</span><span>Ubuntu</span><span>Debian</span><span>Homebrew</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="stats" aria-label="Tesseract OCR in Zahlen">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><div class="stat-n">100<span>+</span></div><div class="stat-l label">Unterstützte Sprachen</div></div>
+        <div class="stat"><div class="stat-n">5.5.5</div><div class="stat-l label">Aktuelle stabile Version</div></div>
+        <div class="stat"><div class="stat-n">0,03<span>%</span></div><div class="stat-l label">Zeichenfehler, saubere 300-DPI-Seite</div></div>
+        <div class="stat"><div class="stat-n">1985</div><div class="stat-l label">Erstmals bei HP entwickelt</div></div>
+        <div class="stat"><div class="stat-n">&#36;0</div><div class="stat-l label">Kosten – Apache-2.0-Lizenz</div></div>
+      </div>
+      <p class="src stats-src">Quellen: <a href="https://github.com/tesseract-ocr/tessdata" rel="noopener">tessdata</a> (127 Sprachmodelle + 37 Schriftmodelle bei Commit ced7875) · <a href="/lab/bench/about/">bench/about</a> (Release-Tags: 5.5.5 am 26.11.2026) · <a href="/lab/bench/accuracy/">bench/accuracy</a> (Text in 8 pt, synthetische Seiten) · Upstream-README und LICENSE</p>
+    </div>
+  </section>
+
+  <!-- Ezoic slot 111 (mid_content, used as the top slot on homepages; ops/ezoic/CHANGELOG.md) — position unchanged -->
+  <div class="wrap">
+    <div class="ezoic-ad-wrapper ad-frame ad-top"><div id="ezoic-pub-ad-placeholder-111"></div></div>
+  </div>
+
+  <!-- USAGE: replay of a real captured Terminal.app session (install/macos/brew-macos-latest, run 46111320475) -->
+  <section class="sec" id="usage" style="border-top:0">
+    <div class="wrap usage-grid">
+      <div class="usage-note">
+        <p class="label">Echter Mitschnitt · Testlabor</p>
+        <p class="usage-title">Von <code>brew install</code> bis zum Text, auf einem frischen Mac.</p>
+        <p>Wiedergegeben aus dem Terminal.app-Log eines frischen GitHub-Actions-macOS-Runners vom 28.11.2026. Befehle und Ausgabezeilen sind wörtlich (Hostname im Prompt gekürzt); die Installation dauerte in Echtzeit 37,3 s, nicht im Wiedergabetempo.</p>
+        <ul class="facts">
+          <li><span>System</span><span>macOS 26.7.2 · arm64 · Apple M1 (Virtual)</span></li>
+          <li><span>Installiert</span><span>tesseract 5.5.5 · leptonica 1.87.0</span></li>
+          <li><span>brew install</span><span>37,3 s · 74 Dateien, 26,5 MB</span></li>
+          <li><span>Ergebnis</span><span>Kassenbon korrekt gelesen</span></li>
+        </ul>
+        <p class="src">Quelle: <a href="/lab/install/macos/">install/macos</a> (brew-macos-latest/*.log) · Lauf 46111320475 · 2026-11-28</p>
+      </div>
+      <div class="term replay" id="replay" data-replay>
+        <div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">zsh — macOS 26.7.2 (25G332) · erfasst am 28.11.2026</div></div>
+        <pre class="term-b" id="terminal-body" tabindex="0" aria-label="Terminal-Mitschnitt: Tesseract mit Homebrew unter macOS installieren und einen Kassenbon lesen"><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">~ % </span><span class="tl-t">export HOMEBREW_NO_AUTO_UPDATE=1</span></span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">~ % </span><span class="tl-t">time brew install tesseract</span></span><span class="tl-l tl-fast" data-k="fast">==&gt; Downloading bottle manifests</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest tesseract (5.5.5)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Would install 1 formula:</span><span class="tl-l tl-fast" data-k="fast">tesseract 5.5.5 (10.3MB)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Would install 8 dependencies for tesseract:</span><span class="tl-l tl-fast" data-k="fast">openjpeg    2.5.4_1</span><span class="tl-l tl-fast" data-k="fast">leptonica   1.87.0</span><span class="tl-l tl-fast" data-k="fast">libb2       0.98.1</span><span class="tl-l tl-fast" data-k="fast">libarchive  3.8.11</span><span class="tl-l tl-fast" data-k="fast">fribidi     1.0.18</span><span class="tl-l tl-fast" data-k="fast">libdatrie   0.2.14</span><span class="tl-l tl-fast" data-k="fast">libthai     0.1.30</span><span class="tl-l tl-fast" data-k="fast">pango       1.58.2</span><span class="tl-l tl-fast" data-k="fast">==&gt; Would upgrade 2 dependencies for tesseract:</span><span class="tl-l tl-fast" data-k="fast">glib  2.90.1  -&gt; 2.90.2</span><span class="tl-l tl-fast" data-k="fast">zstd  1.5.7_1 -&gt; 1.6.0</span><span class="tl-l tl-fast" data-k="fast">==&gt; Fetching downloads for: tesseract</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest zstd (1.6.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest glib (2.90.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest openjpeg (2.5.4_1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest leptonica (1.87.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libb2 (0.98.1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libarchive (3.8.11)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle leptonica (1.87.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest fribidi (1.0.18)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libb2 (0.98.1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libdatrie (0.2.14)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest libthai (0.1.30)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle zstd (1.6.0)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle openjpeg (2.5.4_1)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle tesseract (5.5.5)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle Manifest pango (1.58.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle glib (2.90.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle fribidi (1.0.18)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libdatrie (0.2.14)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libarchive (3.8.11)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle pango (1.58.2)</span><span class="tl-l tl-fast" data-k="fast">✔︎ Bottle libthai (0.1.30)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing dependencies for tesseract: glib, zstd, openjpeg, leptonica, libb2, libarchive, fribidi, libdatrie, libthai and pango</span><span class="tl-l tl-fast" data-k="fast">==&gt; Upgrading tesseract dependency: glib (2.90.1 -&gt; 2.90.2)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring glib--2.90.2.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/glib/2.90.2: 502 files, 40.1MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Upgrading tesseract dependency: zstd (1.5.7_1 -&gt; 1.6.0)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring zstd--1.6.0.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/zstd/1.6.0: 35 files, 2.7MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: openjpeg (2.5.4_1)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring openjpeg--2.5.4_1.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/openjpeg/2.5.4_1: 518 files, 14.9MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: leptonica (1.87.0)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring leptonica--1.87.0.arm64_tahoe.bottle.1.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/leptonica/1.87.0: 55 files, 7.1MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libb2 (0.98.1)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libb2--0.98.1.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libb2/0.98.1: 9 files, 112.7KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libarchive (3.8.11)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libarchive--3.8.11.arm64_tahoe.bottle.1.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libarchive/3.8.11: 65 files, 4.1MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: fribidi (1.0.18)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring fribidi--1.0.18.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/fribidi/1.0.18: 69 files, 763.1KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libdatrie (0.2.14)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libdatrie--0.2.14.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libdatrie/0.2.14: 20 files, 276.1KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: libthai (0.1.30)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring libthai--0.1.30.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/libthai/0.1.30: 30 files, 955KB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract dependency: pango (1.58.2)</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring pango--1.58.2.arm64_tahoe.bottle.1.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/pango/1.58.2: 69 files, 3.7MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Installing tesseract</span><span class="tl-l tl-fast" data-k="fast">==&gt; Pouring tesseract--5.5.5.arm64_tahoe.bottle.tar.gz</span><span class="tl-l tl-fast" data-k="fast">🍺  /opt/homebrew/Cellar/tesseract/5.5.5: 74 files, 26.5MB</span><span class="tl-l tl-fast" data-k="fast">==&gt; Caveats</span><span class="tl-l tl-fast" data-k="fast">==&gt; tesseract</span><span class="tl-l tl-fast" data-k="fast">This formula contains only the &quot;eng&quot; and &quot;osd&quot; language data files.</span><span class="tl-l tl-fast" data-k="fast">If you need any other supported languages, run `brew install tesseract-lang`.</span><span class="tl-l tl-fast" data-k="fast">brew install tesseract  36.88s user 16.18s system 142% cpu 37.285 total</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">~ % </span><span class="tl-t">which tesseract</span></span><span class="tl-l tl-out" data-k="out">/opt/homebrew/bin/tesseract</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">~ % </span><span class="tl-t">tesseract --version</span></span><span class="tl-l tl-out" data-k="out">tesseract 5.5.5</span><span class="tl-l tl-out" data-k="out"> leptonica-1.87.0</span><span class="tl-l tl-out" data-k="out">  libgif 5.2.2 : libjpeg 8d (libjpeg-turbo 3.1.3) : libpng 1.6.59 : libtiff 4.7.2 : zlib 1.2.12 : libwebp 1.6.0 : libopenjp2 2.5.4</span><span class="tl-l tl-out" data-k="out"> Found NEON</span><span class="tl-l tl-out" data-k="out"> Found libarchive 3.8.11 zlib/1.2.12 liblzma/5.8.4 bz2lib/1.0.8 liblz4/1.11.1 libzstd/1.6.0 expat/expat_2.7.4 CommonCrypto/system libb2/system</span><span class="tl-l tl-out" data-k="out"> Found libcurl/8.7.1 SecureTransport (LibreSSL/3.3.6) zlib/1.2.12 nghttp2/1.68.1</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">~ % </span><span class="tl-t">tesseract --list-langs</span></span><span class="tl-l tl-out" data-k="out">List of available languages in &quot;/opt/homebrew/share/tessdata/&quot; (2):</span><span class="tl-l tl-out" data-k="out">eng</span><span class="tl-l tl-out" data-k="out">osd</span><span class="tl-l tl-cmd" data-k="cmd"><span class="tl-p" aria-hidden="true">~ % </span><span class="tl-t">tesseract samples/receipt.png -</span></span><span class="tl-l tl-out" data-k="out">Estimating resolution as 246</span><span class="tl-l tl-out" data-k="out">CORNER MARKET</span><span class="tl-l tl-out" data-k="out">12 Harbour Street</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">Oat milk 1L 2.49</span><span class="tl-l tl-out" data-k="out">Sourdough loaf 3.80</span><span class="tl-l tl-out" data-k="out">Free-range eggs x6 2.95</span><span class="tl-l tl-out" data-k="out">Bananas 1.2kg 1.38</span><span class="tl-l tl-out" data-k="out">Dark chocolate 85% 2.20</span><span class="tl-l tl-out" data-k="out">Coffee beans 250g 6.50</span><span class="tl-l tl-out" data-k="out">SUBTOTAL 19.32</span><span class="tl-l tl-out" data-k="out">VAT 5% 0.97</span><span class="tl-l tl-out" data-k="out">TOTAL 20.29</span><span class="tl-l tl-out" data-k="out">&#8203;</span><span class="tl-l tl-out" data-k="out">CARD ****4821 APPROVED</span><span class="tl-l tl-out" data-k="out">Thank you for shopping!</span></pre>
+        <div class="replay-f"><span>Log: test/install/macos/brew-macos-latest</span><span class="ctl"><button type="button" data-act="replay">Wiederholen</button><button type="button" data-act="skip">Alles anzeigen</button></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="video" aria-labelledby="video-heading">
+    <div class="wrap">
+      <div class="sec-head"><span class="label">Video</span><div><h2 id="video-heading">Video: Tesseract-Schnellstart in 2 Minuten</h2><p>Unter Windows, macOS oder Linux installieren, die erste OCR ausführen, eine Sprache hinzufügen und ein durchsuchbares PDF speichern.</p></div></div>
+      <div class="home-body">
+        <figure class="video" style="margin:0">
+          <div class="video-frame"><script data-ezscrex="false" data-cfasync="false">(window.openVideoPlayers = window.openVideoPlayers || []).push({target: document.currentScript, videoID: 'J9gHPC_bbPu'});</script></div>
+          <figcaption class="label">1:51 · englischer Kommentar mit Untertiteln im Bild</figcaption>
+        </figure>
+      </div>
+      <script async data-ezscrex="false" data-cfasync="false" src="https://open.video/video.js"></script>
+      <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Tesseract OCR Quick Start: Install, First OCR & Languages in 2 Min",
+      "description": "Von null zum Text in zwei Minuten: Tesseract unter Windows (winget oder Installer der UB Mannheim), macOS (Homebrew) oder Linux (apt) installieren, die erste OCR ausführen, eine Sprache aus dem Sprachfinder auf tesseractocr.org hinzufügen (sehen Sie, wie -l deu „Strafe fihrt tiber“ korrigiert), durchsuchbare PDFs, TSV und hOCR speichern und die zwei Lösungen für schlechte Ergebnisse: 300 DPI und der richtige --psm.",
+      "thumbnailUrl": [
+        "https://video-meta.open.video/poster/bRwOkdy63cga/t1792559881_poster.005.jpg"
+      ],
+      "uploadDate": "2026-10-21T05:16:46+00:00",
+      "duration": "PT1M51S",
+      "embedUrl": "https://open.video/embed?contentId=J9gHPC_bbPu",
+      "inLanguage": "de",
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://tesseractocr.org/#organization",
+        "name": "TesseractOCR.org",
+        "url": "https://tesseractocr.org/de/"
+      }
+    }
+    </script>
+    </div>
+  </section>
+
+  <!-- WORKFLOW + before/after slider (real TSV output) -->
+  <section class="sec" id="workflow">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">01 · Ablauf</span><div><h2>In drei Schritten zu strukturierten Daten.</h2><p>Binden Sie Tesseract in Ihre Pipeline ein und machen Sie aus Bildern strukturierten Text, Wortpositionen und durchsuchbare PDFs.</p></div></div>
+      <div class="steps reveal">
+        <div class="step"><div class="step-n">01</div><h3>Bild übergeben</h3><p>Übergeben Sie PNG-, JPEG-, TIFF-, GIF-, WebP-, BMP- oder PNM-Dateien. Leptonica liest sie ein, und Tesseract binarisiert die Seite selbst (standardmäßig mit Otsu) – die meisten sauberen Bilder brauchen also keine Vorbereitung.</p></div>
+        <div class="step"><div class="step-n">02</div><h3>Layoutanalyse</h3><p>Die Engine zerlegt die Seite in Blöcke, Zeilen und Wörter. 14 Seitensegmentierungsmodi (<code>--psm 0</code>–<code>13</code>) sagen ihr, was sie erwarten soll: eine ganze Seite, eine Spalte, einen Block, eine Zeile oder verstreuten Text.</p></div>
+        <div class="step"><div class="step-n">03</div><h3>LSTM ausführen</h3><p>Seit Version 4.0 liest ein neuronales LSTM-Netz jede Textzeile. Ausgabeformate: Klartext, hOCR (HTML), PDF, reines Text-PDF, TSV, ALTO und PAGE-XML.</p></div>
+      </div>
+
+      <div class="compare-wrap">
+        <figure style="margin:0">
+          <div class="compare" id="compare">
+            <picture><source srcset="/assets/samples/receipt.avif" type="image/avif"><img src="/assets/samples/receipt.webp" width="600" height="960" loading="lazy" decoding="async" alt="Test-Kassenbon aus dem Labor von tesseractocr.org: Corner Market, sechs Artikel, Summe 20.29"></picture>
+            <svg class="after" viewBox="0 0 600 960" aria-hidden="true"><g class="tl tl--hi"><rect x="197" y="72" width="101" height="27" rx="2"/><text x="200" y="94" font-size="19.9" textLength="95" lengthAdjust="spacingAndGlyphs">CORNER</text></g>
+<g class="tl tl--hi"><rect x="310" y="73" width="101" height="27" rx="2"/><text x="313" y="95" font-size="19.9" textLength="95" lengthAdjust="spacingAndGlyphs">MARKET</text></g>
+<g class="tl tl--hi"><rect x="176" y="118" width="31" height="24" rx="2"/><text x="179" y="137" font-size="17.1" textLength="25" lengthAdjust="spacingAndGlyphs">12</text></g>
+<g class="tl tl--hi"><rect x="219" y="118" width="109" height="25" rx="2"/><text x="222" y="138" font-size="18.1" textLength="103" lengthAdjust="spacingAndGlyphs">Harbour</text></g>
+<g class="tl tl--hi"><rect x="340" y="119" width="93" height="25" rx="2"/><text x="343" y="139" font-size="18.1" textLength="87" lengthAdjust="spacingAndGlyphs">Street</text></g>
+<g class="tl tl--hi"><rect x="61" y="208" width="47" height="25" rx="2"/><text x="64" y="228" font-size="18.1" textLength="41" lengthAdjust="spacingAndGlyphs">Oat</text></g>
+<g class="tl tl--hi"><rect x="121" y="208" width="64" height="26" rx="2"/><text x="124" y="229" font-size="19.0" textLength="58" lengthAdjust="spacingAndGlyphs">milk</text></g>
+<g class="tl tl--mid"><rect x="198" y="210" width="32" height="24" rx="2"/><text x="201" y="229" font-size="17.1" textLength="26" lengthAdjust="spacingAndGlyphs">1L</text></g>
+<g class="tl tl--hi"><rect x="407" y="212" width="63" height="25" rx="2"/><text x="410" y="232" font-size="18.1" textLength="57" lengthAdjust="spacingAndGlyphs">2,49</text></g>
+<g class="tl tl--hi"><rect x="61" y="254" width="137" height="31" rx="2"/><text x="64" y="280" font-size="22.0" textLength="131" lengthAdjust="spacingAndGlyphs">Sourdough</text></g>
+<g class="tl tl--hi"><rect x="211" y="255" width="63" height="26" rx="2"/><text x="214" y="276" font-size="19.0" textLength="57" lengthAdjust="spacingAndGlyphs">loaf</text></g>
+<g class="tl tl--hi"><rect x="407" y="258" width="63" height="25" rx="2"/><text x="410" y="278" font-size="18.1" textLength="57" lengthAdjust="spacingAndGlyphs">3,80</text></g>
+<g class="tl tl--mid"><rect x="61" y="300" width="152" height="31" rx="2"/><text x="64" y="326" font-size="22.0" textLength="146" lengthAdjust="spacingAndGlyphs">Free-range</text></g>
+<g class="tl tl--hi"><rect x="226" y="306" width="62" height="26" rx="2"/><text x="229" y="327" font-size="19.0" textLength="56" lengthAdjust="spacingAndGlyphs">eggs</text></g>
+<g class="tl tl--hi"><rect x="301" y="303" width="33" height="24" rx="2"/><text x="304" y="322" font-size="17.1" textLength="27" lengthAdjust="spacingAndGlyphs">x6</text></g>
+<g class="tl tl--hi"><rect x="406" y="304" width="63" height="25" rx="2"/><text x="409" y="324" font-size="18.1" textLength="57" lengthAdjust="spacingAndGlyphs">2,95</text></g>
+<g class="tl tl--mid"><rect x="60" y="346" width="107" height="26" rx="2"/><text x="63" y="367" font-size="19.0" textLength="101" lengthAdjust="spacingAndGlyphs">Bananas</text></g>
+<g class="tl tl--mid"><rect x="181" y="347" width="77" height="31" rx="2"/><text x="184" y="373" font-size="22.0" textLength="71" lengthAdjust="spacingAndGlyphs">1.2kg</text></g>
+<g class="tl tl--hi"><rect x="407" y="350" width="62" height="25" rx="2"/><text x="410" y="370" font-size="18.1" textLength="56" lengthAdjust="spacingAndGlyphs">1,38</text></g>
+<g class="tl tl--hi"><rect x="59" y="392" width="64" height="25" rx="2"/><text x="62" y="412" font-size="18.1" textLength="58" lengthAdjust="spacingAndGlyphs">Dark</text></g>
+<g class="tl tl--hi"><rect x="135" y="392" width="139" height="27" rx="2"/><text x="138" y="414" font-size="19.9" textLength="133" lengthAdjust="spacingAndGlyphs">chocolate</text></g>
+<g class="tl tl--hi"><rect x="285" y="395" width="50" height="24" rx="2"/><text x="288" y="414" font-size="17.1" textLength="44" lengthAdjust="spacingAndGlyphs">85%</text></g>
+<g class="tl tl--hi"><rect x="405" y="396" width="63" height="25" rx="2"/><text x="408" y="416" font-size="18.1" textLength="57" lengthAdjust="spacingAndGlyphs">2,20</text></g>
+<g class="tl tl--hi"><rect x="59" y="438" width="93" height="26" rx="2"/><text x="62" y="459" font-size="19.0" textLength="87" lengthAdjust="spacingAndGlyphs">Coffee</text></g>
+<g class="tl tl--hi"><rect x="164" y="439" width="78" height="25" rx="2"/><text x="167" y="459" font-size="18.1" textLength="72" lengthAdjust="spacingAndGlyphs">beans</text></g>
+<g class="tl tl--mid"><rect x="255" y="440" width="62" height="30" rx="2"/><text x="258" y="465" font-size="22.0" textLength="56" lengthAdjust="spacingAndGlyphs">250g</text></g>
+<g class="tl tl--hi"><rect x="405" y="442" width="63" height="25" rx="2"/><text x="408" y="462" font-size="18.1" textLength="57" lengthAdjust="spacingAndGlyphs">6,50</text></g>
+<g class="tl tl--hi"><rect x="58" y="530" width="123" height="26" rx="2"/><text x="61" y="551" font-size="19.0" textLength="117" lengthAdjust="spacingAndGlyphs">SUBTOTAL</text></g>
+<g class="tl tl--hi"><rect x="390" y="534" width="76" height="25" rx="2"/><text x="393" y="554" font-size="18.1" textLength="70" lengthAdjust="spacingAndGlyphs">19,32</text></g>
+<g class="tl tl--hi"><rect x="57" y="576" width="50" height="25" rx="2"/><text x="60" y="596" font-size="18.1" textLength="44" lengthAdjust="spacingAndGlyphs">VAT</text></g>
+<g class="tl tl--hi"><rect x="117" y="577" width="35" height="25" rx="2"/><text x="120" y="597" font-size="18.1" textLength="29" lengthAdjust="spacingAndGlyphs">5%</text></g>
+<g class="tl tl--hi"><rect x="403" y="580" width="63" height="25" rx="2"/><text x="406" y="600" font-size="18.1" textLength="57" lengthAdjust="spacingAndGlyphs">0,97</text></g>
+<g class="tl tl--hi"><rect x="56" y="622" width="86" height="27" rx="2"/><text x="59" y="644" font-size="19.9" textLength="80" lengthAdjust="spacingAndGlyphs">TOTAL</text></g>
+<g class="tl tl--hi"><rect x="415" y="626" width="84" height="27" rx="2"/><text x="418" y="648" font-size="19.9" textLength="78" lengthAdjust="spacingAndGlyphs">20,29</text></g>
+<g class="tl tl--mid"><rect x="56" y="714" width="63" height="25" rx="2"/><text x="59" y="734" font-size="18.1" textLength="57" lengthAdjust="spacingAndGlyphs">CARD</text></g>
+<g class="tl tl--lo"><rect x="132" y="715" width="123" height="26" rx="2"/><text x="135" y="736" font-size="19.0" textLength="117" lengthAdjust="spacingAndGlyphs">****4821</text></g>
+<g class="tl tl--hi"><rect x="281" y="717" width="124" height="25" rx="2"/><text x="284" y="737" font-size="18.1" textLength="118" lengthAdjust="spacingAndGlyphs">APPROVED</text></g>
+<g class="tl tl--hi"><rect x="121" y="760" width="80" height="26" rx="2"/><text x="124" y="781" font-size="19.0" textLength="74" lengthAdjust="spacingAndGlyphs">Thank</text></g>
+<g class="tl tl--hi"><rect x="212" y="766" width="48" height="25" rx="2"/><text x="215" y="786" font-size="18.1" textLength="42" lengthAdjust="spacingAndGlyphs">you</text></g>
+<g class="tl tl--hi"><rect x="273" y="762" width="49" height="25" rx="2"/><text x="276" y="782" font-size="18.1" textLength="43" lengthAdjust="spacingAndGlyphs">for</text></g>
+<g class="tl tl--hi"><rect x="334" y="762" width="133" height="32" rx="2"/><text x="337" y="789" font-size="22.0" textLength="127" lengthAdjust="spacingAndGlyphs">shopping!</text></g></svg>
+            <input type="range" min="0" max="100" value="50" aria-label="Das gescannte Bild mit der von Tesseract erkannten Textebene vergleichen">
+            <span class="handle" aria-hidden="true"></span>
+            <span class="tag tag-l" aria-hidden="true">Bild</span><span class="tag tag-r" aria-hidden="true">Tesseract-Ausgabe</span>
+            <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="var(--accent, #C8F542)"/></svg>
+          </div>
+          <figcaption class="fig-cap compare-cap"><span class="label">Vorher / nachher</span>Jede Box ist ein Wort, das Tesseract 5.5.5 für diesen synthetischen Kassenbon geliefert hat, an der gemeldeten Position und mit der gemeldeten Konfidenz (tessdata_best, <code>-c tessedit_create_tsv=1</code>), Entwicklungscontainer, 28.11.2026.</figcaption>
+        </figure>
+        <div class="compare-copy">
+          <p class="label">Was Schritt 03 liefert</p>
+          <p class="compare-title">Wörter, Positionen und eine Konfidenz für jedes.</p>
+          <p>Ziehen Sie den Regler. Rechts sehen Sie die eigene TSV-Ausgabe von Tesseract, zurück auf die Seite gezeichnet: 41 Wörter, mittlere Konfidenz 94,7. Der niedrigste Wert, 71,4, ist die maskierte Kartennummer <code>****4821</code> – genau dort, wo Sie das Ergebnis von Hand prüfen würden.</p>
+          <div class="legend" aria-label="Farben der Konfidenz"><span><i class="hi"></i>≥ 93</span><span><i class="mid"></i>85–93</span><span><i class="lo"></i>&lt; 85</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="callout reveal">
+      <div><span class="pill">Browser-Demo</span><h3>Tesseract online testen – ohne Installation</h3><p>Wandeln Sie Bilder und gescannte PDFs direkt im Webbrowser in bearbeitbaren Text und durchsuchbare PDFs um. Die OCR läuft auf Ihrem Gerät (tesseract.js 5.1.1); Ihre Datei wird nicht hochgeladen.</p></div>
+      <a href="/de/ocr-online/" class="btn btn-primary">Online-Konverter ausprobieren &rarr;</a>
+    </div>
+  </div>
+
+  <section class="sec" id="install" style="border-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">02 · Installation</span><div><h2>📥 Tesseract OCR installieren</h2><p>Installieren Sie die Engine unter Windows, macOS, Linux, WSL2, Docker oder Conda, fügen Sie Sprachdaten hinzu und prüfen Sie, ob alles funktioniert – in der vollständigen Schritt-für-Schritt-Anleitung.</p>
+        <p class="install-win"><b>Tesseract OCR für Windows:</b> Der neueste 64-Bit-Installer ist <b>5.5.3.20260724</b> (<code>tesseract-ocr-w64-setup-5.5.3.20260724.exe</code>, verlinkt im Wiki der UB Mannheim, Download inklusive <code>tesseract.exe</code>), oder Sie führen <code>winget install --id tesseract-ocr.tesseract -e</code> aus. Keiner der beiden Wege trägt Tesseract in den PATH ein – <a class="text-link" href="/de/install/#windows">die Anleitung zeigt die Lösung</a>.</p>
+        <div class="chips" style="margin-top:24px"><a href="/de/install/" class="btn btn-primary">Vollständige Installationsanleitung →</a><a href="/de/install/#windows" class="btn">Windows</a><a href="/de/install/#macos" class="btn">macOS</a><a href="/de/install/#linux" class="btn">Linux</a><a href="/de/install/#docker" class="btn">Docker</a></div></div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="cheatsheet" aria-labelledby="cheatsheet-heading">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">03 · CLI</span><div><h2 id="cheatsheet-heading">⚡ Spickzettel: die wichtigsten Befehle</h2><p>Die meistgenutzten Tesseract-CLI-Befehle für alltägliche OCR-Aufgaben.</p></div></div>
+      <div class="cheats reveal">
+        <div class="cheat"><div class="cheat-h"><h3>Einfache Textextraktion</h3><button class="copy" data-copy="cmd-basic">Kopieren</button></div><p>Text aus einem Bild in eine einfache <code>.txt</code>-Datei extrahieren.</p><code class="cmd" id="cmd-basic"><span class="p">$ </span>tesseract image.png output</code></div>
+        <div class="cheat"><div class="cheat-h"><h3>Sprache angeben</h3><button class="copy" data-copy="cmd-lang">Kopieren</button></div><p>Mit dem Flag <code>-l</code> eine bestimmte Sprache wählen (z. B. Deutsch).</p><code class="cmd" id="cmd-lang"><span class="p">$ </span>tesseract image.png output -l deu</code></div>
+        <div class="cheat"><div class="cheat-h"><h3>Mehrere Sprachen</h3><button class="copy" data-copy="cmd-multi">Kopieren</button></div><p>Sprachen mit <code>+</code> kombinieren, für Dokumente mit gemischten Sprachen.</p><code class="cmd" id="cmd-multi"><span class="p">$ </span>tesseract image.png output -l eng+fra</code></div>
+        <div class="cheat"><div class="cheat-h"><h3>Ausgabe als PDF</h3><button class="copy" data-copy="cmd-pdf">Kopieren</button></div><p>Ein durchsuchbares PDF mit unsichtbarem, markierbarem Text erzeugen.</p><code class="cmd" id="cmd-pdf"><span class="p">$ </span>tesseract image.png output pdf</code></div>
+        <div class="cheat"><div class="cheat-h"><h3>Bounding Boxes extrahieren (hOCR)</h3><button class="copy" data-copy="cmd-hocr">Kopieren</button></div><p>Die exakten Koordinaten jedes erkannten Wortes in HTML-Struktur erhalten.</p><code class="cmd" id="cmd-hocr"><span class="p">$ </span>tesseract image.png output hocr</code></div>
+        <div class="cheat"><div class="cheat-h"><h3>Eigene Layoutanalyse</h3><button class="copy" data-copy="cmd-psm">Kopieren</button></div><p>Mit <code>--psm 6</code> einen einzelnen einheitlichen Textblock annehmen.</p><code class="cmd" id="cmd-psm"><span class="p">$ </span>tesseract image.png output --psm 6</code></div>
+        <div class="cheat"><div class="cheat-h"><h3>Verfügbare Sprachen auflisten</h3><button class="copy" data-copy="cmd-list">Kopieren</button></div><p>Alle heruntergeladenen Sprachmodelle auf Ihrem System anzeigen.</p><code class="cmd" id="cmd-list"><span class="p">$ </span>tesseract --list-langs</code></div>
+        <div class="cheat"><div class="cheat-h"><h3>Als TSV extrahieren (Tabelle)</h3><button class="copy" data-copy="cmd-tsv">Kopieren</button></div><p>Detaillierte Daten Wort für Wort samt Konfidenzwerten exportieren.</p><code class="cmd" id="cmd-tsv"><span class="p">$ </span>tesseract image.png output tsv</code></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">04 · Engine</span><div><h2>Eine vollständige Engine für Dokumente.</h2><p>Mehr als reiner Text: Seitenlayout, Wortpositionen, Konfidenzwerte und durchsuchbare PDFs, aus einem Kommandozeilenprogramm und seiner C/C++-API.</p></div></div>
+      <div class="bento">
+        <article class="cell cell--wide reveal"><span class="label">Architektur der Engine</span><h3>Deep Learning mit LSTM</h3><p><strong>Seit Version 4.0 (erschienen am 29.10.2018) ist die Haupt-Engine von Tesseract ein neuronales Long-Short-Term-Memory-Netz (LSTM), das ganze Textzeilen statt einzelner Zeichen liest.</strong> Die ältere Mustererkennungs-Engine aus Version 3 ist weiterhin enthalten (<code>--oem 0</code>). In unseren Tests war die LSTM-Engine überall genauer: 0,07 % vs. 0,41 % Zeichenfehler auf sauberen englischen Seiten, 0,18 % vs. 3,45 % bei Russisch.</p></article>
+        <article class="cell reveal"><h3>Über 100 OCR-Sprachen</h3><p>Das offizielle tessdata-Repository hat 127 Sprachmodelle (inklusive senkrechtem CJK) und 37 Schriftmodelle – Latein, Kyrillisch, Arabisch, CJK, indische Schriften und mehr. Kombinieren Sie sie mit <code>-l eng+fra</code>.</p></article>
+        <article class="cell reveal"><h3>Durchsuchbare PDFs erzeugen</h3><p>Ein Befehl macht aus einer Liste gescannter Seiten ein einziges PDF mit unsichtbarer, markierbarer Textebene. In unserem Test mit 20 Seiten: 29,7 s, 0,142 % Zeichenfehler, Wörter höchstens 0,70 pt von ihrem Platz im Scan entfernt.</p></article>
+        <article class="cell reveal"><h3>Eigene Daten mitbringen</h3><p>Feintunen Sie das LSTM-Modell auf eigene Schriftarten oder historische Drucke. Das Repository <code>tesstrain</code> baut Ihre eigene <code>.traineddata</code> auf einer CPU – siehe unsere <a class="text-link" href="/de/train/">getestete Trainings-Anleitung</a>.</p></article>
+        <article class="cell reveal"><h3>Engine-Modi (OEM)</h3><p><code>--oem 0</code> Legacy, <code>1</code> LSTM, <code>2</code> beide, <code>3</code> Standard. Mit den Standardmodellen aus tessdata lief im Standard die kombinierte Engine (Ausgabe identisch mit <code>--oem 2</code> auf 60 englischen Bildern); tessdata_fast und tessdata_best enthalten keine Legacy-Daten, <code>--oem 0</code> und <code>2</code> scheitern damit.</p></article>
+        <article class="cell cell--wide reveal" style="grid-column:span 12"><h3>Layout im Detail</h3><p>Exportieren Sie hOCR, ALTO, PAGE oder TSV, um die Bounding Box jedes Blocks, jeder Zeile und jedes Wortes zu erhalten, dazu Grundlinien und Größen der Zeilen und einen Konfidenzwert für jedes einzelne Wort – die Daten hinter den Boxen oben im Hero-Bereich.</p></article>
+      </div>
+      <p class="src" style="margin-top:16px">Quellen: <a href="/lab/bench/models/">bench/models</a> (OEM-Vergleich) · <a href="/lab/bench/pdf/">bench/pdf</a> (Lauf 46111409994) · <a href="/lab/bench/about/">bench/about</a> (Release-Daten) · Tesseract 5.5.5 · 2026-11-28</p>
+    </div>
+  </section>
+
+  <!-- Ezoic slot 110 (under_second_paragraph) — moved to an even section break; order 111,110,112,103 kept -->
+  <div class="wrap"><div class="ezoic-ad-wrapper ad-frame ad-mid"><div id="ezoic-pub-ad-placeholder-110"></div></div></div>
+
+  <!-- BENCHMARKS: every number below is read from tesseractocr.org/lab bench results -->
+  <section class="sec" id="benchmarks" style="border-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">05 · Belege</span><div><h2>Benchmarks zu Performance &amp; Genauigkeit.</h2><p>In unserem Testlabor gemessen, nicht geschätzt: 269 synthetische Testseiten, 28 Seiten in 14 Sprachen und drei OCR-Engines, mit jedem Skript und jeder Rohausgabe veröffentlicht.</p></div></div>
+      <div class="home-body">
+        <aside class="tested" aria-label="Getestet auf">
+          <div class="tested-h"><span class="label">Getestet auf · 2026-11-28</span><a href="/lab/bench/">Test-Kit + Rohdaten →</a></div>
+          <ul>
+            <li><b>Tesseract 5.5.5 (aus dem Upstream-Tag gebaut) · zum Vergleich 5.3.4 aus Ubuntu 24.04 und unser 5.5.4-Build</b><span>tessdata fast / standard / best, fixierte Commits · <code>--oem 1 --psm 3</code></span><span>Genauigkeit</span></li>
+            <li><b>Entwicklungscontainer</b><span>Intel Xeon @ 2.30GHz · 4 Kerne · nur Genauigkeit</span><span>CER / WER</span></li>
+            <li><b>GitHub Actions ubuntu-24.04 runner</b><span>Intel Xeon 6975P-C · 4 vCPU · alle Zeitmessungen</span><span>Läufe 46110984826, 46115474785</span></li>
+          </ul>
+        </aside>
+        <p>CER ist die Zeichenfehlerrate: der Anteil der Zeichen, die Tesseract falsch gelesen, ausgelassen oder hinzugefügt hat (0,10 % = 1 Fehler auf 1.000 Zeichen). Die Testseiten sind aus gemeinfreien Texten gerendert, die richtige Antwort ist also exakt bekannt; echte Scans bringen Papierstruktur und gemischte Probleme mit, rechnen Sie bei Ihren eigenen Dokumenten also mit etwas höheren Werten.</p>
+
+        <h3 id="bench-dpi">Genauigkeit nach Auflösung (DPI)</h3>
+        <p>Die Auflösung zählt vor allem bei kleiner Schrift. Text in 8 pt war bei 70 DPI fast unlesbar und ab 150 DPI nahezu perfekt; über 300 DPI hinaus half nichts mehr.</p>
+        <!-- chart:tesseract-ocr-accuracy-by-dpi-chart -->
+<figure class="chart" id="tesseract-ocr-accuracy-by-dpi-chart">
+<svg class="chart-svg" viewBox="0 0 820 568" width="820" height="568" role="img" aria-labelledby="tesseract-ocr-accuracy-by-dpi-chart-t tesseract-ocr-accuracy-by-dpi-chart-d" xmlns="http://www.w3.org/2000/svg"><title id="tesseract-ocr-accuracy-by-dpi-chart-t">Zeichenfehlerrate nach Scan-Auflösung (Tesseract 5.5.5)</title><desc id="tesseract-ocr-accuracy-by-dpi-chart-d">Text in 8 pt: 58,60 % CER bei 70 DPI, 4,04 % bei 100, 0,10 % bei 150, 0,05 % bei 200, 0,03 % bei 300, 0,04 % bei 600. Text in 12 pt: 1,57 % bei 70 DPI, 0,19 % bei 100, 0,08 % bei 150, 0,07 % bei 300, 0,15 % bei 600.</desc><text class="ch-title" x="0" y="18">Zeichenfehlerrate nach Scan-Auflösung (Tesseract 5.5.5)</text><line class="ch-grid" x1="190.0" x2="190.0" y1="56" y2="508"/><text class="ch-tick" x="190.0" y="524" text-anchor="middle">0%</text><line class="ch-grid" x1="376.7" x2="376.7" y1="56" y2="508"/><text class="ch-tick" x="376.7" y="524" text-anchor="middle">25%</text><line class="ch-grid" x1="563.3" x2="563.3" y1="56" y2="508"/><text class="ch-tick" x="563.3" y="524" text-anchor="middle">50%</text><line class="ch-grid" x1="750.0" x2="750.0" y1="56" y2="508"/><text class="ch-tick" x="750.0" y="524" text-anchor="middle">75%</text><text class="ch-cat" x="178" y="81.0" text-anchor="end">8 pt · 70 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="64" width="437.5" height="26" rx="3"/><text class="ch-val" x="635.5" y="81.0">58,60%</text><text class="ch-cat" x="178" y="121.0" text-anchor="end">8 pt · 100 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="104" width="30.2" height="26" rx="3"/><text class="ch-val" x="228.2" y="121.0">4,04%</text><text class="ch-cat" x="178" y="161.0" text-anchor="end">8 pt · 150 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="144" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="161.0">0,10%</text><text class="ch-cat" x="178" y="201.0" text-anchor="end">8 pt · 200 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="184" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="201.0">0,05%</text><text class="ch-cat" x="178" y="241.0" text-anchor="end">8 pt · 300 DPI</text><rect class="ch-bar ch-good" x="190" y="224" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="241.0">0,03%</text><text class="ch-cat" x="178" y="281.0" text-anchor="end">8 pt · 600 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="264" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="281.0">0,04%</text><text class="ch-cat" x="178" y="321.0" text-anchor="end">12 pt · 70 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="304" width="11.8" height="26" rx="3"/><text class="ch-val" x="209.8" y="321.0">1,57%</text><text class="ch-cat" x="178" y="361.0" text-anchor="end">12 pt · 100 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="344" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="361.0">0,19%</text><text class="ch-cat" x="178" y="401.0" text-anchor="end">12 pt · 150 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="384" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="401.0">0,08%</text><text class="ch-cat" x="178" y="441.0" text-anchor="end">12 pt · 300 DPI</text><rect class="ch-bar ch-good" x="190" y="424" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="441.0">0,07%</text><text class="ch-cat" x="178" y="481.0" text-anchor="end">12 pt · 600 DPI</text><rect class="ch-bar ch-base-bar" x="190" y="464" width="2.0" height="26" rx="3"/><text class="ch-val" x="200.0" y="481.0">0,15%</text><text class="ch-axis" x="190" y="46">Mittlere Zeichenfehlerrate (niedriger ist besser)</text><line class="ch-foot-rule" x1="0" x2="820" y1="542" y2="542"/><text class="ch-foot" x="0" y="560">Quelle: Testlabor von tesseractocr.org · Daten: tesseractocr.org/lab · 2026-11-28</text><g class="ch-mark" opacity=".35" transform="translate(804,548) scale(.5)"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="#C8F542"/></g></svg>
+<figcaption>Unter 150 DPI zerfällt kleine Schrift; ab 150 DPI bleiben die Fehler unter 0,2 %, und 600 DPI waren nicht besser als 300. Synthetische Seiten, 9 (8 pt) und 18 (12 pt) pro Auflösung.<small>Entwicklungscontainer (nur Genauigkeit), Intel Xeon @ 2.30GHz · Tesseract 5.5.5, tessdata (Standard) · 2026-11-28 · Daten: <a href="/lab/bench/accuracy/">bench/accuracy</a> · <a href="/assets/img/home/tesseract-ocr-accuracy-by-dpi-chart.png">PNG</a> · <a href="/assets/img/home/tesseract-ocr-accuracy-by-dpi-chart.svg">SVG</a></small></figcaption>
+<details><summary>Datentabelle</summary><div class="table-wrap data-table" style="hyphens:auto;-webkit-hyphens:auto"><table><thead><tr><th>Modell</th><th>Mittlere Zeichenfehlerrate (niedriger ist besser)</th></tr></thead><tbody><tr><td>8 pt · 70 DPI</td><td>58,60%</td></tr><tr><td>8 pt · 100 DPI</td><td>4,04%</td></tr><tr><td>8 pt · 150 DPI</td><td>0,10%</td></tr><tr><td>8 pt · 200 DPI</td><td>0,05%</td></tr><tr><td>8 pt · 300 DPI</td><td>0,03%</td></tr><tr><td>8 pt · 600 DPI</td><td>0,04%</td></tr><tr><td>12 pt · 70 DPI</td><td>1,57%</td></tr><tr><td>12 pt · 100 DPI</td><td>0,19%</td></tr><tr><td>12 pt · 150 DPI</td><td>0,08%</td></tr><tr><td>12 pt · 300 DPI</td><td>0,07%</td></tr><tr><td>12 pt · 600 DPI</td><td>0,15%</td></tr></tbody></table></div></details>
+</figure>
+<!-- /chart:tesseract-ocr-accuracy-by-dpi-chart -->
+        <div class="table-wrap" style="hyphens:auto;-webkit-hyphens:auto"><table aria-label="Zeichenfehlerrate und Zeit pro Seite von Tesseract 5.5.5 nach DPI">
+          <thead><tr><th>Eingabe-DPI</th><th>CER, Text in 8 pt</th><th>CER, Text in 12 pt</th><th>Sekunden pro Seite</th></tr></thead>
+          <tbody><tr><td>70 DPI</td><td>58,60%</td><td>1,57%</td><td>0,41</td></tr><tr><td>100 DPI</td><td>4,04%</td><td>0,19%</td><td>0,47</td></tr><tr><td>150 DPI</td><td>0,10%</td><td>0,08%</td><td>0,66</td></tr><tr><td>200 DPI</td><td>0,05%</td><td>0,08%</td><td>0,72</td></tr><tr><td><strong>300 DPI</strong></td><td><strong>0,03%</strong></td><td><strong>0,07%</strong></td><td>0,85</td></tr><tr><td>400 DPI</td><td>0,04%</td><td>0,07%</td><td>1,02</td></tr><tr><td>600 DPI</td><td>0,04%</td><td>0,15%</td><td>1,46</td></tr></tbody></table></div>
+        <span class="src">Quelle: <a href="/lab/bench/accuracy/">bench/accuracy</a> (results/summary_dpi.csv, timing/timing-dpi.csv) · CER: Entwicklungscontainer, 9 (8 pt) und 18 (12 pt) synthetische Seiten pro Zeile · Zeit: GitHub Actions ubuntu-24.04, Intel Xeon 6975P-C, Lauf 46110984826, Median aus 5, Seiten in 12 pt · Tesseract 5.5.5, tessdata (Standard) · 2026-11-28</span>
+
+        <h3 id="bench-degradation">Was Tesseract aus dem Tritt bringt – und was nicht</h3>
+        <p>Wir haben vier halbe Seiten mit 300 DPI auf 19 Arten beschädigt (mittlere CER der unbeschädigten Seiten: 0,17 %). Zwei Probleme richteten echten Schaden an; die meisten anderen hatten keinen messbaren Effekt.</p>
+        <ul class="kpis" style="hyphens:auto;-webkit-hyphens:auto">
+          <li><b class="bad">23,71%</b><span>Helligkeitsverlauf 75 %: Zeilenenden in der dunklen Ecke gingen verloren (50 %: kein Schaden)</span></li>
+          <li><b class="bad">19,89%</b><span>Schräglage 5°: Die Zeilen einer Seite wurden in Fragmente zerlegt (3°: 0,51 %)</span></li>
+          <li><b class="bad">3,62%</b><span>starkes Rauschen, Sigma 50 (Sigma 15 und 30: 0,17 %)</span></li>
+          <li><b class="good">0,09%</b><span>Unschärfe bis Sigma 3 px – nicht schlechter als das Original</span></li>
+          <li><b class="good">0,17%</b><span>JPEG-Qualität 30, geringer Kontrast: unverändert</span></li>
+          <li><b class="good">0,09% / 0,92 %</b><span>simulierte Handyfotos, Stufe 1 / 2</span></li>
+        </ul>
+        <span class="src">Quelle: <a href="/lab/bench/accuracy/">bench/accuracy</a> (results/summary_degradation.csv) · Entwicklungscontainer · Tesseract 5.5.5, tessdata (Standard), 4 synthetische Seiten pro Stufe · 2026-11-28</span>
+        <div class="check"><span class="label">Nachgeprüft · Schräglage und Schatten beheben</span><p>In unserem Vorverarbeitungstest (pytesseract) brachte die Schräglagenkorrektur die um 5° gedrehten Seiten von 1,05 % auf 0,09 % CER, und adaptive Schwellwerte behoben den Helligkeitsverlauf (23,71 % → 0,17 %) – dieselben Schwellwerte ruinierten aber verrauschte Seiten (95,78 %). Es gibt keine Vorverarbeitungskette, die jedem Bild hilft; beheben Sie das Problem, das Sie tatsächlich haben. Den Code finden Sie in der <a class="text-link" href="/de/python/">Python-Anleitung</a>.</p><span class="src">Quelle: <a href="/lab/bench/preprocess/">bench/preprocess</a> · Entwicklungscontainer · Tesseract 5.5.5 · 2026-11-28</span></div>
+
+        <h3 id="bench-models">tessdata_fast vs. standard vs. best</h3>
+        <p>Bei Englisch lagen die drei offiziellen Modellsätze gleichauf, das schnelle Modell ist also die günstigste Wahl; <code>tessdata_best</code> war 2,9× langsamer als fast und half nur bei Französisch (und bei Arabisch, wo die Modelle fast und standard mit 1,21 % nun vor best mit 1,98 % liegen).</p>
+        <div class="table-wrap" style="hyphens:auto;-webkit-hyphens:auto"><table aria-label="Zeichenfehlerrate und Geschwindigkeit der drei tessdata-Modellsätze">
+          <thead><tr><th>Testset</th><th>tessdata_fast</th><th>tessdata (Standard)</th><th>tessdata_best</th></tr></thead>
+          <tbody>
+            <tr><td>Englisch, saubere Seiten (18)</td><td>0,07%</td><td>0,07%</td><td>0,07%</td></tr>
+            <tr><td>Englisch, beschädigte Seiten (32)</td><td>3,06%</td><td>3,14%</td><td>3,13%</td></tr>
+            <tr><td>Englisch, Kassenbons (10)</td><td>17,76%</td><td>18,27%</td><td>18,28%</td></tr>
+            <tr><td>Arabisch (2)</td><td><strong>1,21%</strong></td><td><strong>1,21%</strong></td><td>1,98%</td></tr>
+            <tr><td>Französisch (2)</td><td>0,36%</td><td>0,39%</td><td><strong>0,27%</strong></td></tr>
+            <tr><td>Sekunden pro 300-DPI-Seite</td><td><strong>0,65</strong></td><td>0,85</td><td>1,92</td></tr>
+          </tbody></table></div>
+        <span class="src">Quelle: <a href="/lab/bench/models/">bench/models</a> (results/summary.csv) · CER: Entwicklungscontainer, OEM 1, PSM 3 · Zeit: <a href="/lab/bench/accuracy/">bench/accuracy</a> timing/timing-models.csv, GitHub Actions ubuntu-24.04, Intel Xeon 6975P-C, Lauf 46110984826, 9 Seiten · Tesseract 5.5.5 · 2026-11-28</span>
+
+        <h3 id="bench-languages">Genauigkeit nach Sprache</h3>
+        <p>Zwei Seiten der Allgemeinen Erklärung der Menschenrechte pro Sprache, 12 pt bei 300 DPI, Tesseract 5.5.5. Lateinische und kyrillische Schriften waren nahezu perfekt; Chinesisch und Japanisch (standard/best) brauchen eine Einstellung; Koreanisch war am schwächsten.</p>
+        <div class="table-wrap" style="hyphens:auto;-webkit-hyphens:auto"><table aria-label="Zeichenfehlerrate nach Sprache und Modell">
+          <thead><tr><th>Sprache</th><th>tessdata_fast</th><th>tessdata (Standard)</th><th>tessdata_best</th><th>Hinweis</th></tr></thead>
+          <tbody>
+            <tr><td>Englisch, Deutsch, Italienisch, Portugiesisch</td><td>0,00%</td><td>0,00%</td><td>0,00%</td><td></td></tr>
+            <tr><td>Spanisch</td><td>0,07%</td><td>0,07%</td><td>0,07%</td><td></td></tr>
+            <tr><td>Vietnamesisch</td><td>0,07%</td><td>0,00%</td><td>0,00%</td><td>diakritische Zeichen gut gelesen</td></tr>
+            <tr><td>Russisch</td><td>0,18%</td><td>0,18%</td><td>0,18%</td><td></td></tr>
+            <tr><td>Französisch</td><td>0,36%</td><td>0,39%</td><td>0,27%</td><td></td></tr>
+            <tr><td>Hindi</td><td>0,66%</td><td>0,65%</td><td>0,65%</td><td></td></tr>
+            <tr><td>Usbekisch (lateinisch)</td><td>0,86%</td><td>0,86%</td><td>0,86%</td><td><code>ʻ</code> / <code>ʼ</code> gelesen als <code>'</code></td></tr>
+            <tr><td>Arabisch</td><td>1,21%</td><td>1,21%</td><td>1,98%</td><td>5.5.5 liest fast und standard besser als best (2,57 % und 2,69 % mit 5.5.4)</td></tr>
+            <tr><td>Chinesisch (vereinfacht)</td><td>3,69%</td><td>91,82%</td><td>72,65%</td><td>2,18 % mit dem Fix unten</td></tr>
+            <tr><td>Japanisch</td><td>3,70%</td><td>93,23%</td><td>71,97%</td><td>fast: 13,04 % mit 5.5.4; 1,70 % mit dem Fix unten</td></tr>
+            <tr><td>Koreanisch</td><td>13,21%</td><td>53,15%</td><td>13,11%</td><td>am schwächsten; standard meiden</td></tr>
+          </tbody></table></div>
+        <span class="src">Quelle: <a href="/lab/bench/languages/">bench/languages</a> (results/summary.csv) · Entwicklungscontainer · Tesseract 5.5.5, <code>--oem 1 --psm 3</code>, 2 synthetische Seiten pro Sprache · 2026-11-28</span>
+        <div class="check"><span class="label">Nachgeprüft · „Fehler“ bei Chinesisch und Japanisch</span><p>Die Fehlerraten von 91,82 % (Chinesisch) und 93,23 % (Japanisch) sind fast nur Leerzeichen: Die Modelle standard und best setzen zwischen nahezu jedes Zeichen ein Leerzeichen. Ohne Leerraum gerechnet lagen sie bei 1,93 % und 1,50 %. Mit <code>-c preserve_interword_spaces=1</code> verschwinden die Leerzeichen: 2,18 % und 1,70 % CER. Koreanisch blieb schwach (bestenfalls 13 %).</p><span class="src">Quelle: <a href="/lab/bench/languages/">bench/languages</a> · Tesseract 5.5.5 · 2026-11-28</span></div>
+
+        <h3 id="bench-engines">Tesseract vs. EasyOCR vs. PaddleOCR (CPU)</h3>
+        <p>Dieselben 56 synthetischen Bilder durch alle drei Engines mit ihren Standardeinstellungen. Tesseract gewann bei sauberen Seiten und bei der Geschwindigkeit; PaddleOCR war bei beschädigten Seiten, Kassenbons, Screenshots und Chinesisch am robustesten.</p>
+        <div class="table-wrap" style="hyphens:auto;-webkit-hyphens:auto"><table aria-label="Tesseract, EasyOCR und PaddleOCR im Vergleich">
+          <thead><tr><th>Testset</th><th>Tesseract 5.5.5</th><th>EasyOCR 1.7.2</th><th>PaddleOCR 3.7.0</th></tr></thead>
+          <tbody>
+            <tr><td>Saubere Seiten (6), CER</td><td><strong>0,04%</strong></td><td>2,49%</td><td>0,63%</td></tr>
+            <tr><td>Beschädigte Seiten (16), CER</td><td>3,28%</td><td>7,31%</td><td><strong>0,39%</strong></td></tr>
+            <tr><td>Kassenbons (16), CER</td><td>22,49%</td><td>6,17%</td><td><strong>1,18%</strong></td></tr>
+            <tr><td>UI-Screenshots (10), CER</td><td>23,36%</td><td>12,24%</td><td><strong>5,98%</strong></td></tr>
+            <tr><td>Chinesisch (2), CER</td><td>91,82%</td><td>5,12%</td><td><strong>1,91%</strong></td></tr>
+            <tr><td>Sekunden pro 300-DPI-Seite</td><td><strong>0,70–0,94</strong> (1 Thread)</td><td>14,2–24,6 (4 Kerne)</td><td>25,9–38,3 (4 Kerne)</td></tr>
+            <tr><td>Installationsgröße (Linux, CPU)</td><td><strong>4–23 MB</strong> englisches Modell + die Engine</td><td>1,40 GB nur CPU (3,15 GB per Standard-<code>pip</code>) + 98 MB Modelle</td><td>1,33 GB + 139 MB Modelle</td></tr>
+          </tbody></table></div>
+        <span class="src">Quelle: <a href="/lab/bench/engines/">bench/engines</a> (results/summary.csv, timing/) · CER: Entwicklungscontainer · Zeit und Größe: GitHub Actions ubuntu-24.04, Intel Xeon 6975P-C, 4 vCPU, Lauf 46115474785 · 2026-11-28</span>
+        <p>Ein Großteil von Tesseracts Rückstand bei Kassenbons und Screenshots ist die Lesereihenfolge, nicht die Erkennung: Mit dem Standard <code>--psm 3</code> gibt es Spalten nacheinander aus. Mit <code>--psm 6</code> las es saubere Kassenbons mit 0,24 % CER – siehe die <a class="text-link" href="#use-cases">Beispiele unten</a>.</p>
+        <!-- chart:tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart -->
+<figure class="chart" id="tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart">
+<svg class="chart-svg" viewBox="0 0 820 328" width="820" height="328" role="img" aria-labelledby="tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart-t tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart-d" xmlns="http://www.w3.org/2000/svg"><title id="tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart-t">Sekunden zum Lesen einer 300-DPI-Seite auf der CPU (Median aus 5 Läufen)</title><desc id="tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart-d">Tesseract 5.5.5 mit 1 Thread: 0,83 s. EasyOCR 1.7.2: 21,97 s mit allen 4 Kernen, 37,48 s mit 1 Thread. PaddleOCR 3.7.0: 35,97 s mit allen 4 Kernen, 43,85 s mit 1 Thread.</desc><text class="ch-title" x="0" y="18">Sekunden zum Lesen einer 300-DPI-Seite auf der CPU (Median aus 5 Läufen)</text><line class="ch-grid" x1="190.0" x2="190.0" y1="56" y2="268"/><text class="ch-tick" x="190.0" y="284" text-anchor="middle">0 s</text><line class="ch-grid" x1="302.0" x2="302.0" y1="56" y2="268"/><text class="ch-tick" x="302.0" y="284" text-anchor="middle">10 s</text><line class="ch-grid" x1="414.0" x2="414.0" y1="56" y2="268"/><text class="ch-tick" x="414.0" y="284" text-anchor="middle">20 s</text><line class="ch-grid" x1="526.0" x2="526.0" y1="56" y2="268"/><text class="ch-tick" x="526.0" y="284" text-anchor="middle">30 s</text><line class="ch-grid" x1="638.0" x2="638.0" y1="56" y2="268"/><text class="ch-tick" x="638.0" y="284" text-anchor="middle">40 s</text><line class="ch-grid" x1="750.0" x2="750.0" y1="56" y2="268"/><text class="ch-tick" x="750.0" y="284" text-anchor="middle">50 s</text><text class="ch-cat" x="178" y="81.0" text-anchor="end">Tesseract · 1 Thread</text><rect class="ch-bar ch-good" x="190" y="64" width="9.3" height="26" rx="3"/><text class="ch-val" x="207.3" y="81.0">0,83 s</text><text class="ch-cat" x="178" y="121.0" text-anchor="end">EasyOCR · 4 Kerne</text><rect class="ch-bar ch-base-bar" x="190" y="104" width="246.0" height="26" rx="3"/><text class="ch-val" x="444.0" y="121.0">21,97 s</text><text class="ch-cat" x="178" y="161.0" text-anchor="end">EasyOCR · 1 Thread</text><rect class="ch-bar ch-base-bar" x="190" y="144" width="419.8" height="26" rx="3"/><text class="ch-val" x="617.8" y="161.0">37,48 s</text><text class="ch-cat" x="178" y="201.0" text-anchor="end">PaddleOCR · 4 Kerne</text><rect class="ch-bar ch-base-bar" x="190" y="184" width="402.9" height="26" rx="3"/><text class="ch-val" x="600.9" y="201.0">35,97 s</text><text class="ch-cat" x="178" y="241.0" text-anchor="end">PaddleOCR · 1 Thread</text><rect class="ch-bar ch-base-bar" x="190" y="224" width="491.1" height="26" rx="3"/><text class="ch-val" x="689.1" y="241.0">43,85 s</text><text class="ch-axis" x="190" y="46">Laufzeit pro Seite in Sekunden (niedriger ist besser)</text><line class="ch-foot-rule" x1="0" x2="820" y1="302" y2="302"/><text class="ch-foot" x="0" y="320">Quelle: Testlabor von tesseractocr.org · Daten: tesseractocr.org/lab · 2026-11-28</text><g class="ch-mark" opacity=".35" transform="translate(804,308) scale(.5)"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="#C8F542"/></g></svg>
+<figcaption>Auf einer CPU las Tesseract diese Seite 26-mal schneller als EasyOCR und 43-mal schneller als PaddleOCR, obwohl diese beiden alle vier Kerne nutzten. Synthetische 300-DPI-Seite.<small>GitHub Actions ubuntu-24.04 runner, Intel Xeon 6975P-C · Lauf 46115474785 · 2026-11-28 · Daten: <a href="/lab/bench/engines/">bench/engines</a> · <a href="/assets/img/home/tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart.png">PNG</a> · <a href="/assets/img/home/tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart.svg">SVG</a></small></figcaption>
+<details><summary>Datentabelle</summary><div class="table-wrap data-table" style="hyphens:auto;-webkit-hyphens:auto"><table><thead><tr><th>Modell</th><th>Laufzeit pro Seite in Sekunden (niedriger ist besser)</th></tr></thead><tbody><tr><td>Tesseract · 1 Thread</td><td>0,83 s</td></tr><tr><td>EasyOCR · 4 Kerne</td><td>21,97 s</td></tr><tr><td>EasyOCR · 1 Thread</td><td>37,48 s</td></tr><tr><td>PaddleOCR · 4 Kerne</td><td>35,97 s</td></tr><tr><td>PaddleOCR · 1 Thread</td><td>43,85 s</td></tr></tbody></table></div></details>
+</figure>
+<!-- /chart:tesseract-vs-easyocr-vs-paddleocr-cpu-speed-chart -->
+
+        <h3 id="bench-versions">Tesseract 5.3.4 vs. 5.5.4 vs. 5.5.5</h3>
+        <p>Das Upgrade vom paketierten 5.3.4 aus Ubuntu 24.04 auf 5.5.4 mit denselben Modelldateien veränderte den Ausgabetext von 65 der 269 Bilder, aber nicht die mittlere Genauigkeit. Tesseract 5.5.5 änderte 46 weitere (62 von 269 unterscheiden sich von 5.3.4) und ist <strong>keine allgemeine Genauigkeitsverbesserung</strong>: auf sauberen Seiten etwas schlechter, auf beschädigten etwas besser:</p>
+        <ul class="kpis">
+          <li><b>3,09% → 3,09% → 3,21%</b><span>mittlere CER, 189 saubere Seiten (5.3.4 → 5.5.4 → 5.5.5; schlechter vor allem bei 8-pt-Text bei 70 DPI)</span></li>
+          <li><b>2,62% → 2,62% → 2,55%</b><span>mittlere CER, 80 beschädigte Seiten</span></li>
+          <li><b>65 / 62 / 46</b><span>von 269 Bildern mit irgendeiner Änderung im Ausgabetext (5.5.4 gegenüber 5.3.4, 5.5.5 gegenüber 5.3.4, 5.5.5 gegenüber 5.5.4)</span></li>
+        </ul>
+        <span class="src">Quelle: <a href="/lab/bench/accuracy/">bench/accuracy</a> (results/summary_runs.csv, version_identical_output.csv) · Entwicklungscontainer · tessdata (Standard) · 2026-11-28</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Ezoic slot 112 (long_content) — moved to an even section break; order 111,110,112,103 kept -->
+  <div class="wrap"><div class="ezoic-ad-wrapper ad-frame ad-mid"><div id="ezoic-pub-ad-placeholder-112"></div></div></div>
+
+  <section class="sec" id="academic" style="border-top:0">
+    <div class="wrap split">
+      <div><p class="label">06 · Geschichte</p><h3 class="big">Gebaut auf Jahrzehnten Forschung.</h3><p>Tesseract begann als Forschungsprojekt bei Hewlett-Packard und ist seit zwei Jahrzehnten Open Source. Sein Design ist in Papers seines langjährigen leitenden Entwicklers Ray Smith dokumentiert; die Daten unten stammen aus der Upstream-README und den Git-Tags des Projekts.</p></div>
+      <ul class="refs">
+        <li><span class="yr">1985</span><span><strong>Hewlett-Packard, 1985–1994:</strong> entwickelt bei HP Labs Bristol und HP Greeley, Colorado.</span></li>
+        <li><span class="yr">2005</span><span><strong>Open Source:</strong> von HP veröffentlicht; ab 2006 von Google weiterentwickelt.</span></li>
+        <li><span class="yr">2007</span><span><strong>Ray Smith (2007):</strong> <a href="https://github.com/tesseract-ocr/docs/blob/main/tesseract_overview.pdf" rel="noopener noreferrer">„An Overview of the Tesseract OCR Engine“</a>, ICDAR 2007 – das grundlegende Paper zur Layout- und Wortanalyse der Engine.</span></li>
+        <li><span class="yr">2009</span><span><strong>Ray Smith (2009):</strong> <a href="https://storage.googleapis.com/pub-tools-public-publication-data/pdf/35094.pdf" rel="noopener noreferrer">„Hybrid Page Layout Analysis via Tab-Stop Detection“</a>, ICDAR 2009 – die Seitenlayoutanalyse hinter den PSM-Modi.</span></li>
+        <li><span class="yr">2018</span><span><strong>Version 4.0.0 (29.10.2018):</strong> die Engine mit neuronalem LSTM-Netz.</span></li>
+        <li><span class="yr">2021</span><span><strong>Version 5.0.0 (30.11.2021)</strong>; aktuelles Release 5.5.5 (26.11.2026).</span></li>
+      </ul>
+      <p class="src" style="grid-column:1/-1">Quellen: <a href="https://github.com/tesseract-ocr/tesseract#history" rel="noopener noreferrer">Upstream-README</a> (Geschichte) · CITATIONS.bib im tesseract-Repository (Papers) · <a href="/lab/bench/about/">bench/about</a> (results/tags.tsv, Release-Daten) · mehr auf <a class="text-link" href="/de/about/">unserer Seite „Über uns“</a></p>
+    </div>
+  </section>
+
+  <section class="sec" id="use-cases">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">07 · Beispiele</span><div><h2>Automatisierung aus der Praxis.</h2><p>Drei alltägliche Aufgaben, durchgängig in unserem Testlabor mit eigenen synthetischen Testbildern ausgeführt. Der OCR-Text in jeder Abbildung ist die unbearbeitete Ausgabe von Tesseract.</p></div></div>
+      <div class="home-body">
+        <h3 id="receipt-to-text">Kassenbon zu Text</h3>
+        <p>Bei Kassenbons liegt der Standard-Layoutmodus daneben: <code>--psm 3</code> behandelt die rechtsbündigen Preise als zweite Spalte und gibt sie nach allem anderen aus. Sagen Sie Tesseract, dass es einen einzigen Textblock erwarten soll (<code>--psm 6</code>), bleibt jeder Preis in seiner Zeile.</p>
+        <figure class="fig">
+  <picture>
+    <source type="image/avif" srcset="/assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6.avif 1x, /assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6@2x.avif 2x">
+    <source type="image/webp" srcset="/assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6.webp 1x, /assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6@2x.webp 2x">
+    <img src="/assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6.jpg" srcset="/assets/img/home/tesseract-ocr-receipt-to-text-psm-3-vs-psm-6@2x.jpg 2x" width="820" height="818" loading="lazy" decoding="async"
+         alt="Ein Kassenbon, gelesen von Tesseract 5.5.5: --psm 3 trennte Preise von Artikeln (34,11 % CER), --psm 6 las ihn exakt (0,00 % CER)">
+  </picture>
+  <figcaption><span class="label">Abb. 1</span><span>Bei einem Kassenbon las der Standard --psm 3 die Preisspalte als eigenen Block und verlor die Zuordnung der Preise; --psm 6 lieferte jede Zeile intakt. Synthetischer Test-Kassenbon; OCR-Ausgabe wörtlich aus dem Benchmark-Lauf.</span><small>Getestet auf Entwicklungscontainer (nur Genauigkeit), Intel(R) Xeon(R) Processor @ 2.30GHz, 4 Kerne · Tesseract 5.5.5 · 2026-11 · synthetisches Testbild · <a href="/lab/bench/psm/">Quelle</a></small></figcaption>
+</figure>
+        <ul class="kpis" style="hyphens:auto;-webkit-hyphens:auto">
+          <li><b class="bad">34,11%</b><span>CER mit dem Standard <code>--psm 3</code></span></li>
+          <li><b class="good">0,00%</b><span>CER mit <code>--psm 6</code></span></li>
+          <li><b>0,24%</b><span><code>--psm 6</code>, Mittel über 4 saubere Kassenbons (vs. 8,87 % mit <code>--psm 3</code>)</span></li>
+        </ul>
+        <span class="src">Quelle: <a href="/lab/bench/psm/">bench/psm</a> (results/per_image.csv, raw/psm3, raw/psm6) · Entwicklungscontainer · Tesseract 5.5.5, tessdata (Standard) · 2026-11-28</span>
+
+        <h3 id="scan-to-searchable-pdf">Gescannte Seite zu durchsuchbarem PDF</h3>
+        <p>Wir haben einen 20-seitigen Romanauszug als leicht schräg liegenden, verrauschten Graustufen-Scan gerendert (ein PDF nur aus Bildern), ihn mit <code>pdftoppm</code> in Seitenbilder zerlegt und Tesseract das PDF schreiben lassen. Der Text, den Sie markieren und durchsuchen können, ist eine unsichtbare Ebene über jedem Wort des Scans.</p>
+        <figure class="fig">
+  <picture>
+    <source type="image/avif" srcset="/assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer.avif 1x, /assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer@2x.avif 2x">
+    <source type="image/webp" srcset="/assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer.webp 1x, /assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer@2x.webp 2x">
+    <img src="/assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer.jpg" srcset="/assets/img/home/tesseract-ocr-scanned-page-to-searchable-pdf-text-layer@2x.jpg 2x" width="820" height="566" loading="lazy" decoding="async"
+         alt="Gescannte Seite mit der versteckten Textebene von Tesseract (rot) über den echten Wortpositionen (grün): 0,70 pt mittlere Abweichung">
+  </picture>
+  <figcaption><span class="label">Abb. 2</span><span>Die PDF-Ausgabe von Tesseract legte über jedes Wort des Scans ein unsichtbares, markierbares Wort: 20 Seiten in 29,7 s, 0,142 % CER in der Textebene. Synthetischer Scan mit 20 Seiten.</span><small>Getestet auf GitHub Actions ubuntu-24.04 runner, AMD EPYC 9V45, 4 vCPU · Tesseract 5.5.5 · 2026-11 · synthetisches Testbild · <a href="/lab/bench/pdf/">Quelle</a></small></figcaption>
+</figure>
+        <span class="src">Quelle: <a href="/lab/bench/pdf/">bench/pdf</a> (results/methods.json, overlay/) · GitHub Actions ubuntu-24.04, AMD EPYC 9V45, Lauf 46111409994 · Tesseract 5.5.5, tessdata_fast · 2026-11-28. OCRmyPDF schaffte dieselben 20 Seiten mit allen 4 Kernen in 17,6 s – siehe die <a class="text-link" href="/de/pdf/">PDF-Anleitung</a>.</span>
+
+        <h3 id="screenshot-to-text">Screenshot zu Text</h3>
+        <p>Auch Screenshots haben Spalten. Bei diesem Posteingang fanden beide Modi jedes Wort; nur <code>--psm 6</code> hielt Absender, Betreff und Datum zusammen. Der Dark Mode war kein Problem: Bei vier unserer fünf Test-UIs lieferten helle und dunkle Variante dasselbe Ergebnis innerhalb eines Prozentpunkts.</p>
+        <figure class="fig">
+  <picture>
+    <source type="image/avif" srcset="/assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6.avif 1x, /assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6@2x.avif 2x">
+    <source type="image/webp" srcset="/assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6.webp 1x, /assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6@2x.webp 2x">
+    <img src="/assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6.jpg" srcset="/assets/img/home/tesseract-ocr-screenshot-to-text-psm-3-vs-psm-6@2x.jpg 2x" width="820" height="671" loading="lazy" decoding="async"
+         alt="Ein Posteingangs-Screenshot, gelesen von Tesseract 5.5.5: --psm 3 listete die Spalten getrennt (50,35 % CER), --psm 6 hielt jede Zeile zusammen (0,00 %)">
+  </picture>
+  <figcaption><span class="label">Abb. 3</span><span>Jedes Wort des Posteingangs wurde in beiden Fällen gefunden; --psm 6 hielt Absender, Betreff und Datum in einer Zeile, während der Standard --psm 3 die drei Spalten nacheinander ausgab. Synthetischer UI-Screenshot.</span><small>Getestet auf Entwicklungscontainer (nur Genauigkeit), Intel(R) Xeon(R) Processor @ 2.30GHz, 4 Kerne · Tesseract 5.5.5 · 2026-11 · synthetisches Testbild · <a href="/lab/bench/psm/">Quelle</a></small></figcaption>
+</figure>
+        <span class="src">Quelle: <a href="/lab/bench/psm/">bench/psm</a> (Posteingangs-Screenshot) und <a href="/lab/bench/engines/">bench/engines</a> (results/per_image.csv, 5 UIs × hell/dunkel) · Entwicklungscontainer · Tesseract 5.5.5 · 2026-11-28</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="languages" aria-labelledby="lang-heading">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">08 · Sprachen</span><div><h2 id="lang-heading">Sprachunterstützung von Tesseract OCR: Deutsch und über 100 weitere Sprachen</h2><p>Tesseract unterstützt von Haus aus über 100 Sprachen und Schriften. Suchen Sie unten nach Ihrer Sprache und holen Sie sich den direkten Download-Link zum <code>.traineddata</code>-Modell. Die gemessene Genauigkeit für 14 davon steht im <a class="text-link" href="#bench-languages">Sprachen-Benchmark</a>.</p><p class="context-link"><a href="/de/install/#languages">So installieren Sie Sprachdaten →</a></p></div></div>
+      <div data-langs class="lang-finder">
+        <div class="lang-ctl">
+          <label class="search"><span class="sr-only">Von Tesseract OCR unterstützte Sprachen durchsuchen</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" id="lang-search" placeholder="Sprache suchen – z. B. Deutsch, Arabisch, Hindi, Japanisch …" autocomplete="off" aria-label="Von Tesseract OCR unterstützte Sprachen durchsuchen"></label>
+          <div class="seg" role="group" aria-label="Nach Schriftfamilie filtern">
+            <button type="button" aria-pressed="true" data-f="all">Alle Schriften</button><button type="button" aria-pressed="false" data-f="latin">Lateinisch</button><button type="button" aria-pressed="false" data-f="cjk">CJK</button><button type="button" aria-pressed="false" data-f="arabic">Arabisch / RTL</button><button type="button" aria-pressed="false" data-f="cyrillic">Kyrillisch</button><button type="button" aria-pressed="false" data-f="indic">Indisch</button><button type="button" aria-pressed="false" data-f="other">Andere Schriften</button>
+          </div>
+        </div>
+        <p class="lang-count" id="lang-count" aria-live="polite">94 von 94 Sprachen angezeigt</p>
+        <div class="lang-grid-wrapper" id="lang-grid-wrapper">
+          <ul class="langs" id="lang-grid" aria-label="Von Tesseract OCR unterstützte Sprachen"><li class="lang" data-script="latin" data-name="afrikaans afrikaans afrikaans afr"><span class="lang-n">Afrikaans</span><span class="lang-native" lang="und">Afrikaans</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/afr.traineddata" rel="noopener noreferrer" aria-label="Afrikaans: Sprachmodell afr.traineddata für tessdata herunterladen"><code>afr</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="albanisch albanian shqip sqi"><span class="lang-n">Albanisch</span><span class="lang-native" lang="und">Shqip</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/sqi.traineddata" rel="noopener noreferrer" aria-label=Albanisch: Sprachmodell sqi.traineddata für tessdata herunterladen)"><code>sqi</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="baskisch basque euskara eus"><span class="lang-n">Baskisch</span><span class="lang-native" lang="und">Euskara</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/eus.traineddata" rel="noopener noreferrer" aria-labelBaskisch: Sprachmodell eus.traineddata für tessdata herunterladena)"><code>eus</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="bosnisch bosnian bosanski bos"><span class="lang-n">Bosnisch</span><span class="lang-native" lang="und">Bosanski</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/bos.traineddata" rel="noopener noreferrer" aria-label=Bosnisch: Sprachmodell bos.traineddata für tessdata herunterladen)"><code>bos</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="bretonisch breton brezhoneg bre"><span class="lang-n">Bretonisch</span><span class="lang-native" lang="und">Brezhoneg</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/bre.traineddata" rel="noopener noreferrer" aria-labBretonisch: Sprachmodell bre.traineddata für tessdata herunterladenata)"><code>bre</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="katalanisch catalan català cat"><span class="lang-n">Katalanisch</span><span class="lang-native" lang="und">Català</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/cat.traineddata" rel="noopener noreferrer" aria-labKatalanisch: Sprachmodell cat.traineddata für tessdata herunterladenata)"><code>cat</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="cebuano cebuano cebuano ceb"><span class="lang-n">Cebuano</span><span class="lang-native" lang="und">Cebuano</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ceb.traineddata" rel="noopener noreferrer" aria-label="Cebuano: Sprachmodell ceb.traineddata für tessdata herunterladen"><code>ceb</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="kroatisch croatian hrvatski hrv"><span class="lang-n">Kroatisch</span><span class="lang-native" lang="und">Hrvatski</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/hrv.traineddata" rel="noopener noreferrer" aria-label=Kroatisch: Sprachmodell hrv.traineddata für tessdata herunterladen)"><code>hrv</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="tschechisch czech čeština ces"><span class="lang-n">Tschechisch</span><span class="lang-native" lang="und">Čeština</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ces.traineddata" rel="noopener noreferrer" aria-lTschechisch: Sprachmodell ces.traineddata für tessdata herunterladenddata)"><code>ces</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="dänisch danish dansk dan"><span class="lang-n">Dänisch</span><span class="lang-native" lang="und">Dansk</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/dan.traineddata" rel="noopener noreferrer" aria-label=Dänisch: Sprachmodell dan.traineddata für tessdata herunterladen)"><code>dan</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="niederländisch dutch nederlands nld"><span class="lang-n">Niederländisch</span><span class="lang-native" lang="und">Nederlands</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/nld.traineddata" rel="noopener noreferrer" ariNiederländisch: Sprachmodell nld.traineddata für tessdata herunterladenineddata)"><code>nld</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="englisch english english eng"><span class="lang-n">Englisch</span><span class="lang-native" lang="und">English</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/eng.traineddata" rel="noopener noreferrer" aria-label=Englisch: Sprachmodell eng.traineddata für tessdata herunterladen)"><code>eng</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="esperanto esperanto esperanto epo"><span class="lang-n">Esperanto</span><span class="lang-native" lang="und">Esperanto</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/epo.traineddata" rel="noopener noreferrer" aria-label="Esperanto: Sprachmodell epo.traineddata für tessdata herunterladen"><code>epo</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="estnisch estonian eesti est"><span class="lang-n">Estnisch</span><span class="lang-native" lang="und">Eesti</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/est.traineddata" rel="noopener noreferrer" aria-label="Estnisch: Sprachmodell est.traineddata für tessdata herunterladen"><code>est</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="filipino filipino filipino fil"><span class="lang-n">Filipino</span><span class="lang-native" lang="und">Filipino</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/fil.traineddata" rel="noopener noreferrer" aria-label="Filipino: Sprachmodell fil.traineddata für tessdata herunterladen"><code>fil</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="finnisch finnish suomi fin"><span class="lang-n">Finnisch</span><span class="lang-native" lang="und">Suomi</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/fin.traineddata" rel="noopener noreferrer" aria-label=Finnisch: Sprachmodell fin.traineddata für tessdata herunterladen)"><code>fin</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="französisch french français fra"><span class="lang-n">Französisch</span><span class="lang-native" lang="und">Français</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/fra.traineddata" rel="noopener noreferrer" aria-laFranzösisch: Sprachmodell fra.traineddata für tessdata herunterladendata)"><code>fra</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="galicisch galician galego glg"><span class="lang-n">Galicisch</span><span class="lang-native" lang="und">Galego</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/glg.traineddata" rel="noopener noreferrer" aria-label=Galicisch: Sprachmodell glg.traineddata für tessdata herunterladen)"><code>glg</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="deutsch german deutsch deu"><span class="lang-n">Deutsch</span><span class="lang-native" lang="und">Deutsch</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/deu.traineddata" rel="noopener noreferrer" aria-label=Deutsch: Sprachmodell deu.traineddata für tessdata herunterladen)"><code>deu</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="haitianisches kreolisch haitian creole kreyòl ayisyen hat"><span class="lang-n">Haitianisches Kreolisch</span><span class="lang-native" lang="und">Kreyòl ayisyen</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/hat.traineddata" rel="noopener noreferrer" ariHaitianisches Kreolisch: Sprachmodell hat.traineddata für tessdata herunterladenineddata)"><code>hat</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="ungarisch hungarian magyar hun"><span class="lang-n">Ungarisch</span><span class="lang-native" lang="und">Magyar</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/hun.traineddata" rel="noopener noreferrer" aria-label="Ungarisch: Sprachmodell hun.traineddata für tessdata herunterladen"><code>hun</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="isländisch icelandic íslenska isl"><span class="lang-n">Isländisch</span><span class="lang-native" lang="und">Íslenska</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/isl.traineddata" rel="noopener noreferrer" aria-label=Isländisch: Sprachmodell isl.traineddata für tessdata herunterladen)"><code>isl</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="indonesisch indonesian bahasa indonesia ind"><span class="lang-n">Indonesisch</span><span class="lang-native" lang="und">Bahasa Indonesia</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ind.traineddata" rel="noopener noreferrer" aria-label=Indonesisch: Sprachmodell ind.traineddata für tessdata herunterladen)"><code>ind</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="irisch irish gaeilge gle"><span class="lang-n">Irisch</span><span class="lang-native" lang="und">Gaeilge</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/gle.traineddata" rel="noopener noreferrer" aria-label=Irisch: Sprachmodell gle.traineddata für tessdata herunterladen)"><code>gle</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="italienisch italian italiano ita"><span class="lang-n">Italienisch</span><span class="lang-native" lang="und">Italiano</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ita.traineddata" rel="noopener noreferrer" aria-labItalienisch: Sprachmodell ita.traineddata für tessdata herunterladenata)"><code>ita</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="javanisch javanese basa jawa jav"><span class="lang-n">Javanisch</span><span class="lang-native" lang="und">Basa Jawa</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/jav.traineddata" rel="noopener noreferrer" aria-label=Javanisch: Sprachmodell jav.traineddata für tessdata herunterladen)"><code>jav</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="latein latin latina lat"><span class="lang-n">Latein</span><span class="lang-native" lang="und">Latina</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/lat.traineddata" rel="noopener noreferrer" aria-label=Latein: Sprachmodell lat.traineddata für tessdata herunterladen)"><code>lat</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="lettisch latvian latviešu lav"><span class="lang-n">Lettisch</span><span class="lang-native" lang="und">Latviešu</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/lav.traineddata" rel="noopener noreferrer" aria-label=Lettisch: Sprachmodell lav.traineddata für tessdata herunterladen)"><code>lav</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="litauisch lithuanian lietuvių lit"><span class="lang-n">Litauisch</span><span class="lang-native" lang="und">Lietuvių</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/lit.traineddata" rel="noopener noreferrer" aria-label="DLitauisch: Sprachmodell lit.traineddata für tessdata herunterladen><code>lit</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="luxemburgisch luxembourgish lëtzebuergesch ltz"><span class="lang-n">Luxemburgisch</span><span class="lang-native" lang="und">Lëtzebuergesch</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ltz.traineddata" rel="noopener noreferrer" aria-label="Luxemburgisch: Sprachmodell ltz.traineddata für tessdata herunterladen"><code>ltz</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="malaiisch malay bahasa melayu msa"><span class="lang-n">Malaiisch</span><span class="lang-native" lang="und">Bahasa Melayu</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/msa.traineddata" rel="noopener noreferrer" aria-labMalaiisch: Sprachmodell msa.traineddata für tessdata herunterladenata)"><code>msa</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="maltesisch maltese malti mlt"><span class="lang-n">Maltesisch</span><span class="lang-native" lang="und">Malti</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/mlt.traineddata" rel="noopener noreferrer" aria-labeMaltesisch: Sprachmodell mlt.traineddata für tessdata herunterladenta)"><code>mlt</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="norwegisch norwegian norsk nor"><span class="lang-n">Norwegisch</span><span class="lang-native" lang="und">Norsk</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/nor.traineddata" rel="noopener noreferrer" aria-label=Norwegisch: Sprachmodell nor.traineddata für tessdata herunterladen)"><code>nor</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="okzitanisch occitan occitan oci"><span class="lang-n">Okzitanisch</span><span class="lang-native" lang="und">Occitan</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/oci.traineddata" rel="noopener noreferrer" aria-labOkzitanisch: Sprachmodell oci.traineddata für tessdata herunterladenata)"><code>oci</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="polnisch polish polski pol"><span class="lang-n">Polnisch</span><span class="lang-native" lang="und">Polski</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/pol.traineddata" rel="noopener noreferrer" aria-labelPolnisch: Sprachmodell pol.traineddata für tessdata herunterladena)"><code>pol</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="portugiesisch portuguese português por"><span class="lang-n">Portugiesisch</span><span class="lang-native" lang="und">Português</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/por.traineddata" rel="noopener noreferrer" aria-labePortugiesisch: Sprachmodell por.traineddata für tessdata herunterladenta)"><code>por</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="rumänisch romanian română ron"><span class="lang-n">Rumänisch</span><span class="lang-native" lang="und">Română</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ron.traineddata" rel="noopener noreferrer" aria-label=Rumänisch: Sprachmodell ron.traineddata für tessdata herunterladen)"><code>ron</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="slowakisch slovak slovenčina slk"><span class="lang-n">Slowakisch</span><span class="lang-native" lang="und">Slovenčina</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/slk.traineddata" rel="noopener noreferrer" aria-labSlowakisch: Sprachmodell slk.traineddata für tessdata herunterladenata)"><code>slk</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="slowenisch slovenian slovenščina slv"><span class="lang-n">Slowenisch</span><span class="lang-native" lang="und">Slovenščina</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/slv.traineddata" rel="noopener noreferrer" aria-label=Slowenisch: Sprachmodell slv.traineddata für tessdata herunterladen)"><code>slv</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="spanisch spanish español spa"><span class="lang-n">Spanisch</span><span class="lang-native" lang="und">Español</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/spa.traineddata" rel="noopener noreferrer" aria-label=Spanisch: Sprachmodell spa.traineddata für tessdata herunterladen)"><code>spa</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="swahili swahili kiswahili swa"><span class="lang-n">Swahili</span><span class="lang-native" lang="und">Kiswahili</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/swa.traineddata" rel="noopener noreferrer" aria-label="Swahili: Sprachmodell swa.traineddata für tessdata herunterladen"><code>swa</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="schwedisch swedish svenska swe"><span class="lang-n">Schwedisch</span><span class="lang-native" lang="und">Svenska</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/swe.traineddata" rel="noopener noreferrer" aria-labeSchwedisch: Sprachmodell swe.traineddata für tessdata herunterladenta)"><code>swe</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="tagalog tagalog tagalog tgl"><span class="lang-n">Tagalog</span><span class="lang-native" lang="und">Tagalog</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/tgl.traineddata" rel="noopener noreferrer" aria-label="Tagalog: Sprachmodell tgl.traineddata für tessdata herunterladen"><code>tgl</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="türkisch turkish türkçe tur"><span class="lang-n">Türkisch</span><span class="lang-native" lang="und">Türkçe</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/tur.traineddata" rel="noopener noreferrer" aria-label=Türkisch: Sprachmodell tur.traineddata für tessdata herunterladen)"><code>tur</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="usbekisch uzbek o&#x27;zbek uzb"><span class="lang-n">Usbekisch</span><span class="lang-native" lang="und">O&#x27;zbek</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/uzb.traineddata" rel="noopener noreferrer" aria-labUsbekisch: Sprachmodell uzb.traineddata für tessdata herunterladenata)"><code>uzb</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="walisisch welsh cymraeg cym"><span class="lang-n">Walisisch</span><span class="lang-native" lang="und">Cymraeg</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/cym.traineddata" rel="noopener noreferrer" aria-labWalisisch: Sprachmodell cym.traineddata für tessdata herunterladenata)"><code>cym</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="latin" data-name="yoruba yoruba yorùbá yor"><span class="lang-n">Yoruba</span><span class="lang-native" lang="und">Yorùbá</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/yor.traineddata" rel="noopener noreferrer" aria-label="Yoruba: Sprachmodell yor.traineddata für tessdata herunterladen"><code>yor</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cjk" data-name="chinesisch (vereinfacht) chinese simplified 简体中文 chi_sim"><span class="lang-n">Chinesisch (vereinfacht)</span><span class="lang-native" lang="und">简体中文</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/chi_sim.traineddata" rel="noopener noreferrer" aria-lChinesisch (vereinfacht): Sprachmodell chi_sim.traineddata für tessdata herunterladenddata)"><code>chi_sim</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cjk" data-name="chinesisch (traditionell) chinese traditional 繁體中文 chi_tra"><span class="lang-n">Chinesisch (traditionell)</span><span class="lang-native" lang="und">繁體中文</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/chi_tra.traineddata" rel="noopener noreferrer" aria-lChinesisch (traditionell): Sprachmodell chi_tra.traineddata für tessdata herunterladenddata)"><code>chi_tra</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cjk" data-name="japanisch japanese 日本語 jpn"><span class="lang-n">Japanisch</span><span class="lang-native" lang="und">日本語</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/jpn.traineddata" rel="noopener noreferrer" aria-label=Japanisch: Sprachmodell jpn.traineddata für tessdata herunterladen)"><code>jpn</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cjk" data-name="koreanisch korean 한국어 kor"><span class="lang-n">Koreanisch</span><span class="lang-native" lang="und">한국어</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/kor.traineddata" rel="noopener noreferrer" aria-labKoreanisch: Sprachmodell kor.traineddata für tessdata herunterladenata)"><code>kor</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="arabisch arabic العربية ara"><span class="lang-n">Arabisch</span><span class="lang-native" lang="und">العربية</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ara.traineddata" rel="noopener noreferrer" aria-labelArabisch: Sprachmodell ara.traineddata für tessdata herunterladena)"><code>ara</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="hebräisch hebrew עברית heb"><span class="lang-n">Hebräisch</span><span class="lang-native" lang="und">עברית</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/heb.traineddata" rel="noopener noreferrer" aria-labeHebräisch: Sprachmodell heb.traineddata für tessdata herunterladenta)"><code>heb</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="kurdisch kurdish کوردی kmr"><span class="lang-n">Kurdisch</span><span class="lang-native" lang="und">کوردی</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/kmr.traineddata" rel="noopener noreferrer" aria-label=Kurdisch: Sprachmodell kmr.traineddata für tessdata herunterladen)"><code>kmr</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="paschtu pashto پښتو pus"><span class="lang-n">Paschtu</span><span class="lang-native" lang="und">پښتو</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/pus.traineddata" rel="noopener noreferrer" aria-label=Paschtu: Sprachmodell pus.traineddata für tessdata herunterladen)"><code>pus</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="persisch (farsi) persian (farsi) فارسی fas"><span class="lang-n">Persisch (Farsi)</span><span class="lang-native" lang="und">فارسی</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/fas.traineddata" rel="noopener noreferrer" aria-label=Persisch (Farsi): Sprachmodell fas.traineddata für tessdata herunterladen)"><code>fas</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="sindhi sindhi سنڌي snd"><span class="lang-n">Sindhi</span><span class="lang-native" lang="und">سنڌي</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/snd.traineddata" rel="noopener noreferrer" aria-label="Sindhi: Sprachmodell snd.traineddata für tessdata herunterladen"><code>snd</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="uigurisch uyghur ئۇيغۇرچە uig"><span class="lang-n">Uigurisch</span><span class="lang-native" lang="und">ئۇيغۇرچە</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/uig.traineddata" rel="noopener noreferrer" aria-labeUigurisch: Sprachmodell uig.traineddata für tessdata herunterladenta)"><code>uig</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="arabic" data-name="urdu urdu اردو urd"><span class="lang-n">Urdu</span><span class="lang-native" lang="und">اردو</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/urd.traineddata" rel="noopener noreferrer" aria-label="Urdu: Sprachmodell urd.traineddata für tessdata herunterladen"><code>urd</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="aserbaid. (kyrill.) azerbaijani (cyrl) azərbaycan aze_cyrl"><span class="lang-n">Aserbaid. (kyrill.)</span><span class="lang-native" lang="und">Azərbaycan</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/aze_cyrl.traineddata" rel="noopener noreferrer" aria-label=Aserbaid. (kyrill.): Sprachmodell aze_cyrl.traineddata für tessdata herunterladen)"><code>aze_cyrl</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="belarussisch belarusian беларуская bel"><span class="lang-n">Belarussisch</span><span class="lang-native" lang="und">Беларуская</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/bel.traineddata" rel="noopener noreferrer" aria-labelBelarussisch: Sprachmodell bel.traineddata für tessdata herunterladena)"><code>bel</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="bulgarisch bulgarian български bul"><span class="lang-n">Bulgarisch</span><span class="lang-native" lang="und">Български</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/bul.traineddata" rel="noopener noreferrer" aria-label=Bulgarisch: Sprachmodell bul.traineddata für tessdata herunterladen)"><code>bul</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="kasachisch kazakh қазақша kaz"><span class="lang-n">Kasachisch</span><span class="lang-native" lang="und">Қазақша</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/kaz.traineddata" rel="noopener noreferrer" aria-labKasachisch: Sprachmodell kaz.traineddata für tessdata herunterladenata)"><code>kaz</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="kirgisisch kyrgyz кыргызча kir"><span class="lang-n">Kirgisisch</span><span class="lang-native" lang="und">Кыргызча</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/kir.traineddata" rel="noopener noreferrer" aria-labKirgisisch: Sprachmodell kir.traineddata für tessdata herunterladenata)"><code>kir</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="mazedonisch macedonian македонски mkd"><span class="lang-n">Mazedonisch</span><span class="lang-native" lang="und">Македонски</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/mkd.traineddata" rel="noopener noreferrer" aria-label=Mazedonisch: Sprachmodell mkd.traineddata für tessdata herunterladen)"><code>mkd</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="mongolisch mongolian монгол mon"><span class="lang-n">Mongolisch</span><span class="lang-native" lang="und">Монгол</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/mon.traineddata" rel="noopener noreferrer" aria-label=Mongolisch: Sprachmodell mon.traineddata für tessdata herunterladen)"><code>mon</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="russisch russian русский rus"><span class="lang-n">Russisch</span><span class="lang-native" lang="und">Русский</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/rus.traineddata" rel="noopener noreferrer" aria-label=Russisch: Sprachmodell rus.traineddata für tessdata herunterladen)"><code>rus</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="serbisch serbian српски srp"><span class="lang-n">Serbisch</span><span class="lang-native" lang="und">Српски</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/srp.traineddata" rel="noopener noreferrer" aria-label=Serbisch: Sprachmodell srp.traineddata für tessdata herunterladen)"><code>srp</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="tadschikisch tajik тоҷикӣ tgk"><span class="lang-n">Tadschikisch</span><span class="lang-native" lang="und">Тоҷикӣ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/tgk.traineddata" rel="noopener noreferrer" aria-Tadschikisch: Sprachmodell tgk.traineddata für tessdata herunterladeneddata)"><code>tgk</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="cyrillic" data-name="ukrainisch ukrainian українська ukr"><span class="lang-n">Ukrainisch</span><span class="lang-native" lang="und">Українська</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ukr.traineddata" rel="noopener noreferrer" aria-label=Ukrainisch: Sprachmodell ukr.traineddata für tessdata herunterladen)"><code>ukr</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="bengalisch bengali বাংলা ben"><span class="lang-n">Bengalisch</span><span class="lang-native" lang="und">বাংলা</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ben.traineddata" rel="noopener noreferrer" aria-labeBengalisch: Sprachmodell ben.traineddata für tessdata herunterladenta)"><code>ben</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="gujarati gujarati ગુજરાતી guj"><span class="lang-n">Gujarati</span><span class="lang-native" lang="und">ગુજરાતી</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/guj.traineddata" rel="noopener noreferrer" aria-label="Gujarati: Sprachmodell guj.traineddata für tessdata herunterladen"><code>guj</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="hindi hindi हिन्दी hin"><span class="lang-n">Hindi</span><span class="lang-native" lang="und">हिन्दी</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/hin.traineddata" rel="noopener noreferrer" aria-label="Hindi: Sprachmodell hin.traineddata für tessdata herunterladen"><code>hin</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="kannada kannada ಕನ್ನಡ kan"><span class="lang-n">Kannada</span><span class="lang-native" lang="und">ಕನ್ನಡ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/kan.traineddata" rel="noopener noreferrer" aria-label="Kannada: Sprachmodell kan.traineddata für tessdata herunterladen"><code>kan</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="malayalam malayalam മലയാളം mal"><span class="lang-n">Malayalam</span><span class="lang-native" lang="und">മലയാളം</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/mal.traineddata" rel="noopener noreferrer" aria-label="Malayalam: Sprachmodell mal.traineddata für tessdata herunterladen"><code>mal</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="marathi marathi मराठी mar"><span class="lang-n">Marathi</span><span class="lang-native" lang="und">मराठी</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/mar.traineddata" rel="noopener noreferrer" aria-label="Marathi: Sprachmodell mar.traineddata für tessdata herunterladen"><code>mar</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="nepali nepali नेपाली nep"><span class="lang-n">Nepali</span><span class="lang-native" lang="und">नेपाली</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/nep.traineddata" rel="noopener noreferrer" aria-label="Nepali: Sprachmodell nep.traineddata für tessdata herunterladen"><code>nep</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="oriya odia ଓଡ଼ିଆ ori"><span class="lang-n">Oriya</span><span class="lang-native" lang="und">ଓଡ଼ିଆ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ori.traineddata" rel="noopener noreferrer" aria-label=Oriya: Sprachmodell ori.traineddata für tessdata herunterladen)"><code>ori</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="panjabi punjabi ਪੰਜਾਬੀ pan"><span class="lang-n">Panjabi</span><span class="lang-native" lang="und">ਪੰਜਾਬੀ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/pan.traineddata" rel="noopener noreferrer" aria-label="Panjabi: Sprachmodell pan.traineddata für tessdata herunterladen"><code>pan</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="sanskrit sanskrit संस्कृतम् san"><span class="lang-n">Sanskrit</span><span class="lang-native" lang="und">संस्कृतम्</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/san.traineddata" rel="noopener noreferrer" aria-label="Sanskrit: Sprachmodell san.traineddata für tessdata herunterladen"><code>san</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="singhalesisch sinhala සිංහල sin"><span class="lang-n">Singhalesisch</span><span class="lang-native" lang="und">සිංහල</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/sin.traineddata" rel="noopener noreferrer" aria-lSinghalesisch: Sprachmodell sin.traineddata für tessdata herunterladenddata)"><code>sin</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="tamil tamil தமிழ் tam"><span class="lang-n">Tamil</span><span class="lang-native" lang="und">தமிழ்</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/tam.traineddata" rel="noopener noreferrer" aria-label="Tamil: Sprachmodell tam.traineddata für tessdata herunterladen"><code>tam</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="telugu telugu తెలుగు tel"><span class="lang-n">Telugu</span><span class="lang-native" lang="und">తెలుగు</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/tel.traineddata" rel="noopener noreferrer" aria-label="Telugu: Sprachmodell tel.traineddata für tessdata herunterladen"><code>tel</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="indic" data-name="tibetisch tibetan བོད་སྐད། bod"><span class="lang-n">Tibetisch</span><span class="lang-native" lang="und">བོད་སྐད།</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/bod.traineddata" rel="noopener noreferrer" aria-labelTibetisch: Sprachmodell bod.traineddata für tessdata herunterladena)"><code>bod</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="amharisch amharic አማርኛ amh"><span class="lang-n">Amharisch</span><span class="lang-native" lang="und">አማርኛ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/amh.traineddata" rel="noopener noreferrer" aria-labelAmharisch: Sprachmodell amh.traineddata für tessdata herunterladena)"><code>amh</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="armenisch armenian հայերեն hye"><span class="lang-n">Armenisch</span><span class="lang-native" lang="und">Հայերեն</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/hye.traineddata" rel="noopener noreferrer" aria-label=Armenisch: Sprachmodell hye.traineddata für tessdata herunterladen)"><code>hye</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="aserbaidschanisch azerbaijani azərbaycan aze"><span class="lang-n">Aserbaidschanisch</span><span class="lang-native" lang="und">Azərbaycan</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/aze.traineddata" rel="noopener noreferrer" aria-lAserbaidschanisch: Sprachmodell aze.traineddata für tessdata herunterladenddata)"><code>aze</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="georgisch georgian ქართული kat"><span class="lang-n">Georgisch</span><span class="lang-native" lang="und">ქართული</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/kat.traineddata" rel="noopener noreferrer" aria-label=Georgisch: Sprachmodell kat.traineddata für tessdata herunterladen)"><code>kat</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="griechisch greek ελληνικά ell"><span class="lang-n">Griechisch</span><span class="lang-native" lang="und">Ελληνικά</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/ell.traineddata" rel="noopener noreferrer" aria-laGriechisch: Sprachmodell ell.traineddata für tessdata herunterladendata)"><code>ell</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="khmer khmer ភាសាខ្មែរ khm"><span class="lang-n">Khmer</span><span class="lang-native" lang="und">ភាសាខ្មែរ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/khm.traineddata" rel="noopener noreferrer" aria-label="Khmer: Sprachmodell khm.traineddata für tessdata herunterladen"><code>khm</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="laotisch lao ພາສາລາວ lao"><span class="lang-n">Laotisch</span><span class="lang-native" lang="und">ພາສາລາວ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/lao.traineddata" rel="noopener noreferrer" aria-laLaotisch: Sprachmodell lao.traineddata für tessdata herunterladendata)"><code>lao</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="birmanisch myanmar (burmese) မြန်မာဘာသာ mya"><span class="lang-n">Birmanisch</span><span class="lang-native" lang="und">မြန်မာဘာသာ</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/mya.traineddata" rel="noopener noreferrer" aria-label="DownloaBirmanisch: Sprachmodell mya.traineddata für tessdata herunterladen>mya</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="thailändisch thai ภาษาไทย tha"><span class="lang-n">Thailändisch</span><span class="lang-native" lang="und">ภาษาไทย</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/tha.traineddata" rel="noopener noreferrer" ariaThailändisch: Sprachmodell tha.traineddata für tessdata herunterladenneddata)"><code>tha</code><span aria-hidden="true">&darr;</span></a></li>
+<li class="lang" data-script="other" data-name="vietnamesisch vietnamese tiếng việt vie"><span class="lang-n">Vietnamesisch</span><span class="lang-native" lang="und">Tiếng Việt</span><a class="lang-dl" href="https://github.com/tesseract-ocr/tessdata/raw/main/vie.traineddata" rel="noopener noreferrer" aria-labeVietnamesisch: Sprachmodell vie.traineddata für tessdata herunterladenta)"><code>vie</code><span aria-hidden="true">&darr;</span></a></li></ul>
+          <div class="lang-grid-fade" id="lang-grid-fade" aria-hidden="true"></div>
+        </div>
+        <div class="lang-more-row" id="lang-toggle-row"><button type="button" class="btn btn-sm" id="lang-show-more" aria-expanded="false" aria-controls="lang-grid" data-more><span id="lang-show-more-text">Alle Sprachen anzeigen</span></button></div>
+      </div>
+      <div class="note usage-tip"><strong>Verwendung:</strong> Legen Sie die <code>.traineddata</code>-Datei nach dem Download in Ihr <code>TESSDATA_PREFIX</code>-Verzeichnis und führen Sie dann Folgendes aus:
+        <code class="blk">tesseract image.png output -l ara</code>Für mehrere Sprachen gleichzeitig:<code class="blk">tesseract image.png output -l eng+hin+fra</code></div>
+    </div>
+  </section>
+
+
+  <section class="sec" id="gui-wrappers" aria-labelledby="gui-heading" style="border-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">09 · GUI</span><div><h2 id="gui-heading">Grafische Oberflächen (GUI) für Tesseract</h2><p>Tesseract selbst ist ein Kommandozeilenprogramm und eine Bibliothek. Die Open-Source-Community hat auf der Engine <strong>tesseract gui</strong>-Anwendungen für alle gebaut, die grafische Oberflächen bevorzugen.</p></div></div>
+      <div class="home-body">
+        <div class="table-wrap reveal" style="hyphens:auto;-webkit-hyphens:auto"><table aria-label="Vergleich von GUI-Wrappern für Tesseract">
+          <thead><tr><th>Anwendung</th><th>Plattform</th><th>Preis</th><th>Am besten geeignet für</th></tr></thead>
+          <tbody>
+            <tr><td><strong><a href="https://github.com/manisandro/gImageReader" rel="noopener">gImageReader</a></strong></td><td>Windows, Linux</td><td><span class="pill">Kostenlos</span></td><td>Dokument-OCR mit manueller Auswahl der Textbereiche (Gtk/Qt-Frontend, GPL-3.0)</td></tr>
+            <tr><td><strong><a href="https://sourceforge.net/projects/capture2text/" rel="noopener">Capture2Text</a></strong></td><td>Windows</td><td><span class="pill">Kostenlos</span></td><td>Bildschirm-OCR mit Tastenkürzeln</td></tr>
+            <tr><td><strong><a href="https://www.naps2.com/" rel="noopener">NAPS2</a></strong></td><td>Windows, Mac, Linux</td><td><span class="pill">Kostenlos</span></td><td>Scannen, Organisieren und Erstellen durchsuchbarer PDFs</td></tr>
+            <tr><td><strong><a href="https://dynobo.github.io/normcap/" rel="noopener">NormCap</a></strong></td><td>Windows, Mac, Linux</td><td><span class="pill">Kostenlos</span></td><td>Text statt eines Bildes erfassen, wenn Sie einen Screenshot machen (GPL-3.0)</td></tr>
+            <tr><td><strong><a href="http://www.paperfile.net/" rel="noopener">FreeOCR</a></strong></td><td>Windows</td><td><span class="pill">Kostenlos</span></td><td>Ein älteres, einfaches Desktop-Werkzeug; prüfen Sie, welche Tesseract-Version es mitbringt, bevor Sie sich darauf verlassen</td></tr>
+          </tbody></table></div>
+        <p class="small" style="margin-top:16px">Hinweis: Die Genauigkeit hängt von der Tesseract-Version und den Modellen ab, die unter diesen Wrappern installiert sind; bevorzugen Sie einen, der Tesseract 5 nutzt. Plattformen und Lizenzen von gImageReader und NormCap wurden am 19.11.2026 auf ihren Projektseiten geprüft; die Website von FreeOCR antwortete an diesem Tag nicht.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ezoic slot 103 (bottom_of_page) — moved to an even section break; order 111,110,112,103 kept -->
+  <div class="wrap"><div class="ezoic-ad-wrapper ad-frame ad-mid"><div id="ezoic-pub-ad-placeholder-103"></div></div></div>
+
+  <section class="sec" id="deep-dive" style="border-top:0">
+    <div class="wrap split">
+      <div class="reveal">
+        <p class="label">10 · Layout</p>
+        <h2 style="margin-top:12px">Seitensegmentierungsmodi (PSM)</h2>
+        <p>Dokumente sind unordentlich, deshalb bietet Tesseract 14 Seitensegmentierungsmodi (0–13), die ihm sagen, welches Layout es erwarten soll.</p>
+        <ul class="checks">
+          <li><b>PSM 3</b><span>Vollautomatische Seitensegmentierung, aber ohne OSD. (Standard)</span></li>
+          <li><b>PSM 6</b><span>Einen einzelnen einheitlichen Textblock annehmen. In unseren Tests am besten bei Kassenbons und bei Etiketten/UI-Screenshots: 0,24 % und 4,95 % CER, gegenüber 8,87 % und 20,58 % mit PSM 3.</span></li>
+          <li><b>PSM 11</b><span>Verstreuter Text: so viel Text wie möglich finden, in beliebiger Reihenfolge.</span></li>
+        </ul>
+        <p class="src">Quelle: <a href="/lab/bench/psm/">bench/psm</a> · Tesseract 5.5.5 · 2026-11-28</p>
+        <p class="context-link"><a href="/de/doc/#psm">Vollständige Referenz zu PSM &amp; OEM →</a></p>
+      </div>
+      <div class="psm-vis reveal" aria-hidden="true">
+        <div class="blk" data-l="PSM 6 · block"><div class="row"><i style="width:80%"></i></div><div class="row"><i style="width:92%"></i></div><div class="row"><i style="width:70%"></i></div></div>
+        <div class="blk blk--v" data-l="PSM 7 · line"><div class="row"><i style="width:45%"></i></div></div>
+        <div class="row" style="gap:18px;padding:6px 2px"><i style="width:18%;outline:2px solid var(--conf-mid);outline-offset:4px"></i><i style="width:12%"></i><i style="width:26%;outline:2px solid var(--conf-mid);outline-offset:4px"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="python-integration">
+    <div class="wrap split split--rev">
+      <div class="term reveal" id="python-code-body">
+        <div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">pipeline.py</div><button class="copy" data-copy="python-code">Kopieren</button></div>
+<pre class="term-b" id="python-code"><span class="tk-k">import</span> pytesseract
+<span class="tk-k">from</span> PIL <span class="tk-k">import</span> Image
+
+<span class="tk-k">def</span> <span class="tk-f">extract_document</span>(path):
+    img = Image.open(path)
+    <span class="tk-k">return</span> pytesseract.image_to_string(img)
+
+<span class="tk-v">target_text</span> = extract_document(<span class="tk-s">'receipt.jpg'</span>)
+<span class="tk-f">print</span>(target_text)</pre>
+      </div>
+      <div class="reveal">
+        <p class="label">11 · Python</p>
+        <h2 style="margin-top:12px">Tesseract OCR mit Python nutzen</h2>
+        <p>Nutzen Sie Tesseract aus Python mit <code>pytesseract</code>, einem schlanken Wrapper um die Engine. Installieren Sie die Engine, dann <code>pip install pytesseract pillow</code>. Für Kassenbons und Screenshots übergeben Sie <code>config="--psm 6"</code>.</p>
+        <p><a class="text-link" href="/de/python/">→ Vollständige Python-Anleitung zu Tesseract OCR</a></p>
+        <p><a class="text-link" href="/de/csharp/">→ Tesseract OCR in C# und .NET</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="why">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">12 · Warum</span><div><h2>Was Tesseract besonders macht.</h2><p>Was Sie von einer Engine bekommen, die 1985 zum ersten Mal geschrieben wurde und immer noch gepflegt wird.</p></div></div>
+      <div class="why reveal">
+        <div><h4>100 % kostenlos und offen.</h4><p>Apache-2.0-Lizenz für die Engine und die tessdata-Modelle. Keine Tokens, keine API-Keys, keine Gebühren pro Seite, kein Vendor-Lock-in.</p></div>
+        <div><h4>Standardmäßig offline.</h4><p>Ihre Bilder verlassen nie Ihren Rechner. Wir haben einen kompletten OCR-Lauf mitgeschnitten: null Netzwerk-Systemaufrufe, und er funktionierte bei abgeschaltetem Netzwerk.</p></div>
+        <div><h4>Angetrieben von Leptonica.</h4><p>Die Bildverarbeitungsbibliothek Leptonica liest PNG, JPEG, TIFF, GIF, WebP und mehr, und Tesseract binarisiert Seiten selbst (standardmäßig mit Otsu) – globale Schwellwerte vorab änderten in unseren Tests daher wenig.</p></div>
+        <div><h4>Stetige Weiterentwicklung.</h4><p>Ab 1985 bei HP entwickelt, 2005 als Open Source veröffentlicht und ab 2006 von Google weiterentwickelt. Stefan Weil ist leitender Entwickler und Zdenko Podobny Maintainer; Release 5.5.5 erschien am 26.11.2026.</p></div>
+        <div><h4>Hardwareunabhängig.</h4><p>Läuft auf x86-64- und ARM-CPUs, keine GPU nötig: Wir haben 5.5.5 auf Apple M1 und Intel Xeon ausgeführt. <code>tesseract --version</code> listet die genutzten SIMD-Befehle auf (NEON, AVX2, AVX-512).</p></div>
+        <div><h4>Erkennt Ausrichtung und Schrift.</h4><p><code>--psm 0</code> meldet Ausrichtung und Schrift der Seite (braucht <code>osd.traineddata</code> und funktioniert nicht mit <code>--oem 1</code>).</p></div>
+      </div>
+      <p class="src" style="margin-top:16px">Quellen: <a href="/lab/bench/about/">bench/about</a> (strace, Offline-Lauf) · <a href="/lab/bench/preprocess/">bench/preprocess</a> · <a href="/lab/bench/psm/">bench/psm</a> · <a href="/lab/install/macos/">install/macos</a> · Upstream-README · 2026-11-28</p>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-heading">
+    <div class="wrap">
+      <div class="sec-head reveal"><span class="label">13 · FAQ</span><div><h2 id="faq-heading">Häufige Fragen zu Tesseract OCR.</h2></div></div>
+      <div class="faq home-body">
+        <details class="faq-item"><summary>Was ist Tesseract OCR und was macht es in der Praxis?</summary><div class="ans"><p>Tesseract ist OCR-Software: Es nimmt Bilder mit Text – gescannte Seiten, Rechnungen, Kassenbons, Screenshots, Fotos von Dokumenten – und wandelt die Pixel in maschinenlesbaren, durchsuchbaren und bearbeitbaren Text um. Es kann außerdem Position und Konfidenzwert jedes Wortes liefern und durchsuchbare PDFs schreiben. Viele Dokumentenscanner, mobile Scan-Apps, Archivwerkzeuge und Bibliotheken nutzen es als OCR-Engine, von Apps für Einzelnutzer bis zu Dokumenten-Pipelines in Unternehmen.</p></div></details>
+        <details class="faq-item"><summary>Darf ich Tesseract OCR kommerziell kostenlos nutzen?</summary><div class="ans"><p>Ja. Tesseract OCR ist kostenlos und Open Source unter der freizügigen Apache License 2.0; Sie können es also in privaten, akademischen und kommerziellen Projekten ohne Lizenz- oder API-Gebühren nutzen. Behalten Sie bei der Weitergabe die Lizenz- und Copyright-Hinweise bei.</p></div></details>
+        <details class="faq-item"><summary>Unter welcher Lizenz steht die Tesseract-OCR-Engine?</summary><div class="ans"><p>Die Tesseract-OCR-Engine steht unter der <strong>Apache License, Version 2.0</strong> (die Datei LICENSE im offiziellen Repository). Die offiziellen trainierten Modelle in den tessdata-Repositories stehen ebenfalls unter Apache-2.0. Die Lizenz erlaubt kommerzielle Nutzung, Änderung und Weitergabe; sie verlangt, Lizenztext und Hinweise beizubehalten, und enthält eine ausdrückliche Patentlizenz.</p></div></details>
+        <details class="faq-item"><summary>Wo ist das offizielle GitHub-Repository von Tesseract OCR?</summary><div class="ans"><p>Der offizielle Quellcode liegt unter <a class="text-link" href="https://github.com/tesseract-ocr/tesseract" rel="noopener noreferrer">github.com/tesseract-ocr/tesseract</a>, die Releases im Reiter „Releases“ (aktuell: 5.5.5 vom 26.11.2026). Die Sprachmodelle liegen in <a class="text-link" href="https://github.com/tesseract-ocr/tessdata" rel="noopener noreferrer">tesseract-ocr/tessdata</a> (plus tessdata_fast und tessdata_best). TesseractOCR.org ist eine unabhängige Anleitung und steht in keiner Verbindung zu diesem Projekt.</p></div></details>
+        <details class="faq-item"><summary>Ist Tesseract OCR 2026 noch gut?</summary><div class="ans"><p>Für gedruckte Dokumente ja. In unseren Tests 2026 las Tesseract 5.5.5 saubere 300-DPI-Seiten mit 0,04 % Zeichenfehlern, besser als EasyOCR (2,49 %) und PaddleOCR (0,63 %), und auf einer CPU etwa 20- bis 43-mal schneller. PaddleOCR war bei beschädigten Seiten, Kassenbons, Screenshots und Chinesisch robuster. Tesseract läuft außerdem komplett offline und ist in wenigen Minuten installiert – damit bleibt es eine solide Open-Source-Lösung für die Digitalisierung von Dokumenten.</p></div></details>
+        <details class="faq-item"><summary>Gilt Tesseract OCR als KI?</summary><div class="ans"><p>Seine Haupt-Engine schon. Seit Version 4.0 (2018) liest Tesseract Textzeilen mit einem rekurrenten neuronalen Long-Short-Term-Memory-Netz (LSTM), einem Deep-Learning-Modell. Die ältere Mustererkennungs-Engine aus Version 3 ist in den Versionen 4 und 5 weiterhin enthalten und lässt sich mit <code>--oem 0</code> wählen (sie braucht Modelle mit Legacy-Daten); in unseren Tests war sie weniger genau als die LSTM-Engine.</p></div></details>
+        <details class="faq-item"><summary>Was ist der Unterschied zwischen Tesseract v4 und v5?</summary><div class="ans"><p>Version 4.0.0 (29.10.2018) führte die Engine mit neuronalem LSTM-Netz ein. Version 5.0.0 (30.11.2021) führte dieselbe Engine und dieselben offiziellen Modelle fort, mit vielen Fehlerkorrekturen sowie modernisiertem Code und Trainingswerkzeugen. 4.x gegen 5.x haben wir nicht gemessen; zwischen 5.3.4, 5.5.4 und 5.5.5 lag die mittlere Fehlerrate auf unseren sauberen Seiten bei 3,09 %, 3,09 % und 3,21 %, und der Ausgabetext unterschied sich bei 62 bis 65 von 269 Bildern. Nutzen Sie das neueste 5.x-Release (5.5.5).</p></div></details>
+        <details class="faq-item"><summary>Hat Tesseract eine grafische Benutzeroberfläche (GUI)?</summary><div class="ans"><p>Nein. Tesseract ist eine C/C++-Bibliothek und ein Kommandozeilenprogramm (CLI). Für eine grafische Oberfläche nutzen Sie eine Anwendung von Drittanbietern auf Basis der Engine, etwa gImageReader, NAPS2 oder NormCap, oder unser kostenloses Online-OCR-Tool im Browser.</p></div></details>
+        <details class="faq-item"><summary>Funktioniert Tesseract im Browser?</summary><div class="ans"><p>Ja. <code>tesseract.js</code> kompiliert die C++-Engine zu WebAssembly (WASM), sodass das neuronale Netz von Tesseract im Browser des Nutzers läuft, ohne Backend-Server oder serverseitige Verarbeitung – praktisch für clientseitige OCR-Anwendungen. Unser Online-OCR-Tool nutzt tesseract.js 5.1.1, das einen Tesseract-5.1.0-Kern meldet.</p></div></details>
+        <details class="faq-item"><summary>Wie trainiere ich Tesseract OCR auf eine eigene Schriftart?</summary><div class="ans"><p>Nutzen Sie das Repository <code>tesstrain</code>: einen Makefile-basierten Workflow, der Zeilenbilder mit Ground-Truth-Text in <code>.lstmf</code>-Dateien umwandelt und ein vorhandenes <code>.traineddata</code>-Modell feintunt, damit es neue Schriftarten oder Glyphen lernt. Das Training läuft auf der CPU. Unsere <a class="text-link" href="/de/train/">Trainings-Anleitung</a> zeigt einen getesteten Lauf.</p></div></details>
+        <details class="faq-item"><summary>Warum ist die Ausgabe von Tesseract OCR manchmal Kauderwelsch?</summary><div class="ans"><p>Meist liegt es am Bild oder am Layout-Modus. In unseren Tests waren die größten Ursachen niedrige Auflösung (Text in 8 pt bei 70 DPI: 58,60 % Zeichenfehler), ein starker Schatten oder Helligkeitsverlauf (23,71 %), 5° Schräglage (19,89 %) und der falsche Seitensegmentierungsmodus bei Kassenbons und Screenshots. Scannen Sie mit 300 DPI, korrigieren Sie die Schräglage, gleichen Sie die Beleuchtung aus und probieren Sie <code>--psm 6</code>.</p></div></details>
+        <details class="faq-item"><summary>Welche Bildformate unterstützt Tesseract OCR?</summary><div class="ans"><p>Tesseract liest Bilder über die Bibliothek Leptonica, die Formate hängen also davon ab, wie Leptonica gebaut wurde. Unsere Tesseract-5.5.5-Builds listen in <code>tesseract --version</code> libgif, libjpeg, libpng, libtiff, libwebp und libopenjp2 auf, lesen also <strong>PNG, JPEG, TIFF, GIF, WebP und JPEG 2000</strong>; BMP und PNM sind in Leptonica eingebaut. Verlustfreies PNG oder TIFF mit 300 DPI ist eine sichere Wahl, doch in unseren Tests erhöhte selbst JPEG-Qualität 30 die Fehlerrate bei 300-DPI-Seiten nicht.</p></div></details>
+        <details class="faq-item"><summary>Wie genau ist Tesseract OCR?</summary><div class="ans"><p>Auf sauberen, gedruckten Seiten mit 150–600 DPI machte Tesseract 5.5.5 in unseren Tests 0,03–0,15 % Zeichenfehler (0,03 % bei Text in 8 pt mit 300 DPI). Die Genauigkeit sinkt bei sehr niedriger Auflösung, starken Helligkeitsverläufen, Schräglage, Kassenbons und Screenshots im Standard-Layoutmodus, bei Koreanisch und bei Handschrift (für die es nicht gemacht ist). Die <a class="text-link" href="#benchmarks">Benchmarks oben</a> zeigen die gemessenen Werte.</p></div></details>
+        <details class="faq-item"><summary>Funktioniert Tesseract OCR offline?</summary><div class="ans"><p>Ja. Tesseract ist eine <strong>lokale OCR-Engine</strong>: Es verarbeitet Bilder auf Ihrem eigenen Rechner. Wir haben einen kompletten Lauf mitgeschnitten und null Netzwerk-Systemaufrufe gefunden, und die OCR funktionierte bei abgeschaltetem Netzwerk. Damit eignet es sich für medizinische, juristische oder finanzielle Dokumente, die nicht an Cloud-OCR-APIs geschickt werden dürfen.</p></div></details>
+        <details class="faq-item"><summary>Tesseract OCR oder Google Cloud Vision API – was sollte ich nutzen?</summary><div class="ans"><p>Tesseract OCR ist <strong>kostenlos, Open Source und läuft komplett offline</strong> – passend für datenschutzkritische Arbeit, große Mengen ohne Kosten pro Aufruf und abgeschottete Systeme. Die Google Cloud Vision API ist ein kostenpflichtiger Cloud-Dienst: Bilder gehen an die Server von Google und werden pro Request abgerechnet, und sie verarbeitet auch Handschrift. Die Vision API haben wir nicht gemessen; testen Sie beide an einer Stichprobe Ihrer eigenen Dokumente. Wählen Sie Tesseract, wenn Kosten, Datenschutz oder Offline-Betrieb zählen.</p></div></details>
+        <details class="faq-item"><summary>Wie verbessere ich die Genauigkeit von Tesseract OCR?</summary><div class="ans"><p>Beheben Sie das Problem, das Ihre Bilder tatsächlich haben; in unseren Tests half keine einzelne Vorverarbeitungskette jedem Bild. Schritte mit messbarem Unterschied:</p><ul class="list"><li><strong>Mindestens 150 DPI, idealerweise 300</strong> – kleiner Text scheitert unter 150 DPI; 600 DPI waren nicht besser.</li><li><strong>Schräglage korrigieren</strong> – um 5° gedrehte Seiten gingen nach der Korrektur von 1,05 % auf 0,09 % CER.</li><li><strong>Beleuchtung ausgleichen</strong> – adaptive Schwellwerte behoben einen starken Helligkeitsverlauf (23,71 % auf 0,17 %), ruinieren aber verrauschte Bilder.</li><li><strong>Starkes Rauschen entfernen</strong> – ein 3×3-Medianfilter brachte starkes Rauschen von 3,94 % auf 0,13 %.</li><li><strong>Den richtigen PSM wählen</strong> – <code>--psm 6</code> für Kassenbons und einheitliche Blöcke, <code>--psm 7</code> für einzelne Zeilen.</li><li><strong>Das richtige Sprachmodell verwenden</strong> – z. B. <code>-l deu+eng</code> für gemischte deutsch-englische Dokumente und <code>-c preserve_interword_spaces=1</code> für Chinesisch und Japanisch.</li></ul><p>Python-Bibliotheken wie <a class="text-link" href="https://pillowpython.com/doc/" rel="noopener">Pillow (PIL)</a> und OpenCV sind die Standardwahl für Pipelines zur Bildvorverarbeitung, bevor die Eingaben an Tesseract gehen.</p></div></details>
+        <details class="faq-item"><summary>Welche modernen Deep-Learning-Alternativen zu Tesseract gibt es?</summary><div class="ans"><p>Zwei Open-Source-Projekte sollten Sie kennen:</p><ul class="list"><li><strong><a class="text-link" href="https://github.com/PaddlePaddle/PaddleOCR" rel="noopener">PaddleOCR</a>:</strong> ein Deep-Learning-OCR-Toolkit; Version 3.7.0 nutzte in unserem Test standardmäßig PP-OCRv6-Modelle für Englisch. Es war bei beschädigten Seiten, Kassenbons, Screenshots und Chinesisch genauer als Tesseract, brauchte aber rund 25–39 s pro Seite auf einer 4-Kern-CPU und eine 1,3-GB-Installation. (<a class="text-link" href="https://paddleocr.dev" rel="noopener">Anleitung</a>)</li><li><strong><a class="text-link" href="https://github.com/docling-project/docling" rel="noopener">Docling</a>:</strong> ein Open-Source-Werkzeug zur Dokumentkonvertierung, das PDFs, Bilder und Office-Dateien in Markdown und JSON umwandelt (etwa für LLM-Pipelines) und darunter OCR-Engines wie Tesseract nutzen kann. (<a class="text-link" href="https://docling.org" rel="noopener">Anleitung</a>)</li></ul></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec cta">
+    <div class="wrap">
+      <h2>Bereit, Daten zu extrahieren?</h2>
+      <p>Vom Bild zum Text mit einem einzigen Befehl.</p>
+      <div class="term"><div class="term-h"><div class="dots" aria-hidden="true"><i></i><i></i><i></i></div><div class="t">bash</div><button class="copy" data-copy="cta-code">Kopieren</button></div><pre class="term-b" id="cta-code"><span class="p">$ </span>tesseract scan.png stdout -l eng</pre></div>
+      <div class="hero-cta"><a href="/de/ocr-online/" class="btn btn-primary" aria-label="Tesseract-Online-Konverter ausprobieren">Online-Konverter ausprobieren &rarr;</a><a href="/de/doc/" class="btn" ariDie vollständige Dokumentation zu Tesseract OCR lesenmentation">Doku lesen</a><a href="https://github.com/tesseract-ocr/tesseract" class="btn btn-ghost" rel="noopener noreferrer" aria-lDen Quellcode von Tesseract OCR auf GitHub ansehenGitHub">GitHub-Repository ansehen</a></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a href="/de/" class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V3h8M21 3h8v8M29 21v8h-8M11 29H3v-8"/><path d="M3 3l8.5 8.5M29 3l-8.5 8.5M29 29l-8.5-8.5M3 29l8.5-8.5" opacity=".55"/></g><rect x="11" y="11" width="10" height="10" rx="1.2" fill="var(--accent, #C8F542)"/></svg><span>Tesseract<b>OCR</b></span></a><p style="margin-top:16px;max-width:44ch">Unabhängige, getestete Anleitungen zur Open-Source-OCR-Engine Tesseract – dazu ein kostenloses Online-OCR-Tool.</p></div>
+      <div class="lg"><h4>Für Entwickler</h4><a href="/de/install/">Installationsanleitung</a><a href="/de/python/">Python-Anleitung</a><a href="/de/csharp/">C#-/.NET-Anleitung</a><a href="/de/libraries/">Bibliotheken</a><a href="/de/pdf/">PDF-Anleitung</a><a href="/de/train/">Trainings-Anleitung</a><a href="/de/api/">API-Anleitung</a></div>
+      <div class="lg"><h4>Community</h4><a href="https://github.com/tesseract-ocr/tesseract" rel="noopener">GitHub</a><a href="https://groups.google.com/g/tesseract-ocr" rel="noopener">Forum</a><a href="https://github.com/tesseract-ocr/tesseract/releases" rel="noopener">Releases</a></div>
+    </div>
+    <nav class="foot-pages" aria-label="Seiten"><a href="/de/">Startseite</a><a href="/de/install/">Installieren</a><a href="/de/python/">Python</a><a href="/de/csharp/">C#</a><a href="/de/libraries/">Bibliotheken</a><a href="/de/pdf/">PDF</a><a href="/de/train/">Training</a><a href="/de/api/">API</a><a href="/de/doc/">Doku</a><a href="/de/ocr-online/">Online-OCR</a><a href="/de/about/">Über uns</a><a href="/sponsor/">Sponsoring</a><a href="/de/privacy/">Datenschutzerklärung</a></nav>
+    <small>Veröffentlicht unter der Apache-2.0-Lizenz. Gepflegt von der Open-Source-Community.<br><strong>Haftungsausschluss:</strong> TesseractOCR.org ist ein unabhängiges, von der Community betriebenes Dokumentationsprojekt und steht in keiner Verbindung zum offiziellen Tesseract-OCR-Projekt oder dessen Maintainern und wird von diesen nicht unterstützt.</small>
+  </div>
+</footer>
+
+<script src="/assets/lab/lab.min.js?v=20261118" defer></script>
+<script>(function(){var w=document.querySelector('[data-langs]');if(!w)return;var list=document.getElementById('lang-grid'),box=document.getElementById('lang-grid-wrapper'),items=[].slice.call(w.querySelectorAll('.lang')),input=document.getElementById('lang-search'),count=document.getElementById('lang-count'),more=document.getElementById('lang-show-more'),label=document.getElementById('lang-show-more-text'),f='all';function open(o){list.classList.toggle('is-open',o);box.classList.toggle('is-open',o);}function apply(){var q=input.value.trim().toLowerCase(),n=0;items.forEach(function(li){var ok=(f==='all'||li.getAttribute('data-script')===f)&&(!q||li.getAttribute('data-name').indexOf(q)>-1);li.hidden=!ok;if(ok)n++;});var filt=!!q||f!=='all';open(filt||more.getAttribute('aria-expanded')==='true');more.parentNode.hidden=filt;count.textContent=n+' von '+items.length+' Sprachen angezeigt';}input.addEventListener('input',apply);[].slice.call(w.querySelectorAll('.seg button')).forEach(function(b){b.addEventListener('click',function(){[].slice.call(w.querySelectorAll('.seg button')).forEach(function(x){x.setAttribute('aria-pressed',x===b);});f=b.getAttribute('data-f');apply();});});more.addEventListener('click',function(){var o=more.getAttribute('aria-expanded')!=='true';more.setAttribute('aria-expanded',o);label.textContent=o?'Weniger Sprachen anzeigen':'Alle Sprachen anzeigen';open(o);});})();</script>
+</body>
+</html>

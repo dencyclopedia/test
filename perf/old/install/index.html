@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <link rel="preconnect" href="https://www.ezojs.com">
+    <link rel="preconnect" href="https://ezoicanalytics.com">
+    <link rel="preconnect" href="https://cmp.gatekeeperconsent.com">
+    <link rel="preconnect" href="https://the.gatekeeperconsent.com">
+    <link rel="dns-prefetch" href="https://g.ezoic.net">
+    <link rel="dns-prefetch" href="https://go.ezoic.net">
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script async src="https://www.ezojs.com/ezoic/sa.min.js"></script>
+    <script async src="https://ezoicanalytics.com/analytics.js"></script>
+<!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CEH3DE1YK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-8CEH3DE1YK');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Install Tesseract OCR — Windows, macOS, Linux &amp; Docker Guide</title>
+
+    <meta name="description" content="Step-by-step guide to install Tesseract OCR on Windows, macOS, Ubuntu, Fedora, Docker and WSL, with PATH setup, language packs, verification and troubleshooting.">
+    <meta name="author" content="TesseractOCR.org">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://tesseractocr.org/install/" />
+    <link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Tesseract OCR guides — TesseractOCR.org" href="https://tesseractocr.org/feed.xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- OPEN GRAPH / TWITTER -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://tesseractocr.org/install/">
+    <meta property="og:title" content="Install Tesseract OCR — Windows, macOS, Linux &amp; Docker Guide">
+    <meta property="og:description" content="Step-by-step guide to install Tesseract OCR on Windows, macOS, Ubuntu, Fedora, Docker and WSL, with PATH setup, language packs, verification and troubleshooting.">
+    <meta property="og:image" content="https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Terminal after sudo apt install tesseract-ocr: tesseract --version prints 5.3.4; the one-line install commands for Windows, macOS and Ubuntu">
+    <meta property="og:site_name" content="Tesseract OCR">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Install Tesseract OCR — Windows, macOS, Linux &amp; Docker Guide">
+    <meta name="twitter:description" content="Step-by-step guide to install Tesseract OCR on Windows, macOS, Ubuntu, Fedora, Docker and WSL, with PATH setup, language packs, verification and troubleshooting.">
+    <meta name="twitter:image" content="https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg">
+    <meta name="twitter:image:alt" content="Terminal after sudo apt install tesseract-ocr: tesseract --version prints 5.3.4; the one-line install commands for Windows, macOS and Ubuntu">
+
+    <!-- STRUCTURED DATA -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "@id": "https://tesseractocr.org/install/#article",
+          "headline": "Install Tesseract OCR — Windows, macOS, Linux & Docker Guide",
+          "description": "Complete installation guide for Tesseract OCR covering Windows, macOS, Linux distributions, WSL2, Docker and Conda, plus language data, verification and troubleshooting.",
+          "inLanguage": "en",
+          "datePublished": "2026-10-03",
+          "dateModified": "2026-11-17",
+          "proficiencyLevel": "Beginner",
+          "about": {
+            "@type": "SoftwareApplication",
+            "name": "Tesseract OCR",
+            "url": "https://tesseractocr.org/"
+          },
+          "author": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://tesseractocr.org/#organization",
+            "name": "TesseractOCR.org",
+            "url": "https://tesseractocr.org/"
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://tesseractocr.org/install/"
+          },
+          "image": [
+            "https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg",
+            "https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-4x3.jpg",
+            "https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-1x1.jpg"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://tesseractocr.org/install/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://tesseractocr.org/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Install",
+              "item": "https://tesseractocr.org/install/"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://tesseractocr.org/install/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I install Tesseract OCR on Windows?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Download the UB Mannheim pre-compiled installer for Tesseract 5.x (64-bit or 32-bit), run it, then add C:\\Program Files\\Tesseract-OCR to your system PATH and verify with `tesseract --version`. You can also use winget, scoop or chocolatey."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I install Tesseract OCR on Ubuntu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Run `sudo apt update && sudo apt install tesseract-ocr libtesseract-dev`. If apt cannot find the package, enable the universe repository. Install all languages with `sudo apt install tesseract-ocr-all`."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I check the Tesseract version?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Run `tesseract --version` in a terminal. It prints the engine version and the linked Leptonica version."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where is Tesseract installed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "On Windows the default is C:\\Program Files\\Tesseract-OCR. On macOS Homebrew installs under /opt/homebrew (Apple Silicon) or /usr/local (Intel). On Linux it is typically /usr/bin/tesseract with language data in /usr/share/tesseract-ocr/."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I install additional Tesseract languages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Use your package manager (for example `sudo apt install tesseract-ocr-fra` or `brew install tesseract-lang`), or download the .traineddata file from the tessdata_fast or tessdata_best repository and place it in your tessdata directory. Set TESSDATA_PREFIX if the data is stored elsewhere."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I install Tesseract OCR without administrator rights?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. On Windows use scoop or a portable build, and cross-platform use Conda (`conda install -c conda-forge tesseract`). These install into user-writable locations."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://tesseractocr.org/#organization",
+          "name": "TesseractOCR.org",
+          "url": "https://tesseractocr.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tesseractocr.org/assets/logo-512.png",
+            "width": 512,
+            "height": 512
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=4">
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            document.documentElement.setAttribute('data-theme', savedTheme || 'light');
+        })();
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <div class="bg-glow"></div>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/" class="logo" aria-label="Tesseract OCR"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract</span></a>
+            <ul class="nav-links" id="nav-links" role="list">
+                <li><a href="/ocr-online/" class="nav-pill-badge">Online OCR ★</a></li>
+                <li><a href="/install/" class="active">Install</a></li>
+                <li><a href="/python/">Python</a></li>
+                <li><a href="/libraries/">Libraries</a></li>
+                <li><a href="/pdf/">PDF</a></li>
+                <li><a href="/train/">Train</a></li>
+                <li><a href="/api/">API</a></li>
+                <li><a href="/doc/">Docs</a></li>
+                <li><a href="/about/">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-dropdown" aria-label="Select language">
+                    <button class="lang-dropdown-btn" aria-haspopup="true" aria-expanded="false" aria-label="Change language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>EN</span></button>
+                    <div class="lang-dropdown-menu" role="menu">
+                        <a href="/install/" class="lang-dropdown-item active" role="menuitem"><span class="lang-flag">🇺🇸</span> English</a>
+                        <a href="/es/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇪🇸</span> Español</a>
+                        <a href="/pt/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇧🇷</span> Português</a>
+                        <a href="/de/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇩🇪</span> Deutsch</a>
+                        <a href="/fr/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇫🇷</span> Français</a>
+                        <a href="/it/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇹</span> Italiano</a>
+                        <a href="/ja/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇯🇵</span> 日本語</a>
+                        <a href="/zh/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇨🇳</span> 简体中文</a>
+                        <a href="/tr/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇹🇷</span> Türkçe</a>
+                        <a href="/id/install/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇩</span> Bahasa Indonesia</a>
+                    </div>
+                </div>
+                <a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+                <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="subpage">
+        <div class="page-layout">
+        <article class="page-article">
+        <header class="hero">
+            <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Install</li></ol><p class="page-updated">Last updated: <time datetime="2026-11-17">November 17, 2026</time></p></nav>
+            <div class="badge">Developer Guide</div>
+            <h1 class="hero-title">
+                Install Tesseract OCR<br>
+                <span>in minutes.</span>
+            </h1>
+            <p class="hero-subtitle">
+                A complete, tested installation guide for <strong>Windows, macOS, Linux, WSL2, Docker and Conda</strong> — including PATH setup, language data, verification and the fixes for the errors people actually hit.
+            </p>
+        </header>
+
+        <details class="toc-inline"><summary>On this page</summary><ol data-toc-list></ol></details>
+
+        <!-- Ezoic Ad Slot 101 (top_of_page) -->
+        <div class="ezoic-ad-wrapper ad-top">
+            <div id="ezoic-pub-ad-placeholder-101"></div>
+        </div>
+
+        <section class="section reveal" aria-labelledby="quickstart-heading">
+            <div class="section-header">
+                <h2 id="quickstart-heading">Quick install (one command)</h2>
+                <p>Copy the command for your platform. Language data and PATH notes follow below.</p>
+            </div>
+            <div class="install-steps-grid">
+                <div class="install-card">
+                    <h3 class="step-title">Windows</h3>
+                    <p class="step-desc">Community package managers, or the UB Mannheim installer.</p>
+                    <div class="terminal-container small">
+                        <div class="terminal-header">
+                            <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                            <div class="terminal-title">powershell</div>
+                            <div class="terminal-actions"><button class="copy-btn" data-target="qs-win">Copy</button></div>
+                        </div>
+                        <div class="terminal-body" style="padding: 1rem;">
+                            <p class="command" id="qs-win"><span class="prompt">&gt;</span> <span class="cmd-text">winget install UB-Mannheim.TesseractOCR</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="install-card">
+                    <h3 class="step-title">macOS</h3>
+                    <p class="step-desc">Homebrew is the recommended method.</p>
+                    <div class="terminal-container small">
+                        <div class="terminal-header">
+                            <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                            <div class="terminal-title">zsh</div>
+                            <div class="terminal-actions"><button class="copy-btn" data-target="qs-mac">Copy</button></div>
+                        </div>
+                        <div class="terminal-body" style="padding: 1rem;">
+                            <p class="command" id="qs-mac"><span class="prompt">$</span> <span class="cmd-text">brew install tesseract</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="install-card">
+                    <h3 class="step-title">Ubuntu / Debian</h3>
+                    <p class="step-desc">Available in the standard repositories.</p>
+                    <div class="terminal-container small">
+                        <div class="terminal-header">
+                            <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                            <div class="terminal-title">bash</div>
+                            <div class="terminal-actions"><button class="copy-btn" data-target="qs-linux">Copy</button></div>
+                        </div>
+                        <div class="terminal-body" style="padding: 1rem;">
+                            <p class="command" id="qs-linux"><span class="prompt">$</span> <span class="cmd-text">sudo apt install tesseract-ocr</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ezoic Ad Slot 109 (under_first_paragraph) -->
+        <div class="ezoic-ad-wrapper ad-reserve">
+            <div id="ezoic-pub-ad-placeholder-109"></div>
+        </div>
+
+        <section class="section reveal" aria-labelledby="method-heading">
+            <div class="section-header">
+                <h2 id="method-heading">Which installation method should I use?</h2>
+                <p>Pick the row that matches your environment. The rest of this guide covers each in detail.</p>
+            </div>
+            <div class="table-wrapper">
+                <table class="comparison-table" aria-label="Tesseract installation methods">
+                    <thead>
+                        <tr><th>Method</th><th>Best for</th><th>Language data</th><th>Admin rights</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>UB Mannheim installer</strong> (Windows)</td><td>Most Windows desktop users</td><td>Choose during setup</td><td>Yes (system-wide)</td></tr>
+                        <tr><td><strong>winget / scoop / choco</strong></td><td>Scripted or user-level Windows installs</td><td>Add separately</td><td>scoop: no</td></tr>
+                        <tr><td><strong>Homebrew / MacPorts</strong> (macOS)</td><td>macOS development</td><td><code>tesseract-lang</code></td><td>No</td></tr>
+                        <tr><td><strong>apt / dnf / pacman / apk</strong></td><td>Linux servers and desktops</td><td>Per-language packages</td><td>Yes (sudo)</td></tr>
+                        <tr><td><strong>WSL2</strong></td><td>Windows users who also train models</td><td>apt packages</td><td>No</td></tr>
+                        <tr><td><strong>Docker</strong></td><td>Reproducible services and CI</td><td>Baked into the image</td><td>No</td></tr>
+                        <tr><td><strong>Conda</strong></td><td>Data-science environments</td><td><code>conda-forge</code></td><td>No</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Explainer video (Humix / open.video) -->
+        <section class="section video-section" id="video" aria-labelledby="video-heading">
+            <div class="section-header"><h2 id="video-heading">Video: install Tesseract and fix “not recognized”</h2><p>A 4-minute walkthrough for Windows, macOS and Linux, including the PATH setup most guides skip.</p></div>
+            <figure class="video-embed">
+                <div class="video-frame"><script data-ezscrex="false" data-cfasync="false">(window.openVideoPlayers = window.openVideoPlayers || []).push({target: document.currentScript, videoID: 'd8hyjv_5aru'});</script></div>
+                <figcaption>4:05 · English narration with on-screen captions</figcaption>
+            </figure>
+            <script async data-ezscrex="false" data-cfasync="false" src="https://open.video/video.js"></script>
+            <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Install Tesseract OCR on Windows, Mac & Linux (Fix 'Not Recognized')", "description": "Typed tesseract and got “not recognized”? This step-by-step screen recording installs Tesseract OCR the right way on Windows (winget or the UB Mannheim installer), macOS (Homebrew) and Linux (apt, dnf, pacman), adds it to your PATH, installs extra languages, verifies the install and fixes the three most common errors.", "thumbnailUrl": ["https://video-meta.open.video/poster/Ahrm_D8cwZY4/t1792131558_poster.005.jpg"], "uploadDate": "2026-10-16T06:16:13+00:00", "duration": "PT4M5S", "embedUrl": "https://open.video/embed?contentId=d8hyjv_5aru", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://tesseractocr.org/#organization", "name": "TesseractOCR.org", "url": "https://tesseractocr.org/"}}</script>
+        </section>
+
+        <section class="section reveal" id="windows" aria-labelledby="win-heading">
+            <div class="section-header">
+                <h2 id="win-heading">Install on Windows</h2>
+                <p>Tesseract is not trivially compiled on Windows. Use the community installer or a package manager, then add it to your PATH.</p>
+            </div>
+
+            <h3>Option A — UB Mannheim installer (recommended)</h3>
+            <p>The <a href="https://github.com/UB-Mannheim/tesseract/wiki" target="_blank" rel="noopener noreferrer">UB Mannheim project</a> publishes the de facto standard Windows builds for Tesseract 5.x, in both 64-bit and 32-bit. The installer includes the training tools and lets you select additional language data during setup.</p>
+            <ol style="margin-top:1.5rem; padding-left:1.5rem; color:var(--text-secondary); line-height:1.7; display:flex; flex-direction:column; gap:0.75rem;">
+                <li>Download the latest <code>tesseract-ocr-w64-setup-5.x.exe</code> from the UB Mannheim page.</li>
+                <li>Run the installer. When prompted for components, tick the languages you need (or all of them).</li>
+                <li>Install to the default location, <code>C:\Program Files\Tesseract-OCR</code>.</li>
+                <li>Add that folder to your <strong>PATH</strong> (see below), then restart your terminal.</li>
+            </ol>
+
+            <h3>Option B — package managers</h3>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">powershell</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="win-pm">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1.25rem;">
+                    <p class="command" id="win-pm"><span class="prompt">&gt;</span> <span class="cmd-text">winget search tesseract</span></p>
+                    <p class="command"><span class="prompt">&gt;</span> <span class="cmd-text">winget install UB-Mannheim.TesseractOCR</span></p>
+                    <p class="command"><span class="prompt">&gt;</span> <span class="cmd-text">scoop install tesseract</span></p>
+                    <p class="command"><span class="prompt">&gt;</span> <span class="cmd-text">choco install tesseract</span></p>
+                </div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">Package IDs change over time — run <code>winget search tesseract</code> or <code>scoop search tesseract</code> first if a command is not found.</p>
+
+            <h3>Add Tesseract to the PATH (the step everyone misses)</h3>
+            <p>If you installed with the UB Mannheim installer, <code>tesseract</code> will not be found until its folder is on the PATH.</p>
+            <ol style="margin-top:1.5rem; padding-left:1.5rem; color:var(--text-secondary); line-height:1.7; display:flex; flex-direction:column; gap:0.75rem;">
+                <li>Open the Start Menu, search for <strong>Environment Variables</strong> and choose <em>Edit the system environment variables</em>.</li>
+                <li>Click <strong>Environment Variables…</strong>, then under <strong>System variables</strong> select <strong>Path</strong> and click <strong>Edit</strong>.</li>
+                <li>Click <strong>New</strong> and add <code>C:\Program Files\Tesseract-OCR</code>.</li>
+                <li>Click OK everywhere and fully restart your terminal (and any IDE) so the new PATH is picked up.</li>
+            </ol>
+            <div class="terminal-container small">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">verify</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="win-verify">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1rem;">
+                    <p class="command" id="win-verify"><span class="prompt">&gt;</span> <span class="cmd-text">tesseract --version</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ezoic Ad Slot 111 (mid_content) -->
+        <div class="ezoic-ad-wrapper">
+            <div id="ezoic-pub-ad-placeholder-111"></div>
+        </div>
+
+        <section class="section reveal" id="macos" aria-labelledby="mac-heading">
+            <div class="section-header">
+                <h2 id="mac-heading">Install on macOS</h2>
+                <p>Homebrew is the recommended method on both Apple Silicon and Intel.</p>
+            </div>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">zsh</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="mac-all">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1.25rem;">
+                    <p class="command" id="mac-all"><span class="prompt">$</span> <span class="cmd-text">brew install tesseract</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">brew install tesseract-lang   # all language data</span></p>
+                </div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">Homebrew installs binaries under <code>/opt/homebrew/bin</code> on Apple Silicon and <code>/usr/local/bin</code> on Intel. Language data lives in the <code>tessdata</code> directory — find it with <code>brew info tesseract</code>.</p>
+            <h3>MacPorts alternative</h3>
+            <div class="terminal-container small">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">zsh</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="mac-ports">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1rem;">
+                    <p class="command" id="mac-ports"><span class="prompt">$</span> <span class="cmd-text">sudo port install tesseract</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">sudo port install tesseract-<em>langcode</em>   # e.g. tesseract-fra</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="linux" aria-labelledby="linux-heading">
+            <div class="section-header">
+                <h2 id="linux-heading">Install on Linux</h2>
+                <p>Every major distribution ships Tesseract in its official repositories.</p>
+            </div>
+
+            <h3>Debian / Ubuntu / Mint</h3>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">bash</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="lin-deb">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1.25rem;">
+                    <p class="command" id="lin-deb"><span class="prompt">$</span> <span class="cmd-text">sudo apt update</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">sudo apt install tesseract-ocr libtesseract-dev</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">sudo apt install tesseract-ocr-all   # optional: every language</span></p>
+                </div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">If <code>apt</code> cannot find the package, enable the <code>universe</code> repository. <code>libtesseract-dev</code> is only needed when compiling against the API.</p>
+
+            <h3>Fedora / RHEL</h3>
+            <div class="terminal-container small">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">bash</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="lin-fed">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1rem;">
+                    <p class="command" id="lin-fed"><span class="prompt">$</span> <span class="cmd-text">sudo dnf install tesseract tesseract-devel tesseract-langpack-eng</span></p>
+                </div>
+            </div>
+
+            <h3>Arch / Manjaro</h3>
+            <div class="terminal-container small">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">bash</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="lin-arch">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1rem;">
+                    <p class="command" id="lin-arch"><span class="prompt">$</span> <span class="cmd-text">sudo pacman -S tesseract tesseract-data-eng</span></p>
+                </div>
+            </div>
+
+            <h3>Alpine</h3>
+            <div class="terminal-container small">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">sh</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="lin-alp">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1rem;">
+                    <p class="command" id="lin-alp"><span class="prompt">$</span> <span class="cmd-text">apk add tesseract-ocr tesseract-ocr-dev tesseract-ocr-data-eng</span></p>
+                </div>
+            </div>
+
+            <p class="step-desc" style="margin-top:1rem;">Need a newer version than your distribution ships? Compile from source following the <a href="https://tesseract-ocr.github.io/tessdoc/Compiling.html" target="_blank" rel="noopener noreferrer">official compilation guide</a>. On Linux you can also use the <a href="https://launchpad.net/~alex-p/+archive/ubuntu/tesseract-ocr-devel" target="_blank" rel="noopener noreferrer">tesseract-ocr-devel PPA</a>.</p>
+        </section>
+
+
+        <section class="section reveal" id="wsl" aria-labelledby="wsl-heading">
+            <div class="section-header">
+                <h2 id="wsl-heading">Install on Windows with WSL2</h2>
+                <p>WSL2 gives you a full Linux environment inside Windows — the easiest path if you also want to train custom models.</p>
+            </div>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">powershell → ubuntu</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="wsl-cmds">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1.25rem;">
+                    <p class="command" id="wsl-cmds"><span class="prompt">&gt;</span> <span class="cmd-text">wsl --install -d Ubuntu</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">sudo apt update &amp;&amp; sudo apt install tesseract-ocr tesseract-ocr-all libtesseract-dev</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="docker" aria-labelledby="docker-heading">
+            <div class="section-header">
+                <h2 id="docker-heading">Install with Docker</h2>
+                <p>For reproducible services and CI, bake Tesseract into an image. This gives you a pinned engine and language set.</p>
+            </div>
+            <p>Create a <code>Dockerfile</code>:</p>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">Dockerfile</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="docker-file">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1.25rem;">
+                    <pre id="docker-file" style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code>FROM ubuntu:24.04
+RUN apt-get update \
+ &amp;&amp; apt-get install -y --no-install-recommends \
+      tesseract-ocr tesseract-ocr-eng tesseract-ocr-fra libtesseract-dev \
+ &amp;&amp; rm -rf /var/lib/apt/lists/*
+ENTRYPOINT ["tesseract"]</code></pre>
+                </div>
+            </div>
+            <div class="terminal-container small" style="margin-top:1rem;">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">bash</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="docker-run">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1rem;">
+                    <p class="command" id="docker-run"><span class="prompt">$</span> <span class="cmd-text">docker build -t tesseract .</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">docker run --rm -v "$PWD:/data" tesseract /data/image.png /data/out</span></p>
+                </div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">Mount a volume so Tesseract can read your image and write <code>out.txt</code> back to the host. Add more <code>tesseract-ocr-&lt;lang&gt;</code> packages to the Dockerfile for extra languages.</p>
+        </section>
+
+        <section class="section reveal" id="conda" aria-labelledby="conda-heading">
+            <div class="section-header">
+                <h2 id="conda-heading">Install with Conda</h2>
+                <p>Ideal for data-science environments where you cannot use system package managers.</p>
+            </div>
+            <div class="terminal-container small">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">bash</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="conda-cmd">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1rem;">
+                    <p class="command" id="conda-cmd"><span class="prompt">$</span> <span class="cmd-text">conda install -c conda-forge tesseract</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" id="languages" aria-labelledby="lang-heading">
+            <div class="section-header">
+                <h2 id="lang-heading">Install language data (tessdata)</h2>
+                <p>The engine ships with English by default. Add more languages as package data or as <code>.traineddata</code> files.</p>
+            </div>
+
+            <h3>Install language packages</h3>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">bash</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="lang-pkgs">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1.25rem;">
+                    <p class="command" id="lang-pkgs"><span class="prompt">$</span> <span class="cmd-text">sudo apt install tesseract-ocr-fra tesseract-ocr-deu   # Debian/Ubuntu</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">brew install tesseract-lang                             # macOS (all)</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">sudo dnf install tesseract-langpack-fra                 # Fedora</span></p>
+                </div>
+            </div>
+
+            <h3>Install a .traineddata file manually</h3>
+            <ol style="margin-top:1.5rem; padding-left:1.5rem; color:var(--text-secondary); line-height:1.7; display:flex; flex-direction:column; gap:0.75rem;">
+                <li>Download the language file from one of the official repositories: <a href="https://github.com/tesseract-ocr/tessdata_fast" target="_blank" rel="noopener noreferrer">tessdata_fast</a> (speed), <a href="https://github.com/tesseract-ocr/tessdata_best" target="_blank" rel="noopener noreferrer">tessdata_best</a> (accuracy), or <a href="https://github.com/tesseract-ocr/tessdata" target="_blank" rel="noopener noreferrer">tessdata</a> (legacy).</li>
+                <li>Copy the <code>.traineddata</code> file into your <code>tessdata</code> directory (for example <code>C:\Program Files\Tesseract-OCR\tessdata</code>, <code>/usr/share/tesseract-ocr/5/tessdata</code>, or <code>$(brew --prefix)/share/tessdata</code>).</li>
+                <li>If the data lives elsewhere, point the engine at it with the <code>TESSDATA_PREFIX</code> environment variable.</li>
+                <li>List available languages to confirm: <code>tesseract --list-langs</code>.</li>
+            </ol>
+            <div class="table-wrapper" style="margin-top:1.5rem;">
+                <table class="comparison-table" aria-label="tessdata repositories">
+                    <thead><tr><th>Repository</th><th>Trade-off</th><th>Use when</th></tr></thead>
+                    <tbody>
+                        <tr><td><code>tessdata_fast</code></td><td>Smallest and fastest, slightly lower accuracy</td><td>Real-time or high-volume pipelines</td></tr>
+                        <tr><td><code>tessdata_best</code></td><td>Highest accuracy, slower and larger</td><td>Archival or accuracy-critical work</td></tr>
+                        <tr><td><code>tessdata</code></td><td>Legacy + LSTM, supports <code>--oem 0</code></td><td>Old models or legacy compatibility</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section reveal" id="verify" aria-labelledby="verify-heading">
+            <div class="section-header">
+                <h2 id="verify-heading">Verify the installation</h2>
+                <p>Run these three checks before moving on. If any fails, see the troubleshooting table below.</p>
+            </div>
+            <div class="terminal-container">
+                <div class="terminal-header">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <div class="terminal-title">verify</div>
+                    <div class="terminal-actions"><button class="copy-btn" data-target="verify-cmds">Copy</button></div>
+                </div>
+                <div class="terminal-body" style="padding: 1.25rem;">
+                    <p class="command" id="verify-cmds"><span class="prompt">$</span> <span class="cmd-text">tesseract --version</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">tesseract --list-langs</span></p>
+                    <p class="command"><span class="prompt">$</span> <span class="cmd-text">tesseract sample.png stdout -l eng</span></p>
+                </div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">A successful run prints the version, lists <code>eng</code> (plus any installed languages), and outputs recognised text from your image.</p>
+            <p class="step-desc" style="margin-top:1rem;">For example, this is the real output on Ubuntu 24.04, where <code>apt</code> installs Tesseract 5.3.4:</p>
+            <div class="terminal-container">
+                <div class="terminal-header"><div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div><div class="terminal-title">Ubuntu 24.04</div></div>
+                <div class="terminal-body" style="padding: 1.25rem;"><pre style="margin:0; white-space:pre-wrap; font-family:var(--font-mono); font-size:0.85rem; line-height:1.7;"><code><span class="prompt">$</span> tesseract --version
+tesseract 5.3.4
+ leptonica-1.82.0
+  libgif 5.2.1 : libjpeg 8d (libjpeg-turbo 2.1.5) : libpng 1.6.43 : libtiff 4.5.1 : zlib 1.3 : libwebp 1.3.2 : libopenjp2 2.5.0
+ …
+<span class="prompt">$</span> tesseract --list-langs
+List of available languages in "/usr/share/tesseract-ocr/5/tessdata/" (2):
+eng
+osd</code></pre></div>
+            </div>
+            <p class="step-desc" style="margin-top:0.75rem;">Version numbers and the library list differ from system to system; any 5.x version is fine. The folder in the first line of <code>--list-langs</code> is where Tesseract looks for <code>.traineddata</code> files, so extra languages go there. <code>osd</code> is the orientation and script detection model that the package installs alongside English.</p>
+            <p class="step-desc" style="margin-top:0.75rem;">Calling Tesseract from C# or .NET? The NuGet packages contain Windows DLLs only, so on Linux you link these system libraries yourself: see the <a href="/csharp/">C# / .NET guide</a>.</p>
+        </section>
+
+        <section class="section reveal" id="upgrade" aria-labelledby="upgrade-heading">
+            <div class="section-header">
+                <h2 id="upgrade-heading">Upgrade, manage and uninstall</h2>
+                <p>Keep the engine current, or cleanly remove it.</p>
+            </div>
+            <div class="table-wrapper">
+                <table class="comparison-table" aria-label="Upgrade and uninstall commands">
+                    <thead><tr><th>Task</th><th>Windows</th><th>macOS</th><th>Linux</th></tr></thead>
+                    <tbody>
+                        <tr><td>Upgrade</td><td><code>winget upgrade</code> / rerun installer</td><td><code>brew upgrade tesseract</code></td><td><code>sudo apt upgrade tesseract-ocr</code></td></tr>
+                        <tr><td>Uninstall</td><td><code>winget uninstall UB-Mannheim.TesseractOCR</code></td><td><code>brew uninstall tesseract</code></td><td><code>sudo apt remove tesseract-ocr</code></td></tr>
+                        <tr><td>Multiple versions</td><td>Keep one on PATH</td><td>Avoid mixing brew + MacPorts</td><td>Use a PPA or build from source</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section reveal" id="troubleshooting" aria-labelledby="trouble-heading">
+            <div class="section-header">
+                <h2 id="trouble-heading">Troubleshooting</h2>
+                <p>The failures below cover the vast majority of installation problems.</p>
+            </div>
+            <div class="table-wrapper">
+                <table class="comparison-table" aria-label="Tesseract installation troubleshooting">
+                    <thead><tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr></thead>
+                    <tbody>
+                        <tr><td><code>tesseract: command not found</code> / "not recognized"</td><td>Install directory not on PATH</td><td>Add <code>C:\Program Files\Tesseract-OCR</code> (Windows) or the brew bin (macOS) to PATH and restart the terminal.</td></tr>
+                        <tr><td><code>Error opening data file .../eng.traineddata</code></td><td>Language data missing or wrong path</td><td>Install the language package or set <code>TESSDATA_PREFIX</code> to the folder containing <code>eng.traineddata</code>.</td></tr>
+                        <tr><td><code>TesseractNotFoundError</code> (Python)</td><td>pytesseract cannot find the binary</td><td>Set <code>pytesseract.pytesseract.tesseract_cmd</code> to the full path, or fix PATH.</td></tr>
+                        <tr><td>Wrong version reported</td><td>More than one install on PATH</td><td>Reorder PATH or remove the duplicate; run <code>which -a tesseract</code> / <code>where tesseract</code>.</td></tr>
+                        <tr><td>Permission denied</td><td>System install without privileges</td><td>Use <code>sudo</code> on Linux, or scoop/Conda for a user-level install.</td></tr>
+                        <tr><td>Docker cannot find the image file</td><td>Volume not mounted</td><td>Mount the host folder with <code>-v "$PWD:/data"</code> and reference <code>/data/...</code> inside the container.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section reveal" id="faq" aria-labelledby="faq-heading">
+            <div class="section-header">
+                <h2 id="faq-heading">Installation FAQ</h2>
+            </div>
+            <div class="faq-accordion">
+                <details class="faq-item">
+                    <summary>How do I install Tesseract OCR on Windows?</summary>
+                    <div class="faq-content"><p>Download the UB Mannheim installer for Tesseract 5.x, run it, add <code>C:\Program Files\Tesseract-OCR</code> to your PATH, and verify with <code>tesseract --version</code>. You can also use <code>winget</code>, <code>scoop</code> or <code>chocolatey</code>.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I install Tesseract OCR on Ubuntu?</summary>
+                    <div class="faq-content"><p>Run <code>sudo apt update &amp;&amp; sudo apt install tesseract-ocr libtesseract-dev</code>. Enable the <code>universe</code> repository if the package is not found, and install <code>tesseract-ocr-all</code> for every language.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary>Where does Tesseract get installed?</summary>
+                    <div class="faq-content"><p>Windows: <code>C:\Program Files\Tesseract-OCR</code>. macOS Homebrew: <code>/opt/homebrew</code> (Apple Silicon) or <code>/usr/local</code> (Intel). Linux: typically <code>/usr/bin/tesseract</code>, with language data under <code>/usr/share/tesseract-ocr/</code>.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary>Do I need to install anything for Python?</summary>
+                    <div class="faq-content"><p>Yes. The Python wrapper <code>pytesseract</code> calls the Tesseract binary, so install the engine first, then <code>pip install pytesseract pillow</code>. The <a href="/doc/#wrappers">documentation</a> shows a minimal example.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary>Can I install Tesseract without administrator rights?</summary>
+                    <div class="faq-content"><p>Yes. Use <code>scoop</code> or a portable build on Windows, or <code>conda install -c conda-forge tesseract</code> anywhere. These install into user-writable locations.</p></div>
+                </details>
+                <details class="faq-item">
+                    <summary>Is Tesseract free to install and use commercially?</summary>
+                    <div class="faq-content"><p>Yes. Tesseract is released under the Apache 2.0 licence and is free for personal, academic and commercial use.</p></div>
+                </details>
+            </div>
+        </section>
+
+        <section class="section reveal" aria-labelledby="related-heading">
+            <div class="section-header">
+                <h2 id="related-heading">Next steps</h2>
+                <p>Once the engine is installed, learn how to run it.</p>
+            </div>
+            <nav class="related-guides" aria-label="Related guides"><a class="related-card" href="/python/"><strong>Tesseract OCR in Python</strong><span>pytesseract, preprocessing, confidence scores and common errors.</span></a><a class="related-card" href="/pdf/"><strong>OCR PDFs and create searchable PDFs</strong><span>CLI, OCRmyPDF and Python pipelines for scanned PDFs.</span></a><a class="related-card" href="/libraries/"><strong>Libraries &amp; wrappers by language</strong><span>pytesseract, tesseract.js, Tess4J, gosseract and more.</span></a><a class="related-card" href="/ocr-online/"><strong>Free online OCR tool</strong><span>Extract text from images and PDFs in your browser.</span></a></nav>
+        </section>
+    
+
+
+        </article>
+        <aside class="page-rail">
+            <nav class="rail-toc" aria-labelledby="rail-toc-title"><p class="rail-toc-title" id="rail-toc-title">On this page</p><ol data-toc-list></ol></nav>
+            <!-- Ezoic Ad Slot 107: Side rail, floats via Ezoic (sidebar_floating_1) -->
+            <div class="ezoic-ad-wrapper rail-ad" data-ad-min-vw="1200">
+                <div id="ezoic-pub-ad-placeholder-107"></div>
+            </div>
+        </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract OCR</span></div>
+                <p>Independent, tested guides to the open-source Tesseract OCR engine — plus a free online OCR tool.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group"><h4>Developer resources</h4><a href="/install/">Install guide</a><a href="/python/">Python guide</a><a href="/csharp/">C# / .NET guide</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF guide</a><a href="/train/">Train guide</a><a href="/api/">API guide</a></div>
+                <div class="link-group"><h4>Community</h4><a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener">GitHub</a><a href="https://groups.google.com/g/tesseract-ocr" target="_blank" rel="noopener">Forum</a><a href="https://github.com/tesseract-ocr/tesseract/releases" target="_blank" rel="noopener">Releases</a></div>
+            </div>
+        </div>
+        <nav class="footer-pages" aria-label="Site pages">
+            <a href="/">Home</a><a href="/install/">Install</a><a href="/python/">Python</a><a href="/csharp/">C#</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF</a><a href="/train/">Train</a><a href="/api/">API</a><a href="/doc/">Docs</a><a href="/ocr-online/">Online OCR</a><a href="/about/">About</a><a href="/privacy/">Privacy policy</a>
+        </nav>
+        <div class="footer-bottom">
+            <p>Released under the Apache 2.0 License. Maintained by the open source community.</p>
+            <p class="disclaimer" style="margin-top:1rem; font-size:0.75rem; color:var(--text-secondary); opacity:0.8; line-height:1.5;"><strong>Disclaimer:</strong> TesseractOCR.org is an independent, community-driven documentation project and is not affiliated with, endorsed by, or connected to the official Tesseract OCR project or its maintainers.</p>
+        </div>
+    </footer>
+
+    <script src="/script.js?v=3" defer></script>
+</body>
+</html>

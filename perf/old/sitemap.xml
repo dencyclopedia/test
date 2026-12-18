@@ -1,0 +1,2184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tesseractocr.org/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/ocr-online/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/ocr-online/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/ocr-online/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/receipt-photo-to-text-tesseract-ocr-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/doc/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/doc/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/doc/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/doc/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/doc/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/doc/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/doc/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/doc/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/doc/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/doc/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/doc/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/doc/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-psm-11-vs-psm-6-same-receipt-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/about/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/about/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/about/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/about/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/about/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/about/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/about/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/about/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/about/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-history-1985-2026-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/privacy/</loc>
+    <lastmod>2026-10-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/privacy/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/privacy/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/privacy/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/privacy/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/privacy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/privacy/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/install/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/install/</loc>
+    <lastmod>2026-10-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/install/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/install/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/install/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/install/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/install/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/install/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/install/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/install/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/install/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/install/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/install-tesseract-ocr-one-command-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/csharp/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-csharp-dotnet-code-and-output-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/python/</loc>
+    <lastmod>2026-10-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/python/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/python/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/python/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/python/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/python/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/python/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/python/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/python/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/python/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/python/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-image-to-string-3-lines-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/libraries/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/libraries/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/libraries/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/libraries/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/libraries/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/libraries/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/libraries/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/libraries/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/libraries/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/libraries/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/libraries/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/pytesseract-vs-tesseract-js-same-text-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pdf/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/pdf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/pdf/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/pdf/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/pdf/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/pdf/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/pdf/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/pdf/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/pdf/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/pdf/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/pdf/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/scanned-page-to-searchable-pdf-tesseract-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/train/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/train/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/train/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/train/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/train/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/train/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/train/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/train/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/train/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/train/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/train/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesstrain-character-error-rate-0-036-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/es/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/pt/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/de/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/fr/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/it/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/ja/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/zh/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/tr/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://tesseractocr.org/id/api/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://tesseractocr.org/api/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/api/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/api/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/api/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/api/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/api/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/api/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/api/" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/api/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/api/" />
+    <image:image>
+      <image:loc>https://tesseractocr.org/assets/og/tesseract-ocr-rest-api-json-response-16x9.jpg</image:loc>
+    </image:image>
+  </url>
+</urlset>

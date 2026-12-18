@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <link rel="preconnect" href="https://www.ezojs.com">
+    <link rel="preconnect" href="https://ezoicanalytics.com">
+    <link rel="preconnect" href="https://cmp.gatekeeperconsent.com">
+    <link rel="preconnect" href="https://the.gatekeeperconsent.com">
+    <link rel="dns-prefetch" href="https://g.ezoic.net">
+    <link rel="dns-prefetch" href="https://go.ezoic.net">
+    <script data-cfasync="false" src="https://cmp.gatekeeperconsent.com/min.js"></script>
+    <script data-cfasync="false" src="https://the.gatekeeperconsent.com/cmp.min.js"></script>
+    <script>
+        window.ezstandalone = window.ezstandalone || {};
+        ezstandalone.cmd = ezstandalone.cmd || [];
+    </script>
+    <script async src="https://www.ezojs.com/ezoic/sa.min.js"></script>
+    <script async src="https://ezoicanalytics.com/analytics.js"></script>
+<!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8CEH3DE1YK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-8CEH3DE1YK');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesseract OCR — Free Open Source OCR Engine (Download)</title>
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- CORE SEO                                -->
+    <!-- ═══════════════════════════════════════ -->
+    <meta name="description" content="Tesseract is the free, open-source OCR engine for extracting text from images and scanned PDFs in 100+ languages, fully offline. Install guides, CLI, Python and an online demo.">
+    <meta name="author" content="TesseractOCR.org">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+        <link rel="canonical" href="https://tesseractocr.org/" />
+    <link rel="alternate" hreflang="x-default" href="https://tesseractocr.org/" />
+    <link rel="alternate" hreflang="en" href="https://tesseractocr.org/" />
+    <link rel="alternate" hreflang="es" href="https://tesseractocr.org/es/" />
+    <link rel="alternate" hreflang="pt" href="https://tesseractocr.org/pt/" />
+    <link rel="alternate" hreflang="de" href="https://tesseractocr.org/de/" />
+    <link rel="alternate" hreflang="fr" href="https://tesseractocr.org/fr/" />
+    <link rel="alternate" hreflang="it" href="https://tesseractocr.org/it/" />
+    <link rel="alternate" hreflang="ja" href="https://tesseractocr.org/ja/" />
+    <link rel="alternate" hreflang="zh" href="https://tesseractocr.org/zh/" />
+    <link rel="alternate" hreflang="tr" href="https://tesseractocr.org/tr/" />
+    <link rel="alternate" hreflang="id" href="https://tesseractocr.org/id/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Tesseract OCR guides — TesseractOCR.org" href="https://tesseractocr.org/feed.xml">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- FAVICON                                 -->
+    <!-- ═══════════════════════════════════════ -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- PERFORMANCE — PRELOAD                   -->
+    <!-- ═══════════════════════════════════════ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css?v=4">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- OPEN GRAPH / FACEBOOK / LINKEDIN        -->
+    <!-- ═══════════════════════════════════════ -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tesseractocr.org/">
+    <meta property="og:title" content="Tesseract OCR — Free Open Source OCR Engine (Download)">
+    <meta property="og:description" content="Tesseract is the free, open-source OCR engine for extracting text from images and scanned PDFs in 100+ languages, fully offline. Install guides, CLI, Python and an online demo.">
+    <meta property="og:image" content="https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="“Text recognition” in eight scripts (English, Russian, Hindi, Chinese, Arabic, Greek, Japanese, German), each read correctly by Tesseract">
+    <meta property="og:site_name" content="Tesseract OCR">
+    <meta property="og:locale" content="en_US">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- TWITTER / X                             -->
+    <!-- ═══════════════════════════════════════ -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tesseract OCR — Free Open Source OCR Engine (Download)">
+    <meta name="twitter:description" content="Tesseract is the free, open-source OCR engine for extracting text from images and scanned PDFs in 100+ languages, fully offline. Install guides, CLI, Python and an online demo.">
+    <meta name="twitter:image" content="https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg">
+    <meta name="twitter:image:alt" content="“Text recognition” in eight scripts (English, Russian, Hindi, Chinese, Arabic, Greek, Japanese, German), each read correctly by Tesseract">
+
+    <!-- ═══════════════════════════════════════ -->
+    <!-- STRUCTURED DATA (JSON-LD)               -->
+    <!-- ═══════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://tesseractocr.org/#software",
+          "name": "Tesseract OCR",
+          "alternateName": [
+            "Tesseract",
+            "tesseract-ocr"
+          ],
+          "applicationCategory": "DeveloperApplication",
+          "applicationSubCategory": "Optical Character Recognition",
+          "operatingSystem": "Linux, macOS, Windows",
+          "description": "Tesseract is the world's leading free and open-source Optical Character Recognition (OCR) engine. Originally developed at Hewlett-Packard in 1985 and sponsored by Google from 2006–2018, it uses advanced LSTM neural networks to extract text from images and scanned documents with industry-leading accuracy across 100+ languages.",
+          "softwareVersion": "5.5.3",
+          "datePublished": "1985-01-01",
+          "dateModified": "2026-11-17",
+          "url": "https://tesseractocr.org/",
+          "downloadUrl": "https://github.com/tesseract-ocr/tesseract/releases",
+          "sourceCodeRepository": "https://github.com/tesseract-ocr/tesseract",
+          "license": "https://www.apache.org/licenses/LICENSE-2.0",
+          "programmingLanguage": "C++",
+          "featureList": [
+            "100+ language support",
+            "LSTM neural network engine",
+            "Searchable PDF generation",
+            "hOCR, ALTO, TSV output formats",
+            "14 Page Segmentation Modes",
+            "Custom model training via tesstrain",
+            "Python, Node.js, Go wrappers",
+            "WebAssembly browser support",
+            "Offline processing — complete data privacy"
+          ],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "screenshot": "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg",
+          "softwareRequirements": "No special hardware (runs on CPU), Leptonica library required for compilation.",
+          "permissions": "None required (runs entirely offline).",
+          "releaseNotes": "https://github.com/tesseract-ocr/tesseract/releases",
+          "citation": [
+            {
+              "@type": "CreativeWork",
+              "name": "An Overview of the Tesseract OCR Engine",
+              "url": "https://github.com/tesseract-ocr/docs/blob/main/tesseract_overview.pdf"
+            }
+          ],
+          "mentions": [
+            {
+              "@type": "Thing",
+              "name": "Leptonica",
+              "url": "https://en.wikipedia.org/wiki/Leptonica"
+            },
+            {
+              "@type": "Thing",
+              "name": "Long Short-Term Memory (LSTM)",
+              "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+            },
+            {
+              "@type": "Organization",
+              "name": "Hewlett-Packard",
+              "url": "https://en.wikipedia.org/wiki/Hewlett-Packard"
+            },
+            {
+              "@type": "Organization",
+              "name": "Google",
+              "url": "https://en.wikipedia.org/wiki/Google"
+            }
+          ],
+          "image": [
+            "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-16x9.jpg",
+            "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-4x3.jpg",
+            "https://tesseractocr.org/assets/og/tesseract-ocr-reads-8-scripts-1x1.jpg"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://tesseractocr.org/#organization",
+          "name": "TesseractOCR.org",
+          "url": "https://tesseractocr.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://tesseractocr.org/assets/logo-512.png",
+            "width": 512,
+            "height": 512
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://tesseractocr.org/#website",
+          "url": "https://tesseractocr.org/",
+          "name": "Tesseract OCR",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://tesseractocr.org/#organization"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://tesseractocr.org/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What does Tesseract OCR do in real life?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In the software world, Tesseract takes raw images containing text (like scanned invoices, receipts, and old books) and translates the pixels into machine-readable, searchable, and editable text. It is the engine powering thousands of data automation tools, digital archives, and mobile scanning apps worldwide."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Tesseract OCR free to use commercially?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes! Tesseract OCR is 100% free and open-source. It is released under the permissive Apache 2.0 License, allowing you to use it for personal, academic, and commercial production projects without paying any licensing or API fees whatsoever."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Tesseract OCR still good in 2026?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Absolutely. Since the introduction of the deep learning LSTM neural network engine in version 4 (further optimized in version 5), Tesseract remains highly competitive with expensive paid OCR APIs—especially for printed material—while offering the massive benefit of running entirely offline for absolute data privacy. As of 2026, it remains the most reliable open-source solution for global document digitization."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Tesseract OCR considered AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. While older versions (v3) relied on traditional pattern-matching algorithms, modern Tesseract (v4 and v5) is entirely AI-driven. It utilizes Long Short-Term Memory (LSTM) recurrent neural networks, a form of deep learning architecture explicitly designed to handle sequential data like text lines."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the difference between Tesseract v4 and v5?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tesseract 5 offers substantially better performance (speed) than version 4 while retaining the highly accurate LSTM (Long Short-Term Memory) neural network models. Many memory leaks were fixed, and training tools were modernized. Tesseract 5 is the current recommended version for production deployments."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Tesseract include a graphical user interface (GUI)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Tesseract is primarily a C/C++ library and a command-line interface (CLI) program. If you need a graphical user interface, you must use a third-party application built around the Tesseract engine. Popular GUI options include gImageReader and FreeOCR."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Tesseract work in the browser?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Projects like tesseract.js compile the C++ codebase to WebAssembly (WASM), allowing you to run Tesseract's neural net directly inside the user's browser without requiring a backend server — making it ideal for client-side OCR applications."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I train Tesseract OCR on a custom font?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can use the tesstrain repository. It is a Makefile-based wrapper that automates the complex process of generating ground-truth training data, extracting features, and fine-tuning an existing .traineddata model to learn your new glyphs seamlessly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why is Tesseract OCR output gibberish sometimes?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tesseract requires reasonably clean, high-contrast images. If your image is blurry, has low contrast, or contains complex graphical backgrounds, you must preprocess the image (binarization, deskewing) using OpenCV or ImageMagick before passing it to Tesseract."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What image formats does Tesseract OCR support?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tesseract natively supports PNG, JPEG, TIFF, BMP, PNM, GIF, and WebP image formats via the Leptonica image processing library. For best OCR accuracy, use lossless formats such as TIFF or PNG at 300 DPI or higher. JPEG compression can introduce artifacts that reduce recognition accuracy on fine characters."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How accurate is Tesseract OCR?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "On clean, high-resolution scanned documents, Tesseract v5 achieves over 95% character accuracy and frequently exceeds 99% on standard printed text at 300 DPI. Accuracy degrades on low-quality scans, handwriting, stylized fonts, or noisy backgrounds. Image preprocessing (binarization, deskewing, noise removal) can dramatically improve results on difficult inputs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Tesseract OCR work offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Tesseract is a 100% offline, local OCR engine. It processes images entirely on your own machine without sending any data to external servers. This makes it ideal for privacy-sensitive use cases involving medical records, legal documents, or financial data where cloud OCR APIs are not permitted."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Tesseract OCR vs Google Cloud Vision API — which should I use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tesseract OCR is free, open-source, and runs entirely offline — ideal for privacy-critical workflows, high-volume processing without per-call costs, and air-gapped environments. Google Cloud Vision API offers higher out-of-the-box accuracy on complex or low-quality images and handwriting, but charges per API call and requires sending images to Google's servers. Choose Tesseract when cost, privacy, or offline operation matters; choose Vision API when maximum accuracy on diverse inputs is the priority."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I improve Tesseract OCR accuracy?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The single biggest factor in Tesseract accuracy is image quality. Key preprocessing steps: Upscale to 300 DPI or higher — Tesseract performs poorly on small or low-resolution images. Binarize — Convert to grayscale and apply Otsu's thresholding for a clean black-and-white image. Deskew — Correct any rotation or perspective distortion before processing. Remove noise — Apply a median blur or morphological operations to clean up speckles. Choose the correct PSM — Use --psm 6 for uniform blocks, --psm 7 for single lines, etc. Use the right language model — e.g., -l eng+fra for mixed English/French documents. Python libraries like Pillow (PIL) and OpenCV are the standard choices for building image preprocessing pipelines (contrast enhancement, thresholding, noise removal) before passing inputs to Tesseract."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are modern deep-learning alternatives to Tesseract?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "While Tesseract is the de facto open-source standard for classical OCR, modern AI-driven frameworks provide specialized capabilities: PaddleOCR: A deep-learning framework (PP-OCRv6) providing higher accuracy on complex layouts, curved text, non-Latin scripts, and native table structure recognition. Docling: An open-source document conversion engine that converts PDFs, images, and Office documents into clean Markdown and JSON for LLM RAG pipelines while orchestrating underlying OCR backends."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('theme');
+            document.documentElement.setAttribute('data-theme', savedTheme || 'light');
+        })();
+    </script>
+</head>
+<body>
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <div class="bg-glow"></div>
+
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="/" class="logo" aria-label="Tesseract OCR"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract</span></a>
+            <ul class="nav-links" id="nav-links" role="list">
+                <li><a href="/ocr-online/" class="nav-pill-badge">Online OCR ★</a></li>
+                <li><a href="/install/">Install</a></li>
+                <li><a href="/python/">Python</a></li>
+                <li><a href="/libraries/">Libraries</a></li>
+                <li><a href="/pdf/">PDF</a></li>
+                <li><a href="/train/">Train</a></li>
+                <li><a href="/api/">API</a></li>
+                <li><a href="/doc/">Docs</a></li>
+                <li><a href="/about/">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-dropdown" aria-label="Select language">
+                    <button class="lang-dropdown-btn" aria-haspopup="true" aria-expanded="false" aria-label="Change language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg><span>EN</span></button>
+                    <div class="lang-dropdown-menu" role="menu">
+                        <a href="/" class="lang-dropdown-item active" role="menuitem"><span class="lang-flag">🇺🇸</span> English</a>
+                        <a href="/es/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇪🇸</span> Español</a>
+                        <a href="/pt/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇧🇷</span> Português</a>
+                        <a href="/de/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇩🇪</span> Deutsch</a>
+                        <a href="/fr/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇫🇷</span> Français</a>
+                        <a href="/it/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇹</span> Italiano</a>
+                        <a href="/ja/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇯🇵</span> 日本語</a>
+                        <a href="/zh/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇨🇳</span> 简体中文</a>
+                        <a href="/tr/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇹🇷</span> Türkçe</a>
+                        <a href="/id/" class="lang-dropdown-item" role="menuitem"><span class="lang-flag">🇮🇩</span> Bahasa Indonesia</a>
+                    </div>
+                </div>
+                <a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></button>
+                <button class="nav-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="badge">Tesseract 5.5.3 — latest stable</div>
+            <h1 class="hero-title">
+                The world's best free<br>
+                <span>OCR engine.</span>
+            </h1>
+            <p class="hero-subtitle">
+                <strong>Tesseract OCR is the industry-standard free, open-source Optical Character Recognition engine.</strong> It uses LSTM neural networks to read text from images and scanned documents in 100+ languages — typically above 99% character accuracy on clean, printed pages. It runs fully offline, so your documents never leave your machine.
+            </p>
+            <div class="hero-cta" style="flex-wrap: wrap;">
+                <a href="/ocr-online/" class="btn btn-primary" aria-label="Try Tesseract Online OCR Demo">
+                    Try Online OCR Demo
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                </a>
+                <button class="btn btn-secondary" onclick="document.getElementById('install').scrollIntoView()" aria-label="Install and download Tesseract OCR">
+                    Install / Download
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                </button>
+                <a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" aria-label="View Tesseract OCR on GitHub">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="margin-right: 6px; margin-bottom: -3px;"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    GitHub
+                </a>
+                <a href="/doc/" class="btn btn-secondary" aria-label="Read the Tesseract OCR documentation">
+                    Docs
+                </a>
+            </div>
+            
+            <!-- Social Proof -->
+            <div class="social-proof">
+                <p>Originally developed at HP (1985), sponsored by Google (2006&ndash;2018). Trusted by academia, enterprises, and open source developers globally.</p>
+                <div class="proof-logos" aria-label="Organizations that use Tesseract OCR">
+                    <span>Google</span>
+                    <span>Hewlett-Packard</span>
+                    <span>Ubuntu</span>
+                    <span>Debian</span>
+                    <span>Python</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- E-E-A-T Stats Section: Authority + Trust Signals -->
+        <section class="section stats-section" id="stats" aria-label="Tesseract OCR key statistics">
+            <div class="stats-grid reveal">
+                <div class="stat-item">
+                    <div class="stat-number">60<span>k+</span></div>
+                    <div class="stat-label">GitHub Stars</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100<span>+</span></div>
+                    <div class="stat-label">Languages Supported</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">40<span>yrs</span></div>
+                    <div class="stat-label">Proven Heritage</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99<span>%</span></div>
+                    <div class="stat-label">Accuracy on clean print</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">&#36;0</div>
+                    <div class="stat-label">Cost — Forever Free</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ezoic Ad Slot 111: Below Hero Stats (mid_content, used as the top slot on homepages) -->
+        <div class="ezoic-ad-wrapper ad-top">
+            <div id="ezoic-pub-ad-placeholder-111"></div>
+        </div>
+
+        <section class="section" id="usage">
+            <div class="terminal-container reveal ezoic-noad no-ads">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="terminal-title">tesseract_demo.sh</div>
+                    <div class="terminal-actions">
+                        <button class="copy-btn" data-target="terminal-body">Copy</button>
+                    </div>
+                </div>
+                <div class="terminal-body" id="terminal-body" aria-live="polite">
+                    <p class="command"><span class="prompt">$</span> # Extract text from a scanned document</p>
+                    <p class="command"><span class="prompt">$</span> tesseract document.tiff outputbase -l eng --psm 3</p>
+                    <p class="output blink-output">Tesseract Open Source OCR Engine v5.5.3 with Leptonica</p>
+                    <p class="output blink-output">Page 1</p>
+                    <p class="output blink-output">Estimating resolution as 300</p>
+                    <br>
+                    <p class="command"><span class="prompt">$</span> cat outputbase.txt</p>
+                    <p class="output typing-effect">The quick brown fox jumps over the lazy dog.
+Every word is now searchable, selectable text.</p>
+                    <span class="cursor"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explainer video (Humix / open.video) -->
+        <section class="section video-section" id="video" aria-labelledby="video-heading">
+            <div class="section-header"><h2 id="video-heading">Video: Tesseract quick start in 2 minutes</h2><p>Install it on Windows, macOS or Linux, run your first OCR, add a language and save a searchable PDF.</p></div>
+            <figure class="video-embed">
+                <div class="video-frame"><script data-ezscrex="false" data-cfasync="false">(window.openVideoPlayers = window.openVideoPlayers || []).push({target: document.currentScript, videoID: 'J9gHPC_bbPu'});</script></div>
+                <figcaption>1:51 · English narration with on-screen captions</figcaption>
+            </figure>
+            <script async data-ezscrex="false" data-cfasync="false" src="https://open.video/video.js"></script>
+            <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Tesseract OCR Quick Start: Install, First OCR & Languages in 2 Min", "description": "From zero to text in two minutes: install Tesseract on Windows (winget or the UB Mannheim installer), macOS (Homebrew) or Linux (apt), run your first OCR, add a language from the language finder on tesseractocr.org (see how -l deu fixes “Strafe fihrt tiber”), save searchable PDFs, TSV and hOCR, and the two fixes for poor results: 300 DPI and the right --psm.", "thumbnailUrl": ["https://video-meta.open.video/poster/bRwOkdy63cga/t1792559881_poster.005.jpg"], "uploadDate": "2026-10-21T05:16:46+00:00", "duration": "PT1M51S", "embedUrl": "https://open.video/embed?contentId=J9gHPC_bbPu", "inLanguage": "en", "publisher": {"@type": "Organization", "@id": "https://tesseractocr.org/#organization", "name": "TesseractOCR.org", "url": "https://tesseractocr.org/"}}</script>
+        </section>
+
+
+        <!-- High-level workflow -->
+        <section class="section workflow-section" id="workflow">
+            <div class="section-header reveal">
+                <h2>Three Steps to Structured Data.</h2>
+                <p>Integrate Tesseract into your pipeline to turn arbitrary image data into structured text and searchable PDFs instantly.</p>
+            </div>
+            <div class="workflow-steps reveal delay-1">
+                <div class="step">
+                    <div class="step-num">01</div>
+                    <h3>Provide Image</h3>
+                    <p>Pass TIFF, JPEG, PNG, or WebP inputs. Tesseract leverages Leptonica for robust image processing, binarization, and scaling.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">02</div>
+                    <h3>Layout Analysis</h3>
+                    <p>The engine segments the page into blocks of text, lines, and words. Choose from 14 Page Segmentation Modes (PSM) for perfect targeting.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">03</div>
+                    <h3>Execute LSTM</h3>
+                    <p>Neural networks evaluate the character lines continuously. Tesseract supports various output formats: plain text, hOCR (HTML), standard PDF, invisible-text-only PDF, TSV, ALTO, and PAGE.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Web App Promo Callout -->
+        <div class="web-tool-callout reveal">
+            <div>
+                <span class="callout-badge">Browser Demo</span>
+                <h3>Test Tesseract Online — No Installation Required</h3>
+                <p>Convert scanned images to editable text and searchable PDFs instantly inside your web browser. 100% private.</p>
+            </div>
+            <a href="/ocr-online/" class="btn btn-primary">Try Online Converter &rarr;</a>
+        </div>
+
+
+        <!-- Installation Guide -->
+        <!-- Installation Guide (summary — full guide at /install/) -->
+        <section class="section install-section" id="install">
+            <div class="section-header reveal">
+                <h2>📥 How to install Tesseract OCR</h2>
+                <p>Install the engine on Windows, macOS, Linux, WSL2, Docker or Conda, add language data, and verify it works — in the full step-by-step guide.</p>
+            </div>
+            <div class="hero-cta" style="justify-content:center; flex-wrap:wrap;">
+                <a href="/install/" class="btn btn-primary">Full installation guide →</a>
+                <a href="/install/#windows" class="btn btn-secondary">Windows</a>
+                <a href="/install/#macos" class="btn btn-secondary">macOS</a>
+                <a href="/install/#linux" class="btn btn-secondary">Linux</a>
+                <a href="/install/#docker" class="btn btn-secondary">Docker</a>
+            </div>
+        </section>
+
+        <!-- Quick Command Cheatsheet -->
+        <section class="section cheatsheet-section" id="cheatsheet" aria-labelledby="cheatsheet-heading">
+            <div class="section-header reveal">
+                <h2 id="cheatsheet-heading">⚡ Quick Command Cheatsheet</h2>
+                <p>The most frequently used Tesseract CLI commands for daily OCR tasks.</p>
+            </div>
+            
+            <div class="cheatsheet-grid reveal delay-1">
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>Basic Text Extraction</h3>
+                        <button class="copy-btn" data-target="cmd-basic">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Extract text from an image to a plain <code>.txt</code> file.</p>
+                    <div class="cheat-code" id="cmd-basic">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract image.png output</span>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>Specify Language</h3>
+                        <button class="copy-btn" data-target="cmd-lang">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Use the <code>-l</code> flag for a specific language (e.g., German).</p>
+                    <div class="cheat-code" id="cmd-lang">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract image.png output -l deu</span>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>Multiple Languages</h3>
+                        <button class="copy-btn" data-target="cmd-multi">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Combine languages with a <code>+</code> sign for mixed-language documents.</p>
+                    <div class="cheat-code" id="cmd-multi">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract image.png output -l eng+fra</span>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>Output as PDF</h3>
+                        <button class="copy-btn" data-target="cmd-pdf">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Generate a searchable PDF with invisible selectable text.</p>
+                    <div class="cheat-code" id="cmd-pdf">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract image.png output pdf</span>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>Extract Bounding Boxes (hOCR)</h3>
+                        <button class="copy-btn" data-target="cmd-hocr">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Get exact coordinates of every recognized word in HTML structure.</p>
+                    <div class="cheat-code" id="cmd-hocr">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract image.png output hocr</span>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>Custom Layout Analysis</h3>
+                        <button class="copy-btn" data-target="cmd-psm">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Assume a single uniform block of text using <code>--psm 6</code>.</p>
+                    <div class="cheat-code" id="cmd-psm">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract image.png output --psm 6</span>
+                    </div>
+                </div>
+                
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>List Available Languages</h3>
+                        <button class="copy-btn" data-target="cmd-list">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Show all downloaded language models available on your system.</p>
+                    <div class="cheat-code" id="cmd-list">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract --list-langs</span>
+                    </div>
+                </div>
+
+                <div class="cheat-card">
+                    <div class="cheat-header">
+                        <h3>Extract to TSV (Spreadsheet)</h3>
+                        <button class="copy-btn" data-target="cmd-tsv">Copy</button>
+                    </div>
+                    <p class="cheat-desc">Export detailed word-by-word data and confidence scores.</p>
+                    <div class="cheat-code" id="cmd-tsv">
+                        <span class="prompt" aria-hidden="true">$</span> <span class="cmd-text">tesseract image.png output tsv</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Detailed Features Grid (Paperclip logic) -->
+        <section class="section" id="features">
+            <div class="section-header reveal">
+                <h2>A complete documentation engine.</h2>
+                <p>Don't just extract characters. Extract context, layout, formatting, and high-fidelity representations of physical documents.</p>
+            </div>
+            <div class="bento-grid-compact">
+                <!-- Row 1 -->
+                <article class="bento reveal">
+                    <div class="badge" style="margin-bottom: 1rem; background: rgba(59, 130, 246, 0.1); color: var(--neon-blue);">Core Engine Architecture</div>
+                    <h3>Deep Learning with LSTM</h3>
+                    <p><strong>Modern Tesseract (v5+) uses Long Short-Term Memory (LSTM) recurrent neural networks to achieve state-of-the-art OCR accuracy.</strong> Unlike traditional pattern matching, this sequence-to-sequence architecture treats text lines as continuous data, allowing the engine to "understand" context and drastically reduce recognition errors in complex documents.</p>
+                </article>
+                <article class="bento reveal delay-1">
+                    <h3>100+ OCR Languages</h3>
+                    <p>Drop-in models available for Latin, Cyrillic, Arabic, CJK, and Indic scripts. Instantly switch between languages or use multiple concurrently natively.</p>
+                </article>
+
+                <!-- Row 2 -->
+                <article class="bento reveal">
+                    <h3>Searchable PDF Generation</h3>
+                    <p>Feed a massive batch of unsearchable TIFs or JPEGs directly into Tesseract and receive a fully bundled, searchable PDF document with the invisible text perfectly overlaid on top of the original images. One command. Unlimited scaling.</p>
+                </article>
+                <article class="bento reveal delay-2">
+                    <h3>Bring Your Own Data</h3>
+                    <p>Fine-tune the neural net on custom fonts or historical manuscripts. The <code>tesstrain</code> repo makes it simple to compile your own <code>.traineddata</code> models.</p>
+                </article>
+
+                <!-- Row 3 -->
+                <article class="bento reveal">
+                    <h3>Engine Modes (OEM)</h3>
+                    <p>Toggle between the legacy engine, the fast neural network, or combine both for maximum accuracy on tricky legacy documentation. Modern Tesseract allows switching engines mid-stream to optimize for different document types.</p>
+                </article>
+                <article class="bento reveal delay-1">
+                    <h3>Layout Introspection</h3>
+                    <p>Export in hOCR or ALTO formats. Get exact bounding boxes, font size estimations, baseline geometry, and confidence scores for every single word.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Performance Benchmarks Section (GEO Optimization: Evidence & Data) -->
+        <section class="section" id="benchmarks">
+            <div class="section-header reveal">
+                <h2>Performance & Accuracy Benchmarks.</h2>
+                <p>Empirical data demonstrating Tesseract v5's capabilities across varying image qualities and resolutions.</p>
+            </div>
+            <div class="table-wrapper reveal delay-1">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Input DPI</th>
+                            <th>Character Accuracy</th>
+                            <th>Processing Speed</th>
+                            <th>Recommended Use</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>150 DPI</td>
+                            <td>~85–90%</td>
+                            <td>Fast</td>
+                            <td>Draft/Preview only</td>
+                        </tr>
+                        <tr>
+                            <td><strong>300 DPI</strong></td>
+                            <td><strong>~98–99%</strong></td>
+                            <td>Optimal</td>
+                            <td><strong>Standard Documents</strong></td>
+                        </tr>
+                        <tr>
+                            <td>600 DPI</td>
+                            <td>~99%</td>
+                            <td>Slow</td>
+                            <td>High-fidelity Archiving</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="table-wrapper reveal delay-1" style="margin-top: 2rem;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr><th>Language</th><th>Typical accuracy (300 DPI)</th><th>Notes</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>English (Latin script)</td><td>~99%</td><td>Best-resourced; clean print is near-perfect</td></tr>
+                        <tr><td>Spanish / Portuguese / German / French / Italian</td><td>~97–99%</td><td>Accents and diacritics need the right model</td></tr>
+                        <tr><td>Russian / Cyrillic</td><td>~96–98%</td><td>Strong LSTM models available</td></tr>
+                        <tr><td>Chinese / Japanese / Korean</td><td>~92–97%</td><td>Large character sets; layout matters</td></tr>
+                        <tr><td>Arabic / Devanagari</td><td>~90–96%</td><td>Shaping and ligatures affect results</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="table-wrapper reveal delay-2" style="margin-top: 2rem;">
+                <table class="comparison-table">
+                    <thead>
+                        <tr><th>Engine</th><th>License</th><th>Strengths</th><th>Trade-offs</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>Tesseract 5</strong></td><td>Apache 2.0</td><td>100+ languages, CPU-friendly, fully offline, tunable, huge ecosystem</td><td>Weaker on handwriting and very noisy scans</td></tr>
+                        <tr><td><strong>EasyOCR</strong></td><td>Apache 2.0</td><td>Deep-learning accuracy, 80+ languages, easy Python API</td><td>GPU-heavy, slower on CPU, fewer tuning controls</td></tr>
+                        <tr><td><strong>PaddleOCR</strong></td><td>Apache 2.0</td><td>Strong layout/table analysis, good on hard scans</td><td>Larger dependency stack, PaddlePaddle runtime</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="lang-tip reveal" style="margin-top: 2rem;"><p><strong>About these numbers:</strong> they are approximate, typical figures for clean, printed black-on-white text with the standard LSTM models — not a formal benchmark. Real results depend on scan quality, fonts, layout and language. Measure on your own documents (see <a href="/python/#testing">how to measure accuracy</a>) and read the <a href="https://github.com/tesseract-ocr/tesseract/wiki/Testing-and-Accuracy" target="_blank" rel="noopener noreferrer">project's testing notes</a>.</p></div>
+        </section>
+
+        <!-- Ezoic Ad Slot 110: Post-Installation Divider (under_second_paragraph) -->
+        <div class="ezoic-ad-wrapper">
+            <div id="ezoic-pub-ad-placeholder-110"></div>
+        </div>
+
+        <!-- Academic Authority -->
+        <section class="section reveal" id="academic">
+            <div class="split-section">
+                <div class="split-content">
+                    <h3>Built on Decades of Research.</h3>
+                    <p>Tesseract is not just a tool; it's a milestone in computational linguistics. Its development is documented in decades of peer-reviewed research that forms the foundation of modern AI-driven text recognition.</p>
+                </div>
+                <div class="split-visual">
+                    <ul class="feature-list" style="list-style: none; padding: 0;">
+                        <li style="display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 2rem;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 24px; height: 24px; flex-shrink: 0; color: var(--neon-blue);"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                            <span style="font-size: 0.95rem; line-height: 1.6;"><strong>Ray Smith (2007):</strong> <a href="https://github.com/tesseract-ocr/docs/blob/main/tesseract_overview.pdf" target="_blank" rel="noopener noreferrer" style="color: var(--text-primary); text-decoration: underline; text-underline-offset: 4px;">"An Overview of the Tesseract OCR Engine"</a> — The defining paper on the engine's layout and word analysis logic.</span>
+                        </li>
+                        <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 24px; height: 24px; flex-shrink: 0; color: var(--neon-blue);"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                            <span style="font-size: 0.95rem; line-height: 1.6;"><strong>Ray Smith (1994):</strong> <a href="https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.26.1517&rep=rep1&type=pdf" target="_blank" rel="noopener noreferrer" style="color: var(--text-primary); text-decoration: underline; text-underline-offset: 4px;">"A Comparison of Tesseract and Other OCR Systems"</a> — Historic benchmark study of early-stage Tesseract performance.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Practical Use Cases -->
+        <section class="section use-cases-section" id="use-cases">
+            <div class="section-header reveal">
+                <h2>Real-world automation.</h2>
+                <p>Tesseract doesn't just read words, it enables completely autonomous data pipelines across massive global industries.</p>
+            </div>
+            
+            <div class="use-cases-grid">
+                <!-- Use Case 1 -->
+                <div class="use-case-card reveal delay-1">
+                    <div class="uc-visual">
+                        <div class="receipt">
+                            <div class="r-line" style="width:60%"></div>
+                            <div class="r-line" style="width:40%"></div>
+                            <div class="r-total">$42.50</div>
+                        </div>
+                        <div class="json-output">{ "total": 42.50 }</div>
+                    </div>
+                    <h3>FinTech Expense Automation</h3>
+                    <p>Integrate Tesseract into FinTech apps to instantly extract totals, dates, and line items from smartphone photos of user receipts.</p>
+                </div>
+
+                <!-- Use Case 2 -->
+                <div class="use-case-card reveal delay-2">
+                    <div class="uc-visual" style="flex-direction: column;">
+                        <div class="license-plate">
+                            <span class="l-text">XYZ-1234</span>
+                            <div class="plate-scanner"></div>
+                        </div>
+                    </div>
+                    <h3>Smart City Vehicle Recognition</h3>
+                    <p>Power open-source ANPR (Automatic Number Plate Recognition) for intelligent parking systems or smart city traffic monitoring.</p>
+                </div>
+
+                <!-- Use Case 3 -->
+                <div class="use-case-card reveal delay-1">
+                    <div class="uc-visual">
+                        <div class="id-card">
+                            <div class="id-photo"></div>
+                            <div class="id-details">
+                                <div class="id-line" style="width: 80%"></div>
+                                <div class="id-line" style="width: 50%"></div>
+                                <div class="id-line" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3>KYC & Onboarding</h3>
+                    <p>Streamline user verification pipelines by programmatically extracting names and IDs from passports and licenses.</p>
+                </div>
+
+                <!-- Use Case 4 -->
+                <div class="use-case-card reveal delay-2">
+                    <div class="uc-visual">
+                        <div class="doc-stack">
+                            <div class="doc doc-3"></div>
+                            <div class="doc doc-2"></div>
+                            <div class="doc doc-1">PDF</div>
+                        </div>
+                    </div>
+                    <h3>Mass Digitization</h3>
+                    <p>Convert millions of unsearchable library archives or corporate TIFFs into perfectly searchable, bundled digital PDFs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════ -->
+        <!-- LANGUAGE SUPPORT SECTION                -->
+        <!-- SEO target: "tesseract arabic/hindi/..." -->
+        <!-- ═══════════════════════════════════════ -->
+        <section class="section languages-section" id="languages" aria-labelledby="lang-heading">
+            <div class="section-header reveal">
+                <h2 id="lang-heading">Tesseract OCR Languages Support</h2>
+                <p>Tesseract supports over 100 languages and scripts out of the box. Search for your language below and get the direct <code>.traineddata</code> model download link.</p>
+            <p class="context-link"><a href="/install/#languages">How to install language data →</a></p></div>
+
+            <!-- Search + Filter Controls -->
+            <div class="lang-controls reveal">
+                <div class="lang-search-wrapper">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="search" id="lang-search" placeholder="Search a language — e.g. Arabic, Hindi, Japanese, Russian..." autocomplete="off" aria-label="Search Tesseract OCR supported languages">
+                </div>
+                <div class="lang-filters" role="group" aria-label="Filter by script family">
+                    <button class="lang-filter active" data-filter="all">All Scripts</button>
+                    <button class="lang-filter" data-filter="latin">Latin</button>
+                    <button class="lang-filter" data-filter="cjk">CJK</button>
+                    <button class="lang-filter" data-filter="arabic">Arabic / RTL</button>
+                    <button class="lang-filter" data-filter="cyrillic">Cyrillic</button>
+                    <button class="lang-filter" data-filter="indic">Indic</button>
+                    <button class="lang-filter" data-filter="other">Other Scripts</button>
+                </div>
+            </div>
+
+            <p class="lang-count" id="lang-count" aria-live="polite"></p>
+
+            <!-- Language Card Grid — ALL cards stay in DOM for SEO (overflow-hidden, not display:none) -->
+            <div class="lang-grid-wrapper" id="lang-grid-wrapper">
+                <div class="lang-grid" id="lang-grid" role="list" aria-label="Tesseract OCR supported languages"></div>
+                <div class="lang-grid-fade" id="lang-grid-fade" aria-hidden="true"></div>
+            </div>
+
+            <!-- Show More / Show Fewer toggle -->
+            <div class="lang-toggle-row" id="lang-toggle-row">
+                <button class="lang-show-more" id="lang-show-more" aria-expanded="false" aria-controls="lang-grid-wrapper">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    <span id="lang-show-more-text">Show all languages</span>
+                </button>
+            </div>
+
+            <!-- Usage tip -->
+            <div class="lang-tip reveal">
+                <strong>Usage:</strong> After downloading, place the <code>.traineddata</code> file in your <code>TESSDATA_PREFIX</code> directory, then run:
+                <code style="display:block; margin-top:0.5rem;">tesseract image.png output -l ara</code>
+                For multiple languages simultaneously:
+                <code style="display:block; margin-top:0.5rem;">tesseract image.png output -l eng+hin+fra</code>
+            </div>
+        </section>
+
+        <!-- Ezoic Ad Slot 112: Pre-GUI Tools Divider (long_content) -->
+        <div class="ezoic-ad-wrapper">
+            <div id="ezoic-pub-ad-placeholder-112"></div>
+        </div>
+
+         <!-- GUI Wrappers -->
+         <section class="section gui-section" id="gui-wrappers" aria-labelledby="gui-heading">
+             <div class="section-header reveal">
+                 <h2 id="gui-heading">Tesseract GUI Frontends</h2>
+                 <p>Tesseract operates strictly via the command line. However, the open-source community has built excellent <strong>tesseract gui</strong> applications powered by the engine for users who prefer graphical interfaces.</p>
+             </div>
+             
+             <div class="table-wrapper reveal delay-1">
+                 <table class="comparison-table" aria-label="Comparison of Tesseract GUI Wrappers">
+                     <thead>
+                         <tr>
+                             <th>Application</th>
+                             <th>Platform</th>
+                             <th>Price</th>
+                             <th>Best Used For</th>
+                         </tr>
+                     </thead>
+                     <tbody>
+                         <tr>
+                             <td><strong><a href="https://github.com/manisandro/gImageReader" target="_blank" rel="noopener">gImageReader</a></strong></td>
+                             <td>Windows, Linux</td>
+                             <td><span class="badge free">Free</span></td>
+                             <td>Comprehensive document processing and manual layout management</td>
+                         </tr>
+                         <tr>
+                             <td><strong><a href="https://sourceforge.net/projects/capture2text/" target="_blank" rel="noopener">Capture2Text</a></strong></td>
+                             <td>Windows</td>
+                             <td><span class="badge free">Free</span></td>
+                             <td>Lightning-fast screen capture OCR with keyboard shortcuts</td>
+                         </tr>
+                         <tr>
+                             <td><strong><a href="https://www.naps2.com/" target="_blank" rel="noopener">NAPS2</a></strong></td>
+                             <td>Windows, Mac, Linux</td>
+                             <td><span class="badge free">Free</span></td>
+                             <td>All-in-one document scanning, organizing, and OCR PDF creation</td>
+                         </tr>
+                         <tr>
+                             <td><strong><a href="http://www.paperfile.net/" target="_blank" rel="noopener">FreeOCR</a></strong></td>
+                             <td>Windows</td>
+                             <td><span class="badge free">Free</span></td>
+                             <td>Beginners needing a classic, straightforward desktop utility</td>
+                         </tr>
+                         <tr>
+                             <td><strong><a href="https://github.com/tesseract-gui/tesseract-gui" target="_blank" rel="noopener">Tesseract-UI</a> / <a href="https://dynobo.github.io/normcap/" target="_blank" rel="noopener">Normcap</a></strong></td>
+                             <td>Mac, Windows, Linux</td>
+                             <td><span class="badge free">Free</span></td>
+                             <td>Simple drag-and-drop file processing and cross-platform screen grabbing</td>
+                         </tr>
+                     </tbody>
+                 </table>
+             </div>
+             <div class="gui-note reveal delay-1">
+                 <em>Note: Tesseract accuracy depends entirely on the version of the engine installed beneath these wrappers. It is always recommended to use wrappers supporting Tesseract v5.</em>
+             </div>
+         </section>
+
+
+        <!-- Split Sections (Deep Dive) -->
+        <section class="section split-section" id="deep-dive">
+            <div class="split-content reveal">
+                <h2>Page Segmentation Modes (PSM)</h2>
+                <p>Tesseract doesn't force a one-size-fits-all approach. Documents are messy. That's why Tesseract exposes 14 different Page Segmentation Modes.</p>
+                <ul class="feature-list">
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"></path></svg> <strong>PSM 3:</strong> Fully automatic page segmentation, but no OSD. (Default)</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"></path></svg> <strong>PSM 6:</strong> Assume a single uniform block of text. Great for books.</li>
+                    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"></path></svg> <strong>PSM 11:</strong> Sparse text. Find as much text as possible in no particular order.</li>
+                </ul>
+            </div>
+            <div class="split-visual reveal delay-1">
+                <div class="mock-ui">
+                    <div class="scanner-line"></div>
+                    <div class="mock-line" style="width: 80%"></div>
+                    <div class="mock-line" style="width: 90%"></div>
+                    <div class="mock-line" style="width: 70%"></div>
+                    <br>
+                    <div class="mock-line" style="width: 40%"></div>
+                    <div class="mock-box">[ OCR REGION BOUNDING BOX ]</div>
+                </div>
+            </div>
+            <p class="context-link"><a href="/doc/#psm">Full PSM &amp; OEM reference →</a></p>
+        </section>
+
+        <section class="section split-section reverse">
+            <div class="split-visual reveal">
+                <div class="terminal-container ezoic-noad no-ads" style="width: 100%; box-shadow: 0 10px 40px rgba(0,0,0,0.4);">
+                    <div class="terminal-header">
+                        <div style="display:flex;">
+                            <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                        </div>
+                        <div class="terminal-title">pipeline.py</div>
+                        <div class="terminal-actions">
+                            <button class="copy-btn" data-target="python-code">Copy</button>
+                        </div>
+                    </div>
+                    <div class="terminal-body" id="python-code-body" style="padding: 1.5rem; background: #000; text-align: left; overflow-x: auto;">
+                        <pre id="python-code" style="margin: 0;"><code class="cmd-text" style="font-family: var(--font-mono); font-size: 0.85rem; line-height: 1.8; color: #c9d1d9;"><span style="color: #ff7b72">import</span> pytesseract
+<span style="color: #ff7b72">from</span> PIL <span style="color: #ff7b72">import</span> Image
+
+<span style="color: #ff7b72">def</span> <span style="color: #d2a8ff">extract_document</span>(path):
+    img = Image.open(path)
+    <span style="color: #ff7b72">return</span> pytesseract.image_to_string(img)
+
+<span style="color: #79c0ff">target_text</span> = extract_document(<span style="color: #a5d6ff">'receipt.jpg'</span>)
+<span style="color: #d2a8ff">print</span>(target_text)</code></pre>
+                    </div>
+                </div>
+            </div>
+            <div class="split-content reveal delay-1">
+                <h2>Tesseract OCR Python Integration</h2>
+                <p>Run Tesseract from Python with <code>pytesseract</code> — a thin wrapper over the engine. Install the engine, then <code>pip install pytesseract pillow</code>.</p>
+                <p><a href="/python/" style="color: var(--neon-blue); font-weight: 600;">→ Full Tesseract OCR Python guide</a></p>
+                <p><a href="/csharp/" style="color: var(--neon-blue); font-weight: 600;">→ Tesseract OCR in C# and .NET</a></p>
+            </div>
+        </section>
+
+        <!-- Why Tesseract -->
+        <section class="section text-heavy reveal">
+            <div class="section-header text-left">
+                <h2>Why Tesseract is special.</h2>
+                <p>Tesseract handles the hard orchestration of pixel-to-text reliably.</p>
+            </div>
+            <div class="why-grid">
+                <div>
+                    <h4>100% Free and Open.</h4>
+                    <p>No tokens, no API keys, no vendor lock-in. Process 1 page or 10 million pages at zero cost.</p>
+                </div>
+                <div>
+                    <h4>Offline by Default.</h4>
+                    <p>Absolute privacy. Your images never leave your server. Perfect for medical, legal, and financial PII.</p>
+                </div>
+                <div>
+                    <h4>Leptonica Powered.</h4>
+                    <p>Built-in integration with the Leptonica image processing library allows for implicit thresholding, scaling, and noise removal.</p>
+                </div>
+                <div>
+                    <h4>Continuous Evolution.</h4>
+                    <p>Originally developed at HP in 1985, open-sourced in 2005, and significantly upgraded by Google until 2017. Currently maintained by Stefan Weil and Zdenko Podobny, honoring the legacy of Ray Smith.</p>
+                </div>
+                <div>
+                    <h4>Hardware Agnostic.</h4>
+                    <p>Runs perfectly on a Raspberry Pi, a standard web server, or high-end multicore clusters via OpenMP parallelization.</p>
+                </div>
+                <div>
+                    <h4>Direction/Script Aware.</h4>
+                    <p>Automatically detects orientation and script type (OSD mode), adjusting its parsers internally without human intervention.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FAQ -->
+        <section class="section" id="faq" aria-labelledby="faq-heading">
+            <div class="section-header reveal">
+                <h2 id="faq-heading">Frequently asked questions about Tesseract OCR.</h2>
+            </div>
+            <div class="faq-accordion reveal delay-1">
+
+                <details class="faq-item">
+                    <summary>What does Tesseract OCR do in real life?</summary>
+                    <div class="faq-content">
+                        <p>In the software world, Tesseract takes raw images containing text (like scanned invoices, receipts, and old books) and translates the pixels into machine-readable, searchable, and editable text. It is the engine powering thousands of data automation tools, digital archives, and mobile scanning apps worldwide.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is Tesseract OCR free to use commercially?</summary>
+                    <div class="faq-content">
+                        <p>Yes! Tesseract OCR is 100% free and open-source. It is released under the permissive Apache 2.0 License, allowing you to use it for personal, academic, and commercial production projects without paying any licensing or API fees whatsoever.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is Tesseract OCR still good in 2026?</summary>
+                    <div class="faq-content">
+                        <p>Absolutely. Since the introduction of the deep learning LSTM neural network engine in version 4 (further optimized in version 5), Tesseract remains highly competitive with expensive paid OCR APIs&mdash;especially for printed material&mdash;while offering the massive benefit of running entirely offline for absolute data privacy. As of 2026, it remains the most reliable open-source solution for global document digitization.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Is Tesseract OCR considered AI?</summary>
+                    <div class="faq-content">
+                        <p>Yes. While older versions (v3) relied on traditional pattern-matching algorithms, modern Tesseract (v4 and v5) is entirely AI-driven. It utilizes Long Short-Term Memory (LSTM) recurrent neural networks, a form of deep learning architecture explicitly designed to handle sequential data like text lines.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What is the difference between Tesseract v4 and v5?</summary>
+                    <div class="faq-content">
+                        <p>Tesseract 5 offers substantially better performance (speed) than version 4 while retaining the highly accurate LSTM (Long Short-Term Memory) neural network models. Many memory leaks were fixed, and training tools were modernized. Tesseract 5 is the current recommended version for production deployments.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does Tesseract include a graphical user interface (GUI)?</summary>
+                    <div class="faq-content">
+                        <p>No. Tesseract is primarily a C/C++ library and a command-line interface (CLI) program. If you need a graphical user interface, you must use a third-party application built around the Tesseract engine. Popular GUI options include gImageReader and FreeOCR.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does Tesseract work in the browser?</summary>
+                    <div class="faq-content">
+                        <p>Yes. Projects like <code>tesseract.js</code> compile the C++ codebase to WebAssembly (WASM), allowing you to run Tesseract's neural net directly inside the user's browser without requiring a backend server &mdash; making it ideal for client-side OCR applications.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How do I train Tesseract OCR on a custom font?</summary>
+                    <div class="faq-content">
+                        <p>You can use the <code>tesstrain</code> repository. It is a Makefile-based wrapper that automates the complex process of generating ground-truth training data, extracting features, and fine-tuning an existing <code>.traineddata</code> model to learn your new glyphs seamlessly.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Why is Tesseract OCR output gibberish sometimes?</summary>
+                    <div class="faq-content">
+                        <p>Tesseract requires reasonably clean, high-contrast images. If your image is blurry, has low contrast, or contains complex graphical backgrounds, you must preprocess the image (binarization, deskewing) using OpenCV or ImageMagick before passing it to Tesseract.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What image formats does Tesseract OCR support?</summary>
+                    <div class="faq-content">
+                        <p>Tesseract natively supports <strong>PNG, JPEG, TIFF, BMP, PNM, GIF, and WebP</strong> image formats via the Leptonica image processing library. For best OCR accuracy, use lossless formats such as TIFF or PNG at 300 DPI or higher. JPEG compression can introduce artifacts that reduce recognition accuracy on fine characters.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How accurate is Tesseract OCR?</summary>
+                    <div class="faq-content">
+                        <p>On clean, high-resolution scanned documents, Tesseract v5 achieves <strong>over 95% character accuracy</strong> and frequently exceeds 99% on standard printed text at 300 DPI. Accuracy degrades on low-quality scans, handwriting, stylized fonts, or noisy backgrounds. Image preprocessing (binarization, deskewing, noise removal) can dramatically improve results on difficult inputs.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does Tesseract OCR work offline?</summary>
+                    <div class="faq-content">
+                        <p>Yes. Tesseract is a <strong>100% offline, local OCR engine</strong>. It processes images entirely on your own machine without sending any data to external servers. This makes it ideal for privacy-sensitive use cases involving medical records, legal documents, or financial data where cloud OCR APIs are not permitted.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Tesseract OCR vs Google Cloud Vision API &mdash; which should I use?</summary>
+                    <div class="faq-content">
+                        <p>Tesseract OCR is <strong>free, open-source, and runs entirely offline</strong> &mdash; ideal for privacy-critical workflows, high-volume processing without per-call costs, and air-gapped environments. Google Cloud Vision API offers higher out-of-the-box accuracy on complex or low-quality images and handwriting, but charges per API call and requires sending images to Google's servers. Choose Tesseract when cost, privacy, or offline operation matters; choose Vision API when maximum accuracy on diverse inputs is the priority.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How do I improve Tesseract OCR accuracy?</summary>
+                    <div class="faq-content">
+                        <p>The single biggest factor in Tesseract accuracy is image quality. Key preprocessing steps:</p>
+                        <ul style="margin-top: 0.75rem; padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.7;">
+                            <li><strong>Upscale to 300 DPI or higher</strong> &mdash; Tesseract performs poorly on small or low-resolution images.</li>
+                            <li><strong>Binarize</strong> &mdash; Convert to grayscale and apply Otsu's thresholding for a clean black-and-white image.</li>
+                            <li><strong>Deskew</strong> &mdash; Correct any rotation or perspective distortion before processing.</li>
+                            <li><strong>Remove noise</strong> &mdash; Apply a median blur or morphological operations to clean up speckles.</li>
+                            <li><strong>Choose the correct PSM</strong> &mdash; Use <code>--psm 6</code> for uniform blocks, <code>--psm 7</code> for single lines, etc.</li>
+                            <li><strong>Use the right language model</strong> &mdash; e.g., <code>-l eng+fra</code> for mixed English/French documents.</li>
+                        </ul>
+                        <p style="margin-top: 0.75rem;">Python libraries like <a href="https://pillowpython.com/doc/" target="_blank" rel="noopener" style="color: var(--neon-blue); text-decoration: underline; font-weight: 500;">Pillow (PIL)</a> and OpenCV are the standard choices for building image preprocessing pipelines (contrast enhancement, thresholding, noise removal) before passing inputs to Tesseract.</p>
+                    </div>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What are modern deep-learning alternatives to Tesseract?</summary>
+                    <div class="faq-content">
+                        <p>While Tesseract is the de facto open-source standard for classical OCR, modern AI-driven frameworks provide specialized capabilities:</p>
+                        <ul style="margin-top: 0.75rem; padding-left: 1.25rem; color: var(--text-secondary); line-height: 1.7;">
+                            <li><strong><a href="https://github.com/PaddlePaddle/PaddleOCR" target="_blank" rel="noopener" style="color: var(--neon-blue); text-decoration: underline; font-weight: 600;">PaddleOCR</a>:</strong> A deep-learning framework (PP-OCRv6) providing higher accuracy on complex layouts, curved text, non-Latin scripts, and native table structure recognition. (<a href="https://paddleocr.dev" target="_blank" rel="noopener">guide</a>)</li>
+                            <li><strong><a href="https://github.com/docling-project/docling" target="_blank" rel="noopener" style="color: var(--neon-blue); text-decoration: underline; font-weight: 600;">Docling</a>:</strong> An open-source document conversion engine that converts PDFs, images, and Office documents into clean Markdown and JSON for LLM RAG pipelines while orchestrating underlying OCR backends. (<a href="https://docling.org" target="_blank" rel="noopener">guide</a>)</li>
+                        </ul>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+
+        <!-- Bottom CTA -->
+        <section class="section cta-section reveal">
+            <h2>Ready to extract data?</h2>
+            <p>From zero to autonomous OCR pipeline in one command.</p>
+            <div class="terminal-container small" style="margin: 0 auto 2rem; text-align: left;">
+                <div class="terminal-header" style="justify-content: space-between; padding: 0.5rem 1rem;">
+                    <div class="terminal-dots"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+                    <button class="copy-btn" data-target="cta-code">Copy</button>
+                </div>
+                <div class="terminal-body" style="padding: 1.5rem;">
+                    <p class="command" id="cta-code"><span class="prompt">$</span> <span class="cmd-text">tesseract scan.png stdout -l eng</span></p>
+                </div>
+            </div>
+            <div class="hero-cta" style="justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
+                <a href="/ocr-online/" class="btn btn-primary" aria-label="Try Tesseract Online Converter">Try Online Converter &rarr;</a>
+                <a href="/doc/" class="btn btn-secondary" aria-label="Read the full Tesseract OCR documentation">Read the Docs</a>
+                <a href="https://github.com/tesseract-ocr/tesseract" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="View Tesseract OCR source code on GitHub">View GitHub Repo</a>
+            </div>
+        </section>
+
+        <!-- Ezoic Ad Slot 103: Bottom Leaderboard (bottom_of_page) -->
+        <div class="ezoic-ad-wrapper">
+            <div id="ezoic-pub-ad-placeholder-103"></div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><path d="M21.17 2.83l-2.34 2.34"></path><path d="M2.83 21.17l2.34-2.34"></path><path d="M2.83 2.83l2.34 2.34"></path><path d="M21.17 21.17l-2.34-2.34"></path><path d="M8 8h8v8H8z"></path></svg><span>Tesseract OCR</span></div>
+                <p>Independent, tested guides to the open-source Tesseract OCR engine — plus a free online OCR tool.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group"><h4>Developer resources</h4><a href="/install/">Install guide</a><a href="/python/">Python guide</a><a href="/csharp/">C# / .NET guide</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF guide</a><a href="/train/">Train guide</a><a href="/api/">API guide</a></div>
+                <div class="link-group"><h4>Community</h4><a href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener">GitHub</a><a href="https://groups.google.com/g/tesseract-ocr" target="_blank" rel="noopener">Forum</a><a href="https://github.com/tesseract-ocr/tesseract/releases" target="_blank" rel="noopener">Releases</a></div>
+            </div>
+        </div>
+        <nav class="footer-pages" aria-label="Site pages">
+            <a href="/">Home</a><a href="/install/">Install</a><a href="/python/">Python</a><a href="/csharp/">C#</a><a href="/libraries/">Libraries</a><a href="/pdf/">PDF</a><a href="/train/">Train</a><a href="/api/">API</a><a href="/doc/">Docs</a><a href="/ocr-online/">Online OCR</a><a href="/about/">About</a><a href="/privacy/">Privacy policy</a>
+        </nav>
+        <div class="footer-bottom">
+            <p>Released under the Apache 2.0 License. Maintained by the open source community.</p>
+            <p class="disclaimer" style="margin-top:1rem; font-size:0.75rem; color:var(--text-secondary); opacity:0.8; line-height:1.5;"><strong>Disclaimer:</strong> TesseractOCR.org is an independent, community-driven documentation project and is not affiliated with, endorsed by, or connected to the official Tesseract OCR project or its maintainers.</p>
+        </div>
+    </footer>
+
+    <script src="/script.js?v=3" defer></script>
+</body>
+</html>
