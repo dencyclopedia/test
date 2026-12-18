@@ -2,6 +2,15 @@ name: perf-lighthouse
 # Lighthouse (mobile + desktop) on the live and the upgraded versions of five tesseractocr.org pages, served locally with Brotli.
 # Temporary test: the files under perf/ are copies of the two static trees. Results are committed to perf/results/.
 on:
+  push:
+    branches: [claude/upbeat-volta-fdndl6]
+    paths:
+      - 'perf/run_lighthouse.sh'
+      - 'perf/summarize.py'
+      - 'perf/serve.js'
+      - 'perf/new/**'
+      - 'perf/old/**'
+      - '.github/workflows/perf-lighthouse.yml'
   workflow_dispatch:
     inputs:
       runs:
