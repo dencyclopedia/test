@@ -354,6 +354,7 @@
     }
     </script>
     <link rel="stylesheet" href="/assets/lab/lab.min.css?v=20261119">
+    <style>/* hero text fallback fonts matched to Bricolage Grotesque per language (measured; avoids a layout shift when the web font arrives) */@font-face{font-family:"Lab Fallback Display";src:local(Arial),local("Helvetica Neue"),local("Liberation Sans");font-weight:700;size-adjust:98%;ascent-override:92%;descent-override:25%;line-gap-override:0%}.hero h1{font-family:"Bricolage Grotesque","Lab Fallback Display","Lab Fallback",system-ui,sans-serif}</style>
     <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}d.setAttribute('data-theme',t);d.classList.add('js');if(/[?&]zones=1/.test(location.search))d.classList.add('zones');})();</script>
     <style>/* homepage only: article column under the section heads, h3 rhythm, tables (copied from /install/), finder ids */
       .home-body{margin-left:calc(180px + var(--s5));max-width:940px}
