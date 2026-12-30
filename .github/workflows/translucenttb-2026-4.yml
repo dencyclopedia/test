@@ -10,11 +10,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: core-3, script: run.ps1, out: results }
-          - { name: core-4, script: run.ps1, out: results }
-          - { name: guide-2, script: guide.ps1, out: guide-results }
-          - { name: guide-3, script: guide.ps1, out: guide-results }
-          - { name: guide-4, script: guide.ps1, out: guide-results }
+          - { name: first-2026.4-invoke, version: '2026.4', press: invoke }
+          - { name: first-2026.4-mouse, version: '2026.4', press: mouse }
+          - { name: first-2026.2-invoke, version: '2026.2', press: invoke }
+          - { name: first-2026.2-mouse, version: '2026.2', press: mouse }
     name: ${{ matrix.name }}
     runs-on: windows-2025
     timeout-minutes: 40
@@ -22,15 +21,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Run test
         shell: powershell
-        run: |
-          $w = Start-Process powershell.exe -WindowStyle Hidden -PassThru -ArgumentList '-ExecutionPolicy', 'Bypass', '-File', "$PWD\verify\watch.ps1", '-Out', "$PWD\watch"
-          & ./verify/${{ matrix.script }}
-          Stop-Process -Id $w.Id -Force -ErrorAction SilentlyContinue
-          Get-WinEvent -FilterHashtable @{ LogName = 'Application'; Id = 1000, 1001, 1002, 1026; StartTime = (Get-Date).AddMinutes(-15) } -ErrorAction SilentlyContinue | Format-List TimeCreated, Id, ProviderName, Message | Out-String -Width 300 | Set-Content watch/crash-events.txt
-          Copy-Item -Recurse watch "verify/${{ matrix.out }}/watch"
-          exit 0
+        run: '& ./verify/first-run.ps1 -Version ${{ matrix.version }} -Press ${{ matrix.press }} -Cycles 8; exit 0'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: ${{ matrix.name }}
-          path: verify/${{ matrix.out }}
+          path: verify/first-run-results
