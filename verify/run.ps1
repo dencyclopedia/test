@@ -336,13 +336,13 @@ if ($pkg) {
   Write-Settings (Cfg (Look 'opaque' '#B42318FF')); Start-Sleep 2
   Shot '69-before-uninstall-red'
   $facts.ttbRunningBeforeUninstall = [bool](Get-Process TranslucentTB -ErrorAction SilentlyContinue)
-  $before = (Get-Process explorer | Select-Object -First 1).Id
+  $before = [N]::TaskbarPid()
   Remove-AppxPackage $pkg.PackageFullName
   Start-Sleep 10
-  $after = (Get-Process explorer -ErrorAction SilentlyContinue | Select-Object -First 1).Id
+  $after = [N]::TaskbarPid()
   $facts.uninstall = [ordered]@{ packageGone = -not [bool](Get-AppxPackage *TranslucentTB*); packageFolderGone = -not (Test-Path $state); explorerPidBefore = $before; explorerPidAfter = $after }
   Shot '70-after-uninstall'
-  $facts.uninstall.explorerStartTime = (Get-Process explorer -ErrorAction SilentlyContinue | Select-Object -First 1).StartTime.ToString('o')
+  $facts.uninstall.explorerStartTime = (Get-Process -Id $after -ErrorAction SilentlyContinue).StartTime.ToString('o')
 }
 
 $facts | ConvertTo-Json -Depth 5 | Set-Content (Join-Path $out 'facts.json')
