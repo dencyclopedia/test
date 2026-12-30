@@ -1,0 +1,29 @@
+name: translucenttb-2026.4
+on:
+  push:
+    branches: [translucenttb-2026-4]
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: core-1, script: run.ps1, out: results }
+          - { name: core-2, script: run.ps1, out: results }
+          - { name: guide, script: guide.ps1, out: guide-results }
+          - { name: extra, script: extra.ps1, out: extra-results }
+    name: ${{ matrix.name }}
+    runs-on: windows-2025
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run test
+        shell: powershell
+        run: '& ./verify/${{ matrix.script }}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.name }}
+          path: verify/${{ matrix.out }}
