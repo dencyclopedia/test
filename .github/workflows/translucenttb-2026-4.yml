@@ -9,21 +9,18 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { name: first-2026.4-invoke, version: '2026.4', press: invoke }
-          - { name: first-2026.4-mouse, version: '2026.4', press: mouse }
-          - { name: first-2026.2-invoke, version: '2026.2', press: invoke }
-          - { name: first-2026.2-mouse, version: '2026.2', press: mouse }
-    name: ${{ matrix.name }}
+        version: ['2026.4', '2026.2']
+        n: [1, 2, 3, 4]
+    name: gf-${{ matrix.version }}-${{ matrix.n }}
     runs-on: windows-2025
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Run test
         shell: powershell
-        run: '& ./verify/first-run.ps1 -Version ${{ matrix.version }} -Press ${{ matrix.press }} -Cycles 8; exit 0'
+        run: '& ./verify/guide-first-run.ps1 -Version ${{ matrix.version }}; exit 0'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ${{ matrix.name }}
-          path: verify/first-run-results
+          name: gf-${{ matrix.version }}-${{ matrix.n }}
+          path: verify/guide-results
